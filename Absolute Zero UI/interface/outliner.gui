@@ -1,0 +1,507 @@
+guiTypes = {
+	# BlackICE's look (2026-12-17): the outliner as an iron drawer out of the right edge - its head, a row of
+	# iron for each line, and its foot under the last; under OpenHOI3 it slides out and back
+	# (interface/openhoi/windows.txt), the top bar's outliner button its handle in the drawer's corner
+	windowType = {
+		name = "outliner"
+		backGround=""
+		position = { x=-346 y=124 }
+		size = { x=346 y=100 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		orientation = "UPPER_RIGHT"
+		iconType = {
+			name ="outliner_top"
+			spriteType = "GFX_bi_out_top"
+			position = { x= 0 y = 0 }
+		}
+		checkboxType = {
+			name = "outliner_view_landunits"
+			position = {x = 26 y = 8 }
+			quadTextureSprite ="GFX_outliner_view_landunits"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		checkboxType = {
+			name = "outliner_view_airunits"
+			position = {x = 56 y = 8 }
+			quadTextureSprite ="GFX_outliner_view_airunits"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		checkboxType = {
+			name = "outliner_view_navalunits"
+			position = {x = 86 y = 8 }
+			quadTextureSprite ="GFX_outliner_view_navalunits"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		checkboxType = {
+			name = "outliner_view_landcombat"
+			position = {x = 116 y = 8 }
+			quadTextureSprite ="GFX_outliner_view_landcombat"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		checkboxType = {
+			name = "outliner_view_aircombat"
+			position = {x = 146 y = 8 }
+			quadTextureSprite ="GFX_outliner_view_aircombat"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		checkboxType = {
+			name = "outliner_view_navalcombat"
+			position = {x = 176 y = 8 }
+			quadTextureSprite ="GFX_outliner_view_navalcombat"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		checkboxType = {
+			name = "outliner_view_bombonus"
+			position = {x = 206 y = 8 }
+			quadTextureSprite ="GFX_outliner_view_bombus"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		checkboxType = {
+			name = "outliner_view_bombonthem"
+			position = {x = 236 y = 8 }
+			quadTextureSprite ="GFX_outliner_view_bombthem"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		checkboxType = {
+			name = "outliner_view_ao"
+			position = {x = 266 y = 8 }
+			quadTextureSprite ="GFX_outliner_view_objectives"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		listboxType = {
+			name ="outliner_list"
+			position = { x = 8 y = 44 }
+			backGround=""
+			size = { x= 338 y = 200}
+			Orientation = "UPPER_LEFT"
+			spacing = 0
+			scrollbartype = "bi_list_slider"
+			offset = { x=-16 y=0 }
+			borderSize = {x = 0 y = 0}
+		}
+	}
+	iconType = {
+		name ="outliner_bottom"
+		spriteType = "GFX_bi_out_bottom"
+		position = { x= 0 y = 0 }
+	}
+	windowType = {
+		name = "outliner_configuration"
+		backGround="Background"
+		position = { x=-192 y=40 }
+		size = { x=192 y=325 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		orientation = "UPPER_RIGHT"
+		guiButtonType = {
+			name = "Background"
+			quadTextureSprite ="opaque_blue"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		listboxType = {
+			name ="outliner_configuration_list"
+			position = { x = 30 y = 40 }
+			backGround=""
+			size = { x= 170 y = 225}
+			Orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "standardlistbox_slider"
+			offset = { x=0 y=0 }
+			borderSize = {x = 0 y = 0}
+		}
+		guiButtonType = {
+			name = "close_button"
+			position = {x = 60 y = 265 }
+			quadTextureSprite ="button_type_2"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "CLOSE"
+			buttonFont = "Arial12"
+			clicksound = close_window
+		}
+	}
+
+	windowType = {
+		name = "outliner_configuration_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=200 y=16 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		checkboxType = {
+			name = "outliner_checkbox"
+			position = { x = 0 y = 0 }
+			quadTextureSprite ="GFX_checkbox_small"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+		#iconType = {
+		#	name ="outliner_icon"
+		#	spriteType = "GFX_outliner_icons"
+		#	position = { x= 20 y = 0 }
+		#}
+		instantTextBoxType={
+			position = {x = 40 y = 0 }
+			name = "outliner_list_text"
+			font = "Arial12"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 172
+			maxHeight = 18
+			text = ""
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+	}
+
+	windowType = {
+		name = "outliner_header_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=338 y=16 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="outliner_header"
+			spriteType = "GFX_bi_out_head"
+			position = { x= 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "entry_text"
+			position = { x = 24 y = 0 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 306
+			maxHeight = 16
+			format = left
+			fixedsize = yes
+		}
+	}
+
+	windowType = {
+		name = "outliner_province_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=338 y=16 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name = "outliner_standard"
+			position = { x=0 y =0 }
+			quadTextureSprite ="GFX_bi_out_row"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_mono_s"
+		}
+		instantTextBoxType = {
+			name = "entry_text"
+			position = { x = 64 y = 0 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 266
+			maxHeight = 16
+			format = left
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "occupied"
+			position = { x = 16 y = 0 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 44
+			maxHeight = 16
+			format = left
+			fixedsize = yes
+		}
+		iconType = {
+			name ="siege"
+			spriteType = "GFX_outliner_siege"
+			position = { x= 318 y = -14 }
+			Orientation = "LOWER_LEFT"
+		}
+	}
+	windowType = {
+		name = "outliner_combat_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=338 y=16 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name = "outliner_standard"
+			position = { x=0 y =0 }
+			quadTextureSprite ="GFX_bi_out_row"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_mono_s"
+		}
+		instantTextBoxType = {
+			name = "info_text"
+			position = { x = 16 y = 0 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 120
+			maxHeight = 16
+			format = left
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "entry_text"
+			position = { x = 140 y = 0 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 190
+			maxHeight = 16
+			format = left
+			fixedsize = yes
+		}
+	}
+
+	windowType = {
+		name = "outliner_standard_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=338 y=16 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name = "outliner_standard"
+			position = { x=0 y =0 }
+			quadTextureSprite ="GFX_bi_out_row"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_mono_s"
+		}
+		instantTextBoxType = {
+			name = "entry_text"
+			position = { x = 64 y = 0 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 266
+			maxHeight = 16
+			format = left
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "info_text"
+			position = { x = 16 y = 0 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 46
+			maxHeight = 16
+			format = left
+		}
+	}
+	windowType = {
+		name = "outliner_top_unit_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=338 y=16 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name = "expand_button"
+			quadTextureSprite = "GFX_bi_out_expand"
+			position = { x=12 y =0}
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		instantTextBoxType = {
+			name = "entry_text"
+			position = { x = 86 y = 0 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 230
+			maxHeight = 16
+			format = left
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "info_text"
+			position = { x = 30 y = 0 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 54
+			maxHeight = 16
+			format = left
+		}
+		iconType = {
+			name ="movment"
+			spriteType = "GFX_outliner_move_arrow"
+			position = { x= 322 y = -12 }
+			Orientation = "LOWER_LEFT"
+		}
+	}
+	windowType = {
+		name = "outliner_unit_entry_bg"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=338 y=16 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name = "outliner_standard"
+			position = { x=0 y =0 }
+			quadTextureSprite ="GFX_bi_out_row"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_mono_s"
+		}
+	}
+	windowType = {
+		name = "outliner_unit_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=338 y=16 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		instantTextBoxType = {
+			name = "entry_text"
+			position = { x = 86 y = 0 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 230
+			maxHeight = 16
+			format = left
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "info_text"
+			position = { x = 30 y = 0 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 54
+			maxHeight = 16
+			format = left
+		}
+		iconType = {
+			name ="movment"
+			spriteType = "GFX_outliner_move_arrow"
+			position = { x= 322 y = -12 }
+			Orientation = "LOWER_LEFT"
+		}
+	}
+
+	windowType = {
+		name = "outliner_allied_objective_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=338 y=16 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name = "outliner_standard"
+			position = { x=0 y =0 }
+			quadTextureSprite ="GFX_bi_out_row"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_mono_s"
+		}
+		instantTextBoxType = {
+			name = "entry_text"
+			position = { x = 24 y = 0 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = {x = 0 y = 0}
+			text = ""
+			maxWidth = 306
+			maxHeight = 16
+			format = left
+			fixedsize = yes
+		}
+	}
+	positionType = {
+		name = "outliner_browser_offset"
+		position = { x = 10 y = 0 }
+	}
+}

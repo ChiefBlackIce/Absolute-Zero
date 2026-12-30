@@ -1,0 +1,1283 @@
+# covert ops missions
+
+sabotage_strategic_resource = {
+	cost = 10
+	is_valid = {
+		has_strategic_resource = yes
+		controller = {
+			war_with = from
+		}
+	}
+	is_selectable = {
+		NOT = {
+			has_province_modifier = covertopsmod_damage_resource
+		}
+	}
+	effect = {
+		add_province_modifier = {
+			name = covertopsmod_damage_resource
+			duration = 30
+		}
+	}
+}
+
+hide_strat_resource_trade = {
+	cost = 0
+	is_valid = {
+		controller = {
+			ai = no
+			not = {
+				check_variable = {
+					which = "disable_resource_trade_decision"
+					value = 1
+				}
+			}
+		}
+		is_capital = yes
+		owned_by = from
+	}
+	is_selectable = {
+	}
+	effect = {
+		from = {
+			set_variable = {
+				which = "disable_resource_trade_decision"
+				value = 1
+			}
+		}
+	}
+}
+
+show_strat_resource_trade = {
+	cost = 0
+	is_valid = {
+		controller = {
+			ai = no
+			check_variable = {
+				which = "disable_resource_trade_decision"
+				value = 1
+			}
+		}
+		is_capital = yes
+		owned_by = from
+	}
+	is_selectable = {
+	}
+	effect = {
+		from = {
+			set_variable = {
+				which = "disable_resource_trade_decision"
+				value = 0
+			}
+		}
+	}
+}
+
+hide_mines_expansion = {
+	cost = 0
+	is_valid = {
+		controller = {
+			ai = no
+			not = {
+				check_variable = {
+					which = "disable_mines_expansion_decision"
+					value = 1
+				}
+			}
+		}
+		is_capital = yes
+		owned_by = from
+	}
+	is_selectable = {
+	}
+	effect = {
+		from = {
+			set_variable = {
+				which = "disable_mines_expansion_decision"
+				value = 1
+			}
+		}
+	}
+}
+
+show_mines_expansion = {
+	cost = 0
+	is_valid = {
+		controller = {
+			ai = no
+			check_variable = {
+				which = "disable_mines_expansion_decision"
+				value = 1
+			}
+		}
+		is_capital = yes
+		owned_by = from
+	}
+	is_selectable = {
+	}
+	effect = {
+		from = {
+			set_variable = {
+				which = "disable_mines_expansion_decision"
+				value = 0
+			}
+		}
+	}
+}
+
+steal_battle_plans = {
+	cost = 10
+	is_valid = {
+		controller = {
+			war_with = from
+		}
+	}
+	is_selectable = {
+	}
+	effect = {
+		local_intel_boost = 60 # local_intel_boost within this distance
+	}
+}
+
+scout_area = {
+	cost = 5
+	is_valid = {
+		controller = {
+			war_with = from
+		}
+	}
+	is_selectable = {
+		NOT = {
+			has_province_modifier = covertopsmod_scout
+		}
+	}
+	effect = {
+		any_nearby_province = {
+			distance = 60
+			limit = {
+				NOT = {
+					has_province_modifier = covertopsmod_scout
+				}
+			}
+			add_province_modifier = {
+				name = covertopsmod_scout
+				duration = 30
+			}
+		}
+	}
+}
+
+partisan_resupply = {
+	cost = 15
+	is_valid = {
+		controller = {
+			war_with = from
+		}
+	}
+	is_selectable = {
+		NOT = {
+			owned_by = FROM
+		}
+		controlled_by = FROM
+		NOT = {
+			has_province_modifier = covertopsmod_partisan_resupply
+		}
+	}
+	effect = {
+		add_province_modifier = {
+			name = covertopsmod_partisan_resupply
+			duration = 45
+		}
+	}
+}
+
+sabotage_area = {
+	cost = 15
+	is_valid = {
+		controller = {
+			war_with = from
+		}
+	}
+	is_selectable = {
+		NOT = {
+			has_province_modifier = covertopsmod_sabotage
+		}
+	}
+
+	effect = {
+		any_nearby_province = {
+			distance = 60
+			limit = {
+				NOT = {
+					has_province_modifier = covertopsmod_sabotage
+				}
+			}
+			add_province_modifier = {
+				name = covertopsmod_sabotage
+				duration = 30
+			}
+		}
+	}
+}
+incite_revolt = {
+	cost = 15
+	is_valid = {
+		controller = {
+			war_with = from
+		}
+	}
+	is_selectable = {
+		NOT = {
+			has_province_modifier = covertopsmod_sabotage
+		}
+	}
+	effect = {
+		any_nearby_province = {
+			distance = 60
+			limit = {
+				NOT = {
+					has_province_modifier = covertopsmod_sabotage
+				}
+			}
+			add_province_modifier = {
+				name = covertopsmod_revolt
+				duration = 30
+			}
+		}
+	}
+}
+#Verbrannte Erde: roads#
+scorched_earth_roads = {
+	cost = 0
+	is_valid = {
+		from = {
+			ai = no
+		}
+	}
+	is_selectable = {
+		controlled_by = from
+		or = {
+			from = {
+				has_country_flag = home_land_destruction
+			}
+			from = {
+				has_country_flag = enemy_land_destruction
+			}
+		}
+	}
+	effect = {
+		any_nearby_province = {
+			distance = 60
+			limit = {
+				any_neighbor_province = {
+					controller = {
+						war_with = from
+					}
+				}
+				infra = 5
+				not = {
+					has_province_modifier = infra_destruction_I
+				}
+				or = {
+					and = {
+						owned_by = from
+						owner = {
+							has_country_flag = home_land_destruction
+						}
+					}
+					from = {
+						has_country_flag = enemy_land_destruction
+					}
+				}
+			}
+			infra = -1
+			add_province_modifier = {
+				name = "infra_destruction_I"
+				duration = 90
+			}
+		}
+	}
+}
+
+evacuate_the_specialists_home = {
+	cost = 0
+	is_valid = {
+		from = {
+			ai = no
+		}
+		owned_by = from
+		controlled_by = from
+	}
+	is_selectable = {
+		owned_by = from
+		controlled_by = from
+		leadership = 0.5
+		from = {
+			has_country_flag = home_land_destruction
+		}
+		not = {
+			has_province_modifier = evacuation_home_LS
+		}
+	}
+	effect = {
+		add_province_modifier = {
+			name = "evacuation_home_LS"
+			duration = 180
+		}
+		leadership = -0.5
+		from = {
+			random_owned = {
+				limit = {
+					has_province_flag = evacuation_point
+					controlled_by = from
+				}
+				leadership = 0.4
+			}
+		}
+	}
+}
+
+evacuate_the_specialists_enemy = {
+	cost = 0
+	is_valid = {
+		from = {
+			ai = no
+		}
+		controlled_by = from
+		owner = {
+			war_with = from
+		}
+	}
+	is_selectable = {
+		owner = {
+			war_with = from
+		}
+		controlled_by = from
+		from = {
+			has_country_flag = enemy_land_destruction
+		}
+		leadership = 0.5
+		not = {
+			has_province_modifier = evacuation_enemy_LS
+		}
+	}
+	effect = {
+		add_province_modifier = {
+			name = "evacuation_enemy_LS"
+			duration = 180
+		}
+		leadership = -0.5
+		from = {
+			random_owned = {
+				limit = {
+					has_province_flag = evacuation_point
+					controlled_by = from
+				}
+				leadership = 0.2
+			}
+		}
+	}
+}
+
+evacuate_the_industry_home = {
+	cost = 0
+	is_valid = {
+		from = {
+			ai = no
+		}
+		owned_by = from
+		controlled_by = from
+	}
+	is_selectable = {
+		owned_by = from
+		controlled_by = from
+		industry = 2
+		from = {
+			has_country_flag = home_land_destruction
+		}
+		not = {
+			has_province_modifier = evacuation_home_IC
+		}
+	}
+	effect = {
+		add_province_modifier = {
+			name = "evacuation_home_IC"
+			duration = 180
+		}
+		industry = -2
+		from = {
+			random_owned = {
+				limit = {
+					has_province_flag = evacuation_point
+					not = {
+						industry = 10
+					}
+					controlled_by = from
+				}
+				industry = 1
+			}
+		}
+	}
+}
+
+evacuate_the_industry_enemy = {
+	cost = 0
+	is_valid = {
+		from = {
+			ai = no
+		}
+		controlled_by = from
+		owner = {
+			war_with = from
+		}
+	}
+	is_selectable = {
+		controlled_by = from
+		industry = 1
+		owner = {
+			war_with = from
+		}
+		from = {
+			has_country_flag = enemy_land_destruction
+		}
+		not = {
+			has_province_modifier = evacuation_enemy_IC
+		}
+	}
+	effect = {
+		add_province_modifier = {
+			name = "evacuation_enemy_IC"
+			duration = 180
+		}
+		industry = -1
+		from = {
+			supplies = 1000 money = 100
+		}
+	}
+}
+
+evacuationpoint= {
+	cost = 0
+	is_valid = {
+		from = {
+			ai = no
+		}
+		owned_by = from
+		controlled_by = from
+		not = {
+			has_province_flag = evacuation_point
+		}
+	}
+	is_selectable = {
+		owned_by = from
+		controlled_by = from
+		not = {
+			has_province_flag = evacuation_point
+		}
+	}
+	effect = {
+		set_province_flag = evacuation_point
+	}
+}
+clr_evacuationpoint= {
+	cost = 0
+	is_valid = {
+		from = {
+			ai = no
+		}
+		owned_by = from
+		controlled_by = from
+		has_province_flag = evacuation_point
+	}
+	is_selectable = {
+		owned_by = from
+		controlled_by = from
+		has_province_flag = evacuation_point
+	}
+	effect = {
+		clr_province_flag = evacuation_point
+	}
+}
+lower_neutrality = {
+	cost = 5
+	is_valid = {
+		from = {
+			ai = no
+		}
+	}
+	is_selectable = {
+		not = {
+			has_province_modifier = evil_inflamation
+		}
+		is_capital = yes
+	}
+	effect = {
+		add_province_modifier = {
+			name = "evil_inflamation"
+			duration = 30
+		}
+	}
+}
+destroy_airbase = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+		}
+		controlled_by = FROM
+		air_base = 1
+		fake_air_base = 1
+	}
+	is_selectable = {
+		FROM = {
+			not = {
+				has_country_flag = Multiplayer
+			}
+		}
+		controlled_by = FROM
+		air_base = 1
+		fake_air_base = 1
+	}
+	effect = {
+		air_base = -10
+		fake_air_base = -50
+	}
+}
+mark_country_for_province_change = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+			not = {
+				has_country_flag = change_province_controller_activated
+			}
+		}
+	}
+	is_selectable = {
+		is_capital = yes
+		controller = {
+			or = {
+				tag = FROM
+				vassal_of = FROM
+				alliance_with = FROM
+				AND = {
+					faction = axis
+					FROM = {
+						faction = axis
+					}
+				}
+				AND = {
+					faction = allies
+					FROM = {
+						faction = allies
+					}
+				}
+				AND = {
+					faction = comintern
+					FROM = {
+						faction = comintern
+					}
+				}
+			}
+		}
+	}
+	effect = {
+		FROM = {
+			set_country_flag = change_province_controller_activated
+		}
+		set_province_flag = change_province_controller_country_marked
+	}
+}
+remove_mark_country_for_province_change = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+			has_country_flag = change_province_controller_activated
+		}
+	}
+	is_selectable = {
+		is_capital = yes
+		has_province_flag = change_province_controller_country_marked
+	}
+	effect = {
+		FROM = {
+			clr_country_flag = change_province_controller_activated
+		}
+		clr_province_flag = change_province_controller_country_marked
+	}
+}
+take_over_core_from_puppet = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+			num_of_vassals = 1
+		}
+		owner = {
+			not = {
+				tag = FROM
+			}
+		}
+	}
+	is_selectable = {
+		THIS = {
+			is_core = FROM
+		}
+		owner = {
+			vassal_of = FROM
+		}
+	}
+	effect = {
+		owner = {
+			THIS = {
+				secede_province = FROM
+			}
+		}
+	}
+}
+mark_province_for_province_change = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+			has_country_flag = change_province_controller_activated
+		}
+	}
+	is_selectable = {
+		controller = {
+			or = {
+				tag = FROM
+				vassal_of = FROM
+				alliance_with = FROM
+				AND = {
+					faction = axis
+					FROM = {
+						faction = axis
+					}
+				}
+				AND = {
+					faction = allies
+					FROM = {
+						faction = allies
+					}
+				}
+				AND = {
+					faction = comintern
+					FROM = {
+						faction = comintern
+					}
+				}
+			}
+		}
+		not = {
+			has_province_flag = change_province_controller_province_marked
+		}
+	}
+	effect = {
+		set_province_flag = change_province_controller_province_marked
+	}
+}
+remove_mark_province_for_province_change = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+			has_country_flag = change_province_controller_activated
+		}
+	}
+	is_selectable = {
+		controller = {
+			or = {
+				tag = FROM
+				vassal_of = FROM
+				alliance_with = FROM
+				AND = {
+					faction = axis
+					FROM = {
+						faction = axis
+					}
+				}
+				AND = {
+					faction = allies
+					FROM = {
+						faction = allies
+					}
+				}
+				AND = {
+					faction = comintern
+					FROM = {
+						faction = comintern
+					}
+				}
+			}
+		}
+		has_province_flag = change_province_controller_province_marked
+	}
+	effect = {
+		clr_province_flag = change_province_controller_province_marked
+	}
+}
+
+mark_province_for_invasion_port = {
+	cost = 0
+	is_valid = {
+		from = {
+			ai = no
+			not = {
+				has_country_flag = invasion_port_marked
+				has_country_flag = invasion_port_built
+			}
+		}
+		naval_base = 1
+	}
+	is_selectable = {
+		or = {
+			owner = {
+				war_with = from
+			}
+			controller = {
+				tag = from
+			}
+		}
+		from = {
+			amphibious_invasion_craft = 2
+		}
+		NOT = {
+			naval_base = 1
+			has_province_flag = invasion_port_province_marked
+			has_province_modifier = invasion_port_cooldown
+		}
+	}
+	effect = {
+		from = {
+			set_country_flag = invasion_port_marked
+		}
+		set_province_flag = invasion_port_province_marked
+	}
+}
+
+remove_mark_province_for_invasion_port = {
+	cost = 0
+	is_valid = {
+		has_province_flag = invasion_port_province_marked
+	}
+	is_selectable = {}
+	effect = {
+		from = {
+			clr_country_flag = invasion_port_marked
+		}
+		clr_province_flag = invasion_port_province_marked
+	}
+}
+
+activate_event_units_ic_investment_choice = {
+	cost = 0
+	is_valid = {
+		is_capital = yes
+		FROM = {
+			ai = no
+			not = {
+				has_country_flag = activate_set_event_unit_ic_investment
+			}
+		}
+		THIS = {
+			controlled_by = FROM
+			owned_by = FROM
+		}
+	}
+	is_selectable = {}
+	effect = {
+		FROM = {
+			set_country_flag = activate_set_event_unit_ic_investment
+		}
+	}
+}
+
+activate_nat_focus_choice = {
+	cost = 0
+	is_valid = {
+		is_capital = yes
+		FROM = {
+			ai = no
+			not = {
+				has_country_flag = activate_nat_focus_choice
+			}
+		}
+		THIS = {
+			controlled_by = FROM
+			owned_by = FROM
+		}
+	}
+	is_selectable = {}
+	effect = {
+		FROM = {
+			set_country_flag = activate_nat_focus_choice
+		}
+	}
+}
+
+show_intro_help_event = {
+	cost = 0
+	is_valid = {
+		# OpenHOI3's enhanced game has the help in its tutorial window
+		NOT = { has_global_flag = openhoi_enhanced }
+		is_capital = yes
+		FROM = {
+			ai = no
+		}
+		THIS = {
+			controlled_by = FROM
+			owned_by = FROM
+		}
+	}
+	is_selectable = {}
+	effect = {
+		FROM = {
+			country_event = 59999
+		}
+	}
+}
+
+show_export_ban_decisions = {
+	cost = 0
+	is_valid = {
+		is_capital = yes
+		FROM = {
+			ai = no
+			not = {
+				has_country_flag = show_export_ban_decisions
+			}
+		}
+		THIS = {
+			controlled_by = FROM
+			owned_by = FROM
+		}
+	}
+	is_selectable = {}
+	effect = {
+		FROM = {
+			set_country_flag = show_export_ban_decisions
+		}
+	}
+}
+
+hide_export_ban_decisions = {
+	cost = 0
+	is_valid = {
+		is_capital = yes
+		FROM = {
+			ai = no
+			has_country_flag = show_export_ban_decisions
+		}
+		THIS = {
+			controlled_by = FROM
+			owned_by = FROM
+		}
+	}
+	is_selectable = {}
+	effect = {
+		FROM = {
+			clr_country_flag = show_export_ban_decisions
+		}
+	}
+}
+
+disable_gui_acess = {
+	cost = 0
+	is_valid = {
+		is_capital = yes
+		FROM = {
+			ai = no
+			not = {
+				check_variable = {
+					which = "disable_gui_access"
+					value = 1
+				}
+			}
+		}
+		THIS = {
+			controlled_by = FROM
+			owned_by = FROM
+		}
+	}
+	is_selectable = {}
+	effect = {
+		FROM = {
+			set_variable = {
+				which = "disable_gui_access"
+				value = 1
+			}
+		}
+	}
+}
+enable_gui_acess = {
+	cost = 0
+	is_valid = {
+		is_capital = yes
+		FROM = {
+			ai = no
+			check_variable = {
+				which = "disable_gui_access"
+				value = 1
+			}
+		}
+		THIS = {
+			controlled_by = FROM
+			owned_by = FROM
+		}
+	}
+	is_selectable = {}
+	effect = {
+		FROM = {
+			set_variable = {
+				which = "disable_gui_access"
+				value = 0
+			}
+		}
+	}
+}
+mark_province_request_airbase = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+		}
+		controller = {
+			ai = yes
+			not = {
+				tag = FROM
+			}
+		}
+	}
+	is_selectable = {
+		not = {
+			request_airbase = 1
+			air_base = 10
+		}
+		controller = {
+			or = {
+				tag = FROM
+				vassal_of = FROM
+				alliance_with = FROM
+				AND = {
+					faction = axis
+					FROM = {
+						faction = axis
+					}
+				}
+				AND = {
+					faction = allies
+					FROM = {
+						faction = allies
+					}
+				}
+				AND = {
+					faction = comintern
+					FROM = {
+						faction = comintern
+					}
+				}
+			}
+		}
+	}
+	effect = {
+		controller = {
+			set_country_flag = mark_province_request_airbase
+			set_country_flag = province_request_flag
+			remove_country_modifier = province_request_timer 	# remove the timeout modifier and re-add it via event so the time gets extended
+			country_event = 1112 								# set a timeout modifier to make sure AI has time to process
+		}
+		request_airbase = 1
+		FROM = {
+			change_variable = {
+				which = IC_days_spent
+				value = +400
+			}
+		}
+	}
+}
+mark_province_request_infra = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+		}
+		controller = {
+			ai = yes
+			not = {
+				tag = FROM
+			}
+		}
+	}
+	is_selectable = {
+		not = {
+			request_infra = 1
+			infra = 10
+		}
+		controller = {
+			or = {
+				tag = FROM
+				vassal_of = FROM
+				alliance_with = FROM
+				AND = {
+					faction = axis
+					FROM = {
+						faction = axis
+					}
+				}
+				AND = {
+					faction = allies
+					FROM = {
+						faction = allies
+					}
+				}
+				AND = {
+					faction = comintern
+					FROM = {
+						faction = comintern
+					}
+				}
+			}
+		}
+	}
+	effect = {
+		controller = {
+			set_country_flag = mark_province_request_infra
+			set_country_flag = province_request_flag
+			remove_country_modifier = province_request_timer 	# remove the timeout modifier and re-add it via event so the time gets extended
+			country_event = 1112 								# set a timeout modifier to make sure AI has time to process
+		}
+		request_infra = 1
+		FROM = {
+			change_variable = {
+				which = IC_days_spent
+				value = +800
+			}
+		}
+	}
+}
+mark_province_request_coal_mining = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+		}
+		controller = {
+			ai = yes
+			not = {
+				tag = FROM
+			}
+		}
+	}
+	is_selectable = {
+		FROM = {
+			coal_processing_technologies = 1
+		}
+		not = {
+			request_coal_mining = 1
+			coal_mining = 10
+		}
+		controller = {
+			vassal_of = FROM
+		}
+	}
+	effect = {
+		controller = {
+			set_country_flag = mark_province_request_coal_mining
+			set_country_flag = province_request_flag
+			remove_country_modifier = province_request_timer 	# remove the timeout modifier and re-add it via event so the time gets extended
+			country_event = 1112 								# set a timeout modifier to make sure AI has time to process
+		}
+		request_coal_mining = 1
+		FROM = {
+			change_variable = {
+				which = IC_days_spent
+				value = +560
+			}
+		}
+	}
+}
+mark_province_request_steel_factory = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+		}
+		controller = {
+			ai = yes
+			not = {
+				tag = FROM
+			}
+		}
+	}
+	is_selectable = {
+		FROM = {
+			OR = {
+				steel_casting_capability = 1
+				steel_electro_welding_technology = 1
+			}
+		}
+		not = {
+			request_steel_factory = 1
+			steel_factory = 10
+		}
+		controller = {
+			vassal_of = FROM
+		}
+	}
+	effect = {
+		controller = {
+			set_country_flag = mark_province_request_steel_factory
+			set_country_flag = province_request_flag
+			remove_country_modifier = province_request_timer 	# remove the timeout modifier and re-add it via event so the time gets extended
+			country_event = 1112 								# set a timeout modifier to make sure AI has time to process
+		}
+		request_steel_factory = 1
+		FROM = {
+			change_variable = {
+				which = IC_days_spent
+				value = +1080
+			}
+		}
+	}
+}
+mark_province_request_sourcing_rares = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+		}
+		controller = {
+			ai = yes
+			not = {
+				tag = FROM
+			}
+		}
+	}
+	is_selectable = {
+		FROM = {
+			raremetal_refinning_techniques = 1
+		}
+		not = {
+			request_sourcing_rares = 1
+			sourcing_rares = 10
+		}
+		controller = {
+			vassal_of = FROM
+		}
+	}
+	effect = {
+		controller = {
+			set_country_flag = mark_province_request_sourcing_rares
+			set_country_flag = province_request_flag
+			remove_country_modifier = province_request_timer 	# remove the timeout modifier and re-add it via event so the time gets extended
+			country_event = 1112 								# set a timeout modifier to make sure AI has time to process
+		}
+		request_sourcing_rares = 1
+		FROM = {
+			change_variable = {
+				which = IC_days_spent
+				value = +1680
+			}
+		}
+	}
+}
+mark_province_request_oil_well = {
+	cost = 0
+	is_valid = {
+		FROM = {
+			ai = no
+		}
+		controller = {
+			ai = yes
+			not = {
+				tag = FROM
+			}
+		}
+	}
+	is_selectable = {
+		FROM = {
+			hidden_coal_to_oil_base_counter = 1
+		}
+		not = {
+			request_oil_well = 1
+			oil_well = 10
+		}
+		controller = {
+			vassal_of = FROM
+		}
+	}
+	effect = {
+		controller = {
+			set_country_flag = mark_province_request_oil_well
+			set_country_flag = province_request_flag
+			remove_country_modifier = province_request_timer 	# remove the timeout modifier and re-add it via event so the time gets extended
+			country_event = 1112 								# set a timeout modifier to make sure AI has time to process
+		}
+		request_oil_well = 1
+		FROM = {
+			change_variable = {
+				which = IC_days_spent
+				value = +560
+			}
+		}
+	}
+}
+
+Building_Flag = {
+	cost = 0
+
+	is_valid = {
+	}
+	
+	is_selectable = {
+	owned_by = from
+        controlled_by = from
+		not = {has_province_flag = Building_Flag}
+	}
+	
+	effect = {
+		set_province_flag = Building_Flag
+	}
+}
+Building_Flag_remove = {
+	cost = 0
+
+	is_valid = {
+	}
+	
+	is_selectable = {
+	owned_by = from
+        controlled_by = from
+		has_province_flag = Building_Flag
+	}
+	
+	effect = {
+		clr_province_flag  = Building_Flag
+	}
+}
+# The player's own resource conversion: fires the event that chooses which of the two
+# daily conversions to set (events/covert_ops_events.txt, 1553). The values it sets are
+# read by BiceLib's customResourceConversion, switched on in script/bicelib_lua.lua.
+# REMOVAL CANDIDATE (2026-11-22): for the original engine only; on OpenHOI3 the Resource
+# Conversion page replaces it. See docs/openhoi/README.md, "Removal candidates".
+set_resource_conversion = {
+	cost = 0
+	is_valid = {
+		is_capital = yes
+		FROM = {
+			ai = no
+		}
+		THIS = {
+			controlled_by = FROM
+			owned_by = FROM
+		}
+	}
+	is_selectable = {}
+	effect = {
+		FROM = {
+			country_event = 1553
+		}
+	}
+}

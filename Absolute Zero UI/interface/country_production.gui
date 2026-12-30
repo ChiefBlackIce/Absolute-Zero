@@ -1,0 +1,1380 @@
+guiTypes = {
+	windowType = {
+		name = "topcolor_production"
+		backGround =""
+		position = { x = 0 y = 0 }
+		size = { x = 1120 y = 768 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = "0"
+		verticalBorder = ""
+		fullScreen = no
+		orientation="UPPER_LEFT"
+		iconType = {
+			name = "topcolor_icon"
+			spriteType = "GFX_bi_blank"
+			position = { x=0 y=-195 }
+			orientation = "LOWER_LEFT"
+		}
+	}
+
+	# Main window
+	windowType = {
+		name = "country_production"
+		backGround =""
+		position = { x = 0 y = 97 }
+		size = { x = 1214 y = 971 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = "0"
+		verticalBorder = ""
+		fullScreen = no
+		orientation="UPPER_LEFT"
+		iconType = {
+			name ="bg_mainshadow"
+			spriteType = "GFX_bi_blank"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_countryskin"
+			spriteType = "GFX_country_bg"
+			position = { x = -66 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_prod"
+			spriteType = "GFX_bi_prod_page"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="production_topitem"
+			spriteType = "GFX_bi_blank"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "close_button"
+			position = { x = 1146 y = 19 }
+			quadTextureSprite = "GFX_bi_prod_close"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12_bold_black"
+			orientation = "UPPER_LEFT"
+			shortcut = "ESCAPE"
+		}
+		textBoxType = {
+			name = "headline_prod"
+			position = { x = 88 y = 12 }
+			textureFile = ""
+			font = "bi_head"
+			borderSize = { x = 0 y = 4}
+			text = "headline_prod"
+			maxWidth = 600
+			maxHeight = 48
+			format = left
+		}
+		instantTextBoxType = {
+			name = "automation_setting"
+			position = { x = 970 y = 25 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = { x = 0 y = 4}
+			text = "Expert"
+			maxWidth = 134
+			maxHeight = 20
+			format = centre
+		}
+		guiButtonType = {
+			name ="mode_arrow_left"
+			quadTextureSprite = "GFX_bi_option_prev"
+			position = { x = 950 y = 21 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="mode_arrow_right"
+			quadTextureSprite = "GFX_bi_option_next"
+			position = { x = 1108 y = 21 }
+			orientation = "UPPER_LEFT"
+		}
+		# iconType = {
+		# name ="production_build_bg"
+		# spriteType = "GFX_production_build_bg"
+		# position = { x= 48 y = 29 }
+		# orientation = "UPPER_LEFT"
+		# }
+		# iconType = {
+		# name ="mainwindow_divider"
+		# spriteType = "GFX_mainwindow_divider"
+		# position = { x= 652 y = 34 }
+		# orientation = "UPPER_LEFT"
+		# }
+
+		# Division/Fleet/Air build buttons
+		guiButtonType = {
+			name = "build_division_button"
+			position = { x = 608 y = 115 }
+			quadTextureSprite ="GFX_bi_prod_build_div"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "impact_small"
+			shortcut = "d"
+		}
+		guiButtonType = {
+			name = "build_air_button"
+			position = { x = 805 y = 115 }
+			quadTextureSprite ="GFX_bi_prod_build_air"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "impact_small"
+			shortcut = "a"
+		}
+		guiButtonType = {
+			name = "build_ship_button"
+			position = { x = 1002 y = 115 }
+			quadTextureSprite ="GFX_bi_prod_build_ship"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "impact_small"
+			shortcut = "f"
+		}
+
+		# List Build queue
+		listboxType = {
+			name = "build_queue"
+			position = { x = 589 y = 314 }
+			backGround=""
+			size = { x = 602 y = 384 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "bi_list_slider"
+			borderSize = { x = 0 y = 0}
+		}
+
+		# Theatre Forces needed List AI need
+		listboxType = {
+			name = "ai_need_queue"
+			position = { x = 24 y = 823 }
+			backGround=""
+			size = { x = 550 y = 90 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "bi_list_slider"
+			borderSize = { x=0 y=0 }
+		}
+		checkboxType = {
+			name = "auto_deployment_checkbox"
+			position = { x = 352 y = 924 }
+			quadTextureSprite ="GFX_bi_checkbox"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+		instantTextBoxType = {
+			name = "auto_deployment_label"
+			position = { x = 376 y = 927 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x=4 y=0 }
+			text = "AUTO_DEPLOY"
+			maxWidth = 206
+			maxHeight = 20
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "theatres_calc_button"
+			position = { x = 34 y = 919 }
+			quadTextureSprite ="GFX_bi_prod_key_m"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "THEATRE_RECALC"
+			buttonFont = "bi_mono_w"
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "theatres_assign_button"
+			position = { x = 192 y = 919 }
+			quadTextureSprite ="GFX_bi_prod_key_m"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "THEATRE_ASSIGN_TROOPS"
+			buttonFont = "bi_mono_w"
+			orientation = "UPPER_LEFT"
+		}
+
+		# Buttons for building Buildings
+		guiButtonType = {
+			name = "brig_attach"
+			position = { x = 608 y = 195 }
+			quadTextureSprite = "GFX_bi_prod_k_brig"
+			tooltip = ""
+			tooltipText = ""
+			delayedTooltipText = ""
+			#buttonFont = ""
+			buttonFont = "Arial12_bold_black"
+			shortcut = "b"
+		}
+		guiButtonType = {
+			name = "underground"
+			position = { x = 756 y = 195 }
+			quadTextureSprite ="GFX_bi_prod_k_under"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			#buttonText = "B_UNDERGROUND"
+			#buttonFont = "Arial12_bold_black"
+		}
+		guiButtonType = {
+			name = "convoy"
+			position = { x = 904 y = 195 }
+			quadTextureSprite ="GFX_bi_prod_k_convoy"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			#buttonText = "B_CONVOY"
+			#buttonFont = "Arial12_bold_black"
+		}
+		guiButtonType = {
+			name = "escort"
+			position = { x = 1052 y = 195 }
+			quadTextureSprite ="GFX_bi_prod_k_escort"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			#buttonText = "B_ESCORT"
+			#buttonFont = "Arial12_bold_black"
+		}
+		guiButtonType = {
+			name = "naval_base"
+			position = { x = 283 y = 324 }
+			quadTextureSprite = "GFX_production_button_navalbase"
+			tooltip = ""
+			tooltipText = ""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12_bold_black"
+		}
+		guiButtonType = {
+			name = "air_base"
+			position = { x = 283 y = 412 }
+			quadTextureSprite = "GFX_production_button_airbase"
+			tooltip = ""
+			tooltipText = ""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12_bold_black"
+		}
+		guiButtonType = {
+			name = "industry"
+			position = { x = 290 y = 486 }
+			quadTextureSprite = "GFX_production_button_industry"
+			tooltip = ""
+			tooltipText = ""
+			delayedTooltipText = ""
+		}
+
+		# Resource Information
+		# iconType = {
+		# name ="production_resourcebg"
+		# spriteType = "GFX_production_resourcebg"
+		# position = { x= 656 y = 72 }
+		# orientation = "UPPER_LEFT"
+		# }
+		# energy values #
+		iconType = {
+			name ="energy_icon"
+			spriteType = "GFX_icon_energy_big"
+			position = { x = 39 y = 552 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "energy_label"
+			position = { x = 82 y = 550 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_ENERGY"
+			maxWidth = 210
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "energy_value"
+			position = { x = 82 y = 563 }
+			textureFile = ""
+			font = "bi_value"
+			borderSize = { x = 4 y = 0 }
+			text = "xx"
+			maxWidth = 210
+			maxHeight = 26
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		# metal values #
+		iconType = {
+			name ="metal_icon"
+			spriteType = "GFX_icon_metal_big"
+			position = { x = 314 y = 552 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "metal_label"
+			position = { x = 357 y = 550 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_METAL"
+			maxWidth = 210
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "metal_value"
+			position = { x = 357 y = 563 }
+			textureFile = ""
+			font = "bi_value"
+			borderSize = { x = 4 y = 0}
+			text = "xx"
+			maxWidth = 210
+			maxHeight = 26
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		# rares values #
+		iconType = {
+			name ="rm_icon"
+			spriteType = "GFX_icon_rarematerial_big"
+			position = { x = 39 y = 600 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "rm_label"
+			position = { x = 82 y = 598 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_RM"
+			maxWidth = 210
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "rm_value"
+			position = { x = 82 y = 611 }
+			textureFile = ""
+			font = "bi_value"
+			borderSize = { x = 4 y = 0 }
+			text = "xx"
+			maxWidth = 210
+			maxHeight = 26
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		# oil values #
+		iconType = {
+			name ="oil_icon"
+			spriteType = "GFX_icon_oil_big"
+			position = { x = 314 y = 600 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "oil_label"
+			position = { x = 357 y = 598 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_CRUDE_OIL"
+			maxWidth = 210
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "oil_value"
+			position = { x = 357 y = 611 }
+			textureFile = ""
+			font = "bi_value"
+			borderSize = { x = 4 y = 0 }
+			text = "xx"
+			maxWidth = 210
+			maxHeight = 26
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		# supplies values #
+		iconType = {
+			name ="supplies_icon"
+			spriteType = "GFX_icon_supplies_big"
+			position = { x = 39 y = 648 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "supplies_label"
+			position = { x = 82 y = 646 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_SUPPLIES"
+			maxWidth = 210
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "supplies_value"
+			position = { x = 82 y = 659 }
+			textureFile = ""
+			font = "bi_value"
+			borderSize = { x = 4 y = 0 }
+			text = "xx"
+			maxWidth = 210
+			maxHeight = 26
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		# fuel values #
+		iconType = {
+			name ="fuel_icon"
+			spriteType = "GFX_icon_fuel_big"
+			position = { x = 314 y = 648 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "fuel_label"
+			position = { x = 357 y = 646 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_FUEL"
+			maxWidth = 210
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "fuel_value"
+			position = { x = 357 y = 659 }
+			textureFile = ""
+			font = "bi_value"
+			borderSize = { x = 4 y = 0 }
+			text = "xx"
+			maxWidth = 210
+			maxHeight = 26
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		# money values #
+		iconType = {
+			name ="money_icon"
+			spriteType = "GFX_icon_money_big"
+			position = { x = 39 y = 696 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "money_label"
+			position = { x = 82 y = 694 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_MONEY"
+			maxWidth = 210
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "money_value"
+			position = { x = 82 y = 707 }
+			textureFile = ""
+			font = "bi_value"
+			borderSize = {x = 4 y = 0}
+			text = "xx"
+			maxWidth = 210
+			maxHeight = 26
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+
+		# NUKES
+		iconType = {
+			name ="nuke_icon"
+			spriteType = "GFX_nuke_icon"
+			position = { x = 314 y = 696 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "nukes_label"
+			position = { x = 357 y = 694 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x=4 y=0 }
+			text = "PW_NUKES"
+			maxWidth = 210
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "nukes_value"
+			position = { x = 357 y = 707 }
+			textureFile = ""
+			font = "bi_value"
+			borderSize = { x=4 y=0 }
+			text = "xx"
+			maxWidth = 210
+			maxHeight = 26
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+
+		# strategic resources
+		instantTextBoxType = {
+			name = "strat_resources_label"
+			position = { x = 34 y = 752 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x=4 y=0 }
+			text = "PW_STRAT_RESOURCES"
+			maxWidth = 200
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		OverlappingElementsBoxType = {
+			name = "strat_resources"
+			position = { x = 236 y = 744 }
+			size = { x = 330 y = 34 }
+			orientation = "UPPER_LEFT"
+			format = left
+			spacing = 1
+		}
+
+		# IC automation settings
+		iconType = {
+			name ="icon_ic_small"
+			spriteType = "GFX_bi_blank"
+			position = { x = 40 y = 110 }
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "IC_title"
+			position = { x = 38 y = 159 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "Industrial_Capacity"
+			maxWidth = 240
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "ic_value"
+			position = { x = 36 y = 104 }
+			textureFile = ""
+			font = "bi_nation"
+			borderSize = { x = 4 y = 0 }
+			text = "xx"
+			maxWidth = 112
+			maxHeight = 62
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "slider_automation_setting"
+			position = { x = 374 y = 117 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = { x = 0 y = 4 }
+			text = "Expert"
+			maxWidth = 166
+			maxHeight = 20
+			format = centre
+		}
+		guiButtonType = {
+			name ="slider_arrow_left"
+			quadTextureSprite = "GFX_bi_option_prev"
+			position = { x = 352 y = 113 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="slider_arrow_right"
+			quadTextureSprite = "GFX_bi_option_next"
+			position = { x = 546 y = 113 }
+			orientation = "UPPER_LEFT"
+		}
+
+		# SLIDER ICONS
+		iconType = {
+			name = "slider_icon_upgrades"
+			spriteType = "GFX_slider_icon_upgrades"
+			position = { x = 30 y = 187 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "slider_icon_reinf"
+			spriteType = "GFX_slider_icon_reinf"
+			position = { x = 30 y = 239 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "slider_icon_supplies"
+			spriteType = "GFX_slider_icon_supplies"
+			position = { x = 30 y = 291 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "slider_icon_production"
+			spriteType = "GFX_slider_icon_production"
+			position = { x = 30 y = 343 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "slider_icon_cgoods"
+			spriteType = "GFX_slider_icon_cgoods"
+			position = { x = 30 y = 395 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "slider_icon_lendlease"
+			spriteType = "GFX_slider_icon_lendlease"
+			position = { x = 30 y = 447 }
+			orientation = "UPPER_LEFT"
+		}
+
+		# Trades queue
+		instantTextBoxType = {
+			name = "trades_label"
+			position = { x = 898 y = 781 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_TRADE_ROUTES"
+			maxWidth = 120
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "export_label"
+			position = { x = 1016 y = 781 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_EXPORT"
+			maxWidth = 90
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "import_label"
+			position = { x = 1106 y = 781 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = { x = 4 y = 0 }
+			text = "PW_IMPORT"
+			maxWidth = 90
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		listboxType = {
+			name = "trade_list"
+			position = { x = 890 y = 801 }
+			backGround=""
+			size = { x = 310 y = 150 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "bi_list_slider"
+			borderSize = { x = 0 y = 0 }
+		}
+
+		# Convoy queue
+		listboxType = {
+			name = "convoy_queue"
+			position = { x = 598 y = 805 }
+			backGround=""
+			size = { x = 280 y = 150 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "bi_list_slider"
+			borderSize = { x = 0 y = 0 }
+		}
+		instantTextBoxType = {
+			name = "available_label"
+			position = { x = 608 y = 781 }
+			textureFile = ""
+			font = "Arial12_bold_black"
+			borderSize = { x = 4 y = 0 }
+			text = ""
+			maxWidth = 218
+			maxHeight = 32
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "icon_transport_small"
+			spriteType = "GFX_icon_transport_small"
+			position = { x = 614 y = 784 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "transports_value"
+			position = { x = 642 y = 782 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = { x = 4 y = 0 }
+			text = "xx"
+			maxWidth = 50
+			maxHeight = 22
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		iconType = {
+			name = "icon_escort_small"
+			spriteType = "GFX_icon_escort_small"
+			position = { x = 710 y = 784 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "escorts_value"
+			position = { x = 738 y = 782 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = {x = 4 y = 0}
+			text = "xx"
+			maxWidth = 50
+			maxHeight = 22
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		instantTextBoxType = {
+			name = "convoys_label"
+			position = { x = 608 y = 781 }
+			textureFile = ""
+			font = "Arial12_bold_black"
+			borderSize = { x = 4 y = 0 }
+			text = ""
+			maxWidth = 218
+			maxHeight = 32
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="convoy_button"
+			quadTextureSprite = "GFX_bi_prod_convoy_new"
+			position = { x = 796 y = 777 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "create_convoy"
+			position = { x = 796 y = 781 }
+			textureFile = ""
+			font = "Arial12_bold_black"
+			borderSize = { x = 4 y = 0 }
+			text = ""
+			maxWidth = 218
+			maxHeight = 32
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Economical Sliders
+	positionType = {
+		name = "domestic_eco_slider_start"
+		position = { x = 70 y = 208 }
+	}
+	positionType = {
+		name = "domestic_eco_slider_offset"
+		position = { x = 0 y = 52 }
+	}
+	windowType = {
+		name = "domesticpanel_slider"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=1024 y=100 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		instantTextBoxType = {
+			name = "value"
+			position = { x = 406 y = -22 }
+			format = right
+			textureFile = ""
+			font = "bi_big"
+			borderSize = { x = 4 y = 0 }
+			text = ""
+			maxWidth = 90
+			maxHeight = 32
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "title"
+			position = { x = -4 y = -24 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = { x = 4 y = 0 }
+			text = ""
+			maxWidth = 190
+			maxHeight = 20
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		guiButtonType = {
+			name ="ic_need_button"
+			quadTextureSprite = "GFX_bi_prod_need"
+			position = { x = 204 y = -24 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "need"
+			position = { x = 208 y = -22 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = { x = 4 y = 0 }
+			text = "need"
+			maxWidth = 116
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		iconType = {
+			name ="limit"
+			spriteType = "GFX_bi_prod_limit"
+			position = { x= 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		scrollbarType = {
+			name = "actual_slider"
+			slider = "ds_SliderButton"
+			track= "ds_TrackButton"
+			leftbutton = "ds_upButton"
+			rightbutton = "ds_downButton"
+			size = { x = 396 y = 16 }
+			position = { x = 0 y = 0 }
+			priority = 100
+			borderSize = { x = 16 y = 16 }
+			maxValue = 100
+			minValue = 0
+			stepSize =0.001
+			startValue = 0
+			horizontal = 1
+			lockable = yes
+			guiButtonType = {
+				name = "ds_SliderButton"
+				quadTextureSprite = "GFX_bi_prod_sl_knob"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+				position = { x = 0 y = 0 }
+			}
+			guiButtonType = {
+				name = "ds_TrackButton"
+				quadTextureSprite = "GFX_bi_prod_sl_track"
+				position = { x = 0 y = 20 }
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+			}
+			guiButtonType = {
+				parent = "ds_SliderButton"
+				name = "ds_upButton"
+				quadTextureSprite = "GFX_bi_prod_sl_minus"
+				position = { x = 0 y = 0 }
+			}
+			guiButtonType = {
+				parent = "ds_SliderButton"
+				name = "ds_downButton"
+				quadTextureSprite = "GFX_bi_prod_sl_plus"
+				position = { x = 0 y = 120 }
+			}
+		}
+	}
+
+	# Production Queue
+	windowType = {
+		name = "queue_entry"
+		backGround=""
+		position = { x = 0 y = 0 }
+		size = { x = 572 y = 34 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="production_queue_red"
+			spriteType = "GFX_bi_prodq_red"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="production_queue_orange"
+			spriteType = "GFX_bi_prodq_orange"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="production_queue_green"
+			spriteType = "GFX_bi_prodq_green"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="production_queue_naval"
+			spriteType = "GFX_bi_blank"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="production_queue_division"
+			spriteType = "GFX_bi_blank"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="production_queue_air"
+			spriteType = "GFX_bi_blank"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="production_queue_buildings"
+			spriteType = "GFX_bi_blank"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="counter_type"
+			spriteType = "GFX_temp_unit_icon"
+			position = { x = 186 y = -15 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="prodqueue_progress"
+			spriteType = "bi_prodq_progress"
+			position = { x = 366 y = 14 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "eta_date"
+			position = { x = 234 y = 2 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = { x = 4 y = 0 }
+			text = "production_eta"
+			maxWidth = 130
+			maxHeight = 16
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "production_speed"
+			position = { x = 234 y = 18 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = { x = 4 y = 0 }
+			text = "production_speed"
+			maxWidth = 60
+			maxHeight = 16
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "series_info"
+			position = { x = 296 y = 18 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = { x = 4 y = 0 }
+			text = "xxx"
+			maxWidth = 66
+			maxHeight = 16
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="original_country"
+			spriteType = "GFX_minishield_small"
+			position = { x = 166 y = 10 }
+			orientation = "UPPER_LEFT"
+			rotation = 0
+		}
+		instantTextBoxType = {
+			name = "ic_cost"
+			position = { x = 422 y = 9 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = { x = 4 y = 0 }
+			text = "ic_cost"
+			maxWidth = 52
+			maxHeight = 16
+			format = right
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			position = { x = 12 y = 1 }
+			name = "unit_name"
+			font = "bi_text"
+			borderSize = { x = 4 y = 2 }
+			text = ""
+			maxWidth = 166
+			maxHeight = 20
+			fixedsize = yes
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			position = { x = 12 y = 18 }
+			name = "unit_target"
+			font = "bi_mono_s"
+			borderSize = { x = 4 y = 2 }
+			text = ""
+			maxWidth = 166
+			maxHeight = 16
+			fixedsize = yes
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "cancel"
+			position = { x = 552 y = 8 }
+			quadTextureSprite ="GFX_bi_prodq_cancel"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+		guiButtonType = {
+			name = "max_prio"
+			position = { x = 478 y = 8 }
+			quadTextureSprite ="GFX_bi_prodq_top"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+		guiButtonType = {
+			name = "prio"
+			position = { x = 497 y = 8 }
+			quadTextureSprite ="GFX_bi_prodq_up"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+		guiButtonType = {
+			name = "non_prio"
+			position = { x = 516 y = 8 }
+			quadTextureSprite ="GFX_bi_prodq_down"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+		guiButtonType = {
+			name = "max_non_prio"
+			position = { x = 535 y = 8 }
+			quadTextureSprite ="GFX_bi_prodq_bottom"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+	}
+
+	# AI need
+	windowType = {
+		name = "ai_need_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 530 y = 40 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="theatre_need_entry"
+			spriteType = "GFX_bi_prod_need_row"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 8 y = 6 }
+			textureFile = ""
+			font = "bi_text"
+			borderSize = { x = 4 y = 0 }
+			text = "name of theathre"
+			maxWidth = 290
+			maxHeight = 22
+			fixedsize = yes
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "needs"
+			position = { x = 300 y = 9 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = { x = 4 y = 0 }
+			text = "needs"
+			maxWidth = 130
+			maxHeight = 20
+			fixedsize = yes
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "build"
+			position = { x = 438 y = 5 }
+			quadTextureSprite ="GFX_bi_prod_build"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+		instantTextBoxType = {
+			name = "build_text"
+			position = { x = 458 y = 9 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = { x = 4 y = 0 }
+			text = "Build"
+			maxWidth = 60
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Convoy Queue
+	windowType = {
+		name = "convoy_entry"
+		backGround=""
+		position = { x = 0 y = 0 }
+		size = { x = 256 y = 24 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name = "select"
+			position = { x = 0 y = 0 }
+			quadTextureSprite ="GFX_bi_prod_convoy_row"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+		instantTextBoxType = {
+			name = "convoy_name"
+			position = { x = 6 y = 4 }
+			textureFile = ""
+			font = "bi_small"
+			borderSize = { x = 4 y = 0 }
+			text = "convoy_name"
+			maxWidth = 128
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "icon_energy_mini"
+			spriteType = "GFX_icon_energy_mini"
+			position = { x = 134 y = 3 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "icon_metal_mini"
+			spriteType = "GFX_icon_metal_mini"
+			position = { x = 149 y = 3 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "icon_raremat_mini"
+			spriteType = "GFX_icon_raremat_mini"
+			position = { x = 164 y = 3 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "icon_oil_mini"
+			spriteType = "GFX_icon_oil_mini"
+			position = { x = 179 y = 3 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "icon_supplies_mini"
+			spriteType = "GFX_icon_supplies_mini"
+			position = { x = 194 y = 3 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "icon_fuel_mini"
+			spriteType = "GFX_icon_fuel_mini"
+			position = { x = 209 y = 3 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "lend_lease"
+			position = { x = 136 y = 4 }
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = { x = 4 y = 0 }
+			text = ""
+			maxWidth = 90
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		instantTextBoxType = {
+			name = "num_convoys"
+			position = { x = 224 y = 4 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = { x = 4 y = 0 }
+			text = "123"
+			maxWidth = 28
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+			format = right
+		}
+	}
+
+	# Trade Items
+	windowType = {
+		name = "production_trade_item"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 290 y = 22 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="trade_entry_bg"
+			spriteType = "GFX_bi_prod_trade_row"
+			position = { x = 0 y = -2 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType= {
+			position = { x = 6 y = 1 }
+			name = "name"
+			font = "bi_small"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 110
+			maxHeight = 18
+			text = ""
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		iconType = {
+			name = "inactive_icon"
+			position = { x = 112 y = 1 }
+			spriteType ="GFX_trade_inactive"
+		}
+		#guiButtonType = {
+		#	name ="country_icon"
+		#	quadTextureSprite = "GFX_minishield"
+		#	position = { x= 0 y = 0}
+		#	orientation = "UPPER_LEFT"
+		# }
+
+		# purchases
+		OverlappingElementsBoxType = {
+			name = "purchase_box"
+			position = { x = 122 y = -3 }
+			size = { x = 78 y = 24 }
+			orientation = "UPPER_LEFT"
+			format = right
+			spacing = 1
+		}
+		OverlappingElementsBoxType = {
+			name = "sales_box"
+			position = { x = 204 y = -3 }
+			size = { x = 64 y = 24 }
+			orientation = "UPPER_LEFT"
+			format = right
+			spacing = 1
+		}
+		guiButtonType = {
+			name = "cancel"
+			position = { x = 270 y = 0 }
+			quadTextureSprite ="GFX_bi_prodq_cancel"
+		}
+	}
+	iconType = {
+		name ="energy_trade_icon"
+		spriteType = "GFX_icon_energy_mini"
+		position = { x= 0 y = 0 }
+		orientation = "UPPER_LEFT"
+	}
+	iconType = {
+		name ="metal_trade_icon"
+		spriteType = "GFX_icon_metal_mini"
+		position = { x= 0 y = 0 }
+		orientation = "UPPER_LEFT"
+	}
+	iconType = {
+		name ="raremat_trade_icon"
+		spriteType = "GFX_icon_raremat_mini"
+		position = { x= 0 y = 0 }
+		orientation = "UPPER_LEFT"
+	}
+	iconType = {
+		name ="oil_trade_icon"
+		spriteType = "GFX_icon_oil_mini"
+		position = { x= 0 y = 0 }
+		orientation = "UPPER_LEFT"
+	}
+	iconType = {
+		name ="supplies_trade_icon"
+		spriteType = "GFX_icon_supplies_mini"
+		position = { x= 0 y = 0 }
+		orientation = "UPPER_LEFT"
+	}
+	iconType = {
+		name ="money_trade_icon"
+		spriteType = "GFX_icon_money_mini"
+		position = { x= 0 y = 0 }
+		orientation = "UPPER_LEFT"
+	}
+	iconType = {
+		name ="fuel_trade_icon"
+		spriteType = "GFX_icon_fuel_mini"
+		position = { x= 0 y = 0 }
+		orientation = "UPPER_LEFT"
+	}
+	windowType = {
+		name = "production_trade_goods"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=32 y= 32 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+	}
+	windowType = {
+		name = "production_strat_resource"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=34 y=34 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="strat_icon_in_prod"
+			spriteType = "GFX_icon_ic_small"
+			position = { x=0 y =0 }
+			orientation = "UPPER_LEFT"
+		}
+	}
+}

@@ -1,0 +1,121 @@
+# The Strategic Effects window's two views on OpenHOI3, an enhanced game's: two tabs in the heading's place - the
+# triggered modifiers the window always showed, and the event modifiers the country holds - and in each row of the
+# second, under the modifier's name, when it runs out. Read by OpenHOI3 alone - the original does not open this folder.
+# The tabs are put into modifier_window and the expiry into each modifier_entry, each measured from that window's
+# corner; OpenHOI3 finds the elements by their names, which must stay as they are. The chosen tab shows its sprite's
+# first frame and the other its second, as the battle plan window's tabs, their titles in boxes over them as
+# there - the original draws no words on a button of a plain picture. The texts are OPENHOI_MODIFIERS_EVENT,
+# OPENHOI_MODIFIER_EXPIRES and OPENHOI_MODIFIER_PERMANENT; the date is drawn orange within a month and red within a
+# week. See OpenHOI3's docs/mechanics/strategiceffects.md, section 7.
+#
+# A row's values are modifier_effect's own words, the row as high as they need (interface/openhoi/ui/desk.ui); the list
+# OpenHOI3 offers for them, openhoi_modifier_effects, is for a row that cannot grow (section 8).
+#
+# openhoi_modifier_search is put into modifier_window as the tabs are: a box to type in, right of the event tab. While
+# something is typed in search_text, either view keeps only the rows whose name or one of whose values holds it,
+# capitals and accents aside. search_hint, OPENHOI_MODIFIER_SEARCH_HINT, is shown while the box is empty. Its two keys,
+# only_active and only_inactive, list the effects in force alone or those that are not, and all again as the one that is
+# lit is pressed. Without the window there is no search. See section 9.
+guiTypes = {
+	windowType = {
+		name = "openhoi_modifier_tabs"
+		backGround = ""
+		position = { x = 0 y = 0 }
+		size = { x = 530 y = 42 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		Orientation = "UPPER_LEFT"
+		guiButtonType = {
+			name = "strategic_tab"
+			position = { x = 14 y = 8 }
+			quadTextureSprite = "GFX_bi_bp_tab"
+		}
+		instantTextBoxType = {
+			name = "strategic_tab_title"
+			position = { x = 20 y = 17 }
+			font = "bi_btl_b"
+			borderSize = { x = 0 y = 0 }
+			text = "MODIFIERS_ACHIEVMENTS"
+			maxWidth = 115
+			maxHeight = 18
+			format = center
+		}
+		guiButtonType = {
+			name = "event_tab"
+			position = { x = 146 y = 8 }
+			quadTextureSprite = "GFX_bi_bp_tab"
+		}
+		instantTextBoxType = {
+			name = "event_tab_title"
+			position = { x = 152 y = 17 }
+			font = "bi_btl_b"
+			borderSize = { x = 0 y = 0 }
+			text = "OPENHOI_MODIFIERS_EVENT"
+			maxWidth = 115
+			maxHeight = 18
+			format = center
+		}
+	}
+	windowType = {
+		name = "openhoi_modifier_search"
+		backGround = ""
+		# Between the event tab, which ends at x = 274, and close_button at x = 538; as high up as the middle of both.
+		position = { x = 282 y = 13 }
+		size = { x = 248 y = 22 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		Orientation = "UPPER_LEFT"
+		iconType = { name = "search_text_bg" position = { x = 0 y = 0 } built_in = { style = field size = { x = 248 y = 22 } } }
+		instantTextBoxType = {
+			name = "search_hint"
+			position = { x = 0 y = 0 }
+			font = "Arial12_black"
+			borderSize = { x = 8 y = 6 }
+			text = "OPENHOI_MODIFIER_SEARCH_HINT"
+			maxWidth = 248
+			maxHeight = 22
+			format = left
+		}
+		editBoxType = { name = "search_text" position = { x = 0 y = -1 } font = "bi_btl_b" borderSize = { x = 4 y = 3 } size = { x = 248 y = 22 } text = "" orientation = "UPPER_LEFT" }
+		guiButtonType = { name = "only_active" position = { x = 0 y = 24 } built_in = { style = button size = { x = 120 y = 22 } } buttonText = "OPENHOI_SE_IN_FORCE" buttonFont = "Arial12_bold" }
+		guiButtonType = { name = "only_inactive" position = { x = 124 y = 24 } built_in = { style = button size = { x = 120 y = 22 } } buttonText = "OPENHOI_SE_NOT_IN_FORCE" buttonFont = "Arial12_bold" }
+	}
+	windowType = {
+		name = "openhoi_modifier_expiry"
+		backGround = ""
+		position = { x = 68 y = 62 }
+		size = { x = 130 y = 32 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		Orientation = "UPPER_LEFT"
+		instantTextBoxType = {
+			name = "modifier_expires_label"
+			position = { x = 0 y = 0 }
+			font = "bi_btl"
+			borderSize = { x = 0 y = 0 }
+			text = ""
+			maxWidth = 130
+			maxHeight = 16
+			format = left
+		}
+		instantTextBoxType = {
+			name = "modifier_expires_date"
+			position = { x = 0 y = 15 }
+			font = "bi_btl_b"
+			borderSize = { x = 0 y = 0 }
+			text = ""
+			maxWidth = 130
+			maxHeight = 16
+			format = left
+		}
+	}
+}

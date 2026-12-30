@@ -1,0 +1,280 @@
+spriteTypes = {
+	# BlackICE's own: the diplomacy screen in the iron rails look - begin
+	spriteType = {
+		name = "GFX_bi_dip_page"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_page.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_dip_close"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_close.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_dip_country_row"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_country_row.dds"
+		noOfFrames = 2
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	textSpriteType = {
+		name = "GFX_bi_dip_sort"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_sort.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_dip_factions"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_factions.dds"
+		noOfFrames = 3
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	textSpriteType = {
+		name = "GFX_bi_dip_filter"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_filter.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_dip_tab"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_tab.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	textSpriteType = {
+		name = "GFX_bi_dip_action"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_action.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_dip_info"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_info.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_dip_select"
+		texturefile = "gfx\\interface\\diplomacy\\bi_dip_select.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	progressbartype = {
+		name = "bi_dip_victory"
+		color = { 0.42 0.5 0.62 }
+		colortwo = { 0.18 0.19 0.21 }
+		textureFile1 = "gfx\\interface\\diplomacy\\bi_dip_fill.dds"
+		textureFile2 = "gfx\\interface\\diplomacy\\bi_dip_empty.dds"
+		size = { x = 176 y = 6 }
+		effectFile = "gfx\\FX\\progress.fx"
+	}
+	progressbartype = {
+		name = "bi_dip_surrender"
+		color = { 0.38 0.66 0.38 }
+		colortwo = { 0.18 0.19 0.21 }
+		textureFile1 = "gfx\\interface\\diplomacy\\bi_dip_fill_g.dds"
+		textureFile2 = "gfx\\interface\\diplomacy\\bi_dip_empty.dds"
+		size = { x = 364 y = 6 }
+		effectFile = "gfx\\FX\\progress.fx"
+	}
+	# BlackICE's own: the diplomacy screen in the iron rails look - end
+	tileSpriteType = {
+		name = "GFX_topcolor_diplomacy"
+		texturefile = "gfx\\interface\\technologies\\topcolor_diplomacy.dds"
+		loadType = "INGAME"
+		norefcount = yes
+		size = {x = 2048 y = 1000}
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_bg_diplomacy"
+		texturefile = "gfx\\interface\\diplomacy\\bg_diplomacy.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_diplo_tab_button"
+		texturefile = "gfx\\interface\\diplo_tab_button.dds"
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_diplo_wargoal_banner"
+		texturefile = "gfx\\interface\\diplo_wargoal_banner.dds"
+	}
+	maskedShieldType = {
+		name = "GFX_flag_tiny"
+		textureFile1 = "gfx\\interface\\flag_overlay_tiny.tga"
+		textureFile2 = "gfx\\interface\\flag_mask_tiny.tga"
+		effectFile = "gfx\\FX\\maskedflag.fx"
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_info_diplo_decision"
+		texturefile = "gfx\\interface\\info_diplo_decision.dds"
+		loadType = "INGAME"
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_small_listbutton_1"
+		texturefile = "gfx\\interface\\small_listbutton_1.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_sort_button1"
+		texturefile = "gfx\\interface\\sort_button1.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_sort_button2"
+		texturefile = "gfx\\interface\\sort_button2.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_sort_button4"
+		texturefile = "gfx\\interface\\sort_button4.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_sort_button5"
+		texturefile = "gfx\\interface\\sort_button5.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_sort_button6"
+		texturefile = "gfx\\interface\\sort_button6.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_sort_button7"
+		texturefile = "gfx\\interface\\sort_button7.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_button_filter_country"
+		texturefile = "gfx\\interface\\button_filter_country.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_button_filter_continent"
+		texturefile = "gfx\\interface\\button_filter_continent.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_sort_axis"
+		texturefile = "gfx\\interface\\intelligence\\bi_int_sort_clear.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_sort_allies"
+		texturefile = "gfx\\interface\\intelligence\\bi_int_sort_clear.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_sort_comintern"
+		texturefile = "gfx\\interface\\intelligence\\bi_int_sort_clear.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_big_listbutton_1"
+		texturefile = "gfx\\interface\\big_listbutton_1.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_big_listbutton_2" # AR Submod NEW
+		texturefile = "gfx\\interface\\diplomacy\\big_listbutton_2.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_trade_bg"
+		texturefile = "gfx\\interface\\diplomacy\\trade_dialog\\trade_bg.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_button_reset"
+		texturefile = "gfx\\interface\\button_reset.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_button_diplo_decision"
+		texturefile = "gfx\\interface\\button_diplo_decision.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	spriteType = {
+		name = "GFX_togglebutton"
+		texturefile = "gfx\\interface\\togglebutton.tga"
+		noOfFrames = 2
+		effectFile = "gfx\\FX\\buttonstate.fx"
+		loadType = "INGAME"
+		norefcount = yes
+		clicksound = click
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_icon_factions"
+		texturefile = "gfx\\test\\factions.tga"
+		noOfFrames = 3
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_buttons_factions" # AR Submod new, I'm amazing
+		texturefile = "gfx\\interface\\diplomacy\\faction_buttons.tga"
+		noOfFrames = 3
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_icon_factions_small"
+		texturefile = "gfx\\interface\\factions_small.tga"
+		loadType = "INGAME"
+		noOfFrames = 3
+	}
+	textSpriteType = {
+		norefcount = yes
+		name = "GFX_button_buysell"
+		texturefile = "gfx\\interface\\button_buysell.dds"
+		loadType = "INGAME"
+		clicksound = click
+	}
+	progressbartype = {
+		name = "faction_progress"
+		color = { 0 0.5 0 }
+		colortwo = { 1 0 0 }
+		textureFile1 = "gfx\\interface\\progress_bar_green.dds"
+		textureFile2 = "gfx\\interface\\progress_bar_red.dds"
+		size = { x = 364 y = 16 }
+		effectFile = "gfx\\FX\\progress.fx"
+	}
+	progressbartype = {
+		name = "surrender_progress"
+		color = { 0 0.5 0 }
+		colortwo = { 1 0 0 }
+		textureFile1 = "gfx\\interface\\progress_bar_green.dds"
+		textureFile2 = "gfx\\interface\\progress_bar_red.dds"
+		size = { x = 128 y = 12 }
+		effectFile = "gfx\\FX\\progress.fx"
+	}
+}

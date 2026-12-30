@@ -1,0 +1,857 @@
+diff --git a/lib/OpenHOI3.Sim/Combat/CCombatRetreat.cs b/lib/OpenHOI3.Sim/Combat/CCombatRetreat.cs
+index 9668d111..a0a33783 100644
+--- a/lib/OpenHOI3.Sim/Combat/CCombatRetreat.cs
++++ b/lib/OpenHOI3.Sim/Combat/CCombatRetreat.cs
+@@ -31,6 +31,7 @@ public static class CCombatRetreat
+ 	/// </summary>
+ 	public static void Retreat(CGameState state, CUnit unit, CCombatSide side)
+ 	{
++		CLostGenerals.NoteRetreat(state, unit, side);
+ 		CCombat combat = side.Combat;
+ 		int to = combat.Province != unit.Location ? unit.Location : FindRetreatProvince(state, unit);
+ 
+@@ -239,6 +240,7 @@ public static class CCombatRetreat
+ 	/// </summary>
+ 	public static void Shatter(CGameState state, CCountry owner, CUnit unit)
+ 	{
++		CLostGenerals.NoteShatter(state, unit);
+ 		int home = ShatterHome(state, owner, unit);
+ 		if (home <= 0 || home == unit.Location)
+ 		{
+@@ -334,7 +336,7 @@ public static class CCombatRetreat
+ 			unit.CarriedBy = null;
+ 		}
+ 		CCombats.LeaveAll(state, unit);
+-		Leaders.CLeaders.SetLeader(state, unit, null, false, false);   // its leader is free again
++		CLostGenerals.LoseLeader(state, unit, reason);   // its leader is free again
+ 		unit.Path.Clear();
+ 		state.Positions.Remove(unit, unit.Location);
+ 
+diff --git a/lib/OpenHOI3.Sim/Combat/CLostGenerals.cs b/lib/OpenHOI3.Sim/Combat/CLostGenerals.cs
+new file mode 100644
+index 00000000..ff6b25f8
+--- /dev/null
++++ b/lib/OpenHOI3.Sim/Combat/CLostGenerals.cs
+@@ -0,0 +1,119 @@
++using System.Collections.Generic;
++using OpenHOI3.Sim.Agreements;
++using OpenHOI3.Sim.Countries;
++using OpenHOI3.Sim.Leaders;
++using OpenHOI3.Sim.Movement;
++using OpenHOI3.Sim.Units;
++
++namespace OpenHOI3.Sim.Combat;
++
++/// <summary>
++/// A land division that is surrounded and destroyed takes its general with it 70 times in 100, and the players concerned are told:
++/// his own country's (OUR_GENERAL_LOST) and those that destroyed the division (ENEMY_GENERAL_LOST).
++/// </summary>
++internal static class CLostGenerals
++{
++	/// <summary>How many times in 100 he dies with his division.</summary>
++	private const int DeathChance = 70;
++
++	// Who is destroying which unit, noted just before the unit is taken out of the game. Only messages read it.
++	private static CUnit? _unit;
++	private static long _hour;
++	private static List<CCountryTag>? _foes;
++
++	/// <summary>At the start of CCombatRetreat.Retreat: whoever fights on the other side.</summary>
++	public static void NoteRetreat(CGameState state, CUnit unit, CCombatSide side)
++	{
++		_unit = unit;
++		_hour = state.TotalHours;
++		_foes = new List<CCountryTag>(side.Combat.Other(side).Countries);
++	}
++
++	/// <summary>At the start of CCombatRetreat.Shatter: whoever fights it in any of its battles.</summary>
++	public static void NoteShatter(CGameState state, CUnit unit)
++	{
++		_unit = unit;
++		_hour = state.TotalHours;
++		_foes = new List<CCountryTag>();
++		for (int i = 0; i < unit.Combats.Count; i++)
++		{
++			CCombat combat = unit.Combats[i];
++			if (combat.SideOf(unit) is { } side)
++			{
++				_foes.AddRange(combat.Other(side).Countries);
++			}
++		}
++	}
++
++	/// <summary>At the start of CWarfareTally.UnitLost: the killer the game itself names, where no battle was noted this hour.</summary>
++	public static void NoteKiller(CGameState state, CCountryTag? killer, CUnit unit)
++	{
++		if (_foes is not null && _unit == unit && _hour == state.TotalHours)
++		{
++			return;
++		}
++		_unit = unit;
++		_hour = state.TotalHours;
++		_foes = new List<CCountryTag>();
++		if (killer is { } by)
++		{
++			_foes.Add(by);
++		}
++	}
++
++	/// <summary>In CCombatRetreat.RemoveFromGame, in place of taking the unit's leader off it.</summary>
++	public static void LoseLeader(CGameState state, CUnit unit, EUnitRemoval reason)
++	{
++		CLeader? leader = unit.Leader;
++		CLeaders.SetLeader(state, unit, null, false, false);
++		if (leader is null || unit.Kind != EUnitKind.Division
++			|| (reason != EUnitRemoval.NoRetreat && reason != EUnitRemoval.Shattered && reason != EUnitRemoval.CutOff)
++			|| state.Country(leader.Country) is not { } home)
++		{
++			return;
++		}
++		// The other times he gets away, and is free for another command. The game's own dice, so every player rolls the same.
++		if (state.Random.Next(100) >= DeathChance)
++		{
++			return;
++		}
++		home.ActiveLeaders.Remove(leader);
++
++		var foes = new List<CCountryTag>();
++		if (_foes is not null && _unit == unit && _hour == state.TotalHours)
++		{
++			for (int i = 0; i < _foes.Count; i++)
++			{
++				if (_foes[i] != home.Tag && !foes.Contains(_foes[i]))
++				{
++					foes.Add(_foes[i]);
++				}
++			}
++		}
++		if (state.Played.Contains(home.Tag))
++		{
++			Tell(state, "OUR_GENERAL_LOST", home.Tag, home.Tag, foes.Count > 0 ? foes[0] : home.Tag, unit, leader);
++		}
++		for (int i = 0; i < foes.Count; i++)
++		{
++			if (state.Played.Contains(foes[i]) && CMovementRules.IsEnemy(state, foes[i], unit.Owner))
++			{
++				Tell(state, "ENEMY_GENERAL_LOST", foes[i], foes[i], home.Tag, unit, leader);
++			}
++		}
++	}
++
++	private static void Tell(CGameState state, string type, CCountryTag told, CCountryTag first, CCountryTag second, CUnit unit, CLeader leader)
++	{
++		state.RaisePactMessage(new CPactMessage(type, "", "", first, second)
++		{
++			Told = told,
++			Messenger = "MESSAGE_HEAD_MARS",
++			Province = unit.Location,
++			Values = new (string, string)[]
++			{
++				("NAME", leader.Name), ("UNIT", unit.Name), ("LOCATION", state.Province(unit.Location).Name),
++			},
++		});
++	}
++}
+diff --git a/lib/OpenHOI3.Sim/StrategicWarfare/CWarfareTally.cs b/lib/OpenHOI3.Sim/StrategicWarfare/CWarfareTally.cs
+index 71b5fb79..58ecc1cc 100644
+--- a/lib/OpenHOI3.Sim/StrategicWarfare/CWarfareTally.cs
++++ b/lib/OpenHOI3.Sim/StrategicWarfare/CWarfareTally.cs
+@@ -174,6 +174,7 @@ public static class CWarfareTally
+ 	/// <summary>A land unit lost whole, every brigade at its full price - on top of what its battle has already counted hour by hour, as in the original.</summary>
+ 	public static void UnitLost(CGameState state, CCountryTag? killer, CUnit unit)
+ 	{
++		CLostGenerals.NoteKiller(state, killer, unit);
+ 		if (Player(state) is not { } player || killer is not { } by || !CMovementRules.IsLandUnit(unit) || state.Country(unit.Owner) is not { } owner)
+ 		{
+ 			return;
+diff --git a/src/Screens/CBuildingMemberEntry.cs b/src/Screens/CBuildingMemberEntry.cs
+index 2ca83798..e18e9d49 100644
+--- a/src/Screens/CBuildingMemberEntry.cs
++++ b/src/Screens/CBuildingMemberEntry.cs
+@@ -13,7 +13,7 @@ namespace OpenHOI3.Screens;
+ /// </summary>
+ public sealed class CBuildingMemberEntry
+ {
+-	private const int Pips = 10;
++	private const int Pips = 20;
+ 	private readonly CGuiButton? _button;
+ 	private readonly CGuiIcon?[] _pips = new CGuiIcon?[Pips];
+ 
+@@ -78,13 +78,14 @@ public sealed class CBuildingMemberEntry
+ 		}
+ 		// For a row a mod declares: a building known to stand there, how much of it not known, in place of a pip left from another province.
+ 		Window.Publish("level", pips.Length > 0 && pips[0] == CProvinceBuildingRows.FrameOnly ? "unknown" : "known");
+-		for (int pip = 0; pip < pips.Length && pip < Pips; pip++)
++		for (int pip = 0; pip < Pips; pip++)
+ 		{
+ 			if (_pips[pip] is not { } icon)
+ 			{
+ 				continue;
+ 			}
+-			if (pips[pip] == CProvinceBuildingRows.Hidden)
++			// A building with fewer levels than the row has marks: the rest are hidden.
++			if (pip >= pips.Length || pips[pip] == CProvinceBuildingRows.Hidden)
+ 			{
+ 				icon.Visible = false;
+ 				continue;
+diff --git a/src/Screens/CEspionageView.cs b/src/Screens/CEspionageView.cs
+index 9340e3a7..b7d32fb8 100644
+--- a/src/Screens/CEspionageView.cs
++++ b/src/Screens/CEspionageView.cs
+@@ -729,7 +729,7 @@ public sealed partial class CEspionageView : CCountryView
+ 			queue.Clear();
+ 			foreach (CConstruction construction in CEspionageScreenText.SeenConstructions(State, Player, _chosen))
+ 			{
+-				if (CSpyProductionEntry.Create(Context, construction, State.Date) is { } row)
++				if (CSpyProductionEntry.Create(Context, construction, State) is { } row)
+ 				{
+ 					_production.Add(row);
+ 					queue.Add(row.Window);
+diff --git a/src/Screens/CSpyProductionEntry.cs b/src/Screens/CSpyProductionEntry.cs
+index f3325eb9..89dfb850 100644
+--- a/src/Screens/CSpyProductionEntry.cs
++++ b/src/Screens/CSpyProductionEntry.cs
+@@ -24,8 +24,9 @@ public sealed class CSpyProductionEntry
+ 	private readonly CConstruction _construction;
+ 	private readonly Func<string, string> _localise;
+ 
+-	private CSpyProductionEntry(CGuiWindow window, CGuiContext context, CConstruction construction, CDate today)
++	private CSpyProductionEntry(CGuiWindow window, CGuiContext context, CConstruction construction, CGameState state)
+ 	{
++		CDate today = state.Date;
+ 		Window = window;
+ 		_construction = construction;
+ 		_localise = context.Localisation.Localise;
+@@ -38,17 +39,19 @@ public sealed class CSpyProductionEntry
+ 			}
+ 		}
+ 		window.FindIcon("counter_type")?.SetSprite(CBuildQueueText.CounterSprite(construction));
+-		Set("unit_name", CBuildQueueText.Name(construction));
++		Set("unit_name", construction.Building is not null ? CBuildQueueText.BuildingName(_localise, state, construction)
++			: construction.IsConvoy ? _localise(construction.IsEscorts ? "CC_ESCORT" : "CC_CONVOY")
++			: CBuildQueueText.Name(construction));
+ 		Set("unit_target", "");
+ 		Update(today);
+ 	}
+ 
+ 	public CGuiWindow Window { get; }
+ 
+-	public static CSpyProductionEntry? Create(CGuiContext context, CConstruction construction, CDate today)
++	public static CSpyProductionEntry? Create(CGuiContext context, CConstruction construction, CGameState state)
+ 	{
+ 		CGuiWindow? window = CGuiWindow.CreateEntry(context, WindowName);
+-		return window is null ? null : new CSpyProductionEntry(window, context, construction, today);
++		return window is null ? null : new CSpyProductionEntry(window, context, construction, state);
+ 	}
+ 
+ 	/// <summary>
+diff --git a/lib/OpenHOI3.Sim/Combat/CEncircled.cs b/lib/OpenHOI3.Sim/Combat/CEncircled.cs
+new file mode 100644
+index 0000000..1eaf2a3
+--- /dev/null
++++ b/lib/OpenHOI3.Sim/Combat/CEncircled.cs
+@@ -0,0 +1,337 @@
++using System.Collections.Generic;
++using OpenHOI3.Sim.Agents;
++using OpenHOI3.Sim.Agreements;
++using OpenHOI3.Sim.Countries;
++using OpenHOI3.Sim.Movement;
++using OpenHOI3.Sim.Playthrough;
++using OpenHOI3.Sim.Provinces;
++using OpenHOI3.Sim.Units;
++
++namespace OpenHOI3.Sim.Combat;
++
++/// <summary>
++/// Tells a player, once a day, of the provinces where divisions of his have been encircled (OUR_UNITS_ENCIRCLED) and
++/// where he has encircled an enemy's (ENEMY_UNITS_ENCIRCLED): one message a province, with how many. A division is
++/// encircled where no province beside it is safe to fall back to, so that losing a battle destroys it, or where the land
++/// it stands on has been cut off from every capital of its side since the day before. A port changes neither. Tells
++/// only, and changes nothing in the game.
++/// </summary>
++internal static class CEncircled
++{
++	/// <summary>A division is told of again only after this many hours of not being encircled.</summary>
++	private const long QuietHours = 7 * 24;
++
++	private static CGameState? _game;
++
++	// By division: the last hour it was encircled, and where it stood at the last look.
++	private static Dictionary<int, long>? _closed;
++	private static Dictionary<int, int>? _stood;
++
++	// By country: its side's land in one piece with a capital, and what has been cut off from one, at the last look.
++	private static Dictionary<CCountryTag, HashSet<int>>? _linked;
++	private static Dictionary<CCountryTag, HashSet<int>>? _cut;
++
++	/// <summary>At the start of CPlaythrough.RunHour, which every hour that turns a day runs.</summary>
++	public static void Hour(CGameState state, CDate before)
++	{
++		if (state.Date == before || state.Played.Count == 0)
++		{
++			return;
++		}
++		bool first = _game != state;
++		if (first)
++		{
++			_game = state;
++			_closed = new Dictionary<int, long>();
++			_stood = new Dictionary<int, int>();
++			_linked = new Dictionary<CCountryTag, HashSet<int>>();
++			_cut = new Dictionary<CCountryTag, HashSet<int>>();
++		}
++
++		// By player and province: how many are encircled there, and whether one of them is newly so. The enemy's first.
++		var counts = new Dictionary<(CCountryTag, int, bool), int>();
++		var fresh = new List<(CCountryTag, int, bool)>();
++		var others = new Dictionary<(CCountryTag, int, bool), CCountryTag>();
++		var linked = new Dictionary<CCountryTag, HashSet<int>>();
++		var cut = new Dictionary<CCountryTag, HashSet<int>>();
++		var stood = new Dictionary<int, int>();
++
++		for (int c = 0; c < state.Countries.Count; c++)
++		{
++			CCountry country = state.Countries[c];
++			List<CUnit> units = country.UnitsInOrder();
++			if (units.Count == 0)
++			{
++				continue;
++			}
++			// Whether it matters to a player: his own, or at war with him.
++			var players = new List<CCountryTag>();
++			for (int p = 0; p < state.Countries.Count; p++)
++			{
++				CCountryTag tag = state.Countries[p].Tag;
++				if (state.Played.Contains(tag) && tag != country.Tag && CMovementRules.IsEnemy(state, tag, country.Tag))
++				{
++					players.Add(tag);
++				}
++			}
++			bool own = state.Played.Contains(country.Tag);
++			HashSet<int>? home = null;
++			HashSet<int>? off = null;
++			if ((own && AtWar(state, country)) || players.Count > 0)
++			{
++				home = Linked(state, country);
++				off = CutOff(state, country, home);
++				linked[country.Tag] = home;
++				cut[country.Tag] = off;
++			}
++			for (int i = 0; i < units.Count; i++)
++			{
++				CUnit unit = units[i];
++				if (unit.Kind != EUnitKind.Division || unit.IsRemoved || unit.Location <= 0 || state.Province(unit.Location).IsSea)
++				{
++					continue;
++				}
++				int place = CPlaythroughPockets.Place(state, unit);
++				stood[unit.Id] = place;
++				if (home is null || state.Province(place).IsSea || CMovementRules.IsEnemyIn(state, state.Province(place).Controller, country.Tag, place)
++					|| !(off!.Contains(place) || IsClosed(state, country, unit, state.Province(place))))
++				{
++					continue;
++				}
++				// One that came by sea or air into it chose to; one whose game was just loaded was in it before.
++				bool isNew = !first && !CameAcross(state, unit, place)
++					&& (!_closed!.TryGetValue(unit.Id, out long when) || state.TotalHours - when >= QuietHours);
++				var closers = new HashSet<CCountryTag>();
++				CCountryTag? foe = Closers(state, country, place, off!, closers);
++				if (closers.Count == 0)
++				{
++					continue;
++				}
++				_closed![unit.Id] = state.TotalHours;
++				if (own)
++				{
++					Count(counts, fresh, others, (country.Tag, place, true), foe ?? country.Tag, isNew);
++				}
++				for (int p = 0; p < players.Count; p++)
++				{
++					if (closers.Contains(players[p]))
++					{
++						Count(counts, fresh, others, (players[p], place, false), country.Tag, isNew);
++					}
++				}
++			}
++		}
++		_linked = linked;
++		_cut = cut;
++		_stood = stood;
++		for (int i = 0; i < fresh.Count; i++)
++		{
++			(CCountryTag, int, bool) key = fresh[i];
++			Tell(state, key.Item1, key.Item2, key.Item3, counts[key], others[key]);
++		}
++	}
++
++	private static void Count(Dictionary<(CCountryTag, int, bool), int> counts, List<(CCountryTag, int, bool)> fresh,
++		Dictionary<(CCountryTag, int, bool), CCountryTag> others, (CCountryTag, int, bool) key, CCountryTag other, bool isNew)
++	{
++		counts.TryGetValue(key, out int count);
++		counts[key] = count + 1;
++		others.TryAdd(key, other);
++		if (isNew && !fresh.Contains(key))
++		{
++			fresh.Add(key);
++		}
++	}
++
++	private static bool AtWar(CGameState state, CCountry country)
++	{
++		for (int i = 0; i < state.Countries.Count; i++)
++		{
++			if (CMovementRules.IsEnemy(state, state.Countries[i].Tag, country.Tag) && state.Countries[i].Tag.Value != Revolts.CRebelFactions.Rebels)
++			{
++				return true;
++			}
++		}
++		return false;
++	}
++
++	/// <summary>
++	/// Whether no province beside this one is safe to fall back to: the engine's own rule for a beaten unit
++	/// (CCombatRetreat.FindRetreatProvince), less its last resort of slipping away into the enemy's empty ground.
++	/// </summary>
++	private static bool IsClosed(CGameState state, CCountry country, CUnit unit, CProvince here)
++	{
++		for (int i = 0; i < here.Edges.Length; i++)
++		{
++			CProvinceEdge edge = here.Edges[i];
++			CProvince next = state.Province(edge.To);
++			if (next.Id != 0 && !next.IsSea && edge.Kind != EProvinceEdgeKind.Impassable
++				&& !CMovementRules.IsEnemyIn(state, next.Controller, country.Tag, next.Id)
++				&& CMovementRules.MayStandIn(state, country, unit, next) && !CMovementRules.IsCrossingBlocked(state, country, unit, edge)
++				&& CCombatRetreat.EnemyStrengthIn(state, country.Tag, next.Id, false) < 1)
++			{
++				return false;
++			}
++		}
++		return true;
++	}
++
++	/// <summary>Whether a division was at sea, somewhere not beside this province, or nowhere at the last look.</summary>
++	private static bool CameAcross(CGameState state, CUnit unit, int place)
++	{
++		return !_stood!.TryGetValue(unit.Id, out int was) || (was != place && state.Province(was).EdgeTo(place) is null);
++	}
++
++	/// <summary>The land its side holds in one piece with a capital of its side.</summary>
++	private static HashSet<int> Linked(CGameState state, CCountry country)
++	{
++		var land = new HashSet<int>();
++		var open = new Queue<int>();
++		var side = new Dictionary<CCountryTag, bool>();
++		for (int i = 0; i < state.Countries.Count; i++)
++		{
++			int capital = state.Countries[i].ActingCapital;
++			if (capital > 0 && Holds(state, country, state.Countries[i].Tag, side) && state.Province(capital).Controller is { } holder
++				&& Holds(state, country, holder, side) && land.Add(capital))
++			{
++				open.Enqueue(capital);
++			}
++		}
++		Spread(state, country, land, open, side);
++		return land;
++	}
++
++	private static void Spread(CGameState state, CCountry country, HashSet<int> land, Queue<int> open, Dictionary<CCountryTag, bool> side)
++	{
++		while (open.Count > 0)
++		{
++			CProvince here = state.Province(open.Dequeue());
++			for (int i = 0; i < here.Edges.Length; i++)
++			{
++				CProvince next = state.Province(here.Edges[i].To);
++				if (next.Id != 0 && !next.IsSea && here.Edges[i].Kind != EProvinceEdgeKind.Impassable && next.Controller is { } holder
++					&& !land.Contains(next.Id) && Holds(state, country, holder, side))
++				{
++					land.Add(next.Id);
++					open.Enqueue(next.Id);
++				}
++			}
++		}
++	}
++
++	/// <summary>Whether a country is of this one's side: itself, an ally, or one fighting beside it.</summary>
++	private static bool Holds(CGameState state, CCountry country, CCountryTag holder, Dictionary<CCountryTag, bool> side)
++	{
++		if (!side.TryGetValue(holder, out bool holds))
++		{
++			holds = holder == country.Tag || (!CMovementRules.IsEnemy(state, holder, country.Tag) && CApproaches.MayOperateIn(state, country, holder));
++			side[holder] = holds;
++		}
++		return holds;
++	}
++
++	/// <summary>
++	/// The side's pieces of land with no capital that were in one with a capital at the last look, or were cut off then
++	/// already. A piece larger than what is left with the capital is no pocket - the capital is what was cut off - and
++	/// counts with <paramref name="linked"/>.
++	/// </summary>
++	private static HashSet<int> CutOff(CGameState state, CCountry country, HashSet<int> linked)
++	{
++		var off = new HashSet<int>();
++		_linked!.TryGetValue(country.Tag, out HashSet<int>? was);
++		_cut!.TryGetValue(country.Tag, out HashSet<int>? cut);
++		if (was is null || cut is null)
++		{
++			return off;
++		}
++		var side = new Dictionary<CCountryTag, bool>();
++		int withCapital = linked.Count;
++		for (int i = 1; i < state.Provinces.Count; i++)
++		{
++			CProvince province = state.Province(i);
++			if (linked.Contains(i) || off.Contains(i) || !(was.Contains(i) || cut.Contains(i)) || province.IsSea
++				|| province.Controller is not { } holder || !Holds(state, country, holder, side))
++			{
++				continue;
++			}
++			var piece = new HashSet<int> { i };
++			var open = new Queue<int>();
++			open.Enqueue(i);
++			Spread(state, country, piece, open, side);
++			(piece.Count > withCapital ? linked : off).UnionWith(piece);
++		}
++		return off;
++	}
++
++	/// <summary>
++	/// Those at war with a country that hold land beside its side's piece of land around a province - or beside the
++	/// province alone, where that piece is no pocket - or stand beside the province. The first is answered.
++	/// </summary>
++	private static CCountryTag? Closers(CGameState state, CCountry country, int place, HashSet<int> off, HashSet<CCountryTag> closers)
++	{
++		CCountryTag? first = null;
++		var land = new HashSet<int> { place };
++		if (off.Contains(place))
++		{
++			var open = new Queue<int>();
++			open.Enqueue(place);
++			Spread(state, country, land, open, new Dictionary<CCountryTag, bool>());
++		}
++		var pieces = new List<int>(land);
++		for (int k = 0; k < pieces.Count; k++)
++		{
++			CProvince here = state.Province(pieces[k]);
++			for (int i = 0; i < here.Edges.Length; i++)
++			{
++				CProvince next = state.Province(here.Edges[i].To);
++				if (next.Id == 0 || next.IsSea)
++				{
++					continue;
++				}
++				if (next.Controller is { } holder && holder.Value != Revolts.CRebelFactions.Rebels && CMovementRules.IsEnemy(state, holder, country.Tag))
++				{
++					first ??= holder;
++					closers.Add(holder);
++				}
++				for (int c = 0; pieces[k] == place && c < state.Countries.Count; c++)
++				{
++					CCountryTag tag = state.Countries[c].Tag;
++					if (state.Played.Contains(tag) && !closers.Contains(tag) && CMovementRules.IsEnemy(state, tag, country.Tag) && Stands(state, state.Countries[c], next.Id))
++					{
++						first ??= tag;
++						closers.Add(tag);
++					}
++				}
++			}
++		}
++		return first;
++	}
++
++	private static bool Stands(CGameState state, CCountry country, int province)
++	{
++		List<CUnit> units = country.UnitsInOrder();
++		for (int i = 0; i < units.Count; i++)
++		{
++			if (units[i].Location == province && CMovementRules.IsLandUnit(units[i]) && !units[i].IsRemoved)
++			{
++				return true;
++			}
++		}
++		return false;
++	}
++
++	private static void Tell(CGameState state, CCountryTag player, int province, bool own, int count, CCountryTag other)
++	{
++		string number = count.ToString();
++		state.RaisePactMessage(new CPactMessage(own ? "OUR_UNITS_ENCIRCLED" : "ENEMY_UNITS_ENCIRCLED", "", "", player, other)
++		{
++			Told = player,
++			Messenger = "MESSAGE_HEAD_MARS",
++			Province = province,
++			Values = new (string, string)[]
++			{
++				("AMOUNT", own ? number + " of our units" : count == 1 ? "1 unit" : number + " units"), ("LOCATION", state.Province(province).Name),
++			},
++		});
++	}
++}
+diff --git a/lib/OpenHOI3.Sim/Playthrough/CPlaythrough.cs b/lib/OpenHOI3.Sim/Playthrough/CPlaythrough.cs
+index c2c5cce..9192cf2 100644
+--- a/lib/OpenHOI3.Sim/Playthrough/CPlaythrough.cs
++++ b/lib/OpenHOI3.Sim/Playthrough/CPlaythrough.cs
+@@ -347,6 +347,7 @@ public sealed class CPlaythrough : IDisposable
+ 	/// <summary>After the hour's passes, the AI's and the removals: what changed in it, and at a day's and a month's turn the day's and month's.</summary>
+ 	public void RunHour(CGameState state, CDate before)
+ 	{
++		Combat.CEncircled.Hour(state, before);   // the players told of divisions encircled, whether the game records or not
+ 		// The hour's shots were all settled within it; none is kept past it.
+ 		_shots.Clear();
+ 		if (!IsRecording(state))
+diff --git a/lib/OpenHOI3.Interface/Messages/CMessageGotos.cs b/lib/OpenHOI3.Interface/Messages/CMessageGotos.cs
+index 1a04ce9..174ed39 100644
+--- a/lib/OpenHOI3.Interface/Messages/CMessageGotos.cs
++++ b/lib/OpenHOI3.Interface/Messages/CMessageGotos.cs
+@@ -57,6 +57,7 @@ public static class CMessageGotos
+ 		"UNITDEPLOYED", "WEACCMIL", "WEALIGN", "WEALIGNSTOP", "WEBRKTRADE", "WECANCELEMBARGO", "WECANCELNAP", "WECANMIL", "WEDECLWAR",
+ 		"WEDECMIL", "WEDECOFFMIL", "WEDEFECT", "WEDETRA", "WEEMBARGO", "WEGUARAT", "WEINFLUENCE", "WEINFLUENCESTOP", "WEMILALLDISHONOUR",
+ 		"WEMILALLHONOUR", "WENAP", "WEOFFACCMIL", "WEREJECTNAP", "WETRADEAG", "WE_ATTACK_CONVOY",
++		"OUR_GENERAL_LOST", "ENEMY_GENERAL_LOST", "OUR_UNITS_ENCIRCLED", "ENEMY_UNITS_ENCIRCLED",
+ 	};
+ 
+ 	/// <summary>What the Goto of a message of the type does.</summary>
+diff --git a/src/Gui/CGuiWindowDeclared.cs b/src/Gui/CGuiWindowDeclared.cs
+index 9ae2f9d..5aa79bf 100644
+--- a/src/Gui/CGuiWindowDeclared.cs
++++ b/src/Gui/CGuiWindowDeclared.cs
+@@ -179,6 +179,9 @@ public partial class CGuiWindow
+ 	/// <summary>Raised by <see cref="PageAct"/>: the native pages hear it for the page whose window this is.</summary>
+ 	public event Action<string, string>? PageActed;
+ 
++	/// <summary>Whether the window was taken out of its deck, to stand beside it (<c>deck = out</c>, uilanguage.md, section 11.8).</summary>
++	public bool StandsApart => OwnSurface is { Apart: true };
++
+ 	/// <summary>
+ 	/// A key of a declared window asks it to shut (<c>close = yes</c>, uilanguage.md, section 13.5): as its screen shuts it, where
+ 	/// the screen says how (<see cref="CloseAsked"/>), else it goes by itself.
+diff --git a/src/Screens/CMessagePopup.cs b/src/Screens/CMessagePopup.cs
+index b88127d..4c09796 100644
+--- a/src/Screens/CMessagePopup.cs
++++ b/src/Screens/CMessagePopup.cs
+@@ -44,6 +44,15 @@ public sealed partial class CMessagePopup : Control
+ 	/// <summary>Raised when the popup is closed.</summary>
+ 	public event Action? Closed;
+ 
++	/// <summary>What a declared popup's key asks by <c>act</c>: every popup of the pile shut at once.</summary>
++	public const string CloseAllAction = "close_all_popups";
++
++	/// <summary>Raised by a key of the popup that asks <see cref="CloseAllAction"/>.</summary>
++	public event Action? CloseAllAsked;
++
++	/// <summary>Whether it still stands in the pile: not closed, nor taken out to stand by itself.</summary>
++	public bool InPile => !_closed && Window is { StandsApart: false };
++
+ 	/// <summary>Raised by a right click on the background or a button: the settings of the message's type.</summary>
+ 	public event Action<CMessageType>? SettingsAsked;
+ 
+@@ -81,6 +90,13 @@ public sealed partial class CMessagePopup : Control
+ 			Window.ShowQuietly(false);
+ 		}
+ 		AddChild(Window);
++		Window.PageActed += (action, _) =>
++		{
++			if (action == CloseAllAction)
++			{
++				Window.WhenFree(() => CloseAllAsked?.Invoke());
++			}
++		};
+ 		foreach (string name in new[] { "CenterOK", "AgreeButton", "DeclineButton" })
+ 		{
+ 			if (Window.TryFindButton(name) is { } button)
+@@ -364,6 +380,19 @@ public sealed partial class CMessagePopup : Control
+ 
+ 	private bool _closed;
+ 
++	/// <summary>Closed as by its OK, but gone at once: no way out played, nor its sound.</summary>
++	public void CloseQuietly()
++	{
++		if (_closed)
++		{
++			return;
++		}
++		_closed = true;
++		Closed?.Invoke();
++		Visible = false;
++		QueueFree();
++	}
++
+ 	public void Close()
+ 	{
+ 		if (_closed)
+diff --git a/src/Screens/CMessagePopups.cs b/src/Screens/CMessagePopups.cs
+index 0f241fe..ca591d0 100644
+--- a/src/Screens/CMessagePopups.cs
++++ b/src/Screens/CMessagePopups.cs
+@@ -1,4 +1,5 @@
+ using System;
++using System.Linq;
+ using Godot;
+ using OpenHOI3.Content.Messages;
+ using OpenHOI3.Gui;
+@@ -58,6 +59,19 @@ public sealed partial class CMessagePopups : Control
+ 		GetParent().AddChild(window);
+ 	}
+ 
++	/// <summary>
++	/// Every popup of the pile closed, as by its OK: those under the one that was asked go at once, and that one by its own
++	/// way out, so that one is seen and heard going and not all of them. One taken out of the pile stays.
++	/// </summary>
++	private void CloseAll(CMessagePopup asked)
++	{
++		foreach (CMessagePopup popup in GetChildren().OfType<CMessagePopup>().Where(popup => popup != asked && popup.InPile).ToList())
++		{
++			popup.CloseQuietly();
++		}
++		asked.Close();
++	}
++
+ 	public void Open(CMessage message)
+ 	{
+ 		var popup = new CMessagePopup();
+@@ -65,6 +79,7 @@ public sealed partial class CMessagePopups : Control
+ 		popup.Setup(_context, _simulation, message, keepOnScreen);
+ 		popup.Goto = Goto;
+ 		popup.SettingsAsked += OpenSettings;
++		popup.CloseAllAsked += () => CloseAll(popup);
+ 		AddChild(popup);
+ 		// Under the popups that stand: the original sends each new popup's window behind every other window.
+ 		MoveChild(popup, 0);
+diff --git a/docs/mechanics/uilanguage.md b/docs/mechanics/uilanguage.md
+--- a/docs/mechanics/uilanguage.md
++++ b/docs/mechanics/uilanguage.md
+@@ -968,7 +968,7 @@
+ not given: a row's height is its card's alone), `across` (how many of a gliding list's rows stand side by side, the next under them; of `uneven` rows each line is as high as the highest in it) and `border` (how far in its rows begin, its file's where not given), `rail` (a style), `row_height`, `columns`, `fill`, `pin` (section 16); a `box`'s `from` (`left`, `right`,
+ `centre`), `axis` (`across`, `down`), and **`scroll = glide`**: its elements never laid over one another, as the original's
+ box closes them up, but each whole and `gap` past the last, cut at the box and moved along it by the wheel and its `rail` - a list's block, at its foot, or at its right
+-where it runs down, where each declared element with no width of its own is as wide as the box; a `scrollbar`'s are below; an `icon`'s `as = flag` the plain flag of the country it
++where it runs down, where each declared element with no width of its own is as wide as the box; with `across` so many stand side by side, spread over its width, the next under them, moved down where they are too many; a `scrollbar`'s are below; an `icon`'s `as = flag` the plain flag of the country it
+ shows; a `window`'s are a window's (section 11); a `place`'s are a container's, for it
+ *is* one (section 11.4).
+ 
+diff --git a/lib/OpenHOI3.Content/Ui/Kinds/CUiBoxKind.cs b/lib/OpenHOI3.Content/Ui/Kinds/CUiBoxKind.cs
+--- a/lib/OpenHOI3.Content/Ui/Kinds/CUiBoxKind.cs
++++ b/lib/OpenHOI3.Content/Ui/Kinds/CUiBoxKind.cs
+@@ -16,6 +16,7 @@
+ 				Doc = "`glide`: its elements never over one another, but whole, cut at the box and moved along it by the wheel and its rail",
+ 			},
+ 			CUiKeys.Length("gap") with { Default = "0", Doc = "the room between two elements of a box that glides", Capability = "box_glide" },
++			CUiKeys.Number("across", least: 1) with { Doc = "how many of a gliding box's elements stand side by side, the next under them", Capability = "box_glide" },
+ 			CUiKeys.Block("rail", _ => CUiListKind.Rail) with
+ 			{
+ 				Doc = "`{ style thumb width gap }`: a gliding box's, at its foot, or at its right where it runs down", Capability = "box_glide",
+diff --git a/src/Gui/CGuiOverlappingBox.cs b/src/Gui/CGuiOverlappingBox.cs
+--- a/src/Gui/CGuiOverlappingBox.cs
++++ b/src/Gui/CGuiOverlappingBox.cs
+@@ -77,6 +77,28 @@
+ 
+ 	private bool _glides;
+ 
++	/// <summary>
++	/// Black'd Ice's, for a declared window (<c>across</c>, as a list's): so many elements of a box that glides stand side by side,
++	/// spread over its width, the next under them, and it is moved down where the lines are more than it holds. 0 for one line.
++	/// </summary>
++	public int Abreast
++	{
++		get => _abreast;
++		set
++		{
++			if (_abreast != value)
++			{
++				_abreast = value;
++				Arrange();
++			}
++		}
++	}
++
++	private int _abreast;
++
++	/// <summary>Whether what does not fit is moved down, not along.</summary>
++	public bool RunsDown => _down || _abreast > 0;
++
+ 	/// <summary>The room between two elements of a box that glides.</summary>
+ 	public float Gap
+ 	{
+@@ -101,11 +123,14 @@
+ 	/// <summary>How far a notch of the wheel sends it.</summary>
+ 	private const float Notch = 72f;
+ 
+-	private float Along => _down ? Size.Y : Size.X;
++	private float Along => RunsDown ? Size.Y : Size.X;
+ 
+-	private float First => _elements.Count == 0 ? 0f : _down ? _elements[0].Size.Y : _elements[0].Size.X;
++	private float First => _elements.Count == 0 ? 0f : RunsDown ? _elements[0].Size.Y : _elements[0].Size.X;
+ 
+-	private float Length => _elements.Count == 0 ? 0f : _elements.Count * (First + _gap) - _gap;
++	/// <summary>How many lines the elements make: each its own, or so many abreast.</summary>
++	private int Lines => _abreast > 0 ? (_elements.Count + _abreast - 1) / _abreast : _elements.Count;
++
++	private float Length => _elements.Count == 0 ? 0f : Lines * (First + _gap) - _gap;
+ 
+ 	private float Most => Math.Max(0f, Length - Along);
+ 
+@@ -229,11 +254,30 @@
+ 		}
+ 	}
+ 
++	/// <summary>The lines of a box with so many abreast, in its middle where they do not fill it, every column at the same place in each.</summary>
++	private void LayAbreast()
++	{
++		float top = Mathf.Round(Math.Max(0f, Along - Length) / 2f);
++		float column = Size.X / _abreast;
++		for (int index = 0; index < _elements.Count; index++)
++		{
++			float at = Mathf.Round(top + index / _abreast * (First + _gap) - _offset);
++			_elements[index].Position = new Vector2(Mathf.Round(index % _abreast * column), at);
++			_elements[index].Visible = at + First > 0f && at < Along;
++		}
++		Glided?.Invoke();
++	}
++
+ 	/// <summary>A box that glides: each element whole beside the last, all moved by how far it is scrolled; where they fit, from the side its format names.</summary>
+ 	private void LayAlong()
+ 	{
+ 		_aim = Math.Clamp(_aim, 0f, Most);
+ 		_offset = Math.Clamp(_offset, 0f, Most);
++		if (_abreast > 0)
++		{
++			LayAbreast();
++			return;
++		}
+ 		float spare = Math.Max(0f, Along - Length);
+ 		float start = Format switch { EGuiTextFormat.Right => spare, EGuiTextFormat.Centre => Mathf.Round(spare / 2f), _ => 0f };
+ 		if (_down && !Mathf.IsEqualApprox(_across, Size.X))
+diff --git a/src/Ui/CUiSurfaceElements.cs b/src/Ui/CUiSurfaceElements.cs
+--- a/src/Ui/CUiSurfaceElements.cs
++++ b/src/Ui/CUiSurfaceElements.cs
+@@ -387,9 +387,10 @@
+ 	{
+ 		bool glides = props.Text("scroll") == "glide";
+ 		box.Gap = glides && props.Get("gap") is { } gap ? (float)Look.NumberOf(gap) : 0f;
++		box.Abreast = glides && props.Get("across") is { } across ? (int)Look.NumberOf(across) : 0;
+ 		box.Glides = glides;
+ 		CUiProps? keys = glides ? props.Get("rail")?.Block : null;
+-		if (_boxRails.TryGetValue(box, out CUiRail? made) && (keys is null || made.Across == box.Down))
++		if (_boxRails.TryGetValue(box, out CUiRail? made) && (keys is null || made.Across == box.RunsDown))
+ 		{
+ 			made.LetGo();                                   // it has none under this look, or runs the other way
+ 			_boxRails.Remove(box);
+@@ -403,7 +404,7 @@
+ 		(float width, float strip) = ((float)rail.Width, (float)rail.Strip);
+ 		if (made is null)
+ 		{
+-			_boxRails[box] = made = new CUiRail(_client, box) { Across = !box.Down };
++			_boxRails[box] = made = new CUiRail(_client, box) { Across = !box.RunsDown };
+ 			ShownWith(made, box);
+ 			(box.GetParent() ?? _window).AddChild(made);
+ 			if (_seatOf.TryGetValue(box, out CUiSeat? listed) && NodeOf(listed) is { } railed)
+@@ -413,7 +414,7 @@
+ 		}
+ 		made.Ground = _seatOf.TryGetValue(box, out CUiSeat? on) && NodeOf(on) is { } stood ? GroundOf(stood) : _ground;
+ 		made.Style(rail.Track, rail.Thumb);
+-		if (box.Down)
++		if (box.RunsDown)
+ 		{
+ 			var kept = new CUiStrip(!_strips.TryGetValue(box, out CUiStrip? was) || was.Kept, () => box.Count > 0, () => box.Scrolls,
+ 				beside => box.OffsetRight = box.OffsetLeft + room.Size.X - (beside ? strip : 0f));

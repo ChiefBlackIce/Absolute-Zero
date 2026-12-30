@@ -1,0 +1,5 @@
+# The engine in this folder, as the launcher reads it (docs/launcher.md).
+version = "openhoi3-1.1.2"
+executable = "OpenHOI3.exe"
+contract = 1
+mapinspector = yes

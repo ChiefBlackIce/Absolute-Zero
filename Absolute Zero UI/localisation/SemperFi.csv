@@ -1,0 +1,1555 @@
+POS_STACK_PENALTY;Each point of hull size above §Y$MAX$§W gives a penalty of §R$EACH$§W% to Positioning. This fleet has a total penalty of §R$TOTAL$§W%;;;;;;;;;;;;;x
+EFF_POS;Effective Positioning;;;;;;;;;;;;;x
+LEADER_POSITIONING;Positioning Bonus;;;;;;;;;;;;;x
+FLEET_POSITIONING;Effective Positioning of Fleet. A low percentage makes it less likely to hit the right targets. Individual ships may get higher positioning due to improved doctrines.;;;;;;;;;;;;;x
+UW_EDIT_THEATRE;Edit Theatre;;;;;;;;;;;;;x
+UW_EDIT_THEATRE_DRO;Select provinces that should belong to this theatre.;;;;;;;;;;;;;x
+STANCE_AIR_PREPARE;Air Prepare;;;;;;;;;;;;;x
+STANCE_AIR_PREPARE_DESC;Our air units will only rebase and reorganize in this stance.;;;;;;;;;;;;;x
+STANCE_AIR_DEFEND;Air Defensive;;;;;;;;;;;;;x
+STANCE_AIR_DEFEND_DESC;Our air units will rebase, reorganize, and perform intercept missions.;;;;;;;;;;;;;x
+STANCE_AIR_ATTACK;Air Offensive;;;;;;;;;;;;;x
+STANCE_AIR_ATTACK_DESC;Our air units will perform the full range of missions.;;;;;;;;;;;;;x
+STANCE_NAVAL_PREPARE;Naval Prepare;;;;;;;;;;;;;x
+STANCE_NAVAL_PREPARE_DESC;Our fleets will only rebase and reorganize in this stance.;;;;;;;;;;;;;x
+STANCE_NAVAL_DEFEND;Naval Defensive;;;;;;;;;;;;;x
+STANCE_NAVAL_DEFEND_DESC;Our fleets will rebase, reorganize, and defend our coasts.;;;;;;;;;;;;;x
+STANCE_NAVAL_ATTACK;Naval Offensive;;;;;;;;;;;;;x
+STANCE_NAVAL_ATTACK_DESC;Our fleets will perform the full range of missions.;;;;;;;;;;;;;x
+ALLOW_HQ_REORG;Allow AI Unit Reorganization;;;;;;;;;;;;;x
+LAST_BATTLE_WINNER_LOSSES_LESS;Winner Losses less than ;;;;;;;;;;;;;x
+LAST_BATTLE_WINNER_LOSSES_MORE;Winner Losses at least ;;;;;;;;;;;;;x
+LAST_BATTLE_LOSER_LOSSES_LESS;Loser Losses less than ;;;;;;;;;;;;;x
+LAST_BATTLE_LOSER_LOSSES_MORE;Loser Losses at least ;;;;;;;;;;;;;x
+LAST_AIR_BATTLE_WINNER_LOSSES_LESS;Winner Air Losses less than ;;;;;;;;;;;;;x
+LAST_AIR_BATTLE_WINNER_LOSSES_MORE;Winner Air Losses at least ;;;;;;;;;;;;;x
+LAST_AIR_BATTLE_LOSER_LOSSES_LESS;Loser Air Losses less than ;;;;;;;;;;;;;x
+LAST_AIR_BATTLE_LOSER_LOSSES_MORE;Loser Air Losses at least ;;;;;;;;;;;;;x
+LAST_NAVAL_BATTLE_WINNER_LOSSES_LESS;Winner Ships Lost less than ;;;;;;;;;;;;;x
+LAST_NAVAL_BATTLE_WINNER_LOSSES_MORE;Winner Ships Lost at least ;;;;;;;;;;;;;x
+LAST_NAVAL_BATTLE_LOSER_LOSSES_LESS;Loser Ships Lost less than ;;;;;;;;;;;;;x
+LAST_NAVAL_BATTLE_LOSER_LOSSES_MORE;Loser Ships Lost at least ;;;;;;;;;;;;;x
+OUT_OF_SUPPLY_DAYS_LESS;Out of Supply for less than ;;;;;;;;;;;;;x
+OUT_OF_SUPPLY_DAYS_MORE;Out of Supply for at least ;;;;;;;;;;;;;x
+STANCE_WITHDRAW;Withdraw Stance;;;;;;;;;;;;;x
+STANCE_WITHDRAW_DESC;Our units will withdraw from untenable positions and attempt to shorten and consolidate the front. Units will not attack.;;;;;;;;;;;;;x
+OOB_COLLAPSE_ALL;Collapse All;;;;;;;;;;;;;x
+OOB_GO_TO_SELECTED;Go To Selected;;;;;;;;;;;;;x
+ATTACK_ON_THE_WEST_NAME;Attack on the West;;;;;;;;;;;;;x
+ATTACK_ON_THE_WEST_DESC;"The phoney war was over. Chamberlain had been so confident he had boasted a month earlier that "He [Hitler] had missed the bus”, but he hadn’t. The German Panzer troops were poised on the border of the Low Countries, ready to unleash the Blitzkrieg on an unprepared France. All that would be left would be blood, toil, tears and sweat.";;;;;;;;;;;;;x
+VC_BUTTON_DISABLED_SAVE;Cannot reselect victory conditions when loading a saved game.;;;;;;;;;;;;;x
+VC_BUTTON_DISABLED_INVALID;Only countries that are faction leaders can select victory conditions.;;;;;;;;;;;;;x
+VC_ACCEPT_DISABLED;§R$NUM$§W conditions selected, will randomly add/remove to §Y$TOTAL$§W.;;;;;;;;;;;;;x
+VC_ACCEPT;Accept;;;;;;;;;;;;;x
+VC_CANCEL;Cancel;;;;;;;;;;;;;x
+VC_VICTORY_CONDITIONS;Victory Conditions;;;;;;;;;;;;;x
+VC_ALLIES;Allies;;;;;;;;;;;;;x
+VC_AXIS;Axis;;;;;;;;;;;;;x
+VC_COMINTERN;Comintern;;;;;;;;;;;;;x
+VC_YOU_ARE_NOT_PART_OF_ANY_FACTION;You are not part of any faction;;;;;;;;;;;;;x
+FE_VICTORYCONDITIONS;Victory Conditions;;;;;;;;;;;;;x
+OOB_LABEL;$COUNTRY_ADJ$ Order of Battle;;;;;;;;;;;;;x
+MODIFIERS_ACHIEVMENTS;Strategic Effects;;;;;;;;;;;;;x
+# Events;;;;;;;;;;;;;;x
+EVTSUB600;Our Losses: $LAND_WINNER_LOSSES$ Enemy Losses: $LAND_LOSER_LOSSES$;;;;;;;;;;;;;x
+EVTNAME660;Victorious Battle of Budapest;;;;;;;;;;;;;x
+EVTDESC660;We have won the Battle of Budapest!\n\nThe Siege of Budapest was a siege of the Hungarian capital city of Budapest, fought towards the end of World War II in Europe, during the Soviet Budapest Offensive. The siege started when the Red Army and the Romanian Army first encircled Budapest, defended by Hungarian and German troops, on 29 December 1944. The siege ended when the city was unconditionally surrendered on 13 February 1945. The Soviet forces besieging the city were part of Rodion Malinovsky's 2nd Ukrainian Front. Arrayed against the Soviets was a collection of German Army, Waffen-SS, and Hungarian Army forces. The Siege of Budapest was one of the bloodiest sieges of World War II.;;;;;;;;;;;;;x
+EVTNAME666;Victorious Battle of Calais;;;;;;;;;;;;;x
+EVTDESC666;We have won the Battle of Calais!\n\nThe Battle of Calais took place from 22 May to 26 May 1940. When the German offensive was launched in May 1940, Calais was subjected to increasingly heavy bombing, which caused disruption to military movements. On 20 May, the Germans seized Abbeville on the River Somme, capturing the last bridges over the river before the sea, and effectively isolating the BEF in Flanders and Picardy, cut off from its logistic bases. The War Office in Britain hastily despatched troops to the Channel ports, in case they were required either to re-supply the BEF or evacuate it. On the morning of 26 May, Calais Nord and the Citadel were pounded by artillery, and by 200 German bombers. About mid-afternoon, the Germans finally crossed the bridges over the canal and advanced into Calais Nord. On the other side of the harbour, they captured the Gare Maritime. The citadel was surrounded.;;;;;;;;;;;;;x
+EVTSUB700;Our Losses: $LAND_LOSER_LOSSES$ Enemy Losses: $LAND_WINNER_LOSSES$;;;;;;;;;;;;;x
+EVTNAME717;Disastrous Rotterdam Blitz;;;;;;;;;;;;;x
+EVTDESC717;We have lost the battle of Rotterdam!\n\nRotterdam was bombed by the German Air Force on 14 May 1940, during the German invasion of the Netherlands. The objective was to support the German troops fighting in the city, break Dutch resistance, and force the Dutch to surrender. Germany first attacked the Netherlands on 10 May 1940. Three days later, on the morning of 13 May 1940, the situation in Rotterdam was a stalemate. Dutch garrison forces held the north bank of the Nieuwe Maas river and prevented the Germans from crossing. The Germans sent in the Luftwaffe and a total of 90 bombers from Kampfgeschwader 54 dropped a total of 1,150 x 50 kg and 158 x 250 kg bombs. Nearly 1,000 people were killed and 85,000 made homeless. Around 2.6 square kilometres of the city were almost levelled. Schmidt, the commander of the German XXXIX Corps, sent a conciliatory message to the Dutch commander in chief General Winkelman, who surrendered shortly afterwards, at Rijsoord, a village southeast of Rotterdam.;;;;;;;;;;;;;x
+EVTNAME777;Disastrous Battle of Hong Kong;;;;;;;;;;;;;x
+EVTDESC777;We have lost the battle of Hong Kong!\n\nThe Battle of Hong Kong took place during the Pacific Campaign. It began on 8 December 1941 and ended on Christmas Day with Hong Kong, then a Crown colony, surrendering to the Empire of Japan.;;;;;;;;;;;;;x
+bzura_battle_won;Battle of the Bzura;;;;;;;;;;;;;x
+desc_bzura_battle_won;We have won the battle of the Bzura;;;;;;;;;;;;;x
+kobryn_battle_won;Battle of Kobryn;;;;;;;;;;;;;x
+desc_kobryn_battle_won;We have won the battle of Kobryn;;;;;;;;;;;;;x
+tomazovlubelski_battle_won;Battle of Tomaszów Lubelski;;;;;;;;;;;;;x
+desc_tomazovlubelski_battle_won;We have won the battle of Tomaszów Lubelski;;;;;;;;;;;;;x
+kock_battle_won;Battle of Kock;;;;;;;;;;;;;x
+desc_kock_battle_won;We have won the battle of Kock;;;;;;;;;;;;;x
+stalingrad_battle_won;Battle of Stalingrad;;;;;;;;;;;;;x
+desc_stalingrad_battle_won;We have won the battle of Stalingrad;;;;;;;;;;;;;x
+minsk_battle_won;Battle of Bialystok–Minsk;;;;;;;;;;;;;x
+desc_minsk_battle_won;We have won the battle of Bialystok–Minsk;;;;;;;;;;;;;x
+raseiniai_battle_won;Battle of Raseiniai;;;;;;;;;;;;;x
+desc_raseiniai_battle_won;We have won the battle of Raseiniai;;;;;;;;;;;;;x
+dubna_battle_won;Battle of Dubna;;;;;;;;;;;;;x
+desc_dubna_battle_won;We have won the battle of Dubna;;;;;;;;;;;;;x
+kursk_battle_won;Battle of Kursk;;;;;;;;;;;;;x
+desc_kursk_battle_won;We have won the battle of Kursk;;;;;;;;;;;;;x
+smolensk_battle_won;Battle of Smolensk;;;;;;;;;;;;;x
+desc_smolensk_battle_won;We have won the battle of Smolensk;;;;;;;;;;;;;x
+uman_battle_won;Battle of Uman;;;;;;;;;;;;;x
+desc_uman_battle_won;We have won the battle of Uman;;;;;;;;;;;;;x
+moskva_battle_won;Battle of Moskva;;;;;;;;;;;;;x
+desc_moskva_battle_won;We have won the battle of Moskva;;;;;;;;;;;;;x
+murmansk_battle_won;Battle of Murmansk;;;;;;;;;;;;;x
+desc_murmansk_battle_won;We have won the battle of Murmansk;;;;;;;;;;;;;x
+brest_battle_won;Battle of Brest;;;;;;;;;;;;;x
+desc_brest_battle_won;We have won the battle of Brest;;;;;;;;;;;;;x
+mlawa_battle_won;Battle of Mlawa;;;;;;;;;;;;;x
+desc_mlawa_battle_won;We have won the battle of Mlawa;;;;;;;;;;;;;x
+warszawa_battle_won;Battle of Warzsawa;;;;;;;;;;;;;x
+desc_warszawa_battle_won;We have won the battle of Warzsawa;;;;;;;;;;;;;x
+haag_battle_won;Battle of Den Haag;;;;;;;;;;;;;x
+desc_haag_battle_won;We have won the battle of Den Haag;;;;;;;;;;;;;x
+rotterdam_blitz_won;Battle of Rotterdam;;;;;;;;;;;;;x
+desc_rotterdam_blitz_won;We have won the battle of Rotterdam;;;;;;;;;;;;;x
+caen_battle_won;Battle of Caen;;;;;;;;;;;;;x
+desc_caen_battle_won;We have won the battle of Caen;;;;;;;;;;;;;x
+carentan_battle_won;Battle of Catentan;;;;;;;;;;;;;x
+desc_carentan_battle_won;We have won the battle of Carentan;;;;;;;;;;;;;x
+cherbourg_battle_won;Battle of Cherbourg;;;;;;;;;;;;;x
+desc_cherbourg_battle_won;We have won the battle of Cherbourg;;;;;;;;;;;;;x
+dodacanese_battle_won;Battle of the Dodecanese;;;;;;;;;;;;;x
+desc_dodacanese_battle_won;We have won the battle of the Dodecanese;;;;;;;;;;;;;x
+groningen_battle_won;Battle of Groningen;;;;;;;;;;;;;x
+desc_groningen_battle_won;We have won the battle of Groningen;;;;;;;;;;;;;x
+maastricht_battle_won;Battle of Maastricht;;;;;;;;;;;;;x
+desc_maastricht_battle_won;We have won the battle of Maastricht;;;;;;;;;;;;;x
+arnhem_battle_won;Battle of Arnhem;;;;;;;;;;;;;x
+desc_arnhem_battle_won;We have won the battle of Arnhem;;;;;;;;;;;;;x
+metz_battle_won;Battle of Metz;;;;;;;;;;;;;x
+desc_metz_battle_won;We have won the battle of Metz;;;;;;;;;;;;;x
+montecastello_battle_won;Battle of Monte Castello;;;;;;;;;;;;;x
+desc_montecastello_battle_won;We have won the battle of Monte Castello;;;;;;;;;;;;;x
+rovaniemi_battle_won;Battle of Rovaniemi;;;;;;;;;;;;;x
+desc_rovaniemi_battle_won;We have won the battle of Rovaniemi;;;;;;;;;;;;;x
+lille_battle_won;Battle of Lille;;;;;;;;;;;;;x
+desc_lille_battle_won;We have won the battle of Lille;;;;;;;;;;;;;x
+ulm_battle_won;Battle of Ulm;;;;;;;;;;;;;x
+desc_ulm_battle_won;We have won the battle of Ulm;;;;;;;;;;;;;x
+aachen_battle_won;Battle of Aachen;;;;;;;;;;;;;x
+desc_aachen_battle_won;We have won the battle of Aachen;;;;;;;;;;;;;x
+montecassino_battle_won;Battle of Monte Cassino;;;;;;;;;;;;;x
+desc_montecassino_battle_won;We have won the battle of Monte Cassino;;;;;;;;;;;;;x
+nancy_battle_won;Battle of Nancy;;;;;;;;;;;;;x
+desc_nancy_battle_won;We have won the battle of Nancy;;;;;;;;;;;;;x
+bastogne_battle_won;Battle of Bastogne;;;;;;;;;;;;;x
+desc_bastogne_battle_won;We have won the battle of Bastogne;;;;;;;;;;;;;x
+debrecen_battle_won;Battle of Debrecen;;;;;;;;;;;;;x
+desc_debrecen_battle_won;We have won the battle of Debrecen;;;;;;;;;;;;;x
+elalamain_first_battle_won;First Battle of El Alamein;;;;;;;;;;;;;x
+desc_elalamain_first_battle_won;We have won the first battle of El Alamein;;;;;;;;;;;;;x
+elalamain_second_battle_won;Second Battle of El Alamein;;;;;;;;;;;;;x
+desc_elalamain_second_battle_won;We have won the second battle of El Alamein;;;;;;;;;;;;;x
+malaya_battle_won;Battle of Malaya;;;;;;;;;;;;;x
+desc_malaya_battle_won;We have won the battle of Malaya;;;;;;;;;;;;;x
+luzon_battle_won;Battle of Luzon;;;;;;;;;;;;;x
+desc_luzon_battle_won;We have won the battle of Luzon;;;;;;;;;;;;;x
+guadalcanal_battle_won;Battle of Guadalcanal;;;;;;;;;;;;;x
+desc_guadalcanal_battle_won;We have won the battle of Guadalcanal;;;;;;;;;;;;;x
+saipan_battle_won;Battle of Saipan;;;;;;;;;;;;;x
+desc_saipan_battle_won;We have won the battle of Saipan;;;;;;;;;;;;;x
+bryanskaja_battle_won;Battle of Bryanskaja;;;;;;;;;;;;;x
+desc_bryanskaja_battle_won;We have won the battle of Bryanskaja;;;;;;;;;;;;;x
+kharkov_first_battle_won;First Battle of Kharkov;;;;;;;;;;;;;x
+desc_kharkov_first_battle_won;We have won the first battle of Kharkov;;;;;;;;;;;;;x
+kharkov_second_battle_won;Second Battle of Kharkov;;;;;;;;;;;;;x
+desc_kharkov_second_battle_won;We have won the second battle of Kharkov;;;;;;;;;;;;;x
+kharkov_third_battle_won;Third battle of Kharkov;;;;;;;;;;;;;x
+desc_kharkov_third_battle_won;We have won the third battle of Kharkov;;;;;;;;;;;;;x
+odessa_battle_won;Battle of Odessa;;;;;;;;;;;;;x
+desc_odessa_battle_won;We have won the battle of Odessa;;;;;;;;;;;;;x
+bautzen_battle_won;Battle of Bautzen;;;;;;;;;;;;;x
+desc_bautzen_battle_won;We have won the battle of Bautzen;;;;;;;;;;;;;x
+orsha_battle_won;Battle of Orsha;;;;;;;;;;;;;x
+desc_orsha_battle_won;We have won the battle of Orsha;;;;;;;;;;;;;x
+belgorod_battle_won;Battle of Belgorod;;;;;;;;;;;;;x
+desc_belgorod_battle_won;We have won the battle of Belgorod;;;;;;;;;;;;;x
+halbe_battle_won;Battle of Halbe;;;;;;;;;;;;;x
+desc_halbe_battle_won;We have won the battle of Halbe;;;;;;;;;;;;;x
+narva_battle_won;Battle of Narva;;;;;;;;;;;;;x
+desc_narva_battle_won;We have won the battle of Narva;;;;;;;;;;;;;x
+hanko_battle_won;Battle of Hanko;;;;;;;;;;;;;x
+desc_hanko_battle_won;We have won the battle of Hanko;;;;;;;;;;;;;x
+ilomantsi_battle_won;Battle of Ilomantsi;;;;;;;;;;;;;x
+desc_ilomantsi_battle_won;We have won the battle of Ilomantsi;;;;;;;;;;;;;x
+ancona_battle_won;Battle of Ancona;;;;;;;;;;;;;x
+desc_ancona_battle_won;We have won the battle of Ancona;;;;;;;;;;;;;x
+bologna_battle_won;Battle of Bologna;;;;;;;;;;;;;x
+desc_bologna_battle_won;We have won the battle of Bologna;;;;;;;;;;;;;x
+ortona_battle_won;Battle of Ortona;;;;;;;;;;;;;x
+desc_ortona_battle_won;We have won the battle of Ortona;;;;;;;;;;;;;x
+rimini_battle_won;Battle of Rimini;;;;;;;;;;;;;x
+desc_rimini_battle_won;We have won the battle of Rimini;;;;;;;;;;;;;x
+breslau_battle_won;Battle of Breslau;;;;;;;;;;;;;x
+desc_breslau_battle_won;We have won the battle of Breslau;;;;;;;;;;;;;x
+borodino_battle_won;Battle of Borodino;;;;;;;;;;;;;x
+desc_borodino_battle_won;We have won the battle of Borodino;;;;;;;;;;;;;x
+budapest_battle_won;Battle of Budapest;;;;;;;;;;;;;x
+desc_budapest_battle_won;We have won the battle of Budapest;;;;;;;;;;;;;x
+kerch_battle_won;Battle of Kerch;;;;;;;;;;;;;x
+desc_kerch_battle_won;We have won the battle of Kerch;;;;;;;;;;;;;x
+kolberg_battle_won;Battle of Kolberg;;;;;;;;;;;;;x
+desc_kolberg_battle_won;We have won the battle of Kolberg;;;;;;;;;;;;;x
+sevastopol_battle_won;Battle of Sevastopol;;;;;;;;;;;;;x
+desc_sevastopol_battle_won;We have won the battle of Sevastopol;;;;;;;;;;;;;x
+velikieluki_battle_won;Battle of Velikie Luki;;;;;;;;;;;;;x
+desc_velikieluki_battle_won;We have won the battle of Velikie Luki;;;;;;;;;;;;;x
+voronez_battle_won;Battle of Voronez;;;;;;;;;;;;;x
+desc_voronez_battle_won;We have won the battle of Voronez;;;;;;;;;;;;;x
+gazala_battle_won;Battle of Gazala;;;;;;;;;;;;;x
+desc_gazala_battle_won;We have won the battle of Gazala;;;;;;;;;;;;;x
+kassel_battle_won;Battle of Kassel;;;;;;;;;;;;;x
+desc_kassel_battle_won;We have won the battle of Kassel;;;;;;;;;;;;;x
+tornio_battle_won;Battle of Tornio;;;;;;;;;;;;;x
+desc_tornio_battle_won;We have won the battle of Tornio;;;;;;;;;;;;;x
+malta_battle_won;Battle of Malta;;;;;;;;;;;;;x
+desc_malta_battle_won;We have won the battle of Malta;;;;;;;;;;;;;x
+grudziadz_battle_won;Battle of Grudziadz;;;;;;;;;;;;;x
+desc_grudziadz_battle_won;We have won the battle of Grudziadz;;;;;;;;;;;;;x
+jaroslaw_battle_won;Battle of Jaroslaw;;;;;;;;;;;;;x
+desc_jaroslaw_battle_won;We have won the battle of Jaroslaw;;;;;;;;;;;;;x
+kaluszyn_battle_won;Battle of Kaluszyn;;;;;;;;;;;;;x
+desc_kaluszyn_battle_won;We have won the battle of Kaluszyn;;;;;;;;;;;;;x
+lodz_battle_won;Battle of Lódz;;;;;;;;;;;;;x
+desc_lodz_battle_won;We have won the battle of Lódz;;;;;;;;;;;;;x
+lwow_battle_won;Battle of Lwów;;;;;;;;;;;;;x
+desc_lwow_battle_won;We have won the battle of Lwów;;;;;;;;;;;;;x
+radom_battle_won;Battle of Radom;;;;;;;;;;;;;x
+desc_radom_battle_won;We have won the battle of Radom;;;;;;;;;;;;;x
+hongkong_battle_won;Battle of Hong Kong;;;;;;;;;;;;;x
+desc_hongkong_battle_won;We have won the battle of Hong Kong;;;;;;;;;;;;;x
+ambon_battle_won;Battle of Ambon;;;;;;;;;;;;;x
+desc_ambon_battle_won;We have won the battle of Ambon;;;;;;;;;;;;;x
+balikpapan_battle_won;Battle of Balikpapan;;;;;;;;;;;;;x
+desc_balikpapan_battle_won;We have won the battle of Balikpapan;;;;;;;;;;;;;x
+beirut_battle_won;Battle of Beirut;;;;;;;;;;;;;x
+desc_beirut_battle_won;We have won the battle of Beirut;;;;;;;;;;;;;x
+kranj_battle_won;Battle of Kranj;;;;;;;;;;;;;x
+desc_kranj_battle_won;We have won the battle of Kranj;;;;;;;;;;;;;x
+wau_battle_won;Battle of Wau;;;;;;;;;;;;;x
+desc_wau_battle_won;We have won the battle of Wau;;;;;;;;;;;;;x
+singapore_battle_won;Battle of Singapore;;;;;;;;;;;;;x
+desc_singapore_battle_won;We have won the battle of Singapore;;;;;;;;;;;;;x
+tarakan_battle_won;Battle of Tarakan;;;;;;;;;;;;;x
+desc_tarakan_battle_won;We have won the battle of Tarakan;;;;;;;;;;;;;x
+berlin_battle_won;Battle of Berlin;;;;;;;;;;;;;x
+desc_berlin_battle_won;We have won the battle of Berlin;;;;;;;;;;;;;x
+pegu_battle_won;Battle of Pegu;;;;;;;;;;;;;x
+desc_pegu_battle_won;We have won the battle of Pegu;;;;;;;;;;;;;x
+tampere_battle_won;Battle of Tampere;;;;;;;;;;;;;x
+desc_tampere_battle_won;We have won the battle of Tampere;;;;;;;;;;;;;x
+wilno_battle_won;Battle of Wilno;;;;;;;;;;;;;x
+desc_wilno_battle_won;We have won the battle of Wilno;;;;;;;;;;;;;x
+palmyra_battle_won;Battle of Palmyra;;;;;;;;;;;;;x
+desc_palmyra_battle_won;We have won the battle of Palmyra;;;;;;;;;;;;;x
+leningrad_battle_won;Battle of Leningrad;;;;;;;;;;;;;x
+desc_leningrad_battle_won;We have won the battle of Leningrad;;;;;;;;;;;;;x
+iwojima_battle_won;Battle of Iwo Jima;;;;;;;;;;;;;x
+desc_iwojima_battle_won;We have won the battle of Iwo Jima;;;;;;;;;;;;;x
+dakar_battle_won;Battle of Dakar;;;;;;;;;;;;;x
+desc_dakar_battle_won;We have won the battle of Dakar;;;;;;;;;;;;;x
+nanchang_battle_won;Battle of Nanchang;;;;;;;;;;;;;x
+desc_nanchang_battle_won;We have won the battle of Nanchang;;;;;;;;;;;;;x
+guam_first_battle_won;First Battle of Guam;;;;;;;;;;;;;x
+desc_guam_first_battle_won;We have won the first battle of Guam;;;;;;;;;;;;;x
+guam_second_battle_won;Second Battle of Guam;;;;;;;;;;;;;x
+desc_guam_second_battle_won;We have won the second battle of Guam;;;;;;;;;;;;;x
+rabaul_battle_won;Battle of Rabaul;;;;;;;;;;;;;x
+desc_rabaul_battle_won;We have won the battle of Rabaul;;;;;;;;;;;;;x
+changsha_first_battle_won;First Battle of Changsha;;;;;;;;;;;;;x
+desc_changsha_first_battle_won;We have won the first battle of Changsha;;;;;;;;;;;;;x
+changsha_second_battle_won;Second Battle of Changsha;;;;;;;;;;;;;x
+desc_changsha_second_battle_won;We have won the second battle of Changsha;;;;;;;;;;;;;x
+changsha_third_battle_won;Third Battle of Changsha;;;;;;;;;;;;;x
+desc_changsha_third_battle_won;We have won the third battle of Changsha;;;;;;;;;;;;;x
+sanmarino_battle_won;Battle of San Marino;;;;;;;;;;;;;x
+desc_sanmarino_battle_won;We have won the battle of San Marino;;;;;;;;;;;;;x
+battle_won;Battle Won;;;;;;;;;;;;;x
+desc_battle_won;The battle has been won;;;;;;;;;;;;;x
+bzura_battle_lost;Battle of the Bzura;;;;;;;;;;;;;x
+desc_bzura_battle_lost;You have lost the battle of the Bzura;;;;;;;;;;;;;x
+kobryn_battle_lost;Battle of Kobryn;;;;;;;;;;;;;x
+desc_kobryn_battle_lost;You have lost the battle of Kobryn;;;;;;;;;;;;;x
+tomazovlubelski_battle_lost;Battle of Tomaszów Lubelski;;;;;;;;;;;;;x
+desc_tomazovlubelski_battle_lost;You have lost the battle of Tomaszów Lubelski;;;;;;;;;;;;;x
+kock_battle_lost;Battle of Kock;;;;;;;;;;;;;x
+desc_kock_battle_lost;You have lost the battle of Kock;;;;;;;;;;;;;x
+stalingrad_battle_lost;Battle of Stalingrad;;;;;;;;;;;;;x
+desc_stalingrad_battle_lost;You have lost the battle of Stalingrad;;;;;;;;;;;;;x
+minsk_battle_lost;Battle of Bialystok–Minsk;;;;;;;;;;;;;x
+desc_minsk_battle_lost;You have lost the battle of Bialystok–Minsk;;;;;;;;;;;;;x
+raseiniai_battle_lost;Battle of Raseiniai;;;;;;;;;;;;;x
+desc_raseiniai_battle_lost;You have lost the battle of Raseiniai;;;;;;;;;;;;;x
+dubna_battle_lost;Battle of Dubna;;;;;;;;;;;;;x
+desc_dubna_battle_lost;You have lost the battle of Dubna;;;;;;;;;;;;;x
+kursk_battle_lost;Battle of Kursk;;;;;;;;;;;;;x
+desc_kursk_battle_lost;You have lost the battle of Kursk;;;;;;;;;;;;;x
+smolensk_battle_lost;Battle of Smolensk;;;;;;;;;;;;;x
+desc_smolensk_battle_lost;You have lost the battle of Smolensk;;;;;;;;;;;;;x
+uman_battle_lost;Battle of Uman;;;;;;;;;;;;;x
+desc_uman_battle_lost;You have lost the battle of Uman;;;;;;;;;;;;;x
+moskva_battle_lost;Battle of Moskva;;;;;;;;;;;;;x
+desc_moskva_battle_lost;You have lost the battle of Moskva;;;;;;;;;;;;;x
+murmansk_battle_lost;Battle of Murmansk;;;;;;;;;;;;;x
+desc_murmansk_battle_lost;You have lost the battle of Murmansk;;;;;;;;;;;;;x
+brest_battle_lost;Battle of Brest;;;;;;;;;;;;;x
+desc_brest_battle_lost;You have lost the battle of Brest;;;;;;;;;;;;;x
+mlawa_battle_lost;Battle of Mlawa;;;;;;;;;;;;;x
+desc_mlawa_battle_lost;You have lost the battle of Mlawa;;;;;;;;;;;;;x
+warszawa_battle_lost;Battle of Warzsawa;;;;;;;;;;;;;x
+desc_warszawa_battle_lost;You have lost the battle of Warzsawa;;;;;;;;;;;;;x
+haag_battle_lost;Battle of Den Haag;;;;;;;;;;;;;x
+desc_haag_battle_lost;You have lost the battle of Den Haag;;;;;;;;;;;;;x
+rotterdam_blitz_lost;Rotterdam Blitz;;;;;;;;;;;;;x
+desc_rotterdam_blitz_lost;You have lost the Rotterdam Blitz;;;;;;;;;;;;;x
+caen_battle_lost;Battle of Caen;;;;;;;;;;;;;x
+desc_caen_battle_lost;You have lost the battle of Caen;;;;;;;;;;;;;x
+carentan_battle_lost;Battle of Carentan;;;;;;;;;;;;;x
+desc_carentan_battle_lost;You have lost the battle of Carentan;;;;;;;;;;;;;x
+cherbourg_battle_lost;Battle of Cherbourg;;;;;;;;;;;;;x
+desc_cherbourg_battle_lost;You have lost the battle of Cherbourg;;;;;;;;;;;;;x
+dodacanese_battle_lost;Battle of the Dodecanese;;;;;;;;;;;;;x
+desc_dodacanese_battle_lost;You have lost the battle of the Dodecanese;;;;;;;;;;;;;x
+groningen_battle_lost;Battle of Groningen;;;;;;;;;;;;;x
+desc_groningen_battle_lost;You have lost the battle of Groningen;;;;;;;;;;;;;x
+maastricht_battle_lost;Battle of Maastricht;;;;;;;;;;;;;x
+desc_maastricht_battle_lost;You have lost the battle of Maastricht;;;;;;;;;;;;;x
+arnhem_battle_lost;Battle of Arnhem;;;;;;;;;;;;;x
+desc_arnhem_battle_lost;You have lost the battle of Arnhem;;;;;;;;;;;;;x
+metz_battle_lost;Battle of Metz;;;;;;;;;;;;;x
+desc_metz_battle_lost;You have lost the battle of Metz;;;;;;;;;;;;;x
+montecastello_battle_lost;Battle of Monte Castello;;;;;;;;;;;;;x
+desc_montecastello_battle_lost;You have lost the battle of Monte Castello;;;;;;;;;;;;;x
+rovaniemi_battle_lost;Battle of Rovaniemi;;;;;;;;;;;;;x
+desc_rovaniemi_battle_lost;You have lost the battle of Rovaniemi;;;;;;;;;;;;;x
+lille_battle_lost;Battle of Lille;;;;;;;;;;;;;x
+desc_lille_battle_lost;You have lost the battle of Lille;;;;;;;;;;;;;x
+ulm_battle_lost;Battle of Ulm;;;;;;;;;;;;;x
+desc_ulm_battle_lost;You have lost the battle of Ulm;;;;;;;;;;;;;x
+aachen_battle_lost;Battle of Aachen;;;;;;;;;;;;;x
+desc_aachen_battle_lost;You have lost the battle of Aachen;;;;;;;;;;;;;x
+montecassino_battle_lost;Battle of Monte Cassino;;;;;;;;;;;;;x
+desc_montecassino_battle_lost;You have lost the battle of Monte Cassino;;;;;;;;;;;;;x
+nancy_battle_lost;Battle of Nancy;;;;;;;;;;;;;x
+desc_nancy_battle_lost;You have lost the battle of Nancy;;;;;;;;;;;;;x
+bastogne_battle_lost;Battle of Bastogne;;;;;;;;;;;;;x
+desc_bastogne_battle_lost;You have lost the battle of Bastogne;;;;;;;;;;;;;x
+debrecen_battle_lost;Battle of Debrecen;;;;;;;;;;;;;x
+desc_debrecen_battle_lost;You have lost the battle of Debrecen;;;;;;;;;;;;;x
+elalamain_first_battle_lost;Battle of El Alamein;;;;;;;;;;;;;x
+desc_elalamain_first_battle_lost;You have lost the first battle of El Alamein;;;;;;;;;;;;;x
+elalamain_second_battle_lost;Second Battle of El Alamein;;;;;;;;;;;;;x
+desc_elalamain_second_lost;You have lost the second battle of El Alamein;;;;;;;;;;;;;x
+malaya_battle_lost;Battle of Malaya;;;;;;;;;;;;;x
+desc_malaya_battle_lost;You have lost the battle of Malaya;;;;;;;;;;;;;x
+luzon_battle_lost;Battle of Luzon;;;;;;;;;;;;;x
+desc_luzon_battle_lost;You have lost the battle of Luzon;;;;;;;;;;;;;x
+guadalcanal_battle_lost;Battle of Guadalcanal;;;;;;;;;;;;;x
+desc_guadalcanal_battle_lost;You have lost the battle of Guadalcanal;;;;;;;;;;;;;x
+saipan_battle_lost;Battle of Saipan;;;;;;;;;;;;;x
+desc_saipan_battle_lost;You have lost the battle of Saipan;;;;;;;;;;;;;x
+bryanskaja_battle_lost;Battle of Bryanskaja;;;;;;;;;;;;;x
+desc_bryanskaja_battle_lost;You have lost the battle of Bryanskaja;;;;;;;;;;;;;x
+kharkov_first_battle_lost;First Battle of Kharkov;;;;;;;;;;;;;x
+desc_kharkov_first_battle_lost;You have lost the first battle of Kharkov;;;;;;;;;;;;;x
+kharkov_second_battle_lost;Second Battle of Kharkov;;;;;;;;;;;;;x
+desc_kharkov_second_battle_lost;You have lost the second battle of Kharkov;;;;;;;;;;;;;x
+kharkov_third_battle_lost;Third battle of Kharkov;;;;;;;;;;;;;x
+desc_kharkov_third_battle_lost;You have lost the third battle of Kharkov;;;;;;;;;;;;;x
+odessa_battle_lost;Battle of Odessa;;;;;;;;;;;;;x
+desc_odessa_battle_lost;You have lost the battle of Odessa;;;;;;;;;;;;;x
+bautzen_battle_lost;Battle of Bautzen;;;;;;;;;;;;;x
+desc_bautzen_battle_lost;You have lost the battle of Bautzen;;;;;;;;;;;;;x
+orsha_battle_lost;Battle of Orsha;;;;;;;;;;;;;x
+desc_orsha_battle__lost;You have lost the battle of Orsha;;;;;;;;;;;;;x
+belgorod_battle_lost;Battle of Belgorod;;;;;;;;;;;;;x
+desc_belgorod_battle_lost;You have lost the battle of Belgorod;;;;;;;;;;;;;x
+halbe_battle_lost;Battle of Halbe;;;;;;;;;;;;;x
+desc_halbe_battle_lost;You have lost the battle of Halbe;;;;;;;;;;;;;x
+narva_battle_lost;Battle of Narva;;;;;;;;;;;;;x
+desc_narva_battle_lost;You have lost the battle of Narva;;;;;;;;;;;;;x
+hanko_battle_lost;Battle of Hanko;;;;;;;;;;;;;x
+desc_hanko_battle_lost;You have lost the battle of Hanko;;;;;;;;;;;;;x
+ilomantsi_battle_lost;Battle of Ilomantsi;;;;;;;;;;;;;x
+desc_ilomantsi_battle_lost;You have lost the battle of Ilomantsi;;;;;;;;;;;;;x
+ancona_battle_lost;Battle of Ancona;;;;;;;;;;;;;x
+desc_ancona_battle_lost;You have lost the battle of Ancona;;;;;;;;;;;;;x
+bologna_battle_lost;Battle of Bologna;;;;;;;;;;;;;x
+desc_bologna_battle_lost;You have lost the battle of Bologna;;;;;;;;;;;;;x
+ortona_battle_lost;Battle of Ortona;;;;;;;;;;;;;x
+desc_ortona_battle_lost;You have lost the battle of Ortona;;;;;;;;;;;;;x
+rimini_battle_lost;Battle of Rimini;;;;;;;;;;;;;x
+desc_rimini_battle_lost;You have lost the battle of Rimini;;;;;;;;;;;;;x
+breslau_battle_lost;Battle of Breslau;;;;;;;;;;;;;x
+desc_breslau_battle_lost;You have lost the battle of Breslau;;;;;;;;;;;;;x
+borodino_battle_lost;Battle of Borodino;;;;;;;;;;;;;x
+desc_borodino_battle_lost;You have lost the battle of Borodino;;;;;;;;;;;;;x
+budapest_battle_lost;Battle of Budapest;;;;;;;;;;;;;x
+desc_budapest_battle_lost;You have lost the battle of Budapest;;;;;;;;;;;;;x
+kerch_battle_lost;Battle of Kerch;;;;;;;;;;;;;x
+desc_kerch_battle_lost;You have lost the battle of Kerch;;;;;;;;;;;;;x
+kolberg_battle_lost;Battle of Kolberg;;;;;;;;;;;;;x
+desc_kolberg_battle_lost;You have lost the battle of Kolberg;;;;;;;;;;;;;x
+sevastopol_battle_lost;Battle of Sevastopol;;;;;;;;;;;;;x
+desc_sevastopol_battle_lost;You have lost the battle of Sevastopol;;;;;;;;;;;;;x
+velikieluki_battle_lost;Battle of Velikie Luki;;;;;;;;;;;;;x
+desc_velikieluki_battle_lost;You have lost the battle of Velikie Luki;;;;;;;;;;;;;x
+voronez_battle_lost;Battle of Voronez;;;;;;;;;;;;;x
+desc_voronez_battle_lost;You have lost the battle of Voronez;;;;;;;;;;;;;x
+gazala_battle_lost;Battle of Gazala;;;;;;;;;;;;;x
+desc_gazala_battle_lost;You have lost the battle of Gazala;;;;;;;;;;;;;x
+kassel_battle_lost;Battle of Kassel;;;;;;;;;;;;;x
+desc_kassel_battle_lost;You have lost the battle of Kassel;;;;;;;;;;;;;x
+tornio_battle_lost;Battle of Tornio;;;;;;;;;;;;;x
+desc_tornio_battle_lost;You have lost the battle of Tornio;;;;;;;;;;;;;x
+malta_battle_lost;Battle of Malta;;;;;;;;;;;;;x
+desc_malta_battle_lost;You have lost the battle of Malta;;;;;;;;;;;;;x
+grudziadz_battle_lost;Battle of Grudziadz;;;;;;;;;;;;;x
+desc_grudziadz_battle_lost;You have lost the battle of Grudziadz;;;;;;;;;;;;;x
+jaroslaw_battle_lost;Battle of Jaroslaw;;;;;;;;;;;;;x
+desc_jaroslaw_battle_lost;You have lost the battle of Jaroslaw;;;;;;;;;;;;;x
+kaluszyn_battle_lost;Battle of Kaluszyn;;;;;;;;;;;;;x
+desc_kaluszyn_battle_lost;You have lost the battle of Kaluszyn;;;;;;;;;;;;;x
+lodz_battle_lost;Battle of Lódz;;;;;;;;;;;;;x
+desc_lodz_battle_lost;You have lost the battle of Lódz;;;;;;;;;;;;;x
+lwow_battle_lost;Battle of Lwów;;;;;;;;;;;;;x
+desc_lwow_battle_lost;You have lost the battle of Lwów;;;;;;;;;;;;;x
+radom_battle_lost;Battle of Radom;;;;;;;;;;;;;x
+desc_radom_battle_lost;You have lost the battle of Radom;;;;;;;;;;;;;x
+hongkong_battle_lost;Battle of Hong Kong;;;;;;;;;;;;;x
+desc_hongkong_battle_lost;You have lost the battle of Hong Kong;;;;;;;;;;;;;x
+ambon_battle_lost;Battle of Ambon;;;;;;;;;;;;;x
+desc_ambon_battle_lost;You have lost the battle of Ambon;;;;;;;;;;;;;x
+balikpapan_battle_lost;Battle of Balikpapan;;;;;;;;;;;;;x
+desc_balikpapan_battle_lost;You have lost the battle of Balikpapan;;;;;;;;;;;;;x
+beirut_battle_lost;Battle of Beirut;;;;;;;;;;;;;x
+desc_beirut_battle_lost;You have lost the battle of Beirut;;;;;;;;;;;;;x
+kranj_battle_lost;Battle of Kranj;;;;;;;;;;;;;x
+desc_kranj_battle_lost;You have lost the battle of Kranj;;;;;;;;;;;;;x
+wau_battle_lost;Battle of Wau;;;;;;;;;;;;;x
+desc_wau_battle_lost;You have lost the battle of Wau;;;;;;;;;;;;;x
+singapore_battle_lost;Battle of Singapore;;;;;;;;;;;;;x
+desc_singapore_battle_lost;You have lost the battle of Singapore;;;;;;;;;;;;;x
+tarakan_battle_lost;Battle of Tarakan;;;;;;;;;;;;;x
+desc_tarakan_battle_lost;You have lost the battle of Tarakan;;;;;;;;;;;;;x
+berlin_battle_lost;Battle of Berlin;;;;;;;;;;;;;x
+desc_berlin_battle_lost;You have lost the battle of Berlin;;;;;;;;;;;;;x
+pegu_battle_lost;Battle of Pegu;;;;;;;;;;;;;x
+desc_pegu_battle_lost;You have lost the battle of Pegu;;;;;;;;;;;;;x
+tampere_battle_lost;Battle of Tampere;;;;;;;;;;;;;x
+desc_tampere_battle_lost;You have lost the battle of Tampere;;;;;;;;;;;;;x
+wilno_battle_lost;Battle of Wilno;;;;;;;;;;;;;x
+desc_wilno_battle_lost;You have lost the battle of Wilno;;;;;;;;;;;;;x
+palmyra_battle_lost;Battle of Palmyra;;;;;;;;;;;;;x
+desc_palmyra_battle_lost;You have lost the battle of Palmyra;;;;;;;;;;;;;x
+leningrad_battle_lost;Battle of Leningrad;;;;;;;;;;;;;x
+desc_leningrad_battle_lost;You have lost the battle of Leningrad;;;;;;;;;;;;;x
+iwojima_battle_lost;Battle of Iwo Jima;;;;;;;;;;;;;x
+desc_iwojima_battle_lost;You have lost the battle of Iwo Jima;;;;;;;;;;;;;x
+dakar_battle_lost;Battle of Dakar;;;;;;;;;;;;;x
+desc_dakar_battle_lost;You have lost the battle of Dakar;;;;;;;;;;;;;x
+nanchang_battle_lost;Battle of Nanchang;;;;;;;;;;;;;x
+desc_nanchang_battle_lost;You have lost the battle of Nanchang;;;;;;;;;;;;;x
+guam_first_battle_lost;First Battle of Guam;;;;;;;;;;;;;x
+desc_guam_first_battle_lost;You have lost the first battle of Guam;;;;;;;;;;;;;x
+guam_second_battle_lost;Second Battle of Guam;;;;;;;;;;;;;x
+desc_guam_second_battle_lost;You have lost the second battle of Guam;;;;;;;;;;;;;x
+rabaul_battle_lost;Battle of Rabaul;;;;;;;;;;;;;x
+desc_rabaul_battle_lost;You have lost the battle of Rabaul;;;;;;;;;;;;;x
+changsha_first_battle_lost;First Battle of Changsha;;;;;;;;;;;;;x
+desc_changsha_first_battle_lost;You have lost the first battle of Changsha;;;;;;;;;;;;;x
+changsha_second_battle_lost;Second Battle of Changsha;;;;;;;;;;;;;x
+desc_changsha_second_battle_lost;You have lost the second battle of Changsha;;;;;;;;;;;;;x
+changsha_third_battle_lost;Third Battle of Changsha;;;;;;;;;;;;;x
+desc_changsha_third_battle_lost;You have lost the third Battle of Changsha;;;;;;;;;;;;;x
+battle_lost;Disastrous Battle;;;;;;;;;;;;;x
+desc_battle_lost;The Battle has been lost;;;;;;;;;;;;;x
+EVTNAME2103;The Great Patriotic War;;;;;;;;;;;;;x
+EVTDESC2103;After an initial series of disasters and the loss of almost all of its pre-war military equipment, many front-line units and huge portions of the western USSR, Soviet command was forced to rely on barely trained conscripts to fill gaps in the front. Nevertheless, the direct danger to the most important Russian cities - Leningrad and Moscow - allowed Soviet command to use the patriotism of the common people to slow down and ultimately stop the German advance. This turn of events is best symbolized by Stalin's radio speech proclaiming the 'Great Patriotic War.';;;;;;;;;;;;;x
+EVTOPTA2103;Repel the Invader!;;;;;;;;;;;;;x
+big_bomb_lost;Air Battle;;;;;;;;;;;;;x
+desc_big_bomb_lost;The air battle has been lost;;;;;;;;;;;;;x
+bombing_wielun_lost;Air Battle of Wielun;;;;;;;;;;;;;x
+desc_bombing_wielun_lost;The air battle of Wielun has been lost;;;;;;;;;;;;;x
+bombing_guernica_lost;Air Battle of Guernica;;;;;;;;;;;;;x
+desc_bombing_guernica_lost;The air battle of Guernica has been lost;;;;;;;;;;;;;x
+bombing_london_lost;Air Battle of London;;;;;;;;;;;;;x
+desc_bombing_london_lost;The air battle of London has been lost;;;;;;;;;;;;;x
+bombing_chongqing_lost;Air Battle of Chongqing;;;;;;;;;;;;;x
+desc_bombing_chongqing_lost;The air battle of Chongqing has been lost;;;;;;;;;;;;;x
+bombing_berlin_lost;Air Battle of Berlin;;;;;;;;;;;;;x
+desc_bombing_berlin_lost;The air battle of Berlin has been lost;;;;;;;;;;;;;x
+bombing_helsinki_lost;Air Battle of Helsinki;;;;;;;;;;;;;x
+desc_bombing_helsinki_lost;The air battle of Helsinki has been lost;;;;;;;;;;;;;x
+bombing_tallinn_lost;Air Battle of Tallinn;;;;;;;;;;;;;x
+desc_bombing_tallinn_lost;The air battle of Tallinn has been lost;;;;;;;;;;;;;x
+bombing_lubeck_lost;Air Battle of Lübeck;;;;;;;;;;;;;x
+desc_bombing_lubeck_lost;The air battle of Lübeck has been lost;;;;;;;;;;;;;x
+bombing_darwin_lost;Air Battle of Darwin;;;;;;;;;;;;;x
+desc_bombing_darwin_lost;The air battle of Darwin has been lost;;;;;;;;;;;;;x
+bombing_pearlharbor_lost;Air Battle of Pearl Harbor;;;;;;;;;;;;;x
+desc_bombing_pearlharbor_lost;The air battle of Pearl Harbor has been lost;;;;;;;;;;;;;x
+bombing_hiroshima_lost;Air Battle of Hiroshima;;;;;;;;;;;;;x
+desc_bombing_hiroshima_lost;The air battle of Hiroshima has been lost;;;;;;;;;;;;;x
+bombing_wewak_lost;Air Battle of Wewak;;;;;;;;;;;;;x
+desc_bombing_wewak_lost;The air battle of Wewak has been lost;;;;;;;;;;;;;x
+attack_broome_lost;Air Battle of Broome;;;;;;;;;;;;;x
+desc_attack_broome_lost;The air battle of Broome has been lost;;;;;;;;;;;;;x
+belfast_blitz_lost;Belfast Blitz;;;;;;;;;;;;;x
+desc_belfast_blitz_lost;The Belfast Blitz has been lost;;;;;;;;;;;;;x
+minsk_blitz_lost;Minsk Blitz;;;;;;;;;;;;;x
+desc_minsk_blitz_lost;The Minsk Blitz has been lost;;;;;;;;;;;;;x
+bombing_warszawa_lost;Air Battle of Warszawa;;;;;;;;;;;;;x
+desc_bombing_warszawa_lost;The air battle of Warszawa has been lost;;;;;;;;;;;;;x
+bombing_innsbruck_lost;Air Battle of Innsbruck;;;;;;;;;;;;;x
+desc_bombing_innsbruck_lost;The air battle of Innsbruck has been lost;;;;;;;;;;;;;x
+bombing_amien_lost;Air Battle of Amiens;;;;;;;;;;;;;x
+desc_bombing_amien_lost;The air battle of Amiens has been lost;;;;;;;;;;;;;x
+bombing_kassel_lost;Air Battle of Kassel;;;;;;;;;;;;;x
+desc_bombing_kassel_lost;The air battle of Kassel has been lost;;;;;;;;;;;;;x
+coventry_blitz_lost;Coventry Blitz;;;;;;;;;;;;;x
+desc_coventry_blitz_lost;The Coventry Blitz has been lost;;;;;;;;;;;;;x
+bombing_kobenhavn_lost;Air Battle of Kobenhavn;;;;;;;;;;;;;x
+desc_bombing_kobenhavn_lost;The air battle of Kobenhavn has been lost;;;;;;;;;;;;;x
+bombing_oslo_lost;Air Battle of Oslo;;;;;;;;;;;;;x
+desc_bombing_oslo_lost;The air battle of Oslo has been lost;;;;;;;;;;;;;x
+bombing_schweinfurt_regensburg_lost;Air Battle of Schweinfurt-Regensburg;;;;;;;;;;;;;x
+desc_bombing_schweinfurt_regensburg_lost;The air battle of Schweinfurt-Regensburg has been lost;;;;;;;;;;;;;x
+swansea_blitz_lost;Swansea Blitz;;;;;;;;;;;;;x
+desc_swansea_blitz_lost;The Swansea Blitz has been lost;;;;;;;;;;;;;x
+bombing_hamamatsu_lost;Air Battle of Hamamatsu;;;;;;;;;;;;;x
+desc_bombing_hamamatsu_lost;The air battle of Hamamatsu has been lost;;;;;;;;;;;;;x
+bombing_numazu_lost;Air Battle of Numazu;;;;;;;;;;;;;x
+desc_bombing_numazu_lost;The air battle of Numazu has been lost;;;;;;;;;;;;;x
+bombing_tokyo_lost;Air Battle of Tokyo;;;;;;;;;;;;;x
+desc_bombing_tokyo_lost;The air battle of Tokyo has been lost;;;;;;;;;;;;;x
+bombing_braunschweig_lost;Air Battle of Braunschweig;;;;;;;;;;;;;x
+desc_bombing_braunschweig_lost;The air battle of Braunschweig has been lost;;;;;;;;;;;;;x
+bombing_augsburg_lost;Air Battle of Augsburg;;;;;;;;;;;;;x
+desc_bombing_augsburg_lost;The air battle of Augsburg has been lost;;;;;;;;;;;;;x
+bombing_bremen_lost;Air Battle of Bremen;;;;;;;;;;;;;x
+desc_bombing_bremen_lost;The air battle of Bremen has been lost;;;;;;;;;;;;;x
+bombing_rostock_lost;Air Battle of Rostock;;;;;;;;;;;;;x
+desc_bombing_rostock_lost;The air battle of Rostock has been lost;;;;;;;;;;;;;x
+bombing_darmstadt_lost;Air Battle of Darmstadt;;;;;;;;;;;;;x
+desc_bombing_darmstadt_lost;The air battle of Darmstadt has been lost;;;;;;;;;;;;;x
+bombing_dresden_lost;Air Battle of Dresden;;;;;;;;;;;;;x
+desc_bombing_dresden_lost;The air battle of Dresden has been lost;;;;;;;;;;;;;x
+bombing_cardiff_lost;Air Battle of Cardiff;;;;;;;;;;;;;x
+desc_bombing_cardiff_lost;The air battle of Cardiff has been lost;;;;;;;;;;;;;x
+bombing_dublin_lost;Air Battle of Dublin;;;;;;;;;;;;;x
+desc_bombing_dublin_lost;The air battle of Dublin has been lost;;;;;;;;;;;;;x
+bombing_duisburg_lost;Air Battle of Duisburg;;;;;;;;;;;;;x
+desc_bombing_duisburg_lost;The air battle of Duisburg has been lost;;;;;;;;;;;;;x
+bombing_frankfurtammain_lost;Air Battle of Frankfurt am Main;;;;;;;;;;;;;x
+desc_bombing_frankfurtammain_lost;The air battle of Frankfurt am Main has been lost;;;;;;;;;;;;;x
+bombing_hamburg_lost;Air Battle of Hamburg;;;;;;;;;;;;;x
+desc_bombing_hamburg_lost;The air battle of Hamburg has been lost;;;;;;;;;;;;;x
+bombing_leipzig_lost;Air Battle of Leipzig;;;;;;;;;;;;;x
+desc_bombing_leipzig_lost;The air battle of Leipzig has been lost;;;;;;;;;;;;;x
+bombing_zadar_lost;Air Battle of Zadar;;;;;;;;;;;;;x
+desc_bombing_zadar_lost;The air battle of Zadar has been lost;;;;;;;;;;;;;x
+bombing_zagreb_lost;Air Battle of Zagreb;;;;;;;;;;;;;x
+desc_bombing_zagreb_lost;The air battle of Zagreb has been lost;;;;;;;;;;;;;x
+southampton_blitz_lost;Southampton Blitz;;;;;;;;;;;;;x
+desc_southampton_blitz_lost;The Southampton Blitz has been lost;;;;;;;;;;;;;x
+bombing_stuttgart_lost;Air Battle of Stuttgart;;;;;;;;;;;;;x
+desc_bombing_stuttgart_lost;The air battle of Stuttgart has been lost;;;;;;;;;;;;;x
+bombing_schweinfurt_lost;Air Battle of Schweinfurt;;;;;;;;;;;;;x
+desc_bombing_schweinfurt_lost;The air battle of Schweinfurt has been lost;;;;;;;;;;;;;x
+bombing_podgorica_lost;Air Battle of Podgorica;;;;;;;;;;;;;x
+desc_bombing_podgorica_lost;The air battle of Podgorica has been lost;;;;;;;;;;;;;x
+bombing_pforzheim_lost;Air Battle of Pforzheim;;;;;;;;;;;;;x
+desc_bombing_pforzheim_lost;The air battle of Pforzheim has been lost;;;;;;;;;;;;;x
+plymouth_blitz_lost;Plymouth Blitz;;;;;;;;;;;;;x
+desc_plymouth_blitz_lost;The Plymouth Blitz has been lost;;;;;;;;;;;;;x
+birmingham_blitz_lost;Birmingham Blitz;;;;;;;;;;;;;x
+desc_birmingham_blitz_lost;The air battle of Birmingham has been lost;;;;;;;;;;;;;x
+hull_blitz_lost;Hull Blitz;;;;;;;;;;;;;x
+desc_hull_blitz_lost;The Hull Blitz has been lost;;;;;;;;;;;;;x
+bombing_norwich_lost;Air Battle of Norwich;;;;;;;;;;;;;x
+desc_bombing_norwich_lost;The air battle of Norwich has been lost;;;;;;;;;;;;;x
+bombing_roma_lost;Air Battle of Roma;;;;;;;;;;;;;x
+desc_bombing_roma_lost;The air battle of Roma has been lost;;;;;;;;;;;;;x
+bombing_kiel_lost;Air Battle of Kiel;;;;;;;;;;;;;x
+desc_bombing_kiel_lost;The air battle of Kiel has been lost;;;;;;;;;;;;;x
+bristol_blitz_lost;Bristol Blitz;;;;;;;;;;;;;x
+desc_bristol_blitz_lost;The Bristol Blitz has been lost;;;;;;;;;;;;;x
+sheffield_blitz_lost;Sheffield Blitz;;;;;;;;;;;;;x
+desc_sheffield_blitz_lost;The Sheffield Blitz has been lost;;;;;;;;;;;;;x
+liverpool_blitz_lost;Liverpool Blitz;;;;;;;;;;;;;x
+desc_liverpool_blitz_lost;The Liverpool Blitz has been lost;;;;;;;;;;;;;x
+manchester_blitz_lost;Manchester Blitz;;;;;;;;;;;;;x
+desc_manchester_blitz_lost;The Manchester Blitz has been lost;;;;;;;;;;;;;x
+nottingham_blitz_lost;Nottingham Blitz;;;;;;;;;;;;;x
+desc_nottingham_blitz_lost;The Nottingham Blitz has been lost;;;;;;;;;;;;;x
+brighton_blitz_lost;Brighton Blitz;;;;;;;;;;;;;x
+desc_brighton_blitz_lost;The Brighton Blitz has been lost;;;;;;;;;;;;;x
+bombing_foggia_lost;Air Battle of Foggia;;;;;;;;;;;;;x
+desc_bombing_foggia_lost;The air battle of Foggia has been lost;;;;;;;;;;;;;x
+airraid_bari_lost;Air Battle of Bari;;;;;;;;;;;;;x
+desc_airraid_bari_lost;The air battle of Bari has been lost;;;;;;;;;;;;;x
+bombing_emden_lost;Air Battle of Emden;;;;;;;;;;;;;x
+desc_bombing_emden_lost;The air battle of Emden has been lost;;;;;;;;;;;;;x
+bombing_singapore_lost;Air Battle of Singapore;;;;;;;;;;;;;x
+desc_bombing_singapore_lost;The air battle of Singapore has been lost;;;;;;;;;;;;;x
+bombing_nagasaki_lost;Air Battle of Nagasaki;;;;;;;;;;;;;x
+desc_bombing_nagasaki_lost;The air battle of Nagasaki has been lost;;;;;;;;;;;;;x
+bombing_crete_lost;Air Battle of Crete;;;;;;;;;;;;;x
+desc_bombing_crete_lost;The air battle of Crete has been lost;;;;;;;;;;;;;x
+bombing_colombo_lost;Air Battle of Colombo;;;;;;;;;;;;;x
+desc_bombing_colombo_lost;The air battle of Colombo has been lost;;;;;;;;;;;;;x
+bombing_venezia_lost;Air Battle of Venezia;;;;;;;;;;;;;x
+desc_bombing_venezia_lost;The air battle of Venezia has been lost;;;;;;;;;;;;;x
+bombing_ploiesti_lost;Air Battle of Ploiesti;;;;;;;;;;;;;x
+desc_bombing_ploiesti_lost;The air battle of Ploiesti has been lost;;;;;;;;;;;;;x
+bombing_bucuresti_lost;Air Battle of Bucuresti;;;;;;;;;;;;;x
+desc_bombing_bucuresti_lost;The air battle of Bucuresti has been lost;;;;;;;;;;;;;x
+bombing_koln_lost;Air Battle of Köln;;;;;;;;;;;;;x
+desc_bombing_koln_lost;The air battle of Köln has been lost;;;;;;;;;;;;;x
+bombing_milano_lost;Air Battle of Milano;;;;;;;;;;;;;x
+desc_bombing_milano_lost;The air battle of Milano has been lost;;;;;;;;;;;;;x
+bombing_dusseldorf_lost;Air Battle of Düsseldorf;;;;;;;;;;;;;x
+desc_bombing_dusseldorf_lost;The air battle of Düsseldorf has been lost;;;;;;;;;;;;;x
+bombing_hildesheim_lost;Air battle of Hildesheim;;;;;;;;;;;;;x
+desc_bombing_hildesheim_lost;The air battle of Hildesheim has been lost;;;;;;;;;;;;;x
+bombing_mannheim_lost;Air Battle of Mannheim;;;;;;;;;;;;;x
+desc_bombing_mannheim_lost;The air battle of Mannheim has been lost;;;;;;;;;;;;;x
+bombing_hannover_lost;Air Battle of Hannover;;;;;;;;;;;;;x
+desc_bombing_hannover_lost;The air battle of Hannover has been lost;;;;;;;;;;;;;x
+bombing_budapest_lost;Air Battle of Budapest;;;;;;;;;;;;;x
+desc_bombing_budapest_lost;The air battle of Budapest has been lost;;;;;;;;;;;;;x
+bombing_osaka_lost;Air Battle of Osaka;;;;;;;;;;;;;x
+desc_bombing_osaka_lost;The air battle of Osaka has been lost;;;;;;;;;;;;;x
+bombing_wien_lost;Air Battle of Wien;;;;;;;;;;;;;x
+desc_bombing_wien_lost;The air battle of Wien has been lost;;;;;;;;;;;;;x
+bombing_munchen_lost;Air Battle of München;;;;;;;;;;;;;x
+desc_bombing_munchen_lost;The air battle of München has been lost;;;;;;;;;;;;;x
+bombing_telaviv_lost;Air Battle of Tel Aviv;;;;;;;;;;;;;x
+desc_bombing_telaviv_lost;The air battle of Tel Aviv has been lost;;;;;;;;;;;;;x
+bombing_kure_lost;Air Battle of Kure;;;;;;;;;;;;;x
+desc_bombing_kure_lost;The air battle of Kure has been lost;;;;;;;;;;;;;x
+bombing_taipei_lost;Bombing of Taipei;;;;;;;;;;;;;x
+desc_bombing_taipei_lost;The air battle of Taipei has been lost;;;;;;;;;;;;;x
+bombing_aomori_lost;Air Battle of Aomori;;;;;;;;;;;;;x
+desc_bombing_aomori_lost;The air battle of Aomori has been lost;;;;;;;;;;;;;x
+bombing_tallin_lost;Air Battle of Tallinn;;;;;;;;;;;;;x
+desc_bombing_tallin_lost;The air battle of Tallinn has been lost;;;;;;;;;;;;;x
+big_bomb_won;Air Battle;;;;;;;;;;;;;x
+desc_big_bomb_won;We have won the air battle;;;;;;;;;;;;;x
+bombing_wielun_won;Air Battle of Wielun;;;;;;;;;;;;;x
+desc_bombing_wielun_won;We have won the air battle of Wielun;;;;;;;;;;;;;x
+bombing_guernica_won;Air Battle of Guernica;;;;;;;;;;;;;x
+desc_bombing_guernica_won;We have won the air battle of Guernica;;;;;;;;;;;;;x
+bombing_london_won;Air Battle of London;;;;;;;;;;;;;x
+desc_bombing_london_won;We have won the air battle of London;;;;;;;;;;;;;x
+bombing_chongqing_won;Air Battle of Chongqing;;;;;;;;;;;;;x
+desc_bombing_chongqing_won;We have won the air battle of Chongqing;;;;;;;;;;;;;x
+bombing_berlin_won;Air Battle of Berlin;;;;;;;;;;;;;x
+desc_bombing_berlin_won;We have won the air battle of Berlin;;;;;;;;;;;;;x
+bombing_helsinki_won;Air Battle of Helsinki;;;;;;;;;;;;;x
+desc_bombing_helsinki_won;We have won the air battle of Helsinki;;;;;;;;;;;;;x
+bombing_tallinn_won;Air Battle of Tallinn;;;;;;;;;;;;;x
+desc_bombing_tallinn_won;We have won the air battle of Tallinn;;;;;;;;;;;;;x
+bombing_lubeck_won;Air Battle of Lübeck;;;;;;;;;;;;;x
+desc_bombing_lubeck_won;We have won the air battle of Lübeck;;;;;;;;;;;;;x
+bombing_darwin_won;Air Battle of Darwin;;;;;;;;;;;;;x
+desc_bombing_darwin_won;We have won the air battle of Darwin;;;;;;;;;;;;;x
+bombing_pearlharbor_won;Air Battle of Pearl Harbor;;;;;;;;;;;;;x
+desc_bombing_pearlharbor_won;We have won the air battle of Pearl Harbor;;;;;;;;;;;;;x
+bombing_hiroshima_won;Air Battle of Hiroshima;;;;;;;;;;;;;x
+desc_bombing_hiroshima_won;We have won the air battle of Hiroshima;;;;;;;;;;;;;x
+bombing_wewak_won;Air Battle of Wewak;;;;;;;;;;;;;x
+desc_bombing_wewak_won;We have won the air battle of Wewak;;;;;;;;;;;;;x
+attack_broome_won;Air Battle of Broome;;;;;;;;;;;;;x
+desc_attack_broome_won;We have won the air battle of Broome;;;;;;;;;;;;;x
+belfast_blitz_won;Belfast Blitz;;;;;;;;;;;;;x
+desc_belfast_blitz_won;We have won the Belfast Blitz;;;;;;;;;;;;;x
+minsk_blitz_won;Minsk Blitz;;;;;;;;;;;;;x
+desc_minsk_blitz_won;We have won the Minsk Blitz;;;;;;;;;;;;;x
+bombing_warszawa_won;Air Battle of Warszawa;;;;;;;;;;;;;x
+desc_bombing_warszawa_won;We have won the air battle of Warszawa;;;;;;;;;;;;;x
+bombing_innsbruck_won;Air Battle of Innsbruck;;;;;;;;;;;;;x
+desc_bombing_innsbruck_won;We have won the air battle of Innsbruck;;;;;;;;;;;;;x
+bombing_amien_won;Air Battle of Amiens;;;;;;;;;;;;;x
+desc_bombing_amien_won;We have won the air battle of Amiens;;;;;;;;;;;;;x
+bombing_kassel_won;Air Battle of Kassel;;;;;;;;;;;;;x
+desc_bombing_kassel_won;We have won the air battle of Kassel;;;;;;;;;;;;;x
+coventry_blitz_won;Coventry Blitz;;;;;;;;;;;;;x
+desc_coventry_blitz_won;We have won the Coventry Blitz;;;;;;;;;;;;;x
+bombing_kobenhavn_won;Air Battle of Kobenhavn;;;;;;;;;;;;;x
+desc_bombing_kobenhavn_won;We have won the air battle of Kobenhavn;;;;;;;;;;;;;x
+bombing_oslo_won;Air Battle of Oslo;;;;;;;;;;;;;x
+desc_bombing_oslo_won;We have won the air battle of Oslo;;;;;;;;;;;;;x
+bombing_schweinfurt_regensburg_won;Air Battle of Schweinfurt-Regensburg;;;;;;;;;;;;;x
+desc_bombing_schweinfurt_regensburg_won;We have won the air battle of Schweinfurt-Regensburg;;;;;;;;;;;;;x
+swansea_blitz_won;Swansea Blitz;;;;;;;;;;;;;x
+desc_swansea_blitz_won;We have won the Swansea Blitz;;;;;;;;;;;;;x
+bombing_hamamatsu_won;Air Battle of Hamamatsu;;;;;;;;;;;;;x
+desc_bombing_hamamatsu_won;We have won the air battle of Hamamatsu;;;;;;;;;;;;;x
+bombing_numazu_won;Air Battle of Numazu;;;;;;;;;;;;;x
+desc_bombing_numazu_won;We have won the air battle of Numazu;;;;;;;;;;;;;x
+bombing_tokyo_won;Air Battle of Tokyo;;;;;;;;;;;;;x
+desc_bombing_tokyo_won;We have won the air battle of Tokyo;;;;;;;;;;;;;x
+bombing_braunschweig_won;Air Battle of Braunschweig;;;;;;;;;;;;;x
+desc_bombing_braunschweig_won;We have won the air battle of Braunschweig;;;;;;;;;;;;;x
+bombing_augsburg_won;Air Battle of Augsburg;;;;;;;;;;;;;x
+desc_bombing_augsburg_won;We have won the air battle of Augsburg;;;;;;;;;;;;;x
+bombing_bremen_won;Air Battle of Bremen;;;;;;;;;;;;;x
+desc_bombing_bremen_won;We have won the air battle of Bremen;;;;;;;;;;;;;x
+bombing_rostock_won;Air Battle of Rostock;;;;;;;;;;;;;x
+desc_bombing_rostock_won;We have won the air battle of Rostock;;;;;;;;;;;;;x
+bombing_darmstadt_won;Air Battle of Darmstadt;;;;;;;;;;;;;x
+desc_bombing_darmstadt_won;We have won the air battle of Darmstadt;;;;;;;;;;;;;x
+bombing_dresden_won;Air Battle of Dresden;;;;;;;;;;;;;x
+desc_bombing_dresden_won;We have won the air battle of Dresden;;;;;;;;;;;;;x
+bombing_cardiff_won;Air Battle of Cardiff;;;;;;;;;;;;;x
+desc_bombing_cardiff_won;We have won the air battle of Cardiff;;;;;;;;;;;;;x
+bombing_dublin_won;Air Battle of Dublin;;;;;;;;;;;;;x
+desc_bombing_dublin_won;We have won the air battle of Dublin;;;;;;;;;;;;;x
+bombing_duisburg_won;Air Battle of Duisburg;;;;;;;;;;;;;x
+desc_bombing_duisburg_won;We have won the air battle of Duisburg;;;;;;;;;;;;;x
+bombing_frankfurtammain_won;Air Battle of Frankfurt am Main;;;;;;;;;;;;;x
+desc_bombing_frankfurtammain_won;We have won the air battle of Frankfurt am Main;;;;;;;;;;;;;x
+bombing_hamburg_won;Air Battle of Hamburg;;;;;;;;;;;;;x
+desc_bombing_hamburg_won;We have won the air battle of Hamburg;;;;;;;;;;;;;x
+bombing_leipzig_won;Air Battle of Leipzig;;;;;;;;;;;;;x
+desc_bombing_leipzig_won;We have won the air battle of Leipzig;;;;;;;;;;;;;x
+bombing_zadar_won;Air Battle of Zadar;;;;;;;;;;;;;x
+desc_bombing_zadar_won;We have won the air battle of Zadar;;;;;;;;;;;;;x
+bombing_zagreb_won;Air Battle of Zagreb;;;;;;;;;;;;;x
+desc_bombing_zagreb_won;We have won the air battle of Zagreb;;;;;;;;;;;;;x
+southampton_blitz_won;Southampton Blitz;;;;;;;;;;;;;x
+desc_southampton_blitz_won;We have won the Southampton Blitz;;;;;;;;;;;;;x
+bombing_stuttgart_won;Air Battle of Stuttgart;;;;;;;;;;;;;x
+desc_bombing_stuttgart_won;We have won the air battle of Stuttgart;;;;;;;;;;;;;x
+bombing_schweinfurt_won;Air Battle of Schweinfurt;;;;;;;;;;;;;x
+desc_bombing_schweinfurt_won;We have won the air battle of Schweinfurt;;;;;;;;;;;;;x
+bombing_podgorica_won;Air Battle of Podgorica;;;;;;;;;;;;;x
+desc_bombing_podgorica_won;We have won the air battle of Podgorica;;;;;;;;;;;;;x
+bombing_pforzheim_won;Air Battle of Pforzheim;;;;;;;;;;;;;x
+desc_bombing_pforzheim_won;We have won the air battle of Pforzheim;;;;;;;;;;;;;x
+plymouth_blitz_won;Plymouth;;;;;;;;;;;;;x
+desc_plymouth_blitz_won;We have won the Plymouth Blitz;;;;;;;;;;;;;x
+birmingham_blitz_won;Birmingham Blitz;;;;;;;;;;;;;x
+desc_birmingham_blitz_won;We have won the Birmingham Blitz;;;;;;;;;;;;;x
+hull_blitz_won;Hull Blitz;;;;;;;;;;;;;x
+desc_hull_blitz_won;We have won the Hull Blitz;;;;;;;;;;;;;x
+bombing_norwich_won;Air Battle of Norwich;;;;;;;;;;;;;x
+desc_bombing_norwich_won;We have won the air battle of Norwich;;;;;;;;;;;;;x
+bombing_roma_won;Air Battle of Roma;;;;;;;;;;;;;x
+desc_bombing_roma_won;We have won the air battle of Roma;;;;;;;;;;;;;x
+bombing_kiel_won;Air Battle of Kiel;;;;;;;;;;;;;x
+desc_bombing_kiel_won;We have won the air battle of Kiel;;;;;;;;;;;;;x
+bristol_blitz_won;Bristol Blitz;;;;;;;;;;;;;x
+desc_bristol_blitz_won;We have won the Bristol Blitz;;;;;;;;;;;;;x
+sheffield_blitz_won;Air Battle of Sheffield;;;;;;;;;;;;;x
+desc_sheffield_blitz_won;We have won the Sheffield Blitz;;;;;;;;;;;;;x
+liverpool_blitz_won;Liverpool Blitz;;;;;;;;;;;;;x
+desc_liverpool_blitz_won;We have won the Liverpool Blitz;;;;;;;;;;;;;x
+manchester_blitz_won;Manchester Blitz;;;;;;;;;;;;;x
+desc_manchester_blitz_won;We have won the Manchester Blitz;;;;;;;;;;;;;x
+nottingham_blitz_won;Nottingham Blitz;;;;;;;;;;;;;x
+desc_nottingham_blitz_won;We have won the Nottingham Blitz;;;;;;;;;;;;;x
+brighton_blitz_won;Brighton Blitz;;;;;;;;;;;;;x
+desc_brighton_blitz_won;We have won the Brighton Blitz;;;;;;;;;;;;;x
+bombing_foggia_won;Air Battle of Foggia;;;;;;;;;;;;;x
+desc_bombing_foggia_won;We have won the air battle of Foggia;;;;;;;;;;;;;x
+airraid_bari_won;Air Battle of Emden;;;;;;;;;;;;;x
+desc_airraid_bari_won;We have won the air battle of Emden;;;;;;;;;;;;;x
+bombing_emden_won;Air Battle of Emden;;;;;;;;;;;;;x
+desc_bombing_emden_won;We have won the air battle of Emden;;;;;;;;;;;;;x
+bombing_singapore_won;Air Battle of Singapore;;;;;;;;;;;;;x
+desc_bombing_singapore_won;We have won the air battle of Singapore;;;;;;;;;;;;;x
+bombing_nagasaki_won;Air Battle of Nagasaki;;;;;;;;;;;;;x
+desc_bombing_nagasaki_won;We have won the air battle of Nagasaki;;;;;;;;;;;;;x
+bombing_crete_won;Air Battle of Crete;;;;;;;;;;;;;x
+desc_bombing_crete_won;We have won the air battle of Crete;;;;;;;;;;;;;x
+bombing_colombo_won;Air Battle of Colombo;;;;;;;;;;;;;x
+desc_bombing_colombo_won;We have won the air battle of Colombo;;;;;;;;;;;;;x
+bombing_venezia_won;Air Battle of Venezia;;;;;;;;;;;;;x
+desc_bombing_venezia_won;We have won the air battle of Venezia;;;;;;;;;;;;;x
+bombing_ploiesti_won;Air Battle of Ploiesti;;;;;;;;;;;;;x
+desc_bombing_ploiesti_won;We have won the air battle of Ploiesti;;;;;;;;;;;;;x
+bombing_bucuresti_won;Air Battle of Bucuresti;;;;;;;;;;;;;x
+desc_bombing_bucuresti_won;We have won the air battle of Bucuresti;;;;;;;;;;;;;x
+bombing_koln_won;Air Battle of Köln;;;;;;;;;;;;;x
+desc_bombing_koln_won;We have won the air battle of Köln;;;;;;;;;;;;;x
+bombing_milano_won;Air Battle of Milano;;;;;;;;;;;;;x
+desc_bombing_milano_won;We have won the air battle of Milano;;;;;;;;;;;;;x
+bombing_dusseldorf_won;Air Battle of Düsseldorf;;;;;;;;;;;;;x
+desc_bombing_dusseldorf_won;We have won the air battle of Düsseldorf;;;;;;;;;;;;;x
+bombing_hildesheim_won;Air Battle of Hildesheim;;;;;;;;;;;;;x
+desc_bombing_hildesheim_won;We have won the air battle of Hildesheim;;;;;;;;;;;;;x
+bombing_mannheim_won;Air Battle of Mannheim;;;;;;;;;;;;;x
+desc_bombing_mannheim_won;We have won the air battle of Mannheim;;;;;;;;;;;;;x
+bombing_hannover_won;Air Battle of Hannover;;;;;;;;;;;;;x
+desc_bombing_hannover_won;We have won the air battle of Hannover;;;;;;;;;;;;;x
+bombing_budapest_won;Air Battle of Budapest;;;;;;;;;;;;;x
+desc_bombing_budapest_won;We have won the air battle of Budapest;;;;;;;;;;;;;x
+bombing_osaka_won;Air Battle of Osaka;;;;;;;;;;;;;x
+desc_bombing_osaka_won;We have won the air battle of Osaka;;;;;;;;;;;;;x
+bombing_wien_won;Air Battle of Wien;;;;;;;;;;;;;x
+desc_bombing_wien_won;We have won the air battle of Wien;;;;;;;;;;;;;x
+bombing_munchen_won;Air Battle of München;;;;;;;;;;;;;x
+desc_bombing_munchen_won;We have won the air battle of München;;;;;;;;;;;;;x
+bombing_telaviv_won;Air Battle of Tel Aviv;;;;;;;;;;;;;x
+desc_bombing_telaviv_won;We have won the air battle of Tel Aviv;;;;;;;;;;;;;x
+bombing_kure_won;Air Battle of Kure;;;;;;;;;;;;;x
+desc_bombing_kure_won;We have won the air battle of Kure;;;;;;;;;;;;;x
+bombing_taipei_won;Bombing of Taipei;;;;;;;;;;;;;x
+desc_bombing_taipei_won;We have won the air battle of Taipei;;;;;;;;;;;;;x
+bombing_aomori_won;Air Battle of Aomori;;;;;;;;;;;;;x
+desc_bombing_aomori_won;We have won the air battle of Aomori;;;;;;;;;;;;;x
+bombing_tallin_won;Air Battle of Tallinn;;;;;;;;;;;;;x
+desc_bombing_tallin_won;We have won the air battle of Tallinn;;;;;;;;;;;;;x
+navalattack_won;Triumphant Naval Battle;;;;;;;;;;;;;x
+desc_navalattack_won;We have won the naval battle;;;;;;;;;;;;;x
+navalattack_sydney_won;Triumphant Naval Battle of Sydney;;;;;;;;;;;;;x
+desc_navalattack_sydney_won;We have won the naval battle of Sydney;;;;;;;;;;;;;x
+navalattack_narvik_won;Triumphant Naval Battle of Narvik;;;;;;;;;;;;;x
+desc_navalattack_narvik_won;We have won the naval battle of Narvik;;;;;;;;;;;;;x
+navalattack_danzig_won;Triumphant Naval Battle of Danzig;;;;;;;;;;;;;x
+desc_navalattack_danzig_won;We have won the naval battle of Danzig;;;;;;;;;;;;;x
+navalattack_taranto_won;Triumphant Naval Battle of Taranto;;;;;;;;;;;;;x
+desc_navalattack_taranto_won;We have won the naval battle of Taranto;;;;;;;;;;;;;x
+navalattack_casablanca_won;Triumphant Naval Battle of Casablanca;;;;;;;;;;;;;x
+desc_navalattack_casablanca_won;We have won the naval battle of Casablanca;;;;;;;;;;;;;x
+navalattack_leander_ramb_won;Triumphant Naval Battle;;;;;;;;;;;;;x
+desc_navalattack_leander_ramb_won;We have won the naval battle;;;;;;;;;;;;;x
+navalattack_sydney_kormoran_won;Triumphant Naval Battle between HMAS Sydney and the Auxiliary Cruiser Kormoran;;;;;;;;;;;;;x
+desc_navalattack_sydney_kormoran_won;We have won the naval battle between HMAS Sydney and the auxiliary cruiser Kormoran;;;;;;;;;;;;;x
+navalattack_fortstevens_won;Triumphant Naval Battle of Fort Stevens;;;;;;;;;;;;;x
+desc_navalattack_fortstevens_won;We have won the naval battle of Fort Stevens;;;;;;;;;;;;;x
+navalattack_bougainville_won;Triumphant Naval Battle of Bougainville;;;;;;;;;;;;;x
+desc_navalattack_bougainville_won;We have won the naval battle of Bougainville;;;;;;;;;;;;;x
+navalattack_caribbean_won;Triumphant Naval Battle of the Caribbean;;;;;;;;;;;;;x
+desc_navalattack_caribbean_won;We have won the naval battle of the Caribbean;;;;;;;;;;;;;x
+navalattack_empressaugusta_won;Triumphant Naval Battle of Empress Augusta Bay;;;;;;;;;;;;;x
+desc_navalattack_empressaugusta_won;We have won the naval battle of Empress Augusta Bay;;;;;;;;;;;;;x
+navalattack_nauru_won;Triumphant Naval Battle of Nauru;;;;;;;;;;;;;x
+desc_navalattack_nauru_won;We have won the naval battle of Nauru;;;;;;;;;;;;;x
+navalattack_jutland_won;Triumphant Naval Battle of Jutland;;;;;;;;;;;;;x
+desc_navalattack_jutland_won;We have won the naval battle of Jutland;;;;;;;;;;;;;x
+navalattack_calabria_won;Triumphant Naval Battle of Calabria;;;;;;;;;;;;;x
+desc_navalattack_calabria_won;We have won the naval battle of Calabria;;;;;;;;;;;;;x
+navalattack_capespada_won;Triumphant Naval Battle of Cape Spada;;;;;;;;;;;;;x
+desc_navalattack_capespada_won;We have won the naval battle of Cape Spada;;;;;;;;;;;;;x
+navalattack_guadalcanal_won;Triumphant Naval Battle of Guadalcanal;;;;;;;;;;;;;x
+desc_navalattack_guadalcanal_won;We have won the naval battle of Guadalcanal;;;;;;;;;;;;;x
+navalattack_komandorski_won;Triumphant Naval Battle of the Komandorski Islands;;;;;;;;;;;;;x
+desc_navalattack_komandorski_won;We have won the naval battle of the Komandorski Islands;;;;;;;;;;;;;x
+navalattack_aitape_won;Triumphant Naval Battle of Aitape;;;;;;;;;;;;;x
+desc_navalattack_aitape_won;We have won the naval battle of Aitape;;;;;;;;;;;;;x
+navalattack_hollandia_won;Triumphant Naval Battle of Hollandia;;;;;;;;;;;;;x
+desc_navalattack_hollandia_won;We have won the naval battle of Hollandia;;;;;;;;;;;;;x
+navalattack_madagascar_won;Triumphant Naval Battle of Madagascar;;;;;;;;;;;;;x
+desc_navalattack_madagascar_won;We have won the naval battle of Madagascar;;;;;;;;;;;;;x
+navalattack_attukiska_won;Triumphant Naval Battle of Attu and Kiska;;;;;;;;;;;;;x
+desc_navalattack_attukiska_won;We have won the naval battle of Attu and Kiska;;;;;;;;;;;;;x
+navalattack_palau_won;Triumphant Naval Battle of Palau;;;;;;;;;;;;;x
+desc_navalattack_palau_won;We have won the naval battle of Palau;;;;;;;;;;;;;x
+navalattack_okinawa_won;Triumphant Naval Battle of Okinawa;;;;;;;;;;;;;x
+desc_navalattack_okinawa_won;We have won the naval battle of Okinawa;;;;;;;;;;;;;x
+navalattack_philippines_won;Triumphant Naval Battle of the Philippines;;;;;;;;;;;;;x
+desc_navalattack_philippines_won;We have won the naval battle of the Philippines;;;;;;;;;;;;;x
+navalattack_dutchharbor_won;Triumphant Naval Battle of Dutch Harbor;;;;;;;;;;;;;x
+desc_navalattack_dutchharbor_won;We have won the naval battle of Dutch Harbor;;;;;;;;;;;;;x
+navalattack_first_narvik_won;Triumphant First Naval Battle of Narvik;;;;;;;;;;;;;x
+desc_navalattack_first_narvik_won;We have won the first naval battle of Narvik;;;;;;;;;;;;;x
+navalattack_second_narvik_won;Triumphant Second Naval Battle of Narvik;;;;;;;;;;;;;x
+desc_navalattack_second_narvik_won;We have won the second naval battle of Narvik;;;;;;;;;;;;;x
+navalattack_manado_won;Triumphant Naval Battle of Manado;;;;;;;;;;;;;x
+desc_navalattack_manado_won;We have won the naval battle of Manado;;;;;;;;;;;;;x
+navalattack_tarakan_won;Triumphant Naval Battle of Tarakan;;;;;;;;;;;;;x
+desc_navalattack_tarakan_won;We have won the naval battle of Tarakan;;;;;;;;;;;;;x
+navalattack_portugese_timor_won;Triumphant Naval Battle of Portugese Timor;;;;;;;;;;;;;x
+desc_navalattack_portugese_timor_won;We have won the naval battle of Portugese Timor;;;;;;;;;;;;;x
+navalattack_dutch_timor_won;Triumphant Naval Battle of Dutch Timor;;;;;;;;;;;;;x
+desc_navalattack_dutch_timor_won;We have won the naval battle of Dutch Timor;;;;;;;;;;;;;x
+navalattack_hendersonfield_won;Triumphant Naval Battle for Henderson Field;;;;;;;;;;;;;x
+desc_navalattack_hendersonfield_won;We have won the naval battle for Henderson Field;;;;;;;;;;;;;x
+navalattack_balikpapan_won;Triumphant Naval Battle of Balikpapan;;;;;;;;;;;;;x
+desc_navalattack_balikpapan_won;We have won the naval battle of Balikpapan;;;;;;;;;;;;;x
+navalattack_anzio_won;Triumphant Naval Battle of Anzio;;;;;;;;;;;;;x
+desc_navalattack_anzio_won;We have won the naval battle of Anzio;;;;;;;;;;;;;x
+navalattack_leyte_won;Triumphant Naval Battle of Leyte Gulf;;;;;;;;;;;;;x
+desc_navalattack_leyte_won;We have won the naval battle of Leyte Gulf;;;;;;;;;;;;;x
+navalattack_coralsea_won;Triumphant Naval Battle of the Coral Sea;;;;;;;;;;;;;x
+desc_navalattack_coralsea_won;We have won the naval battle of the Coral Sea;;;;;;;;;;;;;x
+navalattack_mindoro_won;Triumphant Naval Battle of Mindoro;;;;;;;;;;;;;x
+desc_navalattack_mindoro_won;We have won the naval battle of Mindoro;;;;;;;;;;;;;x
+navalattack_samar_won;Triumphant Naval Battle of Samar;;;;;;;;;;;;;x
+desc_navalattack_samar_won;We have won the naval battle of Samar;;;;;;;;;;;;;x
+navalbattle_midway_won;Triumphant Naval Battle of Midway;;;;;;;;;;;;;x
+desc_navalbattle_midway_won;We have won the naval battle of Midway;;;;;;;;;;;;;x
+navalbattle_hel_won;Triumphant Naval Battle of Hel;;;;;;;;;;;;;x
+desc_navalbattle_hel_won;We have won the naval battle of Hel;;;;;;;;;;;;;x
+navalbattle_matapan_won;Triumphant Naval Battle of Matapan;;;;;;;;;;;;;x
+desc_navalbattle_matapan_won;We have won the naval battle of Matapan;;;;;;;;;;;;;x
+navalbattle_spartivento_won;Triumphant Naval Battle of Spartivento;;;;;;;;;;;;;x
+desc_navalbattle_spartivento_won;We have won the naval battle of Spartivento;;;;;;;;;;;;;x
+navalbattle_riverplate_won;Triumphant Naval Battle of the River Plate;;;;;;;;;;;;;x
+desc_navalbattle_riverplate_won;We have won the naval battle of the River Plate;;;;;;;;;;;;;x
+navalbattle_denmarkstrait_won;Triumphant Naval Battle of the Denmark Strait;;;;;;;;;;;;;x
+desc_navalbattle_denmarkstrait_won;We have won the naval battle of the Denmark Strait;;;;;;;;;;;;;x
+navalbattle_barentssea_won;Triumphant Naval Battle of the Barents Sea;;;;;;;;;;;;;x
+desc_navalbattle_barentssea_won;We have won the naval battle of the Barents Sea;;;;;;;;;;;;;x
+navalbattle_espero_won;Triumphant Naval Battle of the Espero Convoy;;;;;;;;;;;;;x
+desc_navalbattle_espero_won;We have won the naval battle of the Espero Convoy;;;;;;;;;;;;;x
+navalbattle_first_javasea_won;Triumphant First Naval Battle of the Java Sea;;;;;;;;;;;;;x
+desc_navalbattle_first_javasea_won;We have won the naval battle of the Java Sea;;;;;;;;;;;;;x
+navalbattle_oranto_won;Triumphant Naval Battle of the Strait of Otranto;;;;;;;;;;;;;x
+desc_navalbattle_oranto_won;We have won the naval battle of the Strait of Otranto;;;;;;;;;;;;;x
+navalbattle_sunda_won;Triumphant Naval Battle of Sunda Strait;;;;;;;;;;;;;x
+desc_navalbattle_sunda_won;We have won the naval battle of Sunda Strait;;;;;;;;;;;;;x
+navalbattle_first_sidra_won;Triumphant First Naval Battle of Sidra;;;;;;;;;;;;;x
+desc_navalbattle_first_sidra_won;We have won the first naval battle of Sidra;;;;;;;;;;;;;x
+navalbattle_second_sidra_won;Triumphant Second Naval Battle of Sidra;;;;;;;;;;;;;x
+desc_navalbattle_second_sidra_won;We have won the second naval battle of Sidra;;;;;;;;;;;;;x
+navalbattle_second_javasea_won;Triumphant Second Naval Battle of the Java Sea;;;;;;;;;;;;;x
+desc_navalbattle_second_javasea_won;We have won the second naval battle of the Java Sea;;;;;;;;;;;;;x
+navalbattle_ushant_won;Triumphant Naval Battle of Ushant;;;;;;;;;;;;;x
+desc_navalbattle_ushant_won;We have won the naval battle of Ushant;;;;;;;;;;;;;x
+navalbattle_crimean_won;Triumphant Naval Battle of the Crimean Peninsula;;;;;;;;;;;;;x
+desc_navalbattle_crimean_won;We have won the naval battle of the Crimean Peninsula;;;;;;;;;;;;;x
+navalbattle_milnebay_won;Triumphant Naval Battle of Milne Bay;;;;;;;;;;;;;x
+desc_navalbattle_milnebay_won;We have won the naval battle of Milne Bay;;;;;;;;;;;;;x
+navalbattle_first_indianocean_won;Triumphant First Naval Battle of the Indian Ocean;;;;;;;;;;;;;x
+desc_navalbattle_first_indianocean_won;We have won the first naval battle of the Indian Ocean;;;;;;;;;;;;;x
+navalbattle_second_indianocean_won;Triumphant Second Naval Battle of the Indian Ocean;;;;;;;;;;;;;x
+desc_navalbattle_second_indianocean_won;We have won the second naval battle of the Indian Ocean;;;;;;;;;;;;;x
+navalbattle_newgeorgia_won;Triumphant Naval Battle of New Georgia;;;;;;;;;;;;;x
+desc_navalbattle_newgeorgia_won;We have won the naval battle of New Georgia;;;;;;;;;;;;;x
+navalbattle_kwajalein_won;Triumphant Naval Battle of Kwajalein;;;;;;;;;;;;;x
+desc_navalbattle_kwajalein_won;We have won the naval battle of Kwajalein;;;;;;;;;;;;;x
+navalbattle_truk_won;Triumphant Naval Battle of Truk;;;;;;;;;;;;;x
+desc_navalbattle_truk_won;We have won the naval battle of Truk;;;;;;;;;;;;;x
+navalbattle_eniwetok_won;Triumphant Naval Battle of Eniwetok;;;;;;;;;;;;;x
+desc_navalbattle_eniwetok_won;We have won the naval battle of Eniwetok;;;;;;;;;;;;;x
+navalbattle_tinian_won;Triumphant Naval Battle of Tinian;;;;;;;;;;;;;x
+desc_navalbattle_tinian_won;We have won the naval battle of Tinian;;;;;;;;;;;;;x
+navalbattle_cabanatuan_won;Triumphant Naval Battle of Cabanatuan;;;;;;;;;;;;;x
+desc_navalbattle_cabanatuan_won;We have won the naval battle of Cabanatuan;;;;;;;;;;;;;x
+navalbattle_first_savo_won;Triumphant First Naval Battle of Savo Island;;;;;;;;;;;;;x
+desc_navalbattle_first_savo_won;We have won the first naval battle of Savo Island;;;;;;;;;;;;;x
+navalbattle_second_savo_won;Triumphant Second Naval Battle of Savo Island;;;;;;;;;;;;;x
+desc_navalbattle_second_savo_won;We have won the second naval battle of Savo Island;;;;;;;;;;;;;x
+navalbattle_makassar_won;Triumphant Naval Battle of Makassar Strait;;;;;;;;;;;;;x
+desc_navalbattle_makassar_won;We have won the naval battle of Makassar Strait;;;;;;;;;;;;;x
+navalbattle_lofoten_won;Triumphant Naval Battle of the Lofoten Islands;;;;;;;;;;;;;x
+desc_navalbattle_lofoten_won;We have won the naval battle of the Lofoten Islands;;;;;;;;;;;;;x
+navalbattle_seychelles_won;Triumphant Naval Battle of the Seychelles;;;;;;;;;;;;;x
+desc_navalbattle_seychelles_won;We have won the naval battle of the Seychelles;;;;;;;;;;;;;x
+navalbattle_bismarcksea_won;Triumphant Naval Battle of the Bismarck Sea;;;;;;;;;;;;;x
+desc_navalbattle_bismarcksea_won;We have won the naval battle of the Bismarck Sea;;;;;;;;;;;;;x
+navalbattle_suursaari_won;Triumphant Naval Battle of Suursaari;;;;;;;;;;;;;x
+desc_navalbattle_suursaari_won;We have won the naval battle of Suursaari;;;;;;;;;;;;;x
+navalbattle_makin_won;Triumphant Raid on Makin Island;;;;;;;;;;;;;x
+desc_navalbattle_makin_won;We have successfully raided Makin Island;;;;;;;;;;;;;x
+navalbattle_singapore_won;Operation Jaywick;;;;;;;;;;;;;x
+desc_navalbattle_singapore_won;Operation Jaywick was a success;;;;;;;;;;;;;x
+navalattack_lost;Failed Naval Battle;;;;;;;;;;;;;x
+desc_navalattack_lost;The naval battle has failed;;;;;;;;;;;;;x
+navalattack_sydney_lost;Failed Attack on Sydney Harbour;;;;;;;;;;;;;x
+desc_navalattack_sydney_lost;The attack on Sydney Harbour has failed;;;;;;;;;;;;;x
+navalattack_narvik_lost;Failed Naval Battle of Narvik;;;;;;;;;;;;;x
+desc_navalattack_narvik_lost;The naval battle of Narvik has failed;;;;;;;;;;;;;x
+navalattack_danzig_lost;Failed Naval Battle of the Danzig Bay;;;;;;;;;;;;;x
+desc_navalattack_danzig_lost;The naval battle of the Danzig Bay has failed;;;;;;;;;;;;;x
+navalattack_taranto_lost;Failed Naval Battle of Taranto;;;;;;;;;;;;;x
+desc_navalattack_taranto_lost;The naval battle of Taranto has failed;;;;;;;;;;;;;x
+navalattack_casablanca_lost;Failed Naval Battle of Casablanca;;;;;;;;;;;;;x
+desc_navalattack_casablanca_lost;The naval battle of Casablanca has failed;;;;;;;;;;;;;x
+navalattack_leander_ramb_lost;Failed Naval Battle;;;;;;;;;;;;;x
+desc_navalattack_leander_ramb_lost;The naval battle has failed;;;;;;;;;;;;;x
+navalattack_sydney_kormoran_lost;Failed Naval Battle;;;;;;;;;;;;;x
+desc_navalattack_sydney_kormoran_lost;Disastrous battle between HMAS Sydney and the German auxiliary cruiser Kormoran;;;;;;;;;;;;;x
+navalattack_fortstevens_lost;Failed Naval Battle of Fort Stevens;;;;;;;;;;;;;x
+desc_navalattack_fortstevens_lost;The naval battle of Fort Stevens has failed;;;;;;;;;;;;;x
+navalattack_bougainville_lost;Failed Naval Battle of Bougainville;;;;;;;;;;;;;x
+desc_navalattack_bougainville_lost;The naval battle of Bougainville has failed;;;;;;;;;;;;;x
+navalattack_caribbean_lost;Failed Naval Battle of the Caribbean;;;;;;;;;;;;;x
+desc_navalattack_caribbean_lost;The naval battle of the Caribbean has failed;;;;;;;;;;;;;x
+navalattack_empressaugusta_lost;Failed Naval Battle of Empress Augusta Bay;;;;;;;;;;;;;x
+desc_navalattack_empressaugusta_lost;The naval battle of Empress Augusta Bay has failed;;;;;;;;;;;;;x
+navalattack_nauru_lost;Failed Naval Battle of Nauru;;;;;;;;;;;;;x
+desc_navalattack_nauru_lost;The naval battle of Nauru has failed;;;;;;;;;;;;;x
+navalattack_jutland_lost;Failed Naval Battle of Jutland;;;;;;;;;;;;;x
+desc_navalattack_jutland_lost;The naval battle of Jutland has failed;;;;;;;;;;;;;x
+navalattack_calabria_lost;Failed Naval Battle of Calabria;;;;;;;;;;;;;x
+desc_navalattack_calabria_lost;The naval battle of Calabria has failed;;;;;;;;;;;;;x
+navalattack_capespada_lost;Failed Naval Battle of Cape Spada;;;;;;;;;;;;;x
+desc_navalattack_capespada_lost;The naval battle of Cape Spada has failed;;;;;;;;;;;;;x
+navalattack_guadalcanal_lost;Failed Naval Battle of Guadalcanal;;;;;;;;;;;;;x
+desc_navalattack_guadalcanal_lost;The naval battle of Guadalcanal has failed;;;;;;;;;;;;;x
+navalattack_komandorski_lost;Failed Naval Battle of the Komandorski Islands;;;;;;;;;;;;;x
+desc_navalattack_komandorski_lost;The naval battle of the Komandorski Islands has failed;;;;;;;;;;;;;x
+navalattack_aitape_lost;Failed Naval Battle of Aitape;;;;;;;;;;;;;x
+desc_navalattack_aitape_lost;The naval battle of Aitape has failed;;;;;;;;;;;;;x
+navalattack_hollandia_lost;Failed Naval Battle of Hollandia;;;;;;;;;;;;;x
+desc_navalattack_hollandia_lost;The naval battle of Hollandia has failed;;;;;;;;;;;;;x
+navalattack_madagascar_lost;Failed Naval Battle of Madagascar;;;;;;;;;;;;;x
+desc_navalattack_madagascar_lost;The naval battle of Madagascar has failed;;;;;;;;;;;;;x
+navalattack_attukiska_lost;Failed Naval Battle of Attu and Kiska;;;;;;;;;;;;;x
+desc_navalattack_attukiska_lost;The naval battle of Attu and Kiska has failed;;;;;;;;;;;;;x
+navalattack_palau_lost;Failed Naval Battle of Palau;;;;;;;;;;;;;x
+desc_navalattack_palau_lost;The naval battle of Palau has failed;;;;;;;;;;;;;x
+navalattack_okinawa_lost;Failed Naval Battle of Okinawa;;;;;;;;;;;;;x
+desc_navalattack_okinawa_lost;The naval battle of Okinawa has failed;;;;;;;;;;;;;x
+navalattack_philippines_lost;Failed Naval Battle of the Philippines;;;;;;;;;;;;;x
+desc_navalattack_philippines_lost;The naval battle of the Philippines has failed;;;;;;;;;;;;;x
+navalattack_dutchharbor_lost;Failed Naval Battle of Dutch Harbor;;;;;;;;;;;;;x
+desc_navalattack_dutchharbor_lost;The naval battle of Dutch Harbor has failed;;;;;;;;;;;;;x
+navalattack_first_narvik_lost;Failed Naval Battle of Narvik;;;;;;;;;;;;;x
+desc_navalattack_first_narvik_lost;The first naval battle of Narvik has failed;;;;;;;;;;;;;x
+navalattack_second_narvik_lost;Failed Naval Battle of Narvik;;;;;;;;;;;;;x
+desc_navalattack_second_narvik_lost;The second naval battle of Narvik has failed;;;;;;;;;;;;;x
+navalattack_manado_lost;Failed Naval Battle of Manado;;;;;;;;;;;;;x
+desc_navalattack_manado_lost;The naval battle of Manado has failed;;;;;;;;;;;;;x
+navalattack_tarakan_lost;Failed Naval Battle of Tarakan;;;;;;;;;;;;;x
+desc_navalattack_tarakan_lost;The naval battle of Tarakan has failed;;;;;;;;;;;;;x
+navalattack_portugese_timor_lost;Failed Naval Battle of Portugese Timor;;;;;;;;;;;;;x
+desc_navalattack_portugese_timor_lost;The naval battle of Portugese Timor has failed;;;;;;;;;;;;;x
+navalattack_dutch_timor_lost;Failed Naval Battle of Dutch Timor;;;;;;;;;;;;;x
+desc_navalattack_dutch_timor_lost;The naval battle of Dutch Timor has failed;;;;;;;;;;;;;x
+navalattack_hendersoffield_lost;Failed Naval Battle for Henderson Field;;;;;;;;;;;;;x
+desc_navalattack_hendersoffield_lost;The naval battle for Henderson Field has failed;;;;;;;;;;;;;x
+navalattack_balikpapan_lost;Failed Naval Battle of Balikpapan;;;;;;;;;;;;;x
+desc_navalattack_balikpapan_lost;The naval battle of Balikpapan has failed;;;;;;;;;;;;;x
+navalattack_anzio_lost;Failed Naval Battle of Anzio;;;;;;;;;;;;;x
+desc_navalattack_anzio_lost;The naval battle of Anzio has failed;;;;;;;;;;;;;x
+navalattack_leyte_lost;Failed Naval Battle of Leyte Gulf;;;;;;;;;;;;;x
+desc_navalattack_leyte_lost;The naval battle of Leyte Gulf has failed;;;;;;;;;;;;;x
+navalattack_coralsea_lost;Failed Naval Battle of the Coral Sea;;;;;;;;;;;;;x
+desc_navalattack_coralsea_lost;The naval battle of the Coral Sea has failed;;;;;;;;;;;;;x
+navalattack_mindoro_lost;Failed Naval Battle of Mindoro;;;;;;;;;;;;;x
+desc_navalattack_mindoro_lost;The naval battle of Mindoro has failed;;;;;;;;;;;;;x
+navalattack_samar_lost;Failed Naval Battle of Samar;;;;;;;;;;;;;x
+desc_navalattack_samar_lost;The naval battle of Samar has failed;;;;;;;;;;;;;x
+navalbattle_midway_lost;Failed Naval Battle of Midway;;;;;;;;;;;;;x
+desc_navalbattle_midway_lost;The naval battle of Midway has failed;;;;;;;;;;;;;x
+navalbattle_hel_lost;Failed Naval Battle of Hel;;;;;;;;;;;;;x
+desc_navalbattle_hel_lost;The naval battle of Hel has failed;;;;;;;;;;;;;x
+navalbattle_matapan_lost;Failed Naval Battle of Matapan;;;;;;;;;;;;;x
+desc_navalbattle_matapan_lost;The naval battle of Matapan has failed;;;;;;;;;;;;;x
+navalbattle_spartivento_lost;Failed Naval Battle of Spartivento;;;;;;;;;;;;;x
+desc_navalbattle_spartivento_lost;The naval battle of Spartivento has failed;;;;;;;;;;;;;x
+navalbattle_riverplate_lost;Failed Naval Battle of the River Plate;;;;;;;;;;;;;x
+desc_navalbattle_riverplate_lost;The naval battle of the River Plate has failed;;;;;;;;;;;;;x
+navalbattle_denmarkstrait_lost;Failed Naval Battle of the Denmark Strait;;;;;;;;;;;;;x
+desc_navalbattle_denmarkstrait_lost;The naval battle of the Denmark Strait has failed;;;;;;;;;;;;;x
+navalbattle_barentssea_lost;Failed Naval Battle of the Barents Sea;;;;;;;;;;;;;x
+desc_navalbattle_barentssea_lost;The naval battle of the Barents Sea has failed;;;;;;;;;;;;;x
+navalbattle_espero_lost;Failed Naval Battle of the Espero Convoy;;;;;;;;;;;;;x
+desc_navalbattle_espero_lost;The naval battle of the Espero Convoy has failed;;;;;;;;;;;;;x
+navalbattle_first_javasea_lost;Failed Naval Battle of the Java Sea;;;;;;;;;;;;;x
+desc_navalbattle_first_javasea_lost;The naval battle of the Java Sea has failed;;;;;;;;;;;;;x
+navalbattle_oranto_lost;Failed Naval Battle of the Strait of Otranto;;;;;;;;;;;;;x
+desc_navalbattle_oranto_lost;The naval battle of the Strait of Otranto has failed;;;;;;;;;;;;;x
+navalbattle_sunda_lost;Failed Naval Battle of Sunda Strait;;;;;;;;;;;;;x
+desc_navalbattle_sunda_lost;The naval battle of Sunda Strait has failed;;;;;;;;;;;;;x
+navalbattle_first_sidra_lost;Failed First Naval Battle of Sidra;;;;;;;;;;;;;x
+desc_navalbattle_first_sidra_lost;The first naval battle of Sidra has failed;;;;;;;;;;;;;x
+navalbattle_second_sidra_lost;Failed Second Naval Battle of Sidra;;;;;;;;;;;;;x
+desc_navalbattle_second_sidra_lost;The second naval battle of Sidra has failed;;;;;;;;;;;;;x
+navalbattle_second_javasea_lost;Failed Naval Battle of the Java Sea;;;;;;;;;;;;;x
+desc_navalbattle_second_javasea_lost;The naval battle of the Java Sea has failed;;;;;;;;;;;;;x
+navalbattle_ushant_lost;Failed Naval Battle of Ushant;;;;;;;;;;;;;x
+desc_navalbattle_ushant_lost;The naval battle of Ushant has failed;;;;;;;;;;;;;x
+navalbattle_crimean_lost;Failed Naval Battle of the Crimean Sea;;;;;;;;;;;;;x
+desc_navalbattle_crimean_lost;The naval battle of the Crimean Sea has failed;;;;;;;;;;;;;x
+navalbattle_milnebay_lost;Failed Naval Battle of Milne Bay;;;;;;;;;;;;;x
+desc_navalbattle_milnebay_lost;The naval battle of Milne Bay has failed;;;;;;;;;;;;;x
+navalbattle_first_indianocean_lost;Failed Naval Battle of the Indian Ocean;;;;;;;;;;;;;x
+desc_navalbattle_first_indianocean_lost;The first naval battle of the Indian Ocean has failed;;;;;;;;;;;;;x
+navalbattle_second_indianocean_lost;Failed Naval Battle of the Indian Ocean;;;;;;;;;;;;;x
+desc_navalbattle_second_indianocean_lost;The second naval battle of the Indian Ocean has failed;;;;;;;;;;;;;x
+navalbattle_newgeorgia_lost;Failed Naval Battle of New Georgia;;;;;;;;;;;;;x
+desc_navalbattle_newgeorgia_lost;The naval battle of New Georgia has failed;;;;;;;;;;;;;x
+navalbattle_kwajalein_lost;Failed Naval Battle of Kwajalein;;;;;;;;;;;;;x
+desc_navalbattle_kwajalein_lost;The naval battle of Kwajalein has failed;;;;;;;;;;;;;x
+navalbattle_truk_lost;Failed Naval Battle of Truk;;;;;;;;;;;;;x
+desc_navalbattle_truk_lost;The naval battle of Truk has failed;;;;;;;;;;;;;x
+navalbattle_eniwetok_lost;Failed Naval Battle of Eniwetok;;;;;;;;;;;;;x
+desc_navalbattle_eniwetok_lost;The naval battle of Eniwetok has failed;;;;;;;;;;;;;x
+navalbattle_tinian_lost;Failed Naval Battle of Tinian;;;;;;;;;;;;;x
+desc_navalbattle_tinian_lost;The naval battle of Tinian has failed;;;;;;;;;;;;;x
+navalbattle_cabanatuan_lost;Failed Naval Battle of Cabanatuan;;;;;;;;;;;;;x
+desc_navalbattle_cabanatuan_lost;The naval battle of Cabanatuan has failed;;;;;;;;;;;;;x
+navalbattle_first_savo_lost;Failed Naval Battle of Savo Island;;;;;;;;;;;;;x
+desc_navalbattle_first_savo_lost;The first naval battle of Savo Island has failed;;;;;;;;;;;;;x
+navalbattle_second_savo_lost;Failed Naval Battle of Savo Island;;;;;;;;;;;;;x
+desc_navalbattle_second_savo_lost;The second naval battle of Savo Island has failed;;;;;;;;;;;;;x
+navalbattle_makassar_lost;Failed Naval Battle of Makassar Strait;;;;;;;;;;;;;x
+desc_navalbattle_makassar_lost;The naval battle of Makassar Strait has failed;;;;;;;;;;;;;x
+navalbattle_lofoten_lost;Failed Naval Battle of the Lofoten Islands;;;;;;;;;;;;;x
+desc_navalbattle_lofoten_lost;The naval battle of the Lofoten Islands has failed;;;;;;;;;;;;;x
+navalbattle_seychelles_lost;Failed Naval Battle of the Seychelles;;;;;;;;;;;;;x
+desc_navalbattle_seychelles_lost;The naval battle of the Seychelles has failed;;;;;;;;;;;;;x
+navalbattle_bismarcksea_lost;Failed Naval Battle of the Bismarck Sea;;;;;;;;;;;;;x
+desc_navalbattle_bismarcksea_lost;The naval battle of the Bismarck Sea has failed;;;;;;;;;;;;;x
+navalbattle_suursaari_lost;Failed Naval Battle of Suursaari;;;;;;;;;;;;;x
+desc_navalbattle_suursaari_lost;The naval battle of Suursaari has failed;;;;;;;;;;;;;x
+navalbattle_makin_lost;Failed Raid on Makin Island;;;;;;;;;;;;;x
+desc_navalbattle_makin_lost;The raid on Makin Island has failed;;;;;;;;;;;;;x
+navalbattle_singapore_lost;Operation Jaywick Failed;;;;;;;;;;;;;x
+desc_navalbattle_singapore_lost;Operation Jaywick was a failure;;;;;;;;;;;;;x
+EVTNAME6501;Siege of Warszawa;;;;;;;;;;;;;x
+EVTDESC6501;Our troops have been encircled!\n\nOn September 26 the general assault was started on all fronts of surrounded Warszawa. The attack was repelled and the German forces had to retreat to their initial positions. The following night the Polish forces managed to destroy several German outposts, especially the Polish positions in boroughs of Mokotów and Praga. On September 27 the German High Command organised yet another all-out assault that was yet again repelled with heavy casualties on both sides. The military situation of Warszawa was relatively good, and General Czuma was able to successfully defend the city for several weeks longer. The situation of the civilian inhabitants of Warszawa became increasingly tragic. Constant bombardment of civilian facilities, lack of food and medical supplies resulted in heavy casualties among the civilians. On September 27 a cease fire agreement was signed and all fighting halted. Soon afterwards Warszawa capitulated. On October 1 German units entered the city. The siege of Warszawa was over.;;;;;;;;;;;;;x
+EVTOPTA6501;Send more troops!;;;;;;;;;;;;;x
+EVTOPTB6501;We should consider capitulation.;;;;;;;;;;;;;x
+EVTNAME6502;Siege of Calais;;;;;;;;;;;;;x
+EVTDESC6502;Our troops have been encircled!\n\nThe Siege of Calais was fought from May 23, 1940 to 26 May, 1940. The English 3rd Royal Tank Regiment, the 229th Anti-tank battery of the Royal Artillery and the Queen Victoria’s Rifles, all under Brigadier Claude Nicholson, defended Calais. The attackers were the 86th Rifle Regiment and the 69th Rifle Regiment under the command of Generalmajor Ferdinand Schaal. The defenders of Calais arrived in the city on 22 May. On the morning of 26 May, Calais Nord and the Citadel were pounded by artillery and by 200 German bombers. About mid-afternoon, the Germans finally crossed the bridges over the canal and advanced into Calais Nord. On the other side of the harbour, they captured the Gare Maritime. The citadel was surrounded. The Rifle Brigade was forced into a last stand around Bastion No. 1, north of the Gare Maritime. Nicholson himself surrendered in the citadel at 4 pm. German killed and wounded during the battle were not recorded, but probably amounted to several hundred, as a result of the fierce fighting over three days.;;;;;;;;;;;;;x
+EVTNAME6503;Siege of Lille;;;;;;;;;;;;;x
+EVTDESC6503;Our troops have been encircled!\n\nThe Siege of Lille took place from 28 May 1940 through 31 May 1940 in the surroundings of the city of Lille. The siege involved 40,000 men of the once-formidable French First Army in a delaying action against seven German divisions which were attempting to cut off and destroy the Allied armies at Dunkirk. As a consequence of the continued French resistance, a number of Allied formations managed to escape to Dunkirk. During the battle the French counterattacked, even capturing the German General, Kühne, commander of the German 251st infantry division.;;;;;;;;;;;;;x
+encirclement_siege;Under Siege;;;;;;;;;;;;;x
+desc_encirclement_siege;The city is under siege;;;;;;;;;;;;;x
+warszawa_siege;Siege of Warszawa;;;;;;;;;;;;;x
+desc_warszawa_siege;Warszawa is under siege;;;;;;;;;;;;;x
+calais_siege;Siege of Calais;;;;;;;;;;;;;x
+desc_calais_siege;Calais is under siege;;;;;;;;;;;;;x
+lille_siege;Siege of Lille;;;;;;;;;;;;;x
+desc_lille_siege;Lille is under siege;;;;;;;;;;;;;x
+bastogne_siege;Siege of Bastogne;;;;;;;;;;;;;x
+desc_bastogne_siege;Bastogne is under siege;;;;;;;;;;;;;x
+odessa_siege;Siege of Odessa;;;;;;;;;;;;;x
+desc_odessa_siege;Odessa is under siege;;;;;;;;;;;;;x
+breslau_siege;Siege of Breslau;;;;;;;;;;;;;x
+desc_breslau_siege;Breslau is under siege;;;;;;;;;;;;;x
+budapest_siege;Siege of Budapest;;;;;;;;;;;;;x
+desc_budapest_siege;Budapest is under siege;;;;;;;;;;;;;x
+sevastopol_siege;Siege of Sevastopol;;;;;;;;;;;;;x
+desc_sevastopol_siege;Sevastopol is under siege;;;;;;;;;;;;;x
+malta_siege;Siege of Malta;;;;;;;;;;;;;x
+desc_malta_siege;Malta is under siege;;;;;;;;;;;;;x
+leningrad_siege;Siege of Leningrad;;;;;;;;;;;;;x
+desc_leningrad_siege;Leningrad is under siege;;;;;;;;;;;;;x
+lwow_siege;Siege of Lwów;;;;;;;;;;;;;x
+desc_lwow_siege;Lwów is under siege;;;;;;;;;;;;;x
+przemysl_siege;Siege of Przemysl;;;;;;;;;;;;;x
+desc_przemysl_siege;Przemysl is under siege;;;;;;;;;;;;;x
+stalingrad_siege;Siege of Stalingrad;;;;;;;;;;;;;x
+desc_stalingrad_siege;Stalingrad is under siege;;;;;;;;;;;;;x
+myitkyina_siege;Siege of Myitkyina;;;;;;;;;;;;;x
+desc_myitkyina_siege;Myitkyina is under siege;;;;;;;;;;;;;x
+brestlitovsk_siege;Siege of Brest-Litovsk;;;;;;;;;;;;;x
+desc_brestlitovsk_siege;Brest-Litovsk is under siege;;;;;;;;;;;;;x
+lehavre_siege;Siege of Le Havre;;;;;;;;;;;;;x
+desc_lehavre_siege;Le Havre is under siege;;;;;;;;;;;;;x
+poznan_siege;Poznan is under siege;;;;;;;;;;;;;x
+desc_poznan_siege;Siege of Poznan;;;;;;;;;;;;;x
+wien_siege;Siege of Wien;;;;;;;;;;;;;x
+desc_wien_siege;Wien is under siege;;;;;;;;;;;;;x
+danzig_siege;Siege of Danzig;;;;;;;;;;;;;x
+desc_danzig_siege;Danzig is under siege;;;;;;;;;;;;;x
+larochelle_siege;Siege of La Rochelle;;;;;;;;;;;;;x
+desc_larochelle_siege;La Rochelle is under siege;;;;;;;;;;;;;x
+troops_pocket;Encircled troops;;;;;;;;;;;;;x
+desc_troops_pocket;Troops have been trapped in a pocket;;;;;;;;;;;;;x
+falaise_pocket;Falaise Pocket;;;;;;;;;;;;;x
+desc_falaise_pocket;Troops have been trapped in a pocket at Falaise;;;;;;;;;;;;;x
+ruhr_pocket;Ruhr Pocket;;;;;;;;;;;;;x
+desc_ruhr_pocket;Troops have been trapped in a pocket in the Ruhr;;;;;;;;;;;;;x
+colmar_pocket;Colmar Pocket;;;;;;;;;;;;;x
+desc_colmar_pocket;Troops have been trapped in a pocket at Colmar;;;;;;;;;;;;;x
+kholm_pocket;Kholm Pocket;;;;;;;;;;;;;x
+desc_kholm_pocket;Troops have been trapped in a pocket at Kholm;;;;;;;;;;;;;x
+demjansk_pocket;Demjansk Pocket;;;;;;;;;;;;;x
+desc_demjansk_pocket;Troops have been trapped in a pocket at Demjansk;;;;;;;;;;;;;x
+korsun_shevchenkivskyy_pocket;Korsun-Shevchenkovskyy Pocket;;;;;;;;;;;;;x
+desc_korsun_shevchenkivskyy_pocket;Troops have been trapped in a pocket at Korsun-Shevchenkovskyy;;;;;;;;;;;;;x
+praha_pocket;Praha Pocket;;;;;;;;;;;;;x
+desc_praha_pocket;Troops have been trapped in a pocket at Praha;;;;;;;;;;;;;x
+memel_siege;Siege of Memel;;;;;;;;;;;;;x
+desc_memel_siege;Memel is under siege;;;;;;;;;;;;;x
+konigsberg_siege;Siege of Königsberg;;;;;;;;;;;;;x
+desc_konigsberg_siege;Königsberg is under siege;;;;;;;;;;;;;x
+berlin_siege;Siege of Berlin;;;;;;;;;;;;;x
+desc_berlin_siege;Berlin is under siege;;;;;;;;;;;;;x
+imphal_siege;Siege of Imphal;;;;;;;;;;;;;x
+desc_imphal_siege;Imphal is under siege;;;;;;;;;;;;;x
+kohima_siege;Siege of Kohima;;;;;;;;;;;;;x
+desc_kohima_siege;Kohima is under siege;;;;;;;;;;;;;x
+meiktila_siege;Siege of Meiktila;;;;;;;;;;;;;x
+desc_meiktila_siege;Meiktila is under siege;;;;;;;;;;;;;x
+kyiv_siege;Siege of Kyiv;;;;;;;;;;;;;x
+desc_kyiv_siege;Kyiv is under siege;;;;;;;;;;;;;x
+prague_revolts;Prague Uprising;;;;;;;;;;;;;x
+desc_prague_revolts;Rebels in Prague!;;;;;;;;;;;;;x
+texel_revolts;Texel Uprising;;;;;;;;;;;;;x
+desc_texel_revolts;Rebels in Texel;;;;;;;;;;;;;x
+napoli_revolts;Four Days of Napoli;;;;;;;;;;;;;x
+desc_napoli_revolts;Rebels in Napoli;;;;;;;;;;;;;x
+warszawaghetto_revolts;Warszawa Ghetto Uprising;;;;;;;;;;;;;x
+desc_warszawaghetto_revolts;Rebels in the Warszawa Ghetto;;;;;;;;;;;;;x
+warszawa_revolts;Warszawa Uprising;;;;;;;;;;;;;x
+desc_warszawa_revolts;Rebels in Warszawa;;;;;;;;;;;;;x
+june_revolts;June Uprising;;;;;;;;;;;;;x
+desc_june_revolts;Rebels in Lithuania;;;;;;;;;;;;;x
+yugoslavia_revolts;Yugoslavian Uproar;;;;;;;;;;;;;x
+desc_yugoslavia_revolts;Rebels in Yugoslavia;;;;;;;;;;;;;x
+EVTNAME6800;Zhengzhou Flooding;;;;;;;;;;;;;x
+EVTDESC6800;The Yellow River is flooding Zhengzhou! Those devious Chinese blew up the dikes retaining the river and now it threatens to drown us all!\n\nIn 1938, during the war with Japan, the retreating Chinese Nationalist Army blew up the dikes retaining the Yellow River about 32 km northeast of Zhengzhou, flooding a vast area. At about the same time, in their drive to relocate industry to the interior far from the invading Japanese, the Chinese transferred all the local plants to the west.;;;;;;;;;;;;;x
+EVTOPTA6800;What a disaster!;;;;;;;;;;;;;x
+EVTNAME6801;Donetz Flooding;;;;;;;;;;;;;x
+EVTDESC6801;The Dnieper Dam has burst! Russian soldiers destroyed the dam and now it threatens to drown us all!\n\nThe Dnieper Dam was finished in 1932. The dam was the largest in Europe and a symbol of the Stalin era. As enemy troops advanced into the Donetz Basin, Russian troops destroyed the Dnieper Dam, causing massive flooding and destruction.;;;;;;;;;;;;;x
+EVTOPTA6801;What a disaster!;;;;;;;;;;;;;x
+zhengzhou_flooding;Zhengzhou Flooding;;;;;;;;;;;;;x
+desc_zhengzhou_flooding;The Yellow river is flooding Zhengzhou!;;;;;;;;;;;;;x
+donetz_flooding;Donetz Flooding;;;;;;;;;;;;;x
+desc_donetz_flooding;The Dnieper Dam has burst!;;;;;;;;;;;;;x
+EVTNAME7000;Damaged Forts at the Maginot Line of Defence;;;;;;;;;;;;;x
+EVTDESC7000;Forts at the Maginot line took great damage when Germany invaded France and they were almost entirely destroyed. The few still remaining are in dire need of repairs before they can be used for defensive warfare again.\n\nThe Maginot Line was a line of concrete fortifications, tank obstacles, artillery casemates, machine gun posts, and other defences, which France constructed along its borders with Germany and Italy. The forts were built for several purposes: to avoid a surprise attack and to give alarm, to cover the mobilization of the French Army, to be used as a basis for a counter-offensive and to hold the enemy while the main army could be brought up to reinforce the line.;;;;;;;;;;;;;x
+EVTOPTA7000;No need for repairs, they are useless now.;;;;;;;;;;;;;x
+EVTNAME7001;Damaged Forts at the Sudeten Line of Defence;;;;;;;;;;;;;x
+EVTDESC7001;Forts at the Sudeten line took great damage when Germany annexed Czechoslovakia and they were almost entirely destroyed. The few still remaining are in dire need of repairs before they can be used for defensive warfare again.;;;;;;;;;;;;;x
+EVTOPTA7001;No need for repairs, they are useless now.;;;;;;;;;;;;;x
+# Triggered Modifiers;;;;;;;;;;;;;;x
+naval_supremacy_in_the_west;Naval Supremacy in the West;;;;;;;;;;;;;x
+desc_naval_supremacy_in_the_west;You control all the naval bases in the West;;;;;;;;;;;;;x
+naval_supremacy_in_the_east;Naval Supremacy in the East;;;;;;;;;;;;;x
+desc_naval_supremacy_in_the_east;You control the majority of the naval bases in the east;;;;;;;;;;;;;x
+unexpected_reinforcement;Unexpected Reinforcement;;;;;;;;;;;;;x
+desc_unexpected_reinforcement;The great relationship with your neighboring country has led to an increase of soldiers.;;;;;;;;;;;;;x
+neutrality;Neutrality;;;;;;;;;;;;;x
+desc_neutrality;$COUNTRYNAME$ is not a member of any of the three big alliances: neither Axis, Allies nor Comintern.;;;;;;;;;;;;;x
+winter_war;Winter War;;;;;;;;;;;;;x
+desc_winter_war;The Winter War took place from 30 November 1939 to 13 March 1940 and was a military conflict between the Soviet Union and Finland. It began with a Soviet offensive and ended with the Moscow Peace Treaty. The League of Nations deemed the attack illegal and expelled the Soviet Union on 14 December 1939.;;;;;;;;;;;;;x
+sino_soviet_nonaggression_pact;Sino-Soviet Nonaggression Pact;;;;;;;;;;;;;x
+desc_sino_soviet_nonaggression_pact;The Sino-Soviet Nonaggression Pact was signed on August 21 1937, between the Republic of China and the Soviet Union during the Second Sino-Japanese War.;;;;;;;;;;;;;x
+polish_corridor_pol;Polish Corridor;;;;;;;;;;;;;x
+desc_polish_corridor_pol;You control the Polish Corridor;;;;;;;;;;;;;x
+polish_corridor_ger;Polish Corridor;;;;;;;;;;;;;x
+desc_polish_corridor_ger;You control the Polish Corridor;;;;;;;;;;;;;x
+polish_corridor;Polish Corridor;;;;;;;;;;;;;x
+desc_polish_corridor;You control the Polish Corridor;;;;;;;;;;;;;x
+pact_of_steel;Pact of Steel;;;;;;;;;;;;;x
+desc_pact_of_steel;The Pact of Steel was an agreement between Fascist Italy and Nazi Germany signed on May 22, 1939. The Pact consisted of two parts: the first section was an open declaration of continuing trust and cooperation between Germany and Italy while the second encouraged a union of policies concerning the military and economy.;;;;;;;;;;;;;x
+lapland_war;Lapland War;;;;;;;;;;;;;x
+desc_lapland_war;The Lapland War took place from September 1944 to April 1945 and was fought between Finland and Nazi Germany.;;;;;;;;;;;;;x
+general_winter;Attrition Fight;;;;;;;;;;;;;;
+desc_general_winter;The cold winter, the lack of winter clothes and other essential goods have been hard on the troops. Hunger and disease are rampant among the men and it has given the Russians a big advantage. General Winter may lead the Russians to victory.;;;;;;;;;;;;;x
+great_army;Great Army;;;;;;;;;;;;;x
+desc_great_army;Tanks, battleships and armed men... Your army is greater than ever, and your enemies should tremble in fear.;;;;;;;;;;;;;x
+great_naval_army;Grand Fleet;;;;;;;;;;;;;x
+desc_great_naval_army;As far as the eyes can see, the ocean is filled with your battleships. Your enemies should tremble in fear of your great navy.;;;;;;;;;;;;;x
+great_air_army;Great Air Force;;;;;;;;;;;;;x
+desc_great_air_army;The sky is filled with your airplanes. Your enemies should tremble in fear of your great air power.;;;;;;;;;;;;;x
+prosperous_convoy;Prosperous Convoy;;;;;;;;;;;;;x
+desc_prosperous_convoy;Your convoys are able to safely reach their destination, given the large number of ships sailing together. The system used is similar to the convoy system used by the British during World War II. The system was initially voluntary and later compulsory for almost all merchant ships. Each convoy consisted of between 30 and 70 mostly unarmed merchant ships.;;;;;;;;;;;;;x
+veteran_army;Veteran Army;;;;;;;;;;;;;x
+desc_veteran_army;Whether the fighting has been on land, at sea or in the air, your men have done you proud. Few countries can boast of so many won land battles.;;;;;;;;;;;;;x
+veteran_navy;Veteran Navy;;;;;;;;;;;;;x
+desc_veteran_navy;Whether the fighting has been on land, at sea or in the air, your men have done you proud. Few countries can boast of so many won sea battles.;;;;;;;;;;;;;x
+veteran_air_force;Veteran Air Force;;;;;;;;;;;;;x
+desc_veteran_air_force;Whether the fighting has been on land, at sea or in the air, your men have done you proud. Few countries can boast of so many won air battles.;;;;;;;;;;;;;x
+mediterranean_control;Control over the Mediterranean;;;;;;;;;;;;;x
+desc_mediterranean_control;You control the whole Mediterranean area;;;;;;;;;;;;;x
+blockade_mediterranean;Blockade of the Mediterranean;;;;;;;;;;;;;x
+desc_ blockade_mediterranean;The Mediterranean is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_panama_channel;Panama Canal;;;;;;;;;;;;;x
+desc_control_over_panama_channel;You control the Panama Canal;;;;;;;;;;;;;x
+blockade_panama_channel;Blockade of the Panama Canal;;;;;;;;;;;;;x
+desc_blockade_panama_channel;The Panama Canal is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_the_black_sea;Black Sea;;;;;;;;;;;;;x
+desc_control_over_the_black_sea;You control the Black Sea;;;;;;;;;;;;;x
+blockade_black_sea;Blockade of the Black Sea;;;;;;;;;;;;;x
+desc_blockade_black_sea;The Black Sea is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts;;;;;;;;;;;;;x
+control_over_suez_channel;Suez Canal;;;;;;;;;;;;;x
+desc_control_over_suez_channel;You control the Suez Canal;;;;;;;;;;;;;x
+blockade_suez_channel;Blockade of the Suez Canal;;;;;;;;;;;;;x
+desc_blockade_suez_channel;The Suez Canal is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_makassar_strait;Makassar Strait;;;;;;;;;;;;;x
+desc_control_over_makassar_strait;You control Makassar Strait;;;;;;;;;;;;;x
+blockade_makassar_strait;Blockade of Makassar Strait;;;;;;;;;;;;;x
+desc_blockade_makassar_strait;Makassar Strait is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_gibraltar;Gibraltar;;;;;;;;;;;;;x
+desc_control_over_gibraltar;You control Gibraltar;;;;;;;;;;;;;x
+blockade_gibraltar;Blockade of Gibraltar;;;;;;;;;;;;;x
+desc_blockade_gibraltar;Gibraltar is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_oresund;Öresund;;;;;;;;;;;;;x
+desc_control_over_oresund;You control Öresund;;;;;;;;;;;;;x
+blockade_oresund;Blockade of Öresund;;;;;;;;;;;;;x
+desc_blockade_oresund;Öresund is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_english_channel;English Channel;;;;;;;;;;;;;x
+desc_control_english_channel;You have control over the English Channel;;;;;;;;;;;;;x
+blockade_english_channel;Blockade of the English Channel;;;;;;;;;;;;;x
+desc_blockade_english_channel;The English Channel is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_persian_gulf;Persian Gulf;;;;;;;;;;;;;x
+desc_control_over_persian_gulf;You control the Persian Gulf;;;;;;;;;;;;;x
+blockade_persian_gulf;Blockade of the Persian Gulf;;;;;;;;;;;;;x
+desc_blockade_persian_gulf;The Persian Gulf is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_tonkin_gulf;Gulf of Tonkin;;;;;;;;;;;;;x
+desc_control_over_tonkin_gulf;You control the Gulf of Tonkin;;;;;;;;;;;;;x
+blockade_tonkin_gulf;Blockade of the Gulf of Tonkin;;;;;;;;;;;;;x
+desc_blockade_tonkin_gulf;The Gulf of Tonkin is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_mexico_gulf;Gulf of Mexico;;;;;;;;;;;;;x
+desc_control_over_mexico_gulf;You control the Gulf of Mexico;;;;;;;;;;;;;x
+blockade_mexico_gulf;Blockade of the Gulf of Mexico;;;;;;;;;;;;;x
+desc_ blockade_mexico_gulf;The Gulf of Mexico is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_iskenderun_gulf;Turkish Strait;;;;;;;;;;;;;x
+desc_control_over_iskenderun_gulf;You control the Turkish Strait;;;;;;;;;;;;;x
+blockade_iskenderun_gulf;Blockade of the Turkish Strait;;;;;;;;;;;;;x
+desc_blockade_iskenderun_gulf;The Turkish Strait is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_chihli_gulf;Chihli Gulf;;;;;;;;;;;;;x
+desc_control_over_chihli_gulf;You control the Chihli Gulf;;;;;;;;;;;;;x
+blockade_chihli_gulf;Blockade of the Chihli Gulf;;;;;;;;;;;;;x
+desc_blockade_chihli_gulf;The Chihli Gulf is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_taiwan_strait;Taiwan Strait;;;;;;;;;;;;;x
+desc_control_over_taiwan_strait;You control the Taiwan Strait;;;;;;;;;;;;;x
+blockade_taiwan_strait;Blockade of the Taiwan Strait;;;;;;;;;;;;;x
+desc_blockade_taiwan_strait;The Taiwan Strait is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_over_mozambique_channel;Mozambique Channel;;;;;;;;;;;;;x
+desc_control_over_mozambique_channel;You control the Mozambique Channel;;;;;;;;;;;;;x
+blockade_mozambique_channel;Blockade of the Mozambique Channel;;;;;;;;;;;;;x
+desc_blockade_mozambique_channel;The Mozambique Channel is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+control_finland_gulf;Gulf of Finland;;;;;;;;;;;;;x
+desc_control_finland_gulf;You control the Gulf of Finland;;;;;;;;;;;;;x
+blockade_finland_gulf;Blockade of the Gulf of Finland;;;;;;;;;;;;;x
+desc_blockade_finland_gulf;The Gulf of Finland is blocked. Ships laden with provisions and other goods can't get to the blocked ports and are forced to change their route. Supplies in the blocked areas are low, which may lead to revolts.;;;;;;;;;;;;;x
+OL_ALLIED_OBJECTIVE;Allied Objectives;;;;;;;;;;;;;x
+OL_AO_WE_REQUEST;We have requested that ;;;;;;;;;;;;;x
+OL_AO_THEY_REQUEST; have requested that we;;;;;;;;;;;;;x
+OL_AO_ATTACK; §Rattack§W near ;;;;;;;;;;;;;x
+OL_AO_DEFEND; §Gdefend§W near ;;;;;;;;;;;;;x
+AO_ALERT;§GAllied Objectives§W;;;;;;;;;;;;;x
+VC_ALERT;§GVictory Conditions§W;;;;;;;;;;;;;x
+VC_DANGER;§Y$FACTION$§W have completed §R$NUM$§W victory conditions.;;;;;;;;;;;;;x
+CONFIRM_VC_VICTORY;Victory!;;;;;;;;;;;;;x
+CONFIRM_VC_DEFEAT;Defeat!;;;;;;;;;;;;;x
+CONFIRM_VC_TEXT;§Y$FACTION$§W has achieved their victory conditions.\nDo you want to continue playing or resign the current game?;;;;;;;;;;;;;x
+VC_RESIGN;Resign;;;;;;;;;;;;;x
+VC_CONTINUE;Continue;;;;;;;;;;;;;x
+PRIDE_OF_FLEET;§GPride of the Fleet§W;;;;;;;;;;;;;x
+MAKE_PRIDE;Make Pride;;;;;;;;;;;;;x
+CONFIRM_MAKE_PRIDE_TITLE;Do you wish to make this ship the Pride of the Fleet?;;;;;;;;;;;;;x
+CONFIRM_MAKE_PRIDE_DESC;A country can only have one Battleship or Battlecruiser designated the Pride of the Fleet.\n$EFFECTS$;;;;;;;;;;;;;x
+MAKE_PRIDE_EXP_EFFECT;- $NAME$ gets §G$EXP$%§W more experience\n;;;;;;;;;;;;;x
+MAKE_PRIDE_SUNK_EFFECT;- If $NAME$ is sunk, we will incur §R2§W Dissent\n;;;;;;;;;;;;;x
+MAKE_PRIDE_PREVIOUS_EFFECT;- $OLD_NAME$ is no longer Pride of the Fleet\n;;;;;;;;;;;;;x
+MAKE_PRIDE_DISSENT_EFFECT;- We incur §R$DISSENT$§W Dissent from the redesignation\n;;;;;;;;;;;;;x
+EVTNAME400;$PRIDE_SUNK$ Sunk!;;;;;;;;;;;;;x
+EVTDESC400;The Pride of the $FROMCOUNTRY_ADJ$ Navy, the fearsome $PRIDE_SUNK$, has been sunk by the glorious $PRIDE_SINKER$! This is a blow to $FROMCOUNTRY_ADJ$ morale, and a boost to our own.;;;;;;;;;;;;;x
+EVTOPTA400;Excellent News!;;;;;;;;;;;;;x
+EVTNAME401;$PRIDE_SUNK$ Lost!;;;;;;;;;;;;;x
+EVTDESC401;The Pride of our Navy, the glorious $PRIDE_SUNK$, has been lost with all hands, sunk by the $FROMCOUNTRY_ADJ$ $PRIDE_SINKER$. This is a stinging blow to our morale.;;;;;;;;;;;;;x
+EVTOPTA401;Damn!;;;;;;;;;;;;;x
+TS_TECH;Research;;;;;;;;;;;;;x
+TS_OUR;Our;;;;;;;;;;;;;x
+TS_THEIR;Their;;;;;;;;;;;;;x
+COOP_LABEL;Allied Objectives;;;;;;;;;;;;;x
+TS_NO_SELECTED;Select a technology category to share. The receiver will use your ability in the field to boost their own research.\nWill automatically cancel if they no longer are at a lower level.;;;;;;;;;;;;;x
+TS_SELECTED;Accept to share your level in §Y$TECH$§W with §Y$COUNTRY$§W. This costs §Y$COST$§W diplomatic point and uses §Y$LEADERSHIP$§W leadership.;;;;;;;;;;;;;x
+SHARE_TECHTITLE;Share Technology;;;;;;;;;;;;;x
+SHARE_TECH_DESC;Share theoretical knowledge in a field with this country.;;;;;;;;;;;;;x
+CANCEL_SHARE_TECH_DESC;Stop sharing theoretical knowledge with country.;;;;;;;;;;;;;x
+CANCEL_SHARE_TECHTITLE;Stop Sharing Technology;;;;;;;;;;;;;x
+CANCEL_SHARE_TECH_INFO;Do you want to stop sharing your §Y$TECH$§W knowledge with §Y$COUNTRY$?;;;;;;;;;;;;;x
+CANCEL_SHARE_TECH_INFO_NO;Do you want to stop sharing your theoretical knowledge with §Y$COUNTRY$?;;;;;;;;;;;;;x
+SHARE_TECH_TOOLTIP;Sharing §Y$TECH$§W with §Y$COUNTRY$§W: §R-$COST$§W;;;;;;;;;;;;;x
+TW_SKILL_SHARE;§Y$COUNTRY$§W is sharing their technological level in this field with us.\nTheir level: §G$THEIR$§W\nOur level: §Y$OUR$§W;;;;;;;;;;;;;x
+CANNOT_AFFORD;We cannot afford the associated costs of enacting this law;;;;;;;;;;;;;x
+UNIT_CAN_UPGRADE_TO;Click to upgrade this unit to:§Y;;;;;;;;;;;;;x
+PEN_UPGRADE;This unit is an upgrade. It is deployed with §Y$EXPERIENCE$%§W experience.;;;;;;;;;;;;;x
+# Faction Aims;;;;;;;;;;;;;;x
+# AXIS;;;;;;;;;;;;;;x
+axis_italy;Italy is an Axis member;;;;;;;;;;;;;x
+axis_spain;Spain is an Axis member;;;;;;;;;;;;;x
+axis_turkey;Turkey is an Axis member;;;;;;;;;;;;;x
+axis_sweden;Axis controls Sweden;;;;;;;;;;;;;x
+axis_portugal;Portugal is an Axis member;;;;;;;;;;;;;x
+axis_vichy;Vichy France is an Axis member;;;;;;;;;;;;;x
+ax_control_moskva;Axis controls Moskva;;;;;;;;;;;;;x
+ax_control_stalingrad;Axis controls Stalingrad;;;;;;;;;;;;;x
+ax_control_leningrad;Axis controls Leningrad;;;;;;;;;;;;;x
+ax_control_kyiv;Axis controls Kyiv;;;;;;;;;;;;;x
+ax_control_baki;Axis controls Baki;;;;;;;;;;;;;x
+ax_control_london;Axis controls London;;;;;;;;;;;;;x
+ax_control_paris;Axis controls Paris;;;;;;;;;;;;;x
+ax_control_suez;Axis controls the Suez Canal;;;;;;;;;;;;;x
+ax_control_gibraltar;Axis controls Gibraltar;;;;;;;;;;;;;x
+ax_control_baghdad;Axis controls Baghdad;;;;;;;;;;;;;x
+ax_control_malta;Axis controls Malta;;;;;;;;;;;;;x
+ax_control_ploiesti;Axis controls Ploiesti;;;;;;;;;;;;;x
+ax_control_beograde;Axis controls Beograd;;;;;;;;;;;;;x
+ax_control_archangelsk;Axis controls Archangelsk;;;;;;;;;;;;;x
+ax_control_singapore;Axis controls Singapore;;;;;;;;;;;;;x
+ax_control_honolulu;Axis controls Honolulu;;;;;;;;;;;;;x
+ax_control_manila;Axis controls Manila;;;;;;;;;;;;;x
+ax_control_batavia;Axis controls Batavia;;;;;;;;;;;;;x
+ax_control_shanghai;Axis controls Shanghai;;;;;;;;;;;;;x
+ax_control_sydney;Axis controls Sydney;;;;;;;;;;;;;x
+ax_control_chongqing;Axis controls Chongqing;;;;;;;;;;;;;x
+ax_control_port_moresby;Axis controls Port Moresby;;;;;;;;;;;;;x
+ax_control_vladivostok;Axis controls Vladivostok;;;;;;;;;;;;;x
+ax_control_delhi;Axis controls Delhi;;;;;;;;;;;;;x
+operation_sealion;Operation Sealion;;;;;;;;;;;;;x
+operation_barbarossa;Operation Barbarossa;;;;;;;;;;;;;x
+operation_tannenbaum;Operation Tannenbaum;;;;;;;;;;;;;x
+# ALLIES;;;;;;;;;;;;;;x
+allied_usa;USA is an Allied member;;;;;;;;;;;;;x
+neutral_luxembourg;Luxembourg is neither Axis nor Comintern;;;;;;;;;;;;;x
+neutral_paris;Paris is neither Axis nor Comintern;;;;;;;;;;;;;x
+neutral_bruxelles;Bruxelles is neither Axis nor Comintern;;;;;;;;;;;;;x
+neutral_italy;Italy is neither Axis nor Comintern;;;;;;;;;;;;;x
+neutral_amsterdam;Amsterdam is neither Axis nor Comintern;;;;;;;;;;;;;x
+neutral_berlin;Berlin is neither Axis nor Comintern;;;;;;;;;;;;;x
+allied_turkey;The Allies control Turkey;;;;;;;;;;;;;x
+allied_canada;Canada is an Allied member;;;;;;;;;;;;;x
+allied_france;France is an Allied member;;;;;;;;;;;;;x
+allied_poland;Poland is an Allied member;;;;;;;;;;;;;x
+allied_belgium;Belgium is an Allied member;;;;;;;;;;;;;x
+allied_sweden;Sweden is an Allied member;;;;;;;;;;;;;x
+allied_greece;Greece is an Allied member;;;;;;;;;;;;;x
+allied_norway;Norway is an Allied member;;;;;;;;;;;;;x
+operation_overlord;Operation Overlord;;;;;;;;;;;;;x
+allied_romania;Romania is an Allied member;;;;;;;;;;;;;x
+allied_bulgaria;Bulgaria is an Allied member;;;;;;;;;;;;;x
+neutral_japan;Japan is not Axis nor Comintern;;;;;;;;;;;;;x
+neutral_switzerland;Switzerland is not Axis nor Comintern;;;;;;;;;;;;;x
+operation_torch;Operation Torch;;;;;;;;;;;;;x
+operation_zeppelin;Operation Zeppelin;;;;;;;;;;;;;x
+# COMINTERN;;;;;;;;;;;;;;x
+puppet_poland;Poland is a Comintern Puppet;;;;;;;;;;;;;x
+puppet_finland;Finland is a Comintern Puppet;;;;;;;;;;;;;x
+puppet_sweden;The Comintern controls Sweden;;;;;;;;;;;;;x
+puppet_romania;Romania is a Comintern Puppet;;;;;;;;;;;;;x
+puppet_hungary;Hungary is a Comintern Puppet;;;;;;;;;;;;;x
+puppet_bulgaria;Bulgaria is a Comintern Puppet;;;;;;;;;;;;;x
+comintern_yugoslavia;Yugoslavia is part of the Comintern;;;;;;;;;;;;;x
+comintern_albania;Albania is part of the Comintern;;;;;;;;;;;;;x
+comintern_east_germany;East Germany is part of the Comintern;;;;;;;;;;;;;x
+comintern_denmark;Denmark is part of the Comintern;;;;;;;;;;;;;x
+comintern_norway;Norway is part of the Comintern;;;;;;;;;;;;;x
+comintern_manchukuo;Manchukuo is part of the Comintern;;;;;;;;;;;;;x
+comintern_korea;Korea is part of the Comintern;;;;;;;;;;;;;x
+comintern_greece;Greece is part of the Comintern;;;;;;;;;;;;;x
+occupied_estonia;Estonia is occupied by the Comintern;;;;;;;;;;;;;x
+occupied_lithuania;Lithuania is occupied by Comintern;;;;;;;;;;;;;x
+occupied_latvia;Latvia is occupied by the Comintern;;;;;;;;;;;;;x
+com_control_istanbul;The Comintern controls Istanbul;;;;;;;;;;;;;x
+comintern_turkey;Turkey is part of the Comintern;;;;;;;;;;;;;x
+com_control_frankfurt;The Comintern controls Frankfurt;;;;;;;;;;;;;x
+com_control_munchen;The Comintern controls München;;;;;;;;;;;;;x
+com_control_tokyo;The Comintern controls Tokyo;;;;;;;;;;;;;x
+com_control_sapporo;The Comintern controls Sapporo;;;;;;;;;;;;;x
+com_control_hongkong;The Comintern controls Hong Kong;;;;;;;;;;;;;x
+com_control_karelia;The Comintern controls Karelia;;;;;;;;;;;;;x
+comintern_spain;Spain is part of the Comintern;;;;;;;;;;;;;x
+comintern_czechoslovakia;Czechoslovakia is part of the Comintern;;;;;;;;;;;;;x
+comintern_mexico;Mexico is part of the Comintern;;;;;;;;;;;;;x
+operation_bagration;Operation Bagration;;;;;;;;;;;;;x
+operation_august_storm;Operation August Storm;;;;;;;;;;;;;x
+# Regions;;;;;;;;;;;;;;x
+polish_germany_region;West Prussia Region;;;;;;;;;;;;;x
+khabarovskiy_kray_region;Khabarovskiy Kray;;;;;;;;;;;;;x
+leningrad_oblast;Leningrad Oblast;;;;;;;;;;;;;x
+bismarck_sea_region;Bismarck Sea;;;;;;;;;;;;;x
+papua_new_guinea_sea;Papua New Guinea;;;;;;;;;;;;;x
+maldives_ocean;Maldives Ocean;;;;;;;;;;;;;x
+western_australia_sea;Western Australia Sea;;;;;;;;;;;;;x
+caribbean_ocean;Caribbean Ocean;;;;;;;;;;;;;x
+skagerrak_kattegatt;Skagerrak and Kattegatt ;;;;;;;;;;;;;x
+philippines_sea;Philippines Sea;;;;;;;;;;;;;x
+coral_sea;Coral Sea;;;;;;;;;;;;;x
+northern_philippines_sea;Northern Philippines Sea;;;;;;;;;;;;;x
+river_plate;River Plate;;;;;;;;;;;;;x
+denmark_strait;Denmark Strait;;;;;;;;;;;;;x
+barents_sea;Barents Sea;;;;;;;;;;;;;x
+english_channel;English Channel;;;;;;;;;;;;;x
+ceylon_sea;Ceylon Sea;;;;;;;;;;;;;x
+solomon_sea;Solomon Sea;;;;;;;;;;;;;x
+makassar_strait;Makassar Strait;;;;;;;;;;;;;x
+UPGRADE_CANCEL;Cancel;;;;;;;;;;;;;x
+TECH_AUTOMATED;Research AI;;;;;;;;;;;;;x
+LEADERSHIP_AUTOMATED;Slider AI;;;;;;;;;;;;;x
+SURRENDER_INHERIT;§Y$WHO$§W Capitulates\n;;;;;;;;;;;;;x
+BUILDING_LOWER_THAN; lower than ;;;;;;;;;;;;;x
+BUILDING_AT_LEAST; at least ;;;;;;;;;;;;;x
+MAPMODE_15;Air Mapmode;;;;;;;;;;;;;x
+MAPMODE_16;Naval Mapmode;;;;;;;;;;;;;x
+AIR_TOOLTIP_BOMBING;There have been §Y$NUM$§W bombings in the province during the past week.;;;;;;;;;;;;;x
+AIR_TOOLTIP_DOGFIGHT;There have been §Y$NUM$§W air battles in the province during the past week.;;;;;;;;;;;;;x
+HAVE_NO_BLOCKADE;not under blockade;;;;;;;;;;;;;x
+HAVE_BLOCKADE_IN;under blockade;;;;;;;;;;;;;x
+NAVAL_TOOLTIP_RAIDS;We have sunk §Y$NUM$§W enemy convoys in the province during the past week.;;;;;;;;;;;;;x
+NAVAL_TOOLTIP_CONVOYS_SUNK;The enemy has sunk §Y$NUM$§W of our convoys in the province during the past week.;;;;;;;;;;;;;x
+TOOLOWINFRA;Cannot be supplied due to lack of Infrastructure;;;;;;;;;;;;;x
+CANCELNAP_TOO_SOON_DESC;Non-Aggression Pacts cannot be broken for the first §Y$MONTHS$§W months.;;;;;;;;;;;;;x
+CANCELNAP_TOO_LOW_BALANCE;We need §Y$LIMIT_PERC$%§W of their brigades along our common borders. We currently have §Y$CURR_PERC$%§W.;;;;;;;;;;;;;x
+SM_COUNTER_SCALE;Counter hierarchy scale;;;;;;;;;;;;;x
+SM_HIERARCHY;Show hierarchy on map;;;;;;;;;;;;;x
+END_VICTORY_CONDITIONS;$NUM$ of $TOTAL$ Victory Conditions;;;;;;;;;;;;;x
+END_VICTORY_POINTS;Victory Points: $NUM$;;;;;;;;;;;;;x
+WORLD_ORDER;New World Order!;;;;;;;;;;;;;x
+STRATEGIC_VICTORY;Strategic Victory!;;;;;;;;;;;;;x
+OPERATIONAL_VICTORY;Operational Victory!;;;;;;;;;;;;;x
+TACTICAL_VICTORY;Tactical Victory!;;;;;;;;;;;;;x
+STALEMATE;Stalemate;;;;;;;;;;;;;x
+STRATEGIC_DEFEAT;Strategic Defeat!;;;;;;;;;;;;;x
+OPERATIONAL_DEFEAT;Operational Defeat!;;;;;;;;;;;;;x
+TACTICAL_DEFEAT;Tactical Defeat!;;;;;;;;;;;;;x
+SM_ARCADE_MODE;Arcade Mode;;;;;;;;;;;;;x
+AMOUNT_OF_BRIGADES_IS_NOT_TRIGGER;§Y$COUNTRY$§W number of brigades is not §Y$VALUE$§W.\n;;;;;;;;;;;;;x
+AMOUNT_OF_BRIGADES_IS_ATLEAST_TRIGGER;§Y$COUNTRY$§W Number of brigades is at least §Y$VALUE$§W.\n;;;;;;;;;;;;;x
+MODIFIER_REINFORCEMENT_BONUS;Reinforcement Bonus;;;;;;;;;;;;;x
+WEEKLY;Weekly;;;;;;;;;;;;;x
+NAVAL_TOOLTIP_RAIDER_ATTACKED;We have attacked enemy raiders §Y$NUM$§W times in the province during the past week.;;;;;;;;;;;;;x
+NAVAL_TOOLTIP_RAIDER_DEFENDED;The enemy have attacked our raiders §Y$NUM$§W times in the province during the past week.;;;;;;;;;;;;;x
+BM_POOR_SCREEN_PENALTY;Poor Screen Penalty;;;;;;;;;;;;;x
+BM_POOR_SCREEN_PENALTY_desc;Capital ships need a proper screen of lighter escort ships to defend against submarines and naval bombers.;;;;;;;;;;;;;x
+BM_SURPRISE_BONUS;Surprise Bonus;;;;;;;;;;;;;x
+BM_SURPRISE_BONUS_desc;Some of our units enjoy a temporary attack bonus against the enemy.;;;;;;;;;;;;;x
+civil_war;Civil War;;;;;;;;;;;;;x
+civil_war_desc;This is a Civil War - no repressive occupation policy is necessary.;;;;;;;;;;;;;x
+chinese_civil_war;Civil War;;;;;;;;;;;;;x
+civil_war_destruction_SPR;Civil War Fallout;;;;;;;;;;;;;x
+civil_war_destruction_SPA;Civil War Fallout;;;;;;;;;;;;;x
+civil_war_setup;Crush the separatists of $RECIPIENT$!;;;;;;;;;;;;;x
+TOTAL_NUM_OF_SHIPS_LESS;Total ships fewer than ;;;;;;;;;;;;;x
+TOTAL_NUM_OF_SHIPS_MORE;Total ships at least ;;;;;;;;;;;;;x
+TOTAL_NUM_OF_PLANES_LESS;Total planes fewer than ;;;;;;;;;;;;;x
+TOTAL_NUM_OF_PLANES_MORE;Total planes at least ;;;;;;;;;;;;;x
+FACTION_PROGRESS_LESS;Faction Progress less than ;;;;;;;;;;;;;x
+FACTION_PROGRESS_MORE;Faction Progress at least ;;;;;;;;;;;;;x
+TOTAL_NUM_OF_CONVOYS_LESS;Total convoys fewer than ;;;;;;;;;;;;;x
+TOTAL_NUM_OF_CONVOYS_MORE;Total convoys at least ;;;;;;;;;;;;;x
+TOTAL_SUNK_BY_US_LESS;Total sunk ships fewer than;;;;;;;;;;;;;x
+TOTAL_SUNK_BY_US_MORE;Total sunk ships at least ;;;;;;;;;;;;;x
+TOTAL_LOST_SHIPS_LESS;Total lost ships fewer than;;;;;;;;;;;;;x
+TOTAL_LOST_SHIPS_MORE;Total lost ships at least ;;;;;;;;;;;;;x
+TOTAL_IC_LESS;Total IC less than ;;;;;;;;;;;;;x
+TOTAL_IC_MORE;Total IC at least ;;;;;;;;;;;;;x
+TOTAL_CONVOY_IMPACT_LESS;Strategic Convoy Impact less than ;;;;;;;;;;;;;x
+TOTAL_CONVOY_IMPACT_MORE;Strategic Convoy Impact at least ;;;;;;;;;;;;;x
+TOTAL_ALLIED_IMPACT_LESS;Strategic Allied Impact less than ;;;;;;;;;;;;;x
+TOTAL_ALLIED_IMPACT_MORE;Strategic Allied Impact at least ;;;;;;;;;;;;;x
+TOTAL_BOMB_IMPACT_LESS;Strategic Bombing Impact less than ;;;;;;;;;;;;;x
+TOTAL_BOMB_IMPACT_MORE;Strategic Bombing Impact at least ;;;;;;;;;;;;;x
+TOTAL_SEA_BATTLES_LESS;Ongoing Sea Battles fewer than;;;;;;;;;;;;;x
+TOTAL_SEA_BATTLES_MORE;Ongoing Sea Battles at least ;;;;;;;;;;;;;x
+TOTAL_LAND_OFFENSIVES_LESS;Ongoing Land Offensives fewer than;;;;;;;;;;;;;x
+TOTAL_LAND_OFFENSIVES_MORE;Ongoing Land Offensives at least ;;;;;;;;;;;;;x
+TOTAL_BOMBINGS_LESS;Ongoing Bombings fewer than;;;;;;;;;;;;;x
+TOTAL_BOMBINGS_MORE;Ongoing Bombings at least ;;;;;;;;;;;;;x
+TOTAL_LAND_DEFENSE_BATTLES_LESS;Ongoing Land Defenses fewer than;;;;;;;;;;;;;x
+TOTAL_LAND_DEFENSE_BATTLES_MORE;Ongoing Land Defenses at least ;;;;;;;;;;;;;x
+LAND_BATTLES_FOUGHT_LESS;Land Battles Fought fewer than;;;;;;;;;;;;;x
+LAND_BATTLES_FOUGHT_MORE;Land Battles Fought at least ;;;;;;;;;;;;;x
+AIR_BATTLES_FOUGHT_LESS;Air Battles Fought fewer than;;;;;;;;;;;;;x
+AIR_BATTLES_FOUGHT_MORE;Air Battles Fought at least ;;;;;;;;;;;;;x
+NAVAL_BATTLES_FOUGHT_LESS;Naval Battles Fought fewer than;;;;;;;;;;;;;x
+NAVAL_BATTLES_FOUGHT_MORE;Naval Battles Fought at least ;;;;;;;;;;;;;x
+NO_FACTION;No Faction;;;;;;;;;;;;;x
+COMBAT_RETREAT;Retreat all your units from combat.;;;;;;;;;;;;;x
+OOB_UNDER_COMMAND;Total under command:\n;;;;;;;;;;;;;x
+NUM_SHIPS;Fleet(s);;;;;;;;;;;;;x
+NUM_WINGS;Squadron(s);;;;;;;;;;;;;x
+NUM_UNKNOWNS;Unknown(s);;;;;;;;;;;;;x
+UTM_NO_INFRA;§YToo low Infrastructure§W;;;;;;;;;;;;;x
+SM_UNIT_NAMES;Counters show unit names;;;;;;;;;;;;;x
+VC_BUTTON_TOOLTIP;Victory Conditions;;;;;;;;;;;;;x
+STRATEGIC_EFFECT_BUTTON_TOOLTIP;Strategic Effects;;;;;;;;;;;;;x
+VC_FACTION_HEADER;$FACTION$ Victory Conditions;;;;;;;;;;;;;x
+STANDARD_MODE;Normal;;;;;;;;;;;;;x
+ARCADE_MODE;Arcade;;;;;;;;;;;;;x
+FE_ARCADE;Game Mode;;;;;;;;;;;;;x
+SHORTCUT;§WShortcut: §Y;;;;;;;;;;;;;x
+TECH_DC_TO_START;§WDouble click to start research.;;;;;;;;;;;;;x
+TECH_DC_TO_STOP;§WDouble click to cancel research.;;;;;;;;;;;;;x

@@ -1,0 +1,1157 @@
+guiTypes = {
+	windowType = {
+		name = "topcolor_diplomacy"
+		backGround =""
+		position = { x=0 y=0 }
+		size = { x=1120 y=768 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = "0"
+		verticalBorder = ""
+		fullScreen = no
+		orientation="UPPER_LEFT"
+		iconType = {
+			name = "topcolor_icon"
+			spriteType = "GFX_bi_blank"
+			position = { x=0 y=-195 }
+			orientation = "LOWER_LEFT"
+		}
+	}
+
+	# Main window
+	windowType = {
+		name = "country_diplomacy"
+		backGround =""
+		position = { x = 0 y = 97 }
+		size = { x = 1214 y = 971 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = "0"
+		verticalBorder = ""
+		fullScreen = no
+		orientation="UPPER_LEFT"
+		iconType = {
+			name ="bg_mainshadow"
+			spriteType = "GFX_bi_blank"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_countryskin"
+			spriteType = "GFX_country_bg"
+			position = { x = -66 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_diplomacy"
+			spriteType = "GFX_bi_dip_page"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		# CGM image (hide for normal)
+		iconType = {
+			name ="cgm_diplo_bg"
+			spriteType = "GFX_cgm_diplo_bg"
+			position = { x = 0 y = 0 }
+		}
+		# DRIFT
+		instantTextBoxType = {
+			name = "drift_label"
+			position = { x = 822 y = 907 }
+			textureFile = ""
+			font = "Arial12_alpha"
+			borderSize = {x = 0 y = 4}
+			text = ""
+			maxWidth = 300
+			maxHeight = 64
+			format = centre
+		}
+		listboxType = {
+			name ="drift_list"
+			position = { x = 812 y = 905 }
+			backGround=""
+			size = { x = 388 y = 50 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "bi_list_slider"
+			borderSize = {x = 4 y = 4 }
+			offset = { x=0 y = 0 }
+		}
+		guiButtonType = {
+			name = "close_button"
+			position = { x = 1146 y = 19 }
+			quadTextureSprite = "GFX_bi_dip_close"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12_bold_black"
+			orientation = "UPPER_LEFT"
+			shortcut = "ESCAPE"
+		}
+		textBoxType = {
+			name = "headline_diplo"
+			position = { x = 88 y = 12 }
+			textureFile = ""
+			font = "bi_head"
+			borderSize = {x = 0 y = 4}
+			text = "headline_diplo"
+			maxWidth = 600
+			maxHeight = 48
+			format = left
+		}
+		instantTextBoxType = {
+			name = "automation_setting"
+			position = { x = 970 y = 25 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = {x = 0 y = 4}
+			text = "Expert"
+			maxWidth = 134
+			maxHeight = 20
+			format = centre
+		}
+		guiButtonType = {
+			name ="mode_arrow_left"
+			quadTextureSprite = "GFX_bi_option_prev"
+			position = { x = 950 y = 21 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="mode_arrow_right"
+			quadTextureSprite = "GFX_bi_option_next"
+			position = { x = 1108 y = 21 }
+			orientation = "UPPER_LEFT"
+		}
+		# ALIGNMENT SORTBUTTONS
+		windowType = {
+			name = "alignment"
+			backGround =""
+			position = { x = 0 y = 0 }
+			size = { x = 1214 y = 971 }
+			moveable = 0
+			dontRender = ""
+			horizontalBorder = "0"
+			verticalBorder = ""
+			fullScreen = no
+			orientation="UPPER_LEFT"
+			guiButtonType = {
+				name = "self_button"
+				position = { x = 656 y = 363 }
+				quadTextureSprite ="GFX_bi_dip_filter"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+				buttonText = "DIP_SELF"
+				buttonFont = "bi_mono"
+			}
+			guiButtonType = {
+				name = "majors_button"
+				position = { x = 656 y = 388 }
+				quadTextureSprite ="GFX_bi_dip_filter"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+				buttonText = "DIP_MAJORS"
+				buttonFont = "bi_mono"
+			}
+			guiButtonType = {
+				name = "neighbours_button"
+				position = { x = 656 y = 413 }
+				quadTextureSprite ="GFX_bi_dip_filter"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+				buttonText = "DIP_NEIGHBOURS"
+				buttonFont = "bi_mono"
+			}
+			guiButtonType = {
+				name = "unaligned_button"
+				position = { x = 656 y = 438 }
+				quadTextureSprite ="GFX_bi_dip_filter"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+				buttonText = "DIP_UNALIGNED"
+				buttonFont = "bi_mono"
+			}
+			guiButtonType = {
+				name = "all_button"
+				position = { x = 656 y = 463 }
+				quadTextureSprite ="GFX_bi_dip_filter"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+				buttonText = "DIP_ALL"
+				buttonFont = "bi_mono"
+			}
+		}
+		# COUNTRIES LIST #
+		listboxType = {
+			name ="country_listbox"
+			position = { x = 22 y = 130 }
+			backGround=""
+			size = { x = 322 y = 825 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "bi_list_slider"
+			borderSize = {x = 0 y = 0}
+		}
+		guiButtonType = {
+			name = "sortby_name_button"
+			position = { x = 40 y = 106 }
+			quadTextureSprite ="GFX_bi_dip_sort"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "DIP_NAME_TITLE"
+			buttonFont = "bi_mono"
+		}
+		guiButtonType = {
+			name = "sortby_threat_button"
+			position = { x = 136 y = 106 }
+			quadTextureSprite ="GFX_bi_dip_sort"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "DIP_THREAT_TITLE"
+			buttonFont = "bi_mono"
+		}
+		guiButtonType = {
+			name = "sortby_energy_button"
+			position = { x = 228 y = 110 }
+			quadTextureSprite ="GFX_icon_energy_mini"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = ""
+		}
+		guiButtonType = {
+			name = "sortby_metal_button"
+			position = { x = 243 y = 110 }
+			quadTextureSprite ="GFX_icon_metal_mini"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = ""
+		}
+		guiButtonType = {
+			name = "sortby_raremet_button"
+			position = { x = 258 y = 110 }
+			quadTextureSprite ="GFX_icon_raremat_mini"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = ""
+		}
+		guiButtonType = {
+			name = "sortby_oil_button"
+			position = { x = 273 y = 110 }
+			quadTextureSprite ="GFX_icon_oil_mini"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = ""
+		}
+		guiButtonType = {
+			name = "sortby_supplies_button"
+			position = { x = 288 y = 110 }
+			quadTextureSprite ="GFX_icon_supplies_mini"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = ""
+		}
+		guiButtonType = {
+			name = "sortby_fuel_button"
+			position = { x = 303 y = 110 }
+			quadTextureSprite ="GFX_icon_fuel_mini"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = ""
+		}
+		guiButtonType = {
+			name = "sortby_money_button"
+			position = { x = 318 y = 110 }
+			quadTextureSprite ="GFX_icon_money_mini"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = ""
+		}
+		# Auto Trade #
+		checkboxType = {
+			name = "trade_automate_checkbox"
+			position = { x = 1024 y = 516 }
+			quadTextureSprite ="GFX_bi_checkbox"
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "trade_automate_checkbox_label"
+			position = { x = 1050 y = 518 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = {x = 4 y = 4}
+			text = "AUTOMATE_TRADE"
+			maxWidth = 140
+			maxHeight = 22
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		# Diplomacy Actions #
+		listboxType = {
+			name ="diploaction_list"
+			position = { x = 812 y = 549 }
+			backGround=""
+			size = { x = 388 y = 302 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "bi_list_slider"
+			borderSize = {x = 0 y = 0}
+		}
+		# Decision List #
+		listboxType = {
+			name ="decisions_listbox"
+			position = { x = 346 y = 795 }
+			backGround=""
+			size = { x = 444 y = 160 }
+			orientation = "UPPER_LEFT"
+			spacing = 1
+			scrollbartype = "bi_list_slider"
+			borderSize = {x = 10 y = 10}
+			offset = {x = 0 y = 1 }
+		}
+		# Country information subwindow
+		windowType = {
+			name = "country_info"
+			backGround=""
+			position = { x = 812 y = 105 }
+			size = { x = 388 y = 392 }
+			moveable = 0
+			dontRender = ""
+			horizontalBorder= ""
+			verticalBorder= ""
+			fullScreen = no
+			orientation = "UPPER_LEFT"
+			iconType = {
+				name ="country_flag"
+				spriteType = "GFX_thinshield"
+				position = { x = 12 y = 10 }
+				orientation = "UPPER_LEFT"
+				rotation = "0"
+				scale= 1
+			}
+			iconType = {
+				name ="faction_symbol_icon"
+				spriteType = "GFX_icon_factions_small"
+				position = { x = 345 y = 47 }
+				orientation = "UPPER_LEFT"
+				scale = 1
+			}
+			textBoxType = {
+				name = "label_nation"
+				position = { x = 88 y = -2 }
+				textureFile = ""
+				font = "bi_nation"
+				borderSize = { x=4 y=4 }
+				text = " "
+				maxWidth = 290
+				maxHeight = 58
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+			textBoxType = {
+				name = "ruler_label"
+				position = { x = 0 y = 0 }
+				textureFile = ""
+				font = "Arial12_bold"
+				borderSize = {x = 4 y = 4}
+				text = ""
+				maxWidth = 256
+				maxHeight = 32
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+			textBoxType = {
+				name = "ruler_value"
+				position = { x = 94 y = 57 }
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = { x=4 y=4 }
+				text = "party"
+				maxWidth = 236
+				maxHeight = 22
+				fixedsize = yes
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+			iconType = {
+				name ="surrender_progress"
+				spriteType = "bi_dip_surrender"
+				position = { x = 12 y = 84 }
+				orientation = "UPPER_LEFT"
+			}
+			#Infobox above info/relations/wargoals button#
+			textBoxType = {
+				name = "label_relation"
+				position = { x = 12 y = 102 }
+				textureFile = ""
+				font = "bi_mono"
+				borderSize = {x = 4 y = 4}
+				text = "DIP_CURRENT_RELATION"
+				maxWidth = 260
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+			textBoxType = {
+				name = "label_relation_value"
+				position = { x = 290 y = 101 }
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 4 y = 4}
+				text = "0"
+				maxWidth = 76
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = right
+			}
+			textBoxType = {
+				name = "label_threat_us"
+				position = { x = 12 y = 124 }
+				textureFile = ""
+				font = "bi_mono"
+				borderSize = {x = 4 y = 4}
+				text = "DIP_THREAT_US"
+				maxWidth = 260
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+			textBoxType = {
+				name = "label_threat_us_value"
+				position = { x = 290 y = 123 }
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 4 y = 4}
+				text = "0"
+				maxWidth = 76
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = right
+			}
+			textBoxType = {
+				name = "label_threat_them"
+				position = { x = 12 y = 146 }
+				textureFile = ""
+				font = "bi_mono"
+				borderSize = {x = 4 y = 4}
+				text = "DIP_THREAT_THEM"
+				maxWidth = 260
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+			textBoxType = {
+				name = "label_threat_them_value"
+				position = { x = 290 y = 145 }
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 4 y = 4}
+				text = "0"
+				maxWidth = 76
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = right
+			}
+			textBoxType = {
+				name = "label_neutrality"
+				position = { x = 12 y = 168 }
+				textureFile = ""
+				font = "bi_mono"
+				borderSize = {x = 4 y = 4}
+				text = "DIP_NEUTRALITY"
+				maxWidth = 260
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+			textBoxType = {
+				name = "label_neutrality_value"
+				position = { x = 290 y = 167 }
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 4 y = 4}
+				text = "0"
+				maxWidth = 76
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = right
+			}
+			textBoxType = {
+				name = "label_our_neutrality"
+				position = { x = 12 y = 190 }
+				textureFile = ""
+				font = "bi_mono"
+				borderSize = {x = 4 y = 4}
+				text = "DIP_OUR_NEUTRALITY"
+				maxWidth = 260
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+			textBoxType = {
+				name = "label_our_neutrality_value"
+				position = { x = 290 y = 189 }
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 4 y = 4}
+				text = "0"
+				maxWidth = 76
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = right
+			}
+			# threat
+			textBoxType = {
+				name = "label_highest_threat"
+				position = { x = 12 y = 212 } #was 4 89
+				textureFile = ""
+				font = "bi_mono"
+				borderSize = {x = 4 y = 4}
+				text = "DIP_HIGHEST_THREAT"
+				maxWidth = 260
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = left
+			}
+			textBoxType = {
+				name = "label_highest_threat_value"
+				position = { x = 264 y = 211 }
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 4 y = 4}
+				text = "0"
+				maxWidth = 76
+				maxHeight = 22
+				orientation = "UPPER_LEFT"
+				format = right
+			}
+			iconType = {
+				name ="highest_threat_flag"
+				spriteType = "GFX_flag_tiny"
+				position = { x = 346 y = 214 }
+				orientation = "UPPER_LEFT"
+			}
+			# # # #
+			listboxType = {
+				name ="diplostatus_list"
+				position = { x = 26 y = 284 }
+				backGround=""
+				size = { x = 346 y = 98 }
+				orientation = "UPPER_LEFT"
+				spacing = -2 # affects nothing
+				scrollbartype = "bi_list_slider"
+				borderSize = {x = 0 y = 0 }
+				offset = { x=0 y = -14 } # fuck you PDX, hardcode your ass
+			}
+			#RELATIONLIST
+			windowType = {
+				name = "relation_list_window"
+				backGround=""
+				position = { x = 12 y = 278 }
+				size = { x = 364 y = 104 }
+				moveable = 0
+				dontRender = ""
+				horizontalBorder= ""
+				verticalBorder= ""
+				fullScreen = no
+				guiButtonType = {
+					name = "sortby_nation_button"
+					position = { x = 0 y = 4 }
+					quadTextureSprite ="GFX_bi_dip_sort"
+					tooltip = ""
+					tooltipText =""
+					delayedTooltipText = ""
+					buttonText = "DOMESTIC_NATION"
+					buttonFont = "bi_mono"
+				}
+				guiButtonType = {
+					name = "sortby_relation_button"
+					position = { x = 236 y = 4 }
+					quadTextureSprite ="GFX_bi_dip_sort"
+					tooltip = ""
+					tooltipText =""
+					delayedTooltipText = ""
+					buttonText = "DOMESTIC_RELATION"
+					buttonFont = "bi_mono"
+				}
+				listboxType = {
+					name ="domestictext_relationlist"
+					position = { x = 12 y = 30 }
+					backGround=""
+					size = { x = 344 y = 72 }
+					orientation = "UPPER_LEFT"
+					#horizontal = 0
+					spacing = 0
+					scrollbartype = "bi_list_slider"
+					borderSize = {x = 0 y = 0}
+					offset = { x=0 y = -6 } # AND THIS FUCKING THING WORKS NP?!
+				}
+			}
+			# goals #
+			windowType = {
+				name = "goal_list_window"
+				backGround=""
+				position = { x = 12 y = 278 }
+				size = { x = 364 y = 104 }
+				moveable = 0
+				dontRender = ""
+				horizontalBorder= ""
+				verticalBorder= ""
+				fullScreen = no
+				iconType = {
+					name ="label_bg1"
+					spriteType = "GFX_bi_blank"
+					position = { x = 0 y = 4 }
+					orientation = "UPPER_LEFT"
+				}
+				iconType = {
+					name ="label_bg2"
+					spriteType = "GFX_bi_blank"
+					position = { x = 0 y = 54 }
+					orientation = "UPPER_LEFT"
+				}
+				instantTextBoxType = {
+					name = "our_label"
+					position = { x = 8 y = 6 }
+					textureFile = ""
+					font = "bi_mono"
+					borderSize = {x = 4 y = 0}
+					text = "OUR_GOALS"
+					maxWidth = 300
+					maxHeight = 16
+					fixedsize = yes
+					orientation = "UPPER_LEFT"
+				}
+				OverlappingElementsBoxType = {
+					name = "goals_by_us"
+					position = { x = 8 y = 20 } #x = 0 y = 65
+					size = { x = 348 y = 32 }
+					orientation = "UPPER_LEFT"
+					format = left
+					spacing = 1
+				}
+				instantTextBoxType = {
+					name = "their_label"
+					position = { x = 8 y = 56 }
+					textureFile = ""
+					font = "bi_mono"
+					borderSize = {x = 4 y = 0}
+					text = "GOALS_VS_US"
+					maxWidth = 300
+					maxHeight = 16
+					fixedsize = yes
+					orientation = "UPPER_LEFT"
+				}
+				OverlappingElementsBoxType = {
+					name = "goals_at_us"
+					position = { x = 8 y = 70 }
+					size = { x = 348 y = 32 }
+					orientation = "UPPER_LEFT"
+					format = left
+					spacing = 1
+				}
+			}
+			guiButtonType = {
+				name = "toggle_diploview_button_country"
+				position = { x = 12 y = 244 } #x=-4 y = 164
+				quadTextureSprite ="GFX_bi_dip_tab"
+			}
+			guiButtonType = {
+				name = "toggle_diploview_button_relation"
+				position = { x = 134 y = 244 } # x=67 y = 164
+				quadTextureSprite ="GFX_bi_dip_tab"
+			}
+			guiButtonType = {
+				name = "toggle_diploview_button_goals"
+				position = { x = 256 y = 244 } #x=138 y = 164
+				quadTextureSprite ="GFX_bi_dip_tab"
+			}
+			instantTextBoxType = {
+				name = "info_label"
+				position = { x = 12 y = 251 } #x=-5 y=168
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 0 y = 0}
+				text = "DIPLO_INFO"
+				maxWidth = 118
+				maxHeight = 18
+				fixedsize = yes
+				format = centre
+				orientation = "UPPER_LEFT"
+			}
+			instantTextBoxType = {
+				name = "relation_label"
+				position = { x = 134 y = 251 } #x=66 y=168
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 0 y = 0}
+				text = "DIPLO_RELATIONS"
+				maxWidth = 118
+				maxHeight = 18
+				fixedsize = yes
+				format = centre
+				orientation = "UPPER_LEFT"
+			}
+			instantTextBoxType = {
+				name = "wargoals_label"
+				position = { x = 256 y = 251 } #x=137 y=168
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 0 y = 0}
+				text = "DIPLO_WARGOALS"
+				maxWidth = 118
+				maxHeight = 18
+				fixedsize = yes
+				format = centre
+				orientation = "UPPER_LEFT"
+			}
+		}
+	}
+	# goal entry
+	windowType = {
+		name = "goal_overview_entry"
+		position = { x=0 y=0 }
+		size = { x=32 y= 32 }
+		iconType = {
+			name ="wargoal_icon"
+			spriteType = "GFX_diplo_wargoal_icons"
+			position = { x= 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="wargoal_flag"
+			spriteType = "GFX_flag_tiny"
+			position = { x= -3 y = 18 }
+			orientation = "UPPER_LEFT"
+		}
+	}
+	# COUNTRY LIST ENTRY #
+	windowType = {
+		name = "diplomatic_country_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 320 y = 30 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		checkboxType = {
+			name = "country_button"
+			position = { x = 0 y = 0 }
+			quadTextureSprite ="GFX_bi_dip_country_row"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12"
+		}
+		instantTextBoxType= {
+			position = { x = 40 y = 6 }
+			name = "name"
+			font = "bi_small"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 108
+			maxHeight = 20
+			text = ""
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		instantTextBoxType= {
+			position = { x = 146 y = 7 }
+			name = "threat"
+			font = "bi_mono_w"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 38
+			maxHeight = 20
+			text = "0"
+			orientation = "UPPER_LEFT"
+			format = right #was left
+		}
+		guiButtonType = {
+			name ="country_icon"
+			quadTextureSprite = "GFX_minishield"
+			position = { x = 4 y = -1 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_energy"
+			spriteType = "GFX_icon_energy_mini"
+			position = { x = 188 y = 7 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_metal"
+			spriteType = "GFX_icon_metal_mini"
+			position = { x = 203 y = 7 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_raremet"
+			spriteType = "GFX_icon_raremat_mini"
+			position = { x = 218 y = 7 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_oil"
+			spriteType = "GFX_icon_oil_mini"
+			position = { x = 233 y = 7 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_supplies"
+			spriteType = "GFX_icon_supplies_mini"
+			position = { x = 248 y = 7 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_fuel"
+			spriteType = "GFX_icon_fuel_mini"
+			position = { x = 263 y = 7 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_money"
+			spriteType = "GFX_icon_money_mini"
+			position = { x = 278 y = 7 } #was 255 8
+			orientation = "UPPER_LEFT"
+		}
+	}
+	#SORT BUTTONS FACTIONS#
+	positionType = {
+		name = "diplomacy_sort_faction_start"
+		position = { x = 372 y = 113 }
+	}
+	positionType = {
+		name = "diplomacy_sort_faction_offset"
+		position = { x = 0 y = 62 }
+	}
+	windowType = {
+		name = "diplomacy_faction_sort_window"
+		backGround =""
+		position = { x=0 y=0 }
+		size = { x = 32 y = 32 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		orientation = "UPPER_LEFT"
+		guiButtonType = {
+			name = "faction_symbol_big_button" # fuck this, can't remove text
+			quadTextureSprite = "GFX_sort_axis"
+			position = { x = 0 y = 0}
+			orientation = "UPPER_LEFT"
+			buttonText = ""
+			buttonFont = "" # effectively disables it without a trace
+		}
+	}
+	windowType = {
+		name = "faction_box_window"
+		backGround =""
+		position = { x=0 y=0 }
+		size = { x = 32 y = 32 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		orientation = "UPPER_LEFT"
+		guiButtonType = {
+			name = "faction_symbol_button"
+			position = { x = 16 y = 0 }
+			quadTextureSprite ="GFX_bi_dip_factions" # AR SUBMOD IT FUCKING WORKED!
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = ""
+		}
+		OverlappingElementsBoxType = {
+			name = "faction_box"
+			position = { x = 74 y = 24 }
+			size = { x = 350 y = 32 }
+			orientation = "UPPER_LEFT"
+			format = left
+			spacing = 1
+		}
+		instantTextBoxType= {
+			position = { x = 76 y = 0 }
+			name = "name"
+			font = "bi_rail"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 160
+			maxHeight = 26
+			text = ""
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		iconType = {
+			name ="victory_progress"
+			spriteType = "bi_dip_victory"
+			position = { x = 244 y = 10 }
+			orientation = "UPPER_LEFT"
+		}
+	}
+	windowType = {
+		name = "faction_member_entry"
+		backGround =""
+		position = { x=0 y=0 }
+		size = { x = 32 y = 32 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		guiButtonType = {
+			name = "faction_button"
+			position = { x=0 y =0 }
+			quadTextureSprite ="GFX_minishield"
+		}
+	}
+	guiButtonType = {
+		name = "alignment_button"
+		position = { x=0 y =0 }
+		quadTextureSprite ="GFX_minishield_small"
+	}
+	iconType = {
+		name ="alignment_icon"
+		spriteType = "GFX_minishield"
+		position = { x= 15 y = 0}
+		orientation = "UPPER_LEFT"
+	}
+	positionType = {
+		name = "faction_start"
+		position = { x = 356 y = 113 }
+	}
+	positionType = {
+		name = "faction_offset"
+		position = { x = 0 y = 62 }
+	}
+	positionType = {
+		name = "alignment_origo"
+		position = { x = 568 y = 517 }
+	}
+	positionType = {
+		name = "diplo_request_pos"
+		position = { x=10 y=-100 }
+	}
+	iconType = {
+		name ="faction_symbol_icon"
+		spriteType = "GFX_icon_factions"
+		position = { x= 0 y = 0}
+		orientation = "UPPER_LEFT"
+	}
+	#RELATION LIST ENTRY#
+	windowType = {
+		name = "domesticpanel_relation_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 320 y = 18 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 0 y = 0 }
+			format = left
+			font = "bi_small"
+			maxWidth = 230
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+			fixedsize = yes
+		}
+		instantTextBoxType = {
+			name = "value"
+			position = { x = 246 y = 0 }
+			format = right
+			font = "bi_mono_w"
+			maxWidth = 70
+			maxHeight = 18
+			orientation = "UPPER_LEFT"
+		}
+	}
+	# COUNTRY DIPLOMATIC INFO #
+	windowType = {
+		name = "diplo_status_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 340 y = 18 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		instantTextBoxType={
+			position = { x = 0 y = 0 }
+			name = "text"
+			font = "bi_mono_s"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 340
+			maxHeight = 18
+			text = ""
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+	}
+	# DIPLOACTION ENTRY #
+	windowType = {
+		name = "diploactionentry"
+		backGround=""
+		position = { x = 0 y = 0 }
+		size = { x = 368 y = 26 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name = "button_diploaction"
+			position = { x = 0 y = 0 }
+			quadTextureSprite ="GFX_bi_dip_action"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "PW_DIPLOMACY_ACTION"
+			buttonFont = "bi_mono_w"
+		}
+	}
+	#DECISION ENTRY#
+	# OpenHOI3's enhanced mode adds a tick to every row, left of info_icon, which says whether the decision counts for
+	# the "decisions available" alert. It is NOT declared here on purpose: the original reads this file and would draw
+	# an element it knows nothing of as a dead box. It is the window openhoi_decision_alert in
+	# interface/openhoi/decisionalert.gui, a folder the original never opens, and OpenHOI3 puts it into the row itself.
+	# Keep x = 305 to 326 of the row free for it, or move it there.
+	windowType = {
+		name = "diplomatic_decision_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 434 y = 25 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		instantTextBoxType= {
+			position = { x = 10 y = 3 }
+			name = "name"
+			font = "bi_text"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 360
+			maxHeight = 20
+			text = ""
+			orientation = "UPPER_LEFT"
+			format = left
+			fixedsize = yes
+		}
+		iconType = {
+			name = "info_icon"
+			spriteType = "GFX_bi_dip_info"
+			position = { x = 372 y = 2 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "select_button"
+			position = { x = 398 y = 2 }
+			quadTextureSprite = "GFX_bi_dip_select"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "SELECT"
+			buttonFont = "Main_14_black"
+		}
+	}
+	# SORT BUTTONS CONTINENTS #
+	guiButtonType = {
+		name = "continent_button"
+		position = { x = 0 y = 0}
+		quadTextureSprite ="GFX_bi_dip_filter"
+		tooltip = ""
+		tooltipText =""
+		delayedTooltipText = ""
+		buttonText = ""
+		buttonFont = "bi_mono"
+		orientation = "UPPER_LEFT"
+	}
+	#position!
+	positionType = {
+		name = "continent_offset"
+		position = { x = 376 y = 363 }
+	}
+	#offset!
+	positionType = {
+		name = "continent_start"
+		position = { x = 0 y = 25 }
+	}
+	positionType = {
+		name = "continent_end"
+		position = { x = 9999 y = 0 }
+	}
+	# DRIFT ENTRY #
+	windowType = {
+		name = "drift_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 368 y = 18 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name = "bg_button"
+			position = { x = 0 y = 0 }
+			quadTextureSprite = ""
+			buttonText = " "
+			buttonFont = "Arial12_bold_black"
+			orientation = "UPPER_LEFT"
+			shortcut = ""
+			size = { x = 368 y = 18 }
+		}
+		instantTextBoxType= {
+			position = { x = 4 y = 0 }
+			name = "name"
+			font = "bi_small"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 250
+			maxHeight = 18
+			fixedsize = yes
+			text = ""
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		instantTextBoxType= {
+			position = { x = 290 y = 0 }
+			name = "influence"
+			font = "bi_mono_w"
+			borderSize = {x = 0 y = 0}
+			maxWidth = 70
+			maxHeight = 18
+			text = "0"
+			orientation = "UPPER_LEFT"
+			format = right
+		}
+	}
+}

@@ -1,0 +1,486 @@
+guiTypes = {
+	windowType = {
+		name ="lobby"
+		backGround=""
+		position = { x=0 y =0}
+		size = { x=420 y =500}
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		upsound = ""
+		downsound = ""
+		fullscreen=yes
+
+		# BlackICE's own: the two columns of black iron at the screen's edges, first so that all else stands on them
+		iconType = {
+			name = "bi_lobby_rail_left"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_bi_lobby_left"
+			Orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "bi_lobby_rail_right"
+			position = { x = -430 y = 0 }
+			spriteType = "GFX_bi_lobby_right"
+			Orientation = "UPPER_RIGHT"
+		}
+		iconType = {
+			name ="frontend_chat_bg"
+			position = { x = 16 y = -420 }
+			spriteType = "GFX_bi_lobby_comms"
+			Orientation = "LOWER_LEFT"
+		}
+		editBoxType = {
+			position = { x = 52 y = -57 }
+			name = "lobby_chat_edit"
+			textureFile = ""
+			font = "bi_mono_s"
+			borderSize = {x = 8 y = 4}
+			size = { x = 290 y = 30 }
+			text = " "
+			Orientation = "LOWER_LEFT"
+		}
+
+		# tabs
+		iconType = {
+			name ="frontend_tabs_bg"
+			position = { x = 0 y = 0 }
+			spriteType = "GFX_bi_none"
+			Orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "newgame_tab"
+			position = { x = 22 y = 152 }
+			quadTextureSprite ="GFX_bi_lobby_tab"
+			Orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "scenario_tab"
+			buttonText = ""
+			position = { x = 0 y = 0 }
+			quadTextureSprite ="GFX_bi_none"
+			Orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "cgm_tab"
+			buttonText = ""
+			position = { x = 0 y = 0 }
+			quadTextureSprite ="GFX_bi_none"
+			Orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "savedgame_tab"
+			position = { x = 210 y = 152 }
+			quadTextureSprite ="GFX_bi_lobby_tab2"
+			Orientation = "UPPER_LEFT"
+		}
+
+		# text
+		textBoxType = {
+			name = "bookmarks_label"
+			position = { x = 22 y = 160 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = {x = 4 y = 4}
+			text = "FE_HISTORICAL_START"
+			maxWidth = 182
+			maxHeight = 26
+			fixedsize = yes
+			Orientation = "UPPER_LEFT"
+			format = centre
+		}
+		textBoxType = {
+			name = "scenarios_label"
+			position = { x = 0 y = 0 }
+			textureFile = ""
+			font = "bi_label"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 4
+			maxHeight = 4
+			fixedsize = yes
+			Orientation = "UPPER_LEFT"
+			format = centre
+		}
+		textBoxType = {
+			name = "cgm_label"
+			position = { x = 0 y = 0 }
+			textureFile = ""
+			font = "bi_label"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 4
+			maxHeight = 4
+			fixedsize = yes
+			Orientation = "UPPER_LEFT"
+			format = centre
+		}
+		textBoxType = {
+			name = "saved_games_label"
+			position = { x = 210 y = 160 }
+			textureFile = ""
+			font = "bi_mono_w"
+			borderSize = {x = 4 y = 4}
+			text = "FE_SAVED_GAMES"
+			maxWidth = 146
+			maxHeight = 26
+			fixedsize = yes
+			Orientation = "UPPER_LEFT"
+			format = centre
+		}
+
+		# SELECTED SCENARIO LABEL
+		iconType = {
+			name ="frontend_selected_scenario_bg"
+			position = { x = -449 y = 0 }
+			spriteType = "GFX_bi_lobby_top"
+			Orientation = "CENTER_UP"
+		}
+		textBoxType = {
+			name = "year_label"
+			position = { x = -409 y = 10 }
+			textureFile = ""
+			font = "bi_head"
+			borderSize = {x = 4 y = 4}
+			text = "FE_SELECTED_SCENARIO"
+			maxWidth = 780
+			maxHeight = 50
+			Orientation = "CENTER_UP"
+			format = centre
+		}
+		textBoxType = {
+			name = "select_label"
+			position = { x = -409 y = 62 }
+			textureFile = ""
+			font = "bi_mono"
+			borderSize = {x = 4 y = 4}
+			text = "FE_SELECT_NATION"
+			maxWidth = 780
+			maxHeight = 20
+			Orientation = "CENTER_UP"
+			format = centre
+		}
+
+		# MULTI PLAYER
+		windowType = {
+			name ="multiplayer"
+			backGround=""
+			position = { x = 26 y = 494 }
+			size = { x = 320 y = 150 }
+			moveable = 0
+			dontRender = ""
+			horizontalBorder= ""
+			verticalBorder= ""
+			upsound = ""
+			downsound = ""
+			fullscreen=no
+			Orientation = "UPPER_LEFT"
+			iconType = {
+				name ="frontend_players_bg"
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_bi_none"
+				Orientation = "UPPER_LEFT"
+			}
+			listboxType =
+			{
+				name ="multiplayer_list"
+				position = { x = 0 y = 34 }
+				backGround=""
+				size = { x = 320 y = 116 }
+				spacing = 2
+				scrollbartype = "standardlistbox_slider"
+				borderSize = {x = 10 y = 10}
+				Orientation = "UPPER_LEFT"
+			}
+			instantTextBoxType = {
+				name = "checksum"
+				position = { x = 194 y = 2 }
+				textureFile = ""
+				font = "bi_mono_s"
+				borderSize = {x = 0 y = 4}
+				text = ""
+				maxWidth = 120
+				maxHeight = 20
+				format = right
+				Orientation = "UPPER_LEFT"
+			}
+			instantTextBoxType = {
+				name = "num_players"
+				position = { x = 6 y = 0 }
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 0 y = 4}
+				text = "Number of Players: 5"
+				maxWidth = 200
+				maxHeight = 26
+				format = left
+			}
+		}
+
+		# SELECTED COUNTRY UPPER RIGHT
+		windowType = {
+			name ="singleplayer"
+			backGround=""
+			position = { x = -382 y = 72 }
+			size = { x = 354 y = 190 }
+			moveable = 0
+			dontRender = ""
+			horizontalBorder= ""
+			verticalBorder= ""
+			upsound = ""
+			downsound = ""
+			fullscreen=no
+			Orientation = "UPPER_RIGHT"
+			iconType = {
+				name ="frontend_selected_bg"
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_bi_none"
+				Orientation = "UPPER_LEFT"
+			}
+			guiButtonType = {
+				position = { x = 4 y = 12 }
+				name = "player_shield"
+				quadTextureSprite ="GFX_thinshield"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+				rotation = -1.5708
+			}
+			iconType = {
+				name ="icon_factions"
+				position = { x = 322 y = 116 }
+				spriteType = "GFX_icon_factions"
+				Orientation = "UPPER_LEFT"
+			}
+			instantTextBoxType = {
+				name = "selected_nation_label"
+				position = { x = 70 y = -6 }
+				textureFile = ""
+				font = "bi_nation"
+				borderSize = {x = 1 y = 1}
+				text = ""
+				maxWidth = 284
+				maxHeight = 58
+				format = left
+			}
+			instantTextBoxType = {
+				name = "selected_fog"
+				position = { x = 72 y = 53 }
+				textureFile = ""
+				font = "bi_mono"
+				borderSize = {x = 0 y = 4}
+				text = ""
+				maxWidth = 290
+				maxHeight = 20
+				format = left
+			}
+			instantTextBoxType = {
+				name = "head_of_state_label"
+				position = { x = 46 y = 114 }
+				textureFile = ""
+				font = "bi_mono"
+				borderSize = {x = 0 y = 4}
+				text = "FE_HEAD_OF_STATE"
+				maxWidth = 260
+				maxHeight = 20
+				format = left
+			}
+			instantTextBoxType = {
+				name = "head_of_state"
+				position = { x = 46 y = 132 }
+				textureFile = ""
+				font = "bi_value"
+				borderSize = {x = 0 y = 4}
+				text = ""
+				maxWidth = 260
+				maxHeight = 26
+				format = left
+			}
+			iconType = {
+				name = "photo_head_of_state"
+				spriteType = "GFX_empty_position"
+				position = { x = 0 y = 110 }
+				Orientation = "UPPER_LEFT"
+			}
+			instantTextBoxType = {
+				name = "wars_label"
+				position = { x = 72 y = 78 }
+				textureFile = ""
+				font = "bi_mono_w"
+				borderSize = {x = 0 y = 4}
+				text = "FE_AT_WAR"
+				maxWidth = 290
+				maxHeight = 22
+				format = left
+			}
+		}
+
+		# SAVE GAMES #
+		windowType = {
+			name ="save_games"
+			backGround=""
+			position = { x=0 y =0 }
+			size = { x=110 y =768}
+			moveable = 0
+			dontRender = ""
+			horizontalBorder= ""
+			verticalBorder= ""
+			upsound = ""
+			downsound = ""
+			fullscreen=no
+			listboxType = {
+				name ="save_games_list"
+				position = { x = 16 y = 194 }
+				backGround=""
+				size = { x = 340 y = 222 }
+				Orientation = "UPPER_LEFT"
+				spacing = 2
+				scrollbartype = "standardlistbox_slider"
+				borderSize = {x = 10 y = 10}
+			}
+		}
+
+		# BOOKMARKS
+		windowType = {
+			name ="bookmarks"
+			backGround=""
+			position = { x=0 y =0 }
+			size = { x=110 y =768}
+			moveable = 0
+			dontRender = ""
+			horizontalBorder= ""
+			verticalBorder= ""
+			upsound = ""
+			downsound = ""
+			fullscreen=no
+			listboxType = {
+				name ="bookmarks_list"
+				position = { x = 16 y = 194 }
+				backGround=""
+				size = { x = 340 y = 222 }
+				Orientation = "UPPER_LEFT"
+				spacing = 2
+				scrollbartype = "standardlistbox_slider"
+				borderSize = {x = 10 y = 00}
+			}
+		}
+
+		# scenarios
+		windowType = {
+			name ="scenarios"
+			backGround=""
+			position = { x=0 y =0 }
+			size = { x=110 y =768}
+			moveable = 0
+			dontRender = ""
+			horizontalBorder= ""
+			verticalBorder= ""
+			upsound = ""
+			downsound = ""
+			fullscreen=no
+			listboxType = {
+				name ="bookmarks_list"
+				position = { x = 16 y = 194 }
+				backGround=""
+				size = { x = 340 y = 222 }
+				Orientation = "UPPER_LEFT"
+				spacing = 2
+				scrollbartype = "standardlistbox_slider"
+				borderSize = {x = 10 y = 00}
+			}
+		}
+
+		# CUSTOM GAME bookmarks
+		windowType = {
+			name ="cgm_bookmarks"
+			backGround=""
+			position = { x=0 y =0 }
+			size = { x=110 y =768}
+			moveable = 0
+			dontRender = ""
+			horizontalBorder= ""
+			verticalBorder= ""
+			upsound = ""
+			downsound = ""
+			fullscreen=no
+			listboxType = {
+				name ="bookmarks_list"
+				position = { x = 16 y = 194 }
+				backGround=""
+				size = { x = 340 y = 222 }
+				Orientation = "UPPER_LEFT"
+				spacing = 2
+				scrollbartype = "standardlistbox_slider"
+				borderSize = {x = 10 y = 00}
+			}
+		}
+
+		# BUTTONS
+		guiButtonType = {
+			name = "victoryconditions_button"
+			position = { x = -382 y = -210 }
+			quadTextureSprite ="GFX_bi_lobby_word"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "FE_VICTORYCONDITIONS"
+			buttonFont = "bi_word"
+			Orientation = "LOWER_RIGHT"
+		}
+		guiButtonType = {
+			name = "back_button"
+			position = { x = -382 y = -72 }
+			quadTextureSprite ="GFX_bi_lobby_word"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "FE_BACK"
+			buttonFont = "bi_word"
+			Orientation = "LOWER_RIGHT"
+		}
+		guiButtonType = {
+			name = "play_button"
+			position = { x = -382 y = -170 }
+			quadTextureSprite ="GFX_bi_lobby_play"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "PLAY"
+			buttonFont = "bi_play_dark"
+			Orientation = "LOWER_RIGHT"
+			clicksound = start_game
+		}
+		listboxType = {
+			name ="chatlog"
+			position = { x = 26 y = -368 }
+			backGround=""
+			size = { x = 320 y = 300 }
+			Orientation = "LOWER_LEFT"
+			spacing = 0
+			scrollbartype = "standardlistbox_slider"
+			borderSize = {x = 0 y = 0}
+		}
+	}
+	guiButtonType = {
+		name ="shield"
+		position = { x = 0 y = 0 }
+		quadTextureSprite = "GFX_thinshield"
+		tooltip = ""
+		tooltipText =""
+		delayedTooltipText = ""
+		buttonText = ""
+		buttonFont = "Main_14_black"
+		Orientation = "UPPER_LEFT"
+		rotation = -1.5708
+	}
+	positionType = {
+		# Should be relative to lower center of screen
+		name = "shield_position"
+		position = { x = 0 y = -260 }
+	}
+	positionType = {
+		name = "shield_offset"
+		position = { x = 66 y = 0 }
+	}
+}

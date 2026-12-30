@@ -1,0 +1,1348 @@
+guiTypes = {
+	windowType = {
+		name = "single_unitpanel"
+		backGround=""
+		position = { x = 0 y = 104 }
+		size = { x=1000 y=1000 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		listboxType = 	{
+			name ="list"
+			position = { x = 34 y = 0 }
+			backGround=""
+			size = { x = 380 y = 1200 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			#scrollbartype = "standardlistbox_slider"
+			borderSize = { x=0 y=0 }
+		}
+		guiButtonType = {
+			name = "oob_button"
+			position = { x = 0 y = 60 }
+			quadTextureSprite ="GFX_bi_u_oobtab"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+			shortcut = "o"
+		}
+
+		# Select upgrade window
+		windowType = {
+			name = "select_upgrade_window"
+			backGround=""
+			position = { x=254 y=10 }
+			size = { x=254 y=240 }
+			fullScreen = no
+			orientation = "UPPER_LEFT"
+			listboxType = 	{
+				name ="list"
+				position = { x=5 y=5 }
+				backGround=""
+				size = { x=260 y=240 }
+				orientation = "UPPER_LEFT"
+				spacing = 0
+				scrollbartype = "standardlistbox_slider"
+				borderSize = {x = 0 y = 0}
+			}
+		}
+
+		# Stance Changes Window
+		windowType = {
+			name = "sup_stance_change_window"
+			backGround=""
+			position = { x=0 y=252 }
+			size = { x=254 y=160 }
+			moveable = 0
+			dontRender = ""
+			horizontalBorder= ""
+			verticalBorder= ""
+			fullScreen = no
+			listboxType = 	{
+				name ="list"
+				position = { x=0 y=16 }
+				backGround=""
+				size = { x=310 y=160 }
+				orientation = "UPPER_LEFT"
+				spacing = 2
+				scrollbartype = "standardlistbox_slider"
+				borderSize = { x=0 y=0 }
+			}
+		}
+	}
+
+	# Theater, Armygroup, Army, Corps etc. entries
+	windowType = {
+		name = "sup_parent_unit_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=18 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name ="unit"
+			quadTextureSprite ="GFX_bi_u_parent"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+		}
+	}
+
+	# Unit status
+	windowType = {
+		name = "sup_unit_status"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 372 y = 86 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="status_bg"
+			spriteType = "GFX_bi_u_status"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "unit_location_button"
+			position = { x = 10 y = 6 }
+			quadTextureSprite ="GFX_bi_u_goto"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = " "
+			buttonFont = "bi_btl_b"
+			shortcut = "w"
+		}
+		textBoxType = {
+			name = "unitlocation"
+			position = { x = 36 y = 10 }
+			textureFile = ""
+			font = "bi_btl_b"
+			borderSize = { x=0 y=0 }
+			text = ""
+			maxWidth = 150
+			maxHeight = 20
+			fixedsize = yes
+			format = left
+		}
+		textBoxType = {
+			name = "unitattrition"
+			position = { x = 206 y = 16 }
+			textureFile = ""
+			font = "bi_btl_n"
+			borderSize = { x=0 y=0 }
+			text = ""
+			maxWidth = 76
+			maxHeight = 18
+			format = left
+		}
+		textBoxType = {
+			name = "unitbase"
+			position = { x = 206 y = 40 }
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = { x=0 y=0 }
+			text = "SUPPLIED_FROM"
+			maxWidth = 160
+			maxHeight = 18
+			format = left
+		}
+		textBoxType = {
+			name = "speed"
+			position = { x = 286 y = 16 }
+			textureFile = ""
+			font = "bi_btl_n"
+			borderSize = { x=0 y=0 }
+			text = ""
+			maxWidth = 80
+			maxHeight = 18
+			fixedsize = yes
+			format = left
+		}
+		iconType = {
+			name ="icon_supplies_small"
+			spriteType = "GFX_unit_supplies_icon"
+			position = { x = 12 y = 46 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="supply_status"
+			spriteType = "supply_progress"
+			position = { x = 38 y = 50 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_fuel_small"
+			spriteType = "GFX_unit_fuel_icon"
+			position = { x = 108 y = 44 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="fuel_status"
+			spriteType = "fuel_progress"
+			position = { x = 128 y = 50 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unit_cw_strip"
+			spriteType = "GFX_unit_cw_strip_alt"
+			position = { x = 46 y = 64 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_weight"
+			spriteType = "GFX_bi_u_weight"
+			position = { x = 148 y = 64 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "unit_weight"
+			position = { x = 150 y = 66 }
+			textureFile = ""
+			font = "bi_btl_n"
+			borderSize = { x=0 y=0 }
+			text = "65"
+			maxWidth = 41
+			maxHeight = 14
+			format = centre
+		}
+		iconType = {
+			name ="unitstatus_combinedarms"
+			spriteType = "GFX_unitstatus_combinedarms"
+			position = { x = 206 y = 60 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unitstatus_moving"
+			spriteType = "GFX_unitstatus_moving"
+			position = { x = 234 y = 60 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unitstatus_delay"
+			spriteType = "GFX_unitstatus_delay"
+			position = { x = 262 y = 60 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unitstatus_nuke"
+			spriteType = "GFX_unitstatus_nuke"
+			position = { x = 290 y = 60 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unitstatus_dugin"
+			spriteType = "GFX_unitstatus_dugin"
+			position = { x = 318 y = 60 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unitstatus_distance"
+			spriteType = "GFX_unitstatus_range"
+			position = { x = 342 y = 64 }
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Objectives & frontage
+	windowType = {
+		name = "sup_objectives"
+		backGround = ""
+		position = { x=0 y=0 }
+		size = { x=254 y=28 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="obj_bg"
+			spriteType = "GFX_bi_u_well28"
+			position = { x= 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		checkboxType = {
+			name = "automate_checkbox"
+			position = { x = 5 y = -2 }
+			quadTextureSprite ="GFX_bi_u_checkbox_automate"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+		}
+		checkboxType = {
+			name = "reorg_hq_checkbox"
+			position = { x = 283 y = -2 }
+			quadTextureSprite ="GFX_bi_u_checkbox_reorg_hq"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+		}
+		textBoxType = {
+			name = "objectives"
+			position = { x = 25 y = 3 }
+			textureFile = ""
+			font = "Arial12_headline"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 255
+			maxHeight = 32
+			format = centre
+		}
+		# tactic aggression stuff
+		iconType = {
+			name ="tac_aggro_bg"
+			spriteType = "GFX_bi_u_aggro"
+			position = { x= 30 y = 0 }
+		}
+		iconType = {
+			name ="tac_aggro_slider_bg"
+			spriteType = "GFX_tac_aggro_slider_bg"
+			position = { x= 98 y = 2 }
+		}
+		checkboxType = {
+			name = "aggression_checkbox"
+			position = { x = 272 y = 2 }
+			quadTextureSprite ="GFX_bi_u_tac_aggro_toggle"
+		}
+		scrollbarType = {
+			name = "aggression_slider"
+			slider = "aggro_SliderButton"
+			track= "aggro_TrackButton"
+			leftbutton = "ds_upButton"
+			rightbutton = "ds_downButton"
+			size = {x =206 y =16 }
+			position = {x= 80 y =2}
+			priority = 100
+			borderSize = {x =16 y = 16}
+			maxValue = 1
+			minValue = -1
+			stepSize = 0.001
+			startValue = 0
+			horizontal = 1
+			lockable = no
+			guiButtonType = {
+				name = "aggro_SliderButton"
+				quadTextureSprite = "GFX_bi_u_tac_aggro_slider"
+				position = { x=0 y =0}
+			}
+			guiButtonType = {
+				name = "aggro_TrackButton"
+				quadTextureSprite = "techslider_background"
+				position = { x=0 y =20}
+			}
+			guiButtonType = {
+				parent = "aggro_SliderButton"
+				name = "ds_upButton"
+				quadTextureSprite = "GFX_tac_aggro_nothing"
+				position = { x=0 y =0}
+			}
+			guiButtonType = {
+				parent = "aggro_SliderButton"
+				name = "ds_downButton"
+				quadTextureSprite = "GFX_tac_aggro_nothing"
+				position = { x=0 y =120}
+			}
+		}
+	}
+
+	# Current Orders Window
+	windowType = {
+		name = "sup_current_orders"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 372 y = 40 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="orders_bg"
+			spriteType = "GFX_bi_u_order"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "orders"
+			position = { x = 22 y = 16 }
+			textureFile = ""
+			font = "bi_btl_b"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 300
+			maxHeight = 18
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="cancel_order_button"
+			quadTextureSprite ="GFX_bi_u_cancel"
+			position = { x = 330 y = 8 }
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Unit Stance
+	windowType = {
+		name = "sup_unit_stance"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=28 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="stance_bg"
+			spriteType = "GFX_bi_u_well28"
+			position = { x= 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="stance"
+			quadTextureSprite ="GFX_bi_u_stance"
+			position = { x= 26 y = -4 }
+			orientation = "UPPER_LEFT"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+			shortcut = "s"
+		}
+	}
+
+	# Stance Change Entry
+	windowType = {
+		name = "sup_stance_change"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=20 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name ="stance"
+			quadTextureSprite ="GFX_bi_u_stance_entry"
+			position = { x= 32 y = 1 }
+			orientation = "UPPER_LEFT"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+		}
+	}
+
+	# Desired Assets
+	windowType = {
+		name = "sup_desired_assets"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=55 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="assets_bg"
+			spriteType = "GFX_bi_u_well60"
+			position = { x= 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "desired"
+			position = { x = 10 y = 1 }
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = {x = 0 y = 0}
+			text = "yyy"
+			format = centre
+			maxWidth = 305
+			maxHeight = 52
+		}
+	}
+
+	# Power Ratios
+	windowType = {
+		name = "sup_power_ratios"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=28 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="power_bg"
+			spriteType = "GFX_bi_u_well28"
+			position = { x= 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="our_power_value"
+			spriteType = "power_progress"
+			position = { x= 11 y = 6 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="enemy_power_value"
+			spriteType = "power_progress"
+			position = { x= 164 y = 6 }
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "our_power_text"
+			position = { x = 4 y = 6 }
+			textureFile = ""
+			font = "bi_btl_b"
+			borderSize = {x = 0 y = 0}
+			text = "OUR_POWER"
+			format = centre
+			maxWidth = 155
+			maxHeight = 32
+		}
+		textBoxType = {
+			name = "enemy_power_text"
+			position = { x = 159 y = 6 }
+			textureFile = ""
+			font = "bi_btl_b"
+			borderSize = {x = 0 y = 0}
+			text = "ESTIMATED_POWER"
+			format = centre
+			maxWidth = 155
+			maxHeight = 32
+		}
+	}
+
+	# Odds Display
+	windowType = {
+		name = "sup_odds"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=28 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="power_bg"
+			spriteType = "GFX_bi_u_well28"
+			position = { x= 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "odds"
+			position = { x = 8 y = 6 }
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = {x = 0 y = 0}
+			text = "We will not stand a chance."
+			maxWidth = 305
+			maxHeight = 32
+			format = centre
+		}
+	}
+
+	# Sub Units Division level
+	windowType = {
+		name = "sup_subunits"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 372 y = 312 } # number of units in division shown
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="bg_label_brigade"
+			spriteType = "GFX_bi_u_strip"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "header"
+			format = left
+			position = { x = 22 y = 5 }
+			textureFile = ""
+			font = "bi_btl_t"
+			borderSize = { x=0 y=0 }
+			text = "xx"
+			maxWidth = 200
+			maxHeight = 20
+		}
+		textBoxType = {
+			name = "positioning"
+			position = { x = 220 y = 7 }
+			textureFile = ""
+			font = "bi_btl_n"
+			borderSize = { x=0 y=0 }
+			text = "75%"
+			maxWidth = 144
+			maxHeight = 18
+			format = right
+		}
+		listboxType = 	{
+			name ="list"
+			position = { x = 0 y = 30 }
+			backGround=""
+			size = { x = 372 y = 304 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "standardlistbox_slider"
+			borderSize = { x=0 y=0 }
+		}
+	}
+
+	# children Units Theater/armygroup/army/corps/division level #
+	windowType = {
+		name = "sup_children"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=0 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="children_label_bg"
+			spriteType = "GFX_bi_u_strip"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "select_all_childunits"
+			position = { x = 334 y = 3 }
+			quadTextureSprite ="GFX_bi_u_selectall"
+		}
+		textBoxType = {
+			name = "header"
+			format = left
+			position = { x = 22 y = 5 }
+			textureFile = ""
+			font = "bi_btl_t"
+			borderSize = { x=0 y=0 }
+			text = "xx"
+			maxWidth = 200
+			maxHeight = 20
+			fixedsize = yes
+		}
+		textBoxType = {
+			name = "str"
+			position = { x = 200 y = 7 }
+			textureFile = ""
+			font = "bi_btl_n"
+			borderSize = { x=0 y=0 }
+			text = "256,000"
+			maxWidth = 128
+			maxHeight = 18
+			format = right
+		}
+		#number of units in theatre shown 7
+		listboxType = 	{
+			name ="list"
+			position = { x = 0 y = 30 }
+			backGround=""
+			size = { x = 372 y = 392 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "standardlistbox_slider"
+			borderSize = { x=0 y=0 }
+			offset = { x = 0 y = 1 }
+		}
+	}
+
+	# Loaded Units
+	windowType = {
+		name = "sup_loaded"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=250 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="bg_loadedunits"
+			spriteType = "GFX_bi_u_well32"
+			position = { x= 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "header"
+			position = { x = 8 y = 8 }
+			textureFile = ""
+			font = "bi_btl_b"
+			borderSize = {x = 0 y = 0}
+			text = "xx"
+			maxWidth = 254
+			maxHeight = 32
+		}
+		guiButtonType = {
+			name ="select_air"
+			quadTextureSprite ="GFX_bi_u_view_loaded_air"
+			position = { x= 237 y = 3 }
+			orientation = "UPPER_LEFT"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = ","
+		}
+		guiButtonType = {
+			name ="select_land"
+			quadTextureSprite ="GFX_bi_u_view_loaded_land"
+			position = { x= 170 y = 3 }
+			orientation = "UPPER_LEFT"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = "."
+		}
+		# Loaded units list
+		listboxType = 	{
+			name ="list"
+			position = { x=0 y=32 }
+			backGround=""
+			size = { x=307 y=230 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "standardlistbox_slider"
+			borderSize = {x = 0 y = 0}
+		}
+	}
+
+	# Buttons
+	windowType = {
+		name = "sup_buttons_window"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 372 y = 44 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="bg_buttons"
+			spriteType = "GFX_bi_u_buttons"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		checkboxType = {
+			name = "prio_checkbox"
+			position = { x = 159 y = 6 }
+			quadTextureSprite ="GFX_bi_u_checkbox_prio"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = "n"
+		}
+		checkboxType = {
+			name = "reinf_checkbox"
+			position = { x = 189 y = 6 }
+			quadTextureSprite ="GFX_bi_u_checkbox_reinforce"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = "i"
+		}
+		checkboxType = {
+			name = "upgrade_checkbox"
+			position = { x = 219 y = 6 }
+			quadTextureSprite ="GFX_bi_u_checkbox_upgrade"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = "u"
+		}
+		guiButtonType = {
+			name = "load_button"
+			position = { x = 258 y = 6 }
+			quadTextureSprite ="GFX_bi_u_button_load_boat"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = "l"
+		}
+		guiButtonType = {
+			name = "unload_button"
+			position = { x = 258 y = 6 }
+			quadTextureSprite ="GFX_bi_u_button_unload_boat"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = "l"
+		}
+		guiButtonType = {
+			name = "load_plane_button"
+			position = { x = 286 y = 6 }
+			quadTextureSprite ="GFX_bi_u_button_load_air"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = "p"
+		}
+		guiButtonType = {
+			name = "unload_plane_button"
+			position = { x = 286 y = 6 }
+			quadTextureSprite ="GFX_bi_u_button_unload_air"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = "p"
+		}
+		guiButtonType = {
+			name = "attach_button"
+			position = { x = 4 y = 6 }
+			quadTextureSprite ="GFX_bi_u_unit_attach_button"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonFont = "bi_btl_b"
+			shortcut = "a"
+		}
+		guiButtonType = {
+			name = "detach_button"
+			position = { x = 4 y = 6 }
+			quadTextureSprite ="GFX_bi_u_unit_detach_button"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+			shortcut = "d"
+		}
+		guiButtonType = {
+			name = "create_corps"
+			position = { x = 70 y = 6 }
+			quadTextureSprite ="GFX_bi_u_create_corps"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+			shortcut = "c"
+		}
+		guiButtonType = {
+			name = "create_army"
+			position = { x = 70 y = 6 }
+			quadTextureSprite ="GFX_bi_u_create_army"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+			shortcut = "c"
+		}
+		guiButtonType = {
+			name = "create_armygroup"
+			position = { x = 70 y = 6 }
+			quadTextureSprite ="GFX_bi_u_create_armygroup"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+			shortcut = "c"
+		}
+		guiButtonType = {
+			name = "create_theatre"
+			position = { x = 70 y = 6 }
+			quadTextureSprite ="GFX_bi_u_create_armygroup"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+			shortcut = "c"
+		}
+		guiButtonType = {
+			name = "edit_theatre"
+			position = { x = 78 y = 8 }
+			quadTextureSprite ="GFX_bi_u_edit_theatre"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+			shortcut = "t"
+		}
+		guiButtonType = {
+			name = "disbandbutton"
+			position = { x = 322 y = 10 }
+			quadTextureSprite ="GFX_bi_u_unit_disband_button"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = " "
+			buttonFont = "bi_btl"
+		}
+		guiButtonType = {
+			name = "newunitbutton"
+			position = { x = 350 y = 12 }
+			quadTextureSprite ="GFX_bi_u_unit_reorg_button"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+			shortcut = "r"
+		}
+	}
+
+	# Combat Entry
+	windowType = {
+		name = "combat_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=36 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name ="select"
+			quadTextureSprite ="GFX_bi_u_combat"
+			position = { x= 0 y = 0 }
+			orientation = "UPPER_LEFT"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_n"
+		}
+		textBoxType = {
+			name = "desc"
+			position = { x = 37 y = 3 }
+			textureFile = ""
+			font = "bi_btl_n"
+			borderSize = {x = 0 y = 0}
+			text = "xxx"
+			format = centre
+			maxWidth = 250
+			maxHeight = 32
+		}
+		iconType = {
+			name ="attacker_flag"
+			spriteType = "GFX_minishield_war"
+			position = { x= 1 y = 4 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="defender_flag"
+			spriteType = "GFX_minishield_war"
+			position = { x= 289 y = 4 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="progress"
+			spriteType = "combat_progress"
+			position = { x= 33 y = 22 }
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Subunit entry for armygroups, etc.
+	windowType = {
+		name = "childunit_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 372 y = 52 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name ="select"
+			quadTextureSprite ="GFX_bi_u_child"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+		}
+		iconType = {
+			name ="counter_type"
+			spriteType = "GFX_temp_unit_icon"
+			position = { x = -7 y = 2 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="counter_size"
+			spriteType = "GFX_counter_size"
+			position = { x = -7 y = 3 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unit_pride_star"
+			spriteType = "GFX_unit_stars"
+			position = { x = -40 y = 4 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 54 y = 3 }
+			textureFile = ""
+			font = "bi_btl_b"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 230
+			maxHeight = 18
+			format = left
+			fixedsize = yes
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "str"
+			position = { x = 292 y = 3 }
+			textureFile = ""
+			font = "bi_btl_n"
+			borderSize = {x = 4 y = 4}
+			text = "44,000"
+			maxWidth = 52
+			maxHeight = 18
+			format = right
+			fixedsize = yes
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "order"
+			position = { x = 54 y = 19 }
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 280
+			maxHeight = 16
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "objective"
+			position = { x = 54 y = 33 }
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 280
+			maxHeight = 16
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		#listboxType = 	{
+		#	name ="subunit_status_list"
+		#	position = { x = 0 y = 33 }
+		#	backGround=""
+		#	size = { x=254 y =1200}
+		#	orientation = "UPPER_LEFT"
+		#	spacing = 2
+		#scrollbartype = "standardlistbox_slider"
+		#	borderSize = {x = 0 y = 0}
+		#}
+		iconType = {
+			name ="org_bar"
+			spriteType = "org_progress"
+			position = { x = 362 y = 42 }
+			orientation = "UPPER_LEFT"
+			rotation = 1.5708
+		}
+		iconType = {
+			name ="str_bar"
+			spriteType = "strength_progress"
+			position = { x = 354 y = 42 }
+			orientation = "UPPER_LEFT"
+			rotation = 1.5708
+		}
+	}
+
+	# Loaded unit list
+	windowType = {
+		name = "loadedunit_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=360 y=38 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name ="select"
+			quadTextureSprite ="GFX_bi_u_child"
+			position = { x=0 y=0 }
+			orientation = "UPPER_LEFT"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl"
+		}
+		iconType = {
+			name ="counter_type"
+			spriteType = "GFX_temp_unit_icon"
+			position = { x= -11 y = -2 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="counter_size"
+			spriteType = "GFX_counter_size"
+			position = { x= -11 y = -1 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "name"
+			position = { x = 44 y = -2 }
+			textureFile = ""
+			font = "bi_btl_b"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 300
+			maxHeight = 10
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "order"
+			position = { x = -13 y = 11 }
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 300
+			maxHeight = 10
+			format = right
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "objective"
+			position = { x = -13 y = 22 }
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 300
+			maxHeight = 10
+			format = right
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="org_bar"
+			spriteType = "org_progress"
+			position = { x= 305 y = 23 }
+			orientation = "UPPER_LEFT"
+			rotation = 1.5708
+		}
+		iconType = {
+			name ="str_bar"
+			spriteType = "strength_progress"
+			position = { x= 299 y = 23 }
+			orientation = "UPPER_LEFT"
+			rotation = 1.5708
+		}
+	}
+
+	# Subunit entry for divisions / air units / naval units
+	windowType = {
+		name = "subunit_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 372 y = 40 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name ="select"
+			quadTextureSprite ="GFX_bi_u_brigade"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="counter_type"
+			spriteType = "GFX_temp_unit_icon"
+			position = { x = -8 y = -1 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="counter_size"
+			spriteType = "GFX_counter_size"
+			position = { x = -8 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unit_pride_star"
+			spriteType = "GFX_unit_stars"
+			position = { x = -40 y = 1 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "subunit_name"
+			format = left
+			position = { x = 54 y = 3 }
+			textureFile = ""
+			font = "bi_btl_b"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 200
+			maxHeight = 18
+			fixedsize = yes
+			allwaystransparent = yes
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "subunit_amount"
+			position = { x = 292 y = 4 }
+			textureFile = ""
+			font = "bi_btl_n"
+			borderSize = {x = 4 y = 4}
+			text = ""
+			maxWidth = 52
+			maxHeight = 18
+			format = right
+			allwaystransparent = yes
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "subunit_level"
+			position = { x = 54 y = 21 }
+			format = left
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = {x = 4 y = 0}
+			text = ""
+			maxWidth = 16
+			maxHeight = 16
+			allwaystransparent = yes
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "subunit_type"
+			position = { x = 68 y = 21 }
+			format = left
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = {x = 4 y = 0}
+			text = ""
+			maxWidth = 120
+			maxHeight = 16
+			allwaystransparent = yes
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unit_cw_strip"
+			spriteType = "GFX_unit_cw_strip"
+			position = { x = 190 y = 22 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="unit_experience"
+			spriteType = "GFX_unit_stars"
+			position = { x = 284 y = 22 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "upgrade_button"
+			position = { x = 258 y = 4 }
+			quadTextureSprite ="GFX_bi_u_upgrade_unit"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+		}
+		iconType = {
+			name ="org_bar"
+			spriteType = "org_progress"
+			position = { x = 362 y = 30 }
+			orientation = "UPPER_LEFT"
+			rotation = 1.5708
+		}
+		iconType = {
+			name ="str_bar"
+			spriteType = "strength_progress"
+			position = { x = 354 y = 30 }
+			orientation = "UPPER_LEFT"
+			rotation = 1.5708
+		}
+		iconType = {
+			name ="unitstatus_reserve"
+			spriteType = "GFX_unitstatus_reserve"
+			position = { x = 236 y = 17 }
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Select upgrade window both single and multi-unit
+	windowType = {
+		name = "select_upgrade_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=22 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		guiButtonType = {
+			name ="target"
+			quadTextureSprite ="GFX_stance_entry2"
+			position = { x=95 y=10 }
+			orientation = "UPPER_LEFT"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "bi_btl_b"
+		}
+	}
+}

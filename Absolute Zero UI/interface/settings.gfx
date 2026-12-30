@@ -1,0 +1,137 @@
+spriteTypes = {
+	corneredTileSpriteType = {
+		norefcount = yes
+		name = "MenuSettingsWindowBg"
+		size= {x=466 y=594 }
+		texturefile = "gfx\\test\\menu_tiles_1.tga"
+		borderSize = { x=96 y=96 }
+	}
+	corneredTileSpriteType = {
+		norefcount = yes
+		name = "MenuSettingsDialogControls"
+		size= {x=378 y=417 }
+		texturefile = "gfx\\test\\menu_tiles_dialog_2.tga"
+		borderSize = { x=32 y=32 }
+	}
+	corneredTileSpriteType = {
+		norefcount = yes
+		name = "MenuSettingsBottomTiledOutline"
+		size= {x=265 y=60 }
+		texturefile = "gfx\\test\\menu_tiles_line.tga"
+		borderSize = { x=12 y=12 }
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_slider_bg"
+		textureFile = "gfx\\interface\\slider_bg.tga"
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_settings_bg"
+		textureFile = "gfx\\interface\\settings_bg.tga"
+	}
+	spriteType = {
+		norefcount = yes
+		name = "GFX_settings_tab_button"
+		textureFile = "gfx\\interface\\settings_tab_button.tga"
+	}
+	spriteType = {
+		norefcount = yes
+		name = "MenuDropDownButton"
+		textureFile = "gfx\\test\\menu_button_dropdown.tga"
+		noOfFrames = 4
+	}
+	spriteType = {
+		norefcount = yes
+		name = "sliderDraggedButton"
+		texturefile = "gfx\\test\\slider_button.tga"
+		noOfFrames = 4
+	}
+	spriteType = {
+		norefcount = yes
+		name = "sliderUpButton"
+		texturefile = "gfx\\test\\slider_button_up.tga"
+		noOfFrames = 4
+	}
+	spriteType = {
+		norefcount = yes
+		name = "sliderDownButton"
+		texturefile = "gfx\\test\\slider_button_down.tga"
+		noOfFrames = 4
+	}
+	corneredTileSpriteType = {
+		norefcount = yes
+		name = "sliderLine"
+		texturefile = "gfx\\test\\slider_line.tga"
+		size= {x =24 y = 250 }
+		borderSize = { x=8 y=8	 }
+	}
+	corneredTileSpriteType = {
+		norefcount = yes
+		name = "MiscPopUpBg"
+		size= {x =400 y = 252 }
+		texturefile = "gfx\\test\\menu_tiles_2.tga"
+		borderSize = { x=64 y=64 }
+	}
+	# The game options window in the front end's look (BlackICE, 2026-12-17): its own pictures, so that the sliders,
+	# boxes and arrows the other screens share keep theirs. Under OpenHOI3 interface/openhoi/buttons.txt adds the glass,
+	# the pictures under the mouse and the open tab's mark.
+	spriteType = {
+		name = "GFX_bi_settings_bg"
+		texturefile = "gfx\\interface\\bi_settings_bg.dds"
+	}
+	textSpriteType = {
+		name = "GFX_bi_settings_tab"
+		texturefile = "gfx\\interface\\bi_settings_tab.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	textSpriteType = {
+		name = "GFX_bi_settings_button"
+		texturefile = "gfx\\interface\\bi_settings_button.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_option_prev"
+		texturefile = "gfx\\interface\\bi_option_prev.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_option_next"
+		texturefile = "gfx\\interface\\bi_option_next.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_slider_track"
+		texturefile = "gfx\\interface\\bi_slider_track.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_slider_knob"
+		texturefile = "gfx\\interface\\bi_slider_knob.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_slider_minus"
+		texturefile = "gfx\\interface\\bi_slider_minus.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_slider_plus"
+		texturefile = "gfx\\interface\\bi_slider_plus.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_checkbox"
+		texturefile = "gfx\\interface\\bi_checkbox.dds"
+		noOfFrames = 4
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_field"
+		texturefile = "gfx\\interface\\bi_field.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_none"
+		texturefile = "gfx\\interface\\bi_none.dds"
+	}
+}

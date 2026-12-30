@@ -1,0 +1,250 @@
+guiTypes = {
+	windowType = {
+		name = "brigade_view"
+		backGround="background"
+		size = { x=1024 y=768 }
+		position = { x = 422 y = 104 }
+		moveable = 1
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		orientation = "UPPER_LEFT"
+		guiButtonType = {
+			name = "background"
+			quadTextureSprite = "GFX_bi_bc_bg"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "photo"
+			spriteType = "GFX_no_ship_selected"
+			position = { x = 130 y = 54 }
+			orientation = "UPPER_LEFT"
+		}
+		#iconType = {
+		#	name = "model_overlay"
+		#	spriteType = "GFX_model_overlay"
+		#	position = { x= 92 y = 36 }
+		#	orientation = "UPPER_LEFT"
+		#}
+		iconType =	{
+			name ="unit_experience_land"
+			spriteType = "GFX_unit_stars"
+			position = { x = 366 y = 168 }
+			orientation = "UPPER_LEFT"
+			frame = 6
+		}
+		iconType =	{
+			name ="unit_experience_air"
+			spriteType = "GFX_unit_stars"
+			position = { x = 366 y = 168 }
+			orientation = "UPPER_LEFT"
+			frame = 6
+		}
+		iconType =	{
+			name ="unit_experience_naval"
+			spriteType = "GFX_unit_stars"
+			position = { x = 366 y = 168 }
+			orientation = "UPPER_LEFT"
+			frame = 6
+		}
+		instantTextBoxType = {
+			position = { x = 20 y = 168 }
+			name = "label"
+			font = "bi_btl_t"
+			borderSize = { x=4 y=2}
+			text = ""
+			maxWidth = 330
+			maxHeight = 20
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		editBoxType = {
+			position = { x = 16 y = 8 }
+			name = "subunit_name"
+			font = "bi_fx_m"
+			borderSize = {x = 8 y = 5}
+			size = { x = 380 y = 26 }
+			text = "name"
+			orientation = "UPPER_LEFT"
+			format = centre
+		}
+		listboxType = 	{
+			name ="list"
+			position = { x = 20 y = 198 }
+			backGround=""
+			size = { x = 410 y = 432 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "standardlistbox_slider"
+			borderSize = {x = 0 y = 0}
+		}
+		guiButtonType = {
+			name = "close"
+			position = { x = 418 y = 8 }
+			quadTextureSprite ="GFX_bi_u_cancel"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "CLOSE"
+			buttonFont = "bi_btl_b"
+		}
+		guiButtonType = {
+			name = "make_pride"
+			position = { x = 336 y = 60 }
+			quadTextureSprite ="GFX_bi_bc_key"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "MAKE_PRIDE"
+			buttonFont = "bi_btl_n"
+		}
+		guiButtonType = {
+			name = "sunk"
+			position = { x = 336 y = 92 }
+			quadTextureSprite ="GFX_bi_bc_key"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "SUNK_SHIPS"
+			buttonFont = "bi_btl_n"
+		}
+	}
+	# ENTRY
+	windowType = {
+		name = "brigade_detail"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x = 410 y = 32 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name = "brigade_detail_entry"
+			spriteType = "GFX_bi_bc_row"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "label"
+			format = left
+			position = { x = 10 y = 8 }
+			textureFile = ""
+			font = "bi_btl"
+			borderSize = { x=0 y=0 }
+			text = ""
+			maxWidth = 186
+			maxHeight = 18
+		}
+		textBoxType = {
+			name = "value"
+			position = { x = 204 y = 8 }
+			textureFile = ""
+			font = "bi_btl_n"
+			borderSize = {x=0 y=0}
+			text = "Value"
+			maxWidth = 196
+			maxHeight = 18
+			format = right
+		}
+	}
+	#SUNK SHIP ENTRY
+	windowType = {
+		name = "sunk_ship"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=254 y=32 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		iconType = {
+			name ="counter_type"
+			spriteType = "GFX_temp_unit_icon"
+			position = { x=-23 y=-12 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="country"
+			spriteType = "GFX_minishield"
+			position = { x=170 y=-2 }
+			orientation = "UPPER_LEFT"
+			rotation = 0
+		}
+		textBoxType = {
+			name = "name"
+			position = { x=205 y=5 }
+			textureFile = ""
+			font = "bi_btl_t"
+			borderSize = { x=0 y=0}
+			text = "Value"
+			maxWidth = 305
+			maxHeight = 32
+			format = left
+		}
+		textBoxType = {
+			name = "model"
+			position = { x=30 y=5 }
+			textureFile = ""
+			font = "bi_btl_t"
+			borderSize = { x=0 y=0 }
+			text = "Value"
+			maxWidth = 305
+			maxHeight = 32
+		}
+	}
+	# sunk ships window
+	windowType = {
+		name = "sunk_ships_view"
+		backGround="background"
+		size = { x=1024 y=768 }
+		position = { x = 422 y = 240 }
+		moveable = 1
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+		orientation = "UPPER_LEFT"
+		guiButtonType = {
+			name = "background"
+			quadTextureSprite = "GFX_bi_bc_sunk"
+			position = { x = 0 y = 0 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			position = { x = 20 y = 10 }
+			name = "label"
+			font = "bi_btl_t"
+			borderSize = { x=4 y=2}
+			text = ""
+			maxWidth = 300
+			maxHeight = 22
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		listboxType = 	{
+			name ="list"
+			position = { x = 20 y = 48 }
+			backGround=""
+			size = { x = 360 y = 420 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "standardlistbox_slider"
+			borderSize = { x=0 y=0 }
+		}
+		guiButtonType = {
+			name = "close"
+			position = { x = 368 y = 6 }
+			quadTextureSprite ="GFX_bi_u_unit_disband_button"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "CLOSE"
+			buttonFont = "bi_btl_b"
+		}
+	}
+}

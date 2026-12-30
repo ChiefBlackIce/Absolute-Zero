@@ -1,0 +1,260 @@
+spriteTypes = {
+	# BlackICE's own: the politics screen in the iron rails look - begin
+	spriteType = {
+		name = "GFX_bi_pol_page"
+		texturefile = "gfx\\interface\\politics\\bi_pol_page.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_swatch"
+		texturefile = "gfx\\interface\\politics\\bi_pol_swatch.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_swatch14"
+		texturefile = "gfx\\interface\\politics\\bi_pol_swatch14.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_stripe"
+		texturefile = "gfx\\interface\\politics\\bi_pol_stripe.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_stripe_l"
+		texturefile = "gfx\\interface\\politics\\bi_pol_stripe_l.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_hole"
+		texturefile = "gfx\\interface\\politics\\bi_pol_hole.dds"
+		allwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_bi_pol_law"
+		texturefile = "gfx\\interface\\politics\\bi_pol_law.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_policy"
+		texturefile = "gfx\\interface\\politics\\bi_pol_policy.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	textSpriteType = {
+		name = "GFX_bi_pol_replace"
+		texturefile = "gfx\\interface\\politics\\bi_pol_replace.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	textSpriteType = {
+		name = "GFX_bi_pol_mob"
+		texturefile = "gfx\\interface\\politics\\bi_pol_mob.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	textSpriteType = {
+		name = "GFX_bi_pol_wide"
+		texturefile = "gfx\\interface\\politics\\bi_pol_wide.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_modal"
+		texturefile = "gfx\\interface\\politics\\bi_pol_modal.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_row"
+		texturefile = "gfx\\interface\\politics\\bi_pol_row.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_row_cur"
+		texturefile = "gfx\\interface\\politics\\bi_pol_row_cur.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_row_min"
+		texturefile = "gfx\\interface\\politics\\bi_pol_row_min.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_row_pup"
+		texturefile = "gfx\\interface\\politics\\bi_pol_row_pup.dds"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_enact"
+		texturefile = "gfx\\interface\\politics\\bi_pol_enact.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_apply"
+		texturefile = "gfx\\interface\\politics\\bi_pol_apply.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	textSpriteType = {
+		name = "GFX_bi_pol_select"
+		texturefile = "gfx\\interface\\politics\\bi_pol_select.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	textSpriteType = {
+		name = "GFX_bi_pol_cancel"
+		texturefile = "gfx\\interface\\politics\\bi_pol_cancel.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_bi_pol_close"
+		texturefile = "gfx\\interface\\politics\\bi_pol_close.dds"
+		effectFile = "gfx\\FX\\buttonstate.fx"
+	}
+	progressbartype = {
+		name = "bi_pol_org"
+		color = { 0 0 0 0 }
+		colortwo = { 0 0 0 0 }
+		size = { x = 14 y = 100 }
+		horizontal = no
+		effectFile = "gfx\\FX\\progress.fx"
+		loadType = "INGAME"
+	}
+	# BlackICE's own: the politics screen in the iron rails look - end
+	spriteType = {
+		name = "GFX_country_bg"
+		texturefile = "gfx\\interface\\skins\\country_bg_generic.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_create_puppet_entry"
+		texturefile = "gfx\\interface\\create_puppet_entry.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	tileSpriteType = {
+		name = "GFX_topcolor_politics"
+		texturefile = "gfx\\interface\\technologies\\topcolor_politics.dds"
+		loadType = "INGAME"
+		norefcount = yes
+		size = {x = 2048 y = 1000}
+	}
+	spriteType = {
+		name = "GFX_bg_politics"
+		texturefile = "gfx\\interface\\politics\\bg_politics.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_icon_sw_bombing"
+		texturefile = "gfx\\interface\\icon_sw_bombing.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_icon_sw_convoy"
+		texturefile = "gfx\\interface\\icon_sw_convoy.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_icon_sw_allies"
+		texturefile = "gfx\\interface\\icon_sw_allies.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_bg_selectnewminister"
+		texturefile = "gfx\\interface\\politics\\bg_selectnewminister.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_bg_selectnewlaw"
+		texturefile = "gfx\\interface\\bg_selectnewlaw.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_bg_replace_minister"
+		texturefile = "gfx\\interface\\bg_replace_minister.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_bg_law"
+		texturefile = "gfx\\interface\\bg_law.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_bg_selected_law"
+		texturefile = "gfx\\interface\\bg_selected_law.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_bg_policy"
+		texturefile = "gfx\\interface\\politics\\occupied_country\\bg_policy.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_bg_selected_policy"
+		texturefile = "gfx\\interface\\politics\\occupied_country\\bg_selected_policy.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_law_button"
+		texturefile = "gfx\\interface\\law_button.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_policy_button"
+		texturefile = "gfx\\interface\\policy_button.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_legend_icon"
+		texturefile = "gfx\\interface\\legend_icon.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_empty_position"
+		texturefile = "gfx\\interface\\empty_position.tga"
+		norefcount = yes
+		effectFile = "gfx\\FX\\interpolated_buttonstate.fx"
+	}
+	spriteType = {
+		name = "GFX_close_button"
+		texturefile = "gfx\\interface\\close_button.tga"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	textSpriteType = {
+		name = "GFX_small_button"
+		texturefile = "gfx\\interface\\small_button.tga"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	textSpriteType = {
+		name = "GFX_small_button_alt"
+		texturefile = "gfx\\interface\\politics\\small_button_alt.tga"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	textSpriteType = {
+		name = "GFX_button_mobilize"
+		texturefile = "gfx\\interface\\button_mobilize.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	textSpriteType = {
+		name = "GFX_button_demobilize"
+		texturefile = "gfx\\interface\\button_demobilize.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	PieChartType = {
+		name = "GFX_political_popularity_chart"
+		size = 64
+	}
+	progressbartype = {
+		name = "org_bar"
+		color = { 0 0 0 0 }
+		colortwo = { 0 0 0 0 }
+		size = { x = 20 y = 100 }
+		horizontal = no
+		effectFile = "gfx\\FX\\progress.fx"
+		loadType = "INGAME"
+	}
+}
