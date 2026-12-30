@@ -1,0 +1,55 @@
+corps = {
+	name = "即15-y Mekhanizirovannyy Korpus劬"
+	location = 2510 #Brody
+	leader = 10788 #Karpezo, Igantii I.
+	regiment = { type = armor_hq_brigade name = "Shtab-K. 15-go Mekh. Korpusa" historical_model = 0 }
+	regiment = { type = division_hq_standard name = "544-y Mot.-Signalnyy B-n" historical_model = 0 strength = 10}
+	regiment = { type = motorized_infantry_bat name = "25-y Mototsikletnyy Polk" historical_model = 1 strength = 10}
+	regiment = { type = motorized_engineer_brigade name = "65-y Mot.-Sap'ornyy B-n" historical_model = 1 strength = 10}
+	regiment = { type = heavy_armor_brigade name = "63-y Tankovyy Polk/I. Tankovyy Batalion" historical_model = 2 strength = 10}
+	regiment = { type = heavy_armor_brigade name = "64-y Tankovyy Polk/I. Tankovyy Batalion" historical_model = 2 strength = 10}
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 15-go Mekh. Korpusa" historical_model = 1 strength = 10}
+
+	division = {
+		name = "即32-ya Tankovaya Diviziya劬"
+		location = 2509 #Lwow
+		leader = 11746 #Pushkin, Efim G.
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Shtab-K. 32-y Tankovoy Divizii" historical_model = 0}
+		regiment = { type = armor_brigade name = "63-y Tankovyy Polk" historical_model = 3 strength = 50 experience = 10}
+		regiment = { type = armor_brigade name = "64-y Tankovyy Polk" historical_model = 3 strength = 50 experience = 10}
+		regiment = { type = motorized_infantry_bat name = "32-y Motostrelkovyy Polk" historical_model = 3 strength = 50 experience = 10}
+		regiment = { type = motorized_medium_artillery_brigade name = "32-y Mot.-Artilleriyskiy Polk" historical_model = 2 strength = 50 experience = 10}
+		regiment = { type = motorized_engineer_brigade name = "32-y Mot.-Sap'ornyy B-n" historical_model = 2 strength = 50 experience = 10}
+		regiment = { type = motorized_support_brigade name = "32-y PT/Zen.Art./Raz. Bataliony" historical_model = 1 strength = 50 experience = 10}
+		regiment = { type = truck_transport name = "32-y Avtotransportnyy B-n" historical_model = 3 strength = 50 experience = 10}
+	}
+	division = {
+		name = "即37-ya Tankovaya Diviziya劬"
+		location = 2510 #Brody
+		leader = 9865 #Anikushkin, Fiodor G.
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Shtab-K. 37-y Tankovoy Divizii" historical_model = 0}
+		regiment = { type = armor_brigade name = "73-y Tankovyy Polk" historical_model = 3 strength = 50 experience = 10}
+		regiment = { type = armor_brigade name = "74-y Tankovyy Polk" historical_model = 3 strength = 50 experience = 10}
+		regiment = { type = motorized_infantry_bat name = "37-y Motostrelkovyy Polk" historical_model = 1 strength = 50 experience = 10}
+		regiment = { type = motorized_medium_artillery_brigade name = "37-y Mot.-Artilleriyskiy Polk" historical_model = 1 strength = 50 experience = 10}
+		regiment = { type = motorized_engineer_brigade name = "37-y Mot.-Sap'ornyy B-n" historical_model = 1 strength = 50 experience = 10}
+		regiment = { type = motorized_support_brigade name = "37-y PT/Zen.Art./Raz. Bataliony" historical_model = 1 strength = 50 experience = 10}
+		regiment = { type = truck_transport name = "37-y Avtotransportnyy B-n" historical_model = 1 strength = 50 experience = 10}
+	}
+	division = {
+		name = "即212-ya Motorizovannaya Diviziya劬"
+		location = 2510 #Brody
+		leader = 9950 #Baranov, Serguei V.
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Shtab-K. 212-y Mot. Divizii" historical_model = 0}
+		regiment = { type = motorized_brigade name = "587-y Motostrelkovyy Polk" historical_model = 1 strength = 15}
+		regiment = { type = motorized_brigade name = "669-y Motostrelkovyy Polk" historical_model = 1 strength = 15}
+		regiment = { type = armor_bat name = "131-y Legkiy Tankovyy Polk" historical_model = 3 strength = 15}
+		regiment = { type = motorized_medium_artillery_brigade name = "665-y Mot.-Artilleriyskiy Polk" historical_model = 1 strength = 15}
+		regiment = { type = motorized_engineer_brigade name = "380-y Mot.-Sap'ornyy B-n" historical_model = 1 strength = 15}
+		regiment = { type = motorized_support_brigade name = "292-y Raz./202-y Zen.Art./37-y PT Bataliony" historical_model = 1 strength = 15}
+		regiment = { type = truck_transport name = "678-y Avtotransportnyy B-n" historical_model = 1 strength = 15}
+	}
+}

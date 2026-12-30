@@ -1,0 +1,9 @@
+owner = CHI
+controller = CHI
+add_core = CHI
+add_core = CHC
+terrain = urban
+land_fort = 1
+fortress = 1
+infra = 6
+manpower = 1.00

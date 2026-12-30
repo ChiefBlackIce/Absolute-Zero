@@ -1,0 +1,40 @@
+division= {
+	name = "Dai-62 Shidan 'Stone'"
+	location = 5315
+	regiment = { type = jap_sixtysecond_id name = "Dai-62 Shidan 'Stone' Shireibu" historical_model = 2 experience = 20 }
+	regiment = { type = infantry_brigade name = "63 Hohei Ryodan" historical_model = 5 experience = 20 }
+	regiment = { type = infantry_brigade name = "64 Hohei Ryodan" historical_model = 5 experience = 20 }
+	regiment = { type = mixed_support_brigade name = "Dai-62 Konsei Ryodan" historical_model = 3 experience = 20 }
+	regiment = { type = engineer_brigade name = "Dai-62 Kohei Rentai" historical_model = 3 experience = 20 }
+	regiment = { type = horse_transport name = "Dai-62 Shichoheitai" historical_model = 6 experience = 20 }
+}
+division= {
+	name = "Dai-63 Shidan 'Camp'"
+	location = 5315
+	regiment = { type = jap_sixtythird_id name = "Dai-63 Shidan 'Camp' Shireibu" historical_model = 2 experience = 20 }
+	regiment = { type = infantry_brigade name = "66 Hohei Ryodan" historical_model = 5 experience = 20 }
+	regiment = { type = infantry_brigade name = "67 Hohei Ryodan" historical_model = 5 experience = 20 }
+	regiment = { type = mixed_support_brigade name = "Dai-63 Konsei Ryodan" historical_model = 3 experience = 20 }
+	regiment = { type = engineer_brigade name = "Dai-63 Kohei Rentai" historical_model = 3 experience = 20 }
+	regiment = { type = horse_transport name = "Dai-63 Shichoheitai" historical_model = 6 experience = 20 }
+}
+division= {
+	name = "Dai-64 Shidan 'Open'"
+	location = 5315
+	regiment = { type = jap_sixtyfourth_id name = "Dai-64 Shidan 'Open' Shireibu" historical_model = 2 experience = 20 }
+	regiment = { type = infantry_brigade name = "69 Hohei Ryodan" historical_model = 5 experience = 20 }
+	regiment = { type = infantry_brigade name = "70 Hohei Ryodan" historical_model = 5 experience = 20 }
+	regiment = { type = mixed_support_brigade name = "Dai-64 Konsei Ryodan" historical_model = 3 experience = 20 }
+	regiment = { type = engineer_brigade name = "Dai-64 Kohei Rentai" historical_model = 3 experience = 20 }
+	regiment = { type = horse_transport name = "Dai-64 Shichoheitai" historical_model = 6 experience = 20 }
+}
+division= {
+	name = "Dai-65 Shidan 'Expert'"
+	location = 5315
+	regiment = { type = jap_sixtyfifth_id name = "Dai-65 Shidan 'Expert' Shireibu" historical_model = 2 experience = 20 }
+	regiment = { type = infantry_brigade name = "71 Hohei Ryodan" historical_model = 5 experience = 20 }
+	regiment = { type = infantry_brigade name = "72 Hohei Ryodan" historical_model = 5 experience = 20 }
+	regiment = { type = mixed_support_brigade name = "Dai-65 Konsei Ryodan" historical_model = 3 experience = 20 }
+	regiment = { type = engineer_brigade name = "Dai-65 Kohei Rentai" historical_model = 3 experience = 20 }
+	regiment = { type = horse_transport name = "Dai-65 Shichoheitai" historical_model = 6 experience = 20 }
+}

@@ -1,0 +1,7 @@
+owner = SOV
+controller = SOV
+add_core = SOV
+terrain = urban
+energy = 1.00
+infra = 5
+anti_air = 1

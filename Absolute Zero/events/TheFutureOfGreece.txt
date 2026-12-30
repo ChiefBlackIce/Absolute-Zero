@@ -1,0 +1,127 @@
+# Ultimatum to Greece #
+# Greece - Reaction Event
+country_event = {
+	id = 3201
+	is_triggered_only = yes
+	title = "EVTNAME3201"
+	desc = "EVTDESC3201"
+	picture = "italy_ultimatum_greece"
+	option = {
+		name = "EVTOPTA3201"   # Then it is war
+		ai_chance = {
+			factor = 100
+		}
+		national_unity = 1
+		ITA = {
+			country_event = 3202
+		}
+	}
+	option = {
+		name = "EVTOPTB3201"   # Offer Italy occupation rights
+		national_unity = -1
+		ITA = {
+			military_access = GRE
+		}
+		relation = {
+			who = ITA
+			value = 5
+		}
+		ITA = {
+			country_event = 3203
+		}
+	}
+}
+# Response to Italy - Greece Refuses
+country_event = {
+	id = 3202
+	is_triggered_only = yes
+	title = "EVTNAME3202"
+	desc = "EVTDESC3202"
+	picture = "italy_war_greece"
+	option = {
+		name = "EVTOPTA3202"   # Fools!
+		ITA = {
+			country_event = 48866
+		}
+	}
+}
+# Response to Italy - Greece Accepts
+country_event = {
+	id = 3203
+	is_triggered_only = yes
+	title = "EVTNAME3203"
+	desc = "EVTDESC3203"
+	picture = "italy_peace_greece"
+	option = {
+		name = "Good"
+		relation = {
+			who = GRE
+			value = 5
+		}
+	}
+}
+#WILSON FORCE#
+country_event = {
+	id = 4314
+	trigger = {
+		tag = GRE
+		war_with = GER
+		GRE = {
+			controls = 5076
+		}
+		not = { has_country_flag = wilson_force }
+	}
+	title = "Wilson Force arrives"
+	desc = "The Allies help Greece with a force of ANZACs and British Armour"
+	picture = "british_troops_greece"
+	option = {
+		name = "Good"
+		GRE = { load_oob = Wilson_force.txt}
+		set_country_flag = wilson_force
+	}
+}
+
+country_event = {
+	id = 4315
+	trigger = {
+		tag = GRE
+		has_country_flag = wilson_force
+		not = {
+			war_with = GER
+			war_with = ITA
+			faction = allies
+			has_country_flag = wilson_force_disbands
+		}
+	}
+	title = "Wilson Force disbands"
+	desc = "Switching sides means interning the men of W Force"
+	picture = "british_troops_greece"
+	option = {
+		name = "Good"
+		set_country_flag = wilson_force_disbands
+		remove_brigade = "W Force HQ"
+		remove_brigade = "7/64 Royal Artillery"
+		remove_brigade = "106/122/145 Royal Air Force AA"
+		remove_brigade = "2/20 Royal Air Force HAA"
+		remove_brigade = "W Force HQ Recon"
+		remove_brigade = "Australian Division HQ"
+		remove_brigade = "6th Australian Division Bdes."
+		remove_brigade = "6th Australian Division Support Rgt."
+		remove_brigade = "6th Australian Division Engineer Bn."
+		remove_brigade = "6th Australian Division Artillery Rgt."
+		remove_brigade = "6th Australian Transport Bn."
+		remove_brigade = "NZ Division HQ"
+		remove_brigade = "2nd New Zealand Division Bdes."
+		remove_brigade = "2nd New Zealand Division Support Rgt."
+		remove_brigade = "2nd New Zealand Division Recon Bn."
+		remove_brigade = "2nd New Zealand Division Artillery Rgt."
+		remove_brigade = "2nd NZ Transport Bn."
+		remove_brigade = "1st ABG HQ"
+		remove_brigade = "3rd Royal Tank Rgt."
+		remove_brigade = "1st Rangers"
+		remove_brigade = "4th Hussars"
+		remove_brigade = "2nd Royal Horse Artillery"
+		remove_brigade = "292 Field Engineer Battalion/Palestine Pioneer Corps"
+		remove_brigade = "1st ABG Transport Bn."
+	}
+}

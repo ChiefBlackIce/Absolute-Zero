@@ -1,0 +1,9 @@
+owner = FRA
+controller = FRA
+add_core = FRA
+anti_air = 1
+infra = 10
+points = 4
+leadership = 1.00
+manpower = 2.00
+industry = 2

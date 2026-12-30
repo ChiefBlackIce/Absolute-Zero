@@ -1,0 +1,12 @@
+owner = SOV
+controller = SOV
+add_core = SOV
+terrain = urban
+land_fort = 4
+fortress = 4
+anti_air = 2
+infra = 10
+points = 2
+leadership = 1.5
+manpower = 2.00
+police_station = 1

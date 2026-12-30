@@ -1,0 +1,5746 @@
+# By DiDay, Cirilgaz, Tanchowder #
+# Based upon Historical Spanish #
+# Civil War mod by flecha224 #
+# Way to Spanish Civil War #
+# RIOTS IN THE SPANISH STREETS
+country_event = {
+	id = 99000
+	is_triggered_only = yes
+	title = "EVTNAME99000"
+	desc = "EVTDESC99000"
+	picture = "EVT-99000"
+	option = {
+		name = "EVTOPTA99000"
+		set_country_flag = spanish_1936_riots
+		REB = {
+			militia_brigade = 5125
+			militia_brigade = 5129
+			militia_brigade = 4954
+			militia_brigade = 4155
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		dissent = 30
+		add_country_modifier = {
+			name = "revolutionary_movements"
+			duration = 165
+		}
+	}
+}
+# Arrest of Jose Antonio
+country_event = {
+	id = 98002
+	is_triggered_only = yes
+	title = "EVTNAME98002"
+	desc = "EVTDESC98002"
+	picture = "EVT-98002"
+	option = {
+		name = "EVTOPTA98002"
+		set_country_flag = jose_antonio_arrested
+		dissent = 10
+	}
+}
+# Execution of Jose Antonio
+country_event = {
+	id = 98003
+	is_triggered_only = yes
+	title = "EVTNAME98003"
+	desc = "EVTDESC98003"
+	picture = "EVT-98003"
+	option = {
+		name = "EVTOPTA98002"
+		set_country_flag = jose_antonio_executed
+		dissent = 20
+	}
+}
+# REPUBLICAN PARADE
+country_event = {
+	id = 99001
+	is_triggered_only = yes
+	title = "EVTNAME99001"
+	desc = "EVTDESC99001"
+	picture = "EVT-99001"
+	option = {
+		name = "EVTOPTA99001"
+		set_country_flag = spanish_tragical_parade
+		dissent = 10
+	}
+}
+# Arrest and Exceution of Manuel Goded
+country_event = {
+	id = 98007
+	is_triggered_only = yes
+	title = "EVTNAME98007"
+	desc = "EVTDESC98007"
+	picture = "EVT-98007"
+	option = {
+		name = "EVTOPTA98007"
+		set_country_flag = manuel_goded_arrested
+		dissent = 5
+	}
+}
+# THE MURDER OF JOSE CASTILLO
+country_event = {
+	id = 99002
+	is_triggered_only = yes
+	title = "EVTNAME99002"
+	desc = "EVTDESC99002"
+	picture = "EVT-99002"
+	option = {
+		name = "EVTOPTA99002"
+		set_country_flag = murder_of_jose_de_castillo
+		dissent = 10
+	}
+}
+# THE MURDER OF CALVO SOTELO
+country_event = {
+	id = 99003
+	is_triggered_only = yes
+	title = "EVTNAME99003"
+	desc = "EVTDESC99003"
+	picture = "EVT-99003"
+	option = {
+		name = "EVTOPTA99003"
+		set_country_flag = murder_of_calvo_sotelo
+		remove_minister = 11156 #minister calvo sotelo
+		dissent = 20
+		set_variable = {
+			which = "Allies_Axis_help"
+			value = 0
+		}
+	}
+}
+country_event = {
+	id = 98004
+	is_triggered_only = yes
+	title = "EVTNAME98004"
+	desc = "EVTDESC98004"
+	picture = "EVT-98004"
+	option = {
+		name = "EVTOPTA98004"
+		set_country_flag = miguel_cabanelles_death
+		remove_minister = 10001 #minister Miguel Cabanelles
+		kill_leader = 3414
+		dissent = 10
+		add_country_modifier = {
+			name = "political_feuds"
+			duration = 20
+		}
+	}
+}
+country_event = {
+	id = 98005
+	is_triggered_only = yes
+	title = "EVTNAME98005"
+	desc = "EVTDESC98005"
+	picture = "EVT-98005"
+	option = {
+		name = "EVTOPTA98005"
+		set_country_flag = alfonso_thirteenth_death
+		remove_minister = 10039 #minister Alfonso XIII
+		dissent = 10
+	}
+}
+country_event = {
+	id = 98006
+	is_triggered_only = yes
+	title = "EVTNAME98006"
+	desc = "EVTDESC98006"
+	picture = "EVT-98006"
+	option = {
+		name = "EVTOPTA98006"
+		set_country_flag = emilio_molas_crash
+		remove_minister = 10008 #minister Emilio Mola
+		kill_leader = 3443
+		dissent = 15
+		add_country_modifier = {
+			name = "political_feuds"
+			duration = 60
+		}
+	}
+}
+
+# Republican Spain
+country_event = {
+	id = 2001
+	major = yes
+	is_triggered_only = yes
+	title = "EVTNAME2001"
+	desc = "EVTDESC2001"
+	picture = "SCW"
+	option = {
+		name = "EVTOPTA2001"
+		set_country_flag = spanish_civil_war
+		# Nationalist Spain Forces #
+		remove_brigade = "1a Division Infanteria HQ" #1 Div
+		remove_brigade = "2. 1a Division Infanteria"
+		remove_brigade = "3. 1a Division Infanteria"
+		remove_brigade = "4. 1a Division Infanteria"
+		remove_brigade = "5. 1a Division Infanteria"
+		remove_brigade = "6. 1a Division Infanteria"
+		remove_brigade = "2a Division Infanteria HQ" #2 Div
+		remove_brigade = "2. 2a Division Infanteria"
+		remove_brigade = "3. 2a Division Infanteria"
+		remove_brigade = "4. 2a Division Infanteria"
+		remove_brigade = "5. 2a Division Infanteria"
+		remove_brigade = "6. 2a Division Infanteria"
+		remove_brigade = "5a Division Infanteria HQ" #5 Div
+		remove_brigade = "2. 5a Division Infanteria"
+		remove_brigade = "3. 5a Division Infanteria"
+		remove_brigade = "4. 5a Division Infanteria"
+		remove_brigade = "5. 5a Division Infanteria"
+		remove_brigade = "6. 5a Division Infanteria"
+		remove_brigade = "6a Division Infanteria HQ" #6 Div
+		remove_brigade = "2. 6a Division Infanteria"
+		remove_brigade = "3. 6a Division Infanteria"
+		remove_brigade = "4. 6a Division Infanteria"
+		remove_brigade = "5. 6a Division Infanteria"
+		remove_brigade = "6. 6a Division Infanteria"
+		remove_brigade = "7a Division Infanteria HQ" #7 Div
+		remove_brigade = "2. 7a Division Infanteria"
+		remove_brigade = "3. 7a Division Infanteria"
+		remove_brigade = "4. 7a Division Infanteria"
+		remove_brigade = "5. 7a Division Infanteria"
+		remove_brigade = "6. 7a Division Infanteria"
+		remove_brigade = "8a Division Infanteria HQ" #8 Div
+		remove_brigade = "2. 8a Division Infanteria"
+		remove_brigade = "3. 8a Division Infanteria"
+		remove_brigade = "4. 8a Division Infanteria"
+		remove_brigade = "5. 8a Division Infanteria"
+		remove_brigade = "6. 8a Division Infanteria"
+		remove_brigade = "Ejercito de Africa HQ" #Africa Army
+		remove_brigade = "2. Ejercito de Africa"
+		remove_brigade = "3. Ejercito de Africa"
+		remove_brigade = "Circunscripcion Occidental HQ" #Occidental
+		remove_brigade = "2. Circunscripcion Occidental"
+		remove_brigade = "Larache"
+		remove_brigade = "4. Circunscripcion Occidental"
+		remove_brigade = "6. Circunscripcion Occidental"
+		remove_brigade = "5. Circunscripcion Occidental"
+		remove_brigade = "7. Circunscripcion Occidental"
+		remove_brigade = "Circunscripcion Oriental HQ" #Oriental
+		remove_brigade = "2. Circunscripcion Oriental"
+		remove_brigade = "Cazadores"
+		remove_brigade = "4. Circunscripcion Oriental"
+		remove_brigade = "6. Circunscripcion Oriental"
+		remove_brigade = "5. Circunscripcion Oriental"
+		remove_brigade = "7. Circunscripcion Oriental"
+		remove_brigade = "2a Brigada Montana HQ" #2nd Mountain
+		remove_brigade = "3rd Media Brigadas"
+		remove_brigade = "4th Media Brigadas"
+		remove_brigade = "4. 2a Brigada Montana"
+		remove_brigade = "5. 2a Brigada Montana"
+		remove_brigade = "6. 2a Brigada Montana"
+		remove_brigade = "2. Brigada Blindada HQ" #2nd Blindada
+		remove_brigade = "2. Brigada Blindada"
+		remove_brigade = "3. 2. Brigada Blindada"
+		remove_brigade = "4. 2. Brigada Blindada"
+		remove_brigade = "Division Caballeria HQ" #Div Caballeria
+		remove_brigade = "2. Division Caballeria"
+		remove_brigade = "3. Division Caballeria"
+		remove_brigade = "4. Division Caballeria"
+		remove_brigade = "5. Division Caballeria"
+		remove_brigade = "6. Division Caballeria"
+		remove_brigade = "7. Division Caballeria"
+		remove_brigade = "Comandancia Militar de Asturias HQ" #Div Asturias
+		remove_brigade = "2. Comandancia Militar de Asturias"
+		remove_brigade = "3. Comandancia Militar de Asturias"
+		remove_brigade = "4. Comandancia Militar de Asturias"
+		remove_brigade = "5. Comandancia Militar de Asturias"
+		remove_brigade = "Comandancia de Canarias HQ" #Canarias
+		remove_brigade = "2. Comandancia de Canarias"
+		remove_brigade = "3. Comandancia de Canarias"
+		remove_brigade = "4. Comandancia de Canarias"
+		remove_brigade = "5. Comandancia de Canarias"
+		remove_brigade = "6. Comandancia de Canarias"
+		remove_brigade = "Comandancia de Baleares HQ" #Baleares
+		remove_brigade = "2. Comandancia de Baleares"
+		remove_brigade = "3. Comandancia de Baleares"
+		remove_brigade = "4. Comandancia de Baleares"
+		remove_brigade = "5. Comandancia de Baleares"
+		remove_brigade = "6. Comandancia de Baleares"
+		remove_brigade = "ARE Almirante Cervera"
+		remove_brigade = "Canarias"
+		remove_brigade = "Baleares"
+		remove_brigade = "ARE Repiblica"
+		remove_brigade = "ARE Espana"
+		remove_brigade = "ARE Velasco"
+		remove_brigade = "ARE Ciscar"
+		remove_brigade = "ARE T-21"
+		remove_brigade = "ARE T-19"
+		remove_brigade = "ARE T-9"
+		remove_brigade = "ARE T-14"
+		andalucia_region = {
+			add_core = SPA
+		}
+		aragon_region = {
+			add_core = SPA
+		}
+		asturias_region = {
+			add_core = SPA
+		}
+		islas_baleares_region = {
+			add_core = SPA
+		}
+		castilla_la_nueva_region = {
+			add_core = SPA
+		}
+		castilla_la_vieja_region = {
+			add_core = SPA
+		}
+		cataluna_region = {
+			add_core = SPA
+		}
+		extremadura_region = {
+			add_core = SPA
+		}
+		galicia_region = {
+			add_core = SPA
+		}
+		reino_de_leon_region = {
+			add_core = SPA
+		}
+		reino_de_murcia_region = {
+			add_core = SPA
+		}
+		navarra_region = {
+			add_core = SPA
+		}
+		reino_de_valencia_region = {
+			add_core = SPA
+		}
+		SPR_3884 = {
+			add_core = SPA
+		}
+		#Vascongadas
+		protectorado_espanol_de_marruecos_region = {
+			add_core = SPA
+		}
+		SPR_10729 = {
+			add_core = SPA
+		}
+		#Islas Canarias
+		sahara_espanol_region = {
+			add_core = SPA
+		}
+		SPR_10002 = {
+			add_core = SPA
+		}
+		#Guinea Española
+		navarra_region = {
+			secede_province = SPA
+		}
+		# Navarra Nationalist Spain
+		protectorado_espanol_de_marruecos_region = {
+			secede_province = SPA
+		}
+		#Protectorado Español de Marruecos
+		SPR_10729 = {
+			secede_province = SPA
+		}
+		#Islas Canarias
+		sahara_espanol_region = {
+			secede_province = SPA
+		}
+		#Sahara Español
+		5097 = {
+			secede_province = SPA
+		}
+		#Jerez de la Frontera
+		5125 = {
+			secede_province = SPA
+		}
+		#Cádiz
+		5156 = {
+			secede_province = SPA
+		}
+		#Algeciras
+		4856 = {
+			secede_province = SPA
+		}
+		#Medina-Sidonia
+		5030 = {
+			secede_province = SPA
+		}
+		#Sevilla
+		4995 = {
+			secede_province = SPA
+		}
+		#Córdoba
+		4543 = {
+			secede_province = SPA
+		}
+		#Molina de Aragón
+		4413 = {
+			secede_province = SPA
+		}
+		#Sigüenza
+		4473 = {
+			secede_province = SPA
+		}
+		#Valverde del Fresno
+		4474 = {
+			secede_province = SPA
+		}
+		#Cabezuela del Valle
+		4538 = {
+			secede_province = SPA
+		}
+		#Jaraíz de la Vera
+		4592 = {
+			secede_province = SPA
+		}
+		#Valencia de Alcántara
+		4537 = {
+			secede_province = SPA
+		}
+		#Coria
+		4600 = {
+			secede_province = SPA
+		}
+		#Montalbán
+		4654 = {
+			secede_province = SPA
+		}
+		#Calamocha
+		4223 = {
+			secede_province = SPA
+		}
+		#Ejea de los Caballeros
+		4292 = {
+			secede_province = SPA
+		}
+		#Alagón
+		4353 = {
+			secede_province = SPA
+		}
+		#Zaragoza
+		4352 = {
+			secede_province = SPA
+		}
+		#Tarazona
+		4415 = {
+			secede_province = SPA
+		}
+		#Cariñena
+		4414 = {
+			secede_province = SPA
+		}
+		#Calatayud
+		4480 = {
+			secede_province = SPA
+		}
+		#Daroca
+		4159 = {
+			secede_province = SPA
+		}
+		#Jaca
+		4293 = {
+			secede_province = SPA
+		}
+		#Huesca
+		SPR_4094 = {
+			secede_province = SPA
+		}
+		#Logroño region
+		3956 = {
+			secede_province = SPA
+		}
+		#Vitoria
+		3746 = {
+			secede_province = SPA
+		}
+		#Oviedo
+		SPR_4348 = {
+			secede_province = SPA
+		}
+		#Segovia region
+		4475 = {
+			secede_province = SPA
+		}
+		#Piedrahíta
+		4346 = {
+			secede_province = SPA
+		}
+		#Arévalo
+		4410 = {
+			secede_province = SPA
+		}
+		#Avila
+		SPR_4408 = {
+			secede_province = SPA
+		}
+		#Salamanca region
+		SPR_4351 = {
+			secede_province = SPA
+		}
+		#Soria region
+		SPR_4153 = {
+			secede_province = SPA
+		}
+		#Valladolid region
+		3954 = {
+			secede_province = SPA
+		}
+		#Herrera de Pisuerga
+		4022 = {
+			secede_province = SPA
+		}
+		#Palencia
+		4092 = {
+			secede_province = SPA
+		}
+		#Carrión de los Condes
+		4023 = {
+			secede_province = SPA
+		}
+		#Villadiego
+		4024 = {
+			secede_province = SPA
+		}
+		#Miranda de Ebro
+		4093 = {
+			secede_province = SPA
+		}
+		#Lerma
+		4155 = {
+			secede_province = SPA
+		}
+		#Burgos
+		4220 = {
+			secede_province = SPA
+		}
+		#Salas de los Infantes
+		4219 = {
+			secede_province = SPA
+		}
+		#Aranda de Duero
+		SPR_4089 = {
+			secede_province = SPA
+		}
+		#Zamora region
+		3952 = {
+			secede_province = SPA
+		}
+		#León
+		4019 = {
+			secede_province = SPA
+		}
+		#Ponferrada
+		3951 = {
+			secede_province = SPA
+		}
+		#La Bañeza
+		3881 = {
+			secede_province = SPA
+		}
+		#Astorga
+		4021 = {
+			secede_province = SPA
+		}
+		#Sahagún
+		SPR_3676 = {
+			secede_province = SPA
+		}
+		#La Coruña region
+		SPR_3878 = {
+			secede_province = SPA
+		}
+		#Orense region
+		SPR_3742 = {
+			secede_province = SPA
+		}
+		#Pontevedra region
+		3611 = {
+			secede_province = SPA
+		}
+		#Vivero
+		3744 = {
+			secede_province = SPA
+		}
+		#Lugo
+		4705 = {
+			secede_province = SPA
+		}
+		#Toledo-Alcazar
+		4597 = {
+			secede_province = SPA
+		}
+		#Villalba
+		3810 = {
+			secede_province = SPA
+		}
+		#Sarria
+		3809 = {
+			secede_province = SPA
+		}
+		#Monforte de Lemos
+		4913 = {
+			secede_province = SPA
+		}
+		#Mallorca
+		5002 = {
+			secede_province = SPA
+		}
+		#Ibiza
+		head_of_state = 11033   # Azaña
+		head_of_government = 11039  # Largo Caballero
+		foreign_minister = 11034  # Barcia Trelles
+		armament_minister = 11144  # Giner de los Rios
+		minister_of_security = 11189  # Azcarate
+		minister_of_intelligence = 11217 # Balboa
+		chief_of_staff = 11007   # Miaja
+		chief_of_army = 11007   # Miaja
+		chief_of_navy = 11067   # Giral
+		chief_of_air = 11321   # Hidalgo de Cisneros
+		neutrality = 100
+		supplies = 10000
+		3884 = {
+			supplies = 5000
+		}
+		capital = 4862
+		dissent = 15
+		country_event = 99132
+		add_country_modifier = {
+			name = "disorganized_mess"
+			duration = 365
+		}
+		# repercusion of SCW
+		add_country_modifier = {
+			name = "civil_war_destruction_SPR"
+			duration = 720
+		}
+		add_country_modifier = {
+			name = "SCW_international_help_SPR"
+			duration = 365
+		}
+		add_country_modifier = {
+			name = "morale_boost_help"
+			duration = 15
+		}
+		SPA = {
+			set_country_flag = spanish_civil_war
+			capital = 4155      #Burgos
+			country_event = 2002
+		}
+		SPR = {
+			war = {
+				target = SPA
+				attacker_goal = {
+					casus_belli = civil_war
+				}
+				defender_goal = {
+					casus_belli = civil_war
+				}
+			}
+		}
+		relation = {
+			who = ENG
+			value = 10
+		}
+		relation = {
+			who = FRA
+			value = 10
+		}
+		relation = {
+			who = SOV
+			value = 5
+		}
+		relation = {
+			who = USA
+			value = 5
+		}
+		relation = {
+			who = GER
+			value = -15
+		}
+		relation = {
+			who = ITA
+			value = -10
+		}
+		relation = {
+			who = POR
+			value = -10
+		}
+		threat = {
+			who = all
+			value = -150
+		}
+		threat = {
+			who = SPA
+			value = 100
+		}
+		# Valencia
+		4862 = {
+			land_fort = 3
+		}
+		# Tarragona
+		4547 = {
+			land_fort = 3
+		}
+		# Madrid
+		4540 = {
+			land_fort = 7
+			fortress = 1
+		}
+		4995 = {
+			#Cordoba
+			land_fort = 5
+		}
+		4477 = {
+			land_fort = 7
+			fortress = 1
+		}
+		4411 = {
+			land_fort = 7
+			fortress = 1
+		}
+		4541 = {
+			land_fort = 7
+			fortress = 1
+		}
+		4651 = {
+			land_fort = 7
+			fortress = 1
+		}
+		4596 = {
+			land_fort = 7
+			fortress = 1
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		4548 = {
+			land_fort = 3
+		}
+		4762 = {
+			land_fort = 3
+		}
+		5001 = {
+			land_fort = 3
+		}
+		5104 = {
+			land_fort = 3
+		}
+		5159 = {
+			land_fort = 3
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPR
+			}
+			create_revolt = 2
+		}
+		load_oob = SPR/SPR_SCW.txt
+	}
+}
+# Spanish Civil War - Nationalist Spain
+country_event = {
+	id = 2002
+	is_triggered_only = yes
+	title = "EVTNAME2002"
+	desc = "EVTDESC2002"
+	picture = "SPA_fascist"
+	option = {
+		name = "EVTOPTA2002"  # Anarchism and Communism must fall!
+		national_unity = 10
+		neutrality = 100
+		head_of_state = 10001
+		head_of_government = 10002
+		foreign_minister = 10003
+		armament_minister = 10004
+		minister_of_security = 10005
+		minister_of_intelligence = 10006
+		chief_of_staff = 10008
+		chief_of_army = 10008
+		chief_of_navy = 10009
+		chief_of_air = 10010
+		rare_materials = 2000
+		crude_oil = 5000
+		supplies = 10000
+		fuel = 1250
+		energy = 5000
+		metal = 5000
+		money = 750
+		officer_pool = 8750
+		manpower = 625
+		government = right_wing_autocrat
+		set_country_flag = new_units
+		dissent = 30
+		5125 = {
+			supplies = 7500
+		}
+		5258 = {
+			supplies = 1500
+		}
+		threat = {
+			who = SPR
+			value = 100
+		}
+		add_country_modifier = {
+			name = "revolutionary_movements"
+			duration = 120
+		}
+		# repercusion of SCW
+		add_country_modifier = {
+			name = "civil_war_destruction_SPA"
+			duration = 720
+		}
+		add_country_modifier = {
+			name = "SCW_international_help_SPA"
+			duration = 365
+		}
+		# Burgos
+		4155 = {
+			land_fort = 3
+		}
+		# Toledo
+		4705 = {
+			land_fort = 3
+		}
+		#Zaragoza
+		4353 = {
+			land_fort = 3
+		}
+		#Cádiz
+		5125 = {
+			land_fort = 3
+		}
+		4347 = {
+			air_base = 2
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			land_fort = 3
+		}
+		random_owned = {
+			limit = {
+				is_core = SPA
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPA
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPA
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPA
+			}
+			create_revolt = 2
+		}
+		random_owned = {
+			limit = {
+				is_core = SPA
+			}
+			create_revolt = 2
+		}
+		load_oob = SPA/SPA_Falange.txt
+	}
+}
+# Flight of Sanjurjo
+country_event = {
+	id = 98001
+	is_triggered_only = yes
+	title = "EVTNAME98001"
+	desc = "EVTDESC98001"
+	picture = "EVT-98001"
+	option = {
+		name = "EVTOPTA98001"
+		set_country_flag = death_of_sanjurjo
+		dissent = 15
+		remove_minister = 10188
+		kill_leader = 3460
+		add_country_modifier = {
+			name = "political_feuds"
+			duration = 15
+		}
+	}
+}
+# ASCENSION OF FRANCO TO POWER
+country_event = {
+	id = 99004
+	is_triggered_only = yes
+	title = "EVTNAME99004"
+	desc = "EVTDESC99004"
+	picture = "EVT-99004"
+	option = {
+		name = "EVTOPTA99004"
+		head_of_state = 10032 # Franco Bahamonde
+		head_of_government = 10032
+		government = fascist_republic # government changes to fascist republic
+		relation = {
+			who = GER
+			value = -50
+		}
+		# Hitler didnt like Franco
+		neutrality = 60
+		set_country_flag = franco_ascension
+	}
+}
+# 1938 March Offensive #
+country_event = {
+	id = 99134
+	is_triggered_only = yes
+	title = "Franco's March Offensive"
+	desc = "This may be our last chance to reclaim Spain... so we'll push them into the sea before they even know we did!"
+	picture = "EVT-99004"
+	option = {
+		name = "Crush the Reds, For Spain!"
+		manpower = 125
+		add_country_modifier = {
+			name = "francos_march_offensive"
+			duration = 45
+		}
+		SPR = {
+			add_country_modifier = {
+				name = "francos_march_offensive_shock"
+				duration = 45
+			}
+		}
+	}
+}
+# Republican Fortifications #
+country_event = {
+	id = 99132
+	is_triggered_only = yes
+	title = "Bilbao's Iron Ring"
+	desc = "The Iron Ring was a vast labyrinthine fortification network around Bilbao, consisting of bunkers, tunnels, and fortified trenches."
+	picture = "EVT-99004"
+	option = {
+		name = "How long is this going to hold them off?"
+		3814 = {
+			land_fort = 7
+			fortress = 1
+		}
+		3955 = {
+			land_fort = 7
+			fortress = 1
+		}
+		3956 = {
+			land_fort = 7
+			fortress = 1
+		}
+		3885 = {
+			land_fort = 7
+			fortress = 1
+		}
+		set_country_flag = iron_ring_forts
+		add_country_modifier = {
+			name = "build_heavy_forts"
+			duration = 145
+		}
+		manpower = -20
+	}
+}
+country_event = {
+	id = 99133
+	fire_only_once = yes
+	trigger = {
+		tag = SPR
+		year = 1937
+		month = 5
+		war_with = SPA
+		4811 = {
+			controlled_by = SPR
+		}
+		4761 = {
+			controlled_by = SPR
+		}
+		4813 = {
+			controlled_by = SPR
+		}
+		4861 = {
+			controlled_by = SPR
+		}
+		4912 = {
+			controlled_by = SPR
+		}
+		4812 = {
+			controlled_by = SPR
+		}
+		not = {
+			has_country_flag = XYZ_forts
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Defense of Valencia"
+	desc = "The XYZ Line, or Matallana Line, was a system of fortifications built during the Spanish Civil War in order to defend the capital of the Second Spanish Republic in Valencia."
+	picture = "EVT-99004"
+	option = {
+		name = "The Fascists stop here!"
+		4811 = {
+			land_fort = 6
+			fortress = 1
+		}
+		4761 = {
+			land_fort = 6
+			fortress = 1
+		}
+		4813 = {
+			land_fort = 6
+			fortress = 1
+		}
+		4861 = {
+			land_fort = 6
+			fortress = 1
+		}
+		4912 = {
+			land_fort = 6
+			fortress = 1
+		}
+		4812 = {
+			land_fort = 6
+			fortress = 1
+		}
+		set_country_flag = XYZ_forts
+		add_country_modifier = {
+			name = "build_heavy_forts"
+			duration = 200
+		}
+		manpower = -20
+	}
+}
+country_event = {
+	id = 402
+	is_triggered_only = yes
+	title = "Democratic Nations Cave"
+	desc = "Germany was successful in coming to terms with Britian and France over control of the Czech Sudetenland. This is a huge blow in the fight against fascism!"
+	picture = "Munich"
+	option = {
+		name = "Where is OUR support?"
+		set_country_flag = SPR_munich_success
+		add_country_modifier = {
+			name = "Military_Chaos"
+			duration = 30
+		}
+		dissent = 10
+	}
+}
+
+# Spanish Civil War Reinforcements #
+country_event = {
+	id = 99020
+	is_triggered_only = yes
+	title = "Ejercito de Africa"
+	desc = "Franco and Mola have arrived in southern Spain, with the Ejercito de Africa in tow."
+	picture = "EVT-99004"
+	option = {
+		name = "March north!"
+		set_country_flag = SPA_AoA_mainland
+		remove_brigade = "Circunscripcion Occidental HQ" #Occidental
+		remove_brigade = "2. Circunscripcion Occidental"
+		remove_brigade = "Larache"
+		remove_brigade = "4. Circunscripcion Occidental"
+		remove_brigade = "6. Circunscripcion Occidental"
+		remove_brigade = "5. Circunscripcion Occidental"
+		remove_brigade = "7. Circunscripcion Occidental"
+		remove_brigade = "Circunscripcion Oriental HQ" #Oriental
+		remove_brigade = "2. Circunscripcion Oriental"
+		remove_brigade = "Cazadores"
+		remove_brigade = "4. Circunscripcion Oriental"
+		remove_brigade = "6. Circunscripcion Oriental"
+		remove_brigade = "5. Circunscripcion Oriental"
+		remove_brigade = "7. Circunscripcion Oriental"
+		remove_brigade = "Comandancia de Canarias HQ" #Canarias
+		remove_brigade = "2. Comandancia de Canarias"
+		remove_brigade = "3. Comandancia de Canarias"
+		remove_brigade = "4. Comandancia de Canarias"
+		remove_brigade = "5. Comandancia de Canarias"
+		remove_brigade = "6. Comandancia de Canarias"
+		remove_brigade = "Comandancia de Baleares HQ" #Baleares
+		remove_brigade = "2. Comandancia de Baleares"
+		remove_brigade = "3. Comandancia de Baleares"
+		remove_brigade = "4. Comandancia de Baleares"
+		remove_brigade = "5. Comandancia de Baleares"
+		remove_brigade = "6. Comandancia de Baleares"
+		load_oob = SPA/SPA_franco_comes_to_spain.txt
+		5125 = {
+			supplies = 4000
+		}
+		dissent = 5
+		add_country_modifier = {
+			name = "for_spain"
+			duration = 914
+		}
+	}
+}
+country_event = {
+	id = 99005
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "10 more divisions to help us with our war efforts! 1st of the 6 reinforcement events. Can be manually disbanded or by event at the end of the SCW. Formed in La Coruna."
+	picture = "EVT-99004"
+	option = {
+		name = "To the Front!"
+		load_oob = SPA/SPA_reinforcements_1.txt
+		set_country_flag = SPA_reinforce1
+		manpower = 100
+		dissent = 10
+	}
+}
+country_event = {
+	id = 99006
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "9 more divisions to help us with our war efforts! 2nd of the 6 reinforcement events. Formed in La Coruna."
+	picture = "EVT-99004"
+	option = {
+		name = "To the Front!"
+		load_oob = SPA/SPA_reinforcements_2.txt
+		set_country_flag = SPA_reinforce2
+		manpower = 100
+		dissent = 15
+	}
+}
+country_event = {
+	id = 99007
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "8 more divisions to help us with our war efforts! 3rd of the 6 reinforcement events. Formed in La Coruna."
+	picture = "EVT-99004"
+	option = {
+		name = "To the Front!"
+		load_oob = SPA/SPA_reinforcements_3.txt
+		set_country_flag = SPA_reinforce3
+		manpower = 100
+		dissent = 15
+	}
+}
+country_event = {
+	id = 99008
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "8 more divisions to help us with our war efforts! 4th of the 6 reinforcement events. Available in the deployment queue."
+	picture = "EVT-99004"
+	option = {
+		name = "To the Front!"
+		load_oob = SPA/SPA_reinforcements_4.txt
+		set_country_flag = SPA_reinforce4
+		manpower = 150
+		dissent = 15
+		SPA = {
+			military_access = POR
+		}
+	}
+}
+country_event = {
+	id = 99009
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "7 more divisions to help us with our war efforts! 5th of the 6 reinforcement events. Available in the deployment queue."
+	picture = "EVT-99004"
+	option = {
+		name = "To the Front!"
+		load_oob = SPA/SPA_reinforcements_5.txt
+		set_country_flag = SPA_reinforce5
+		manpower = 150
+		dissent = 15
+	}
+}
+country_event = {
+	id = 99016
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "7 more divisions to help us with our war efforts! Finial reinforcement event. Available in the deployment queue."
+	picture = "EVT-99004"
+	option = {
+		name = "To the Front!"
+		load_oob = SPA/SPA_reinforcements_6.txt
+		set_country_flag = SPA_reinforce6
+		manpower = 150
+		dissent = 15
+	}
+}
+
+# Republican Spain #
+country_event = {
+	id = 99010
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "10 more divisions to help us with our war efforts! 1st of the 6 reinforcement events. Can be manually disbanded or by event at the end of the SCW. Formed in Barcelona."
+	picture = "SCW"
+	option = {
+		name = "To the Front!"
+		load_oob = SPR/SPR_reinforcements_1.txt
+		set_country_flag = SPR_reinforce1
+		manpower = 25
+		dissent = 5
+	}
+}
+country_event = {
+	id = 99011
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "10 more divisions to help us with our war efforts! 2nd of the 6 reinforcement events. Formed in Valencia."
+	picture = "SCW"
+	option = {
+		name = "To the Front!"
+		load_oob = SPR/SPR_reinforcements_2.txt
+		set_country_flag = SPR_reinforce2
+		manpower = 25
+		dissent = 10
+	}
+}
+country_event = {
+	id = 99012
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "8 more divisions to help us with our war efforts! 3rd of the 6 reinforcement events. Formed in Valencia."
+	picture = "SCW"
+	option = {
+		name = "To the Front!"
+		load_oob = SPR/SPR_reinforcements_3.txt
+		set_country_flag = SPR_reinforce3
+		manpower = 50
+		dissent = 15
+	}
+}
+country_event = {
+	id = 99013
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "6 more divisions to help us with our war efforts! 4th of the 6 reinforcement events. Available in the deployment queue."
+	picture = "SCW"
+	option = {
+		name = "To the Front!"
+		load_oob = SPR/SPR_reinforcements_4.txt
+		set_country_flag = SPR_reinforce4
+		manpower = 75
+		dissent = 15
+	}
+}
+country_event = {
+	id = 99014
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "6 more divisions to help us with our war efforts! 5th of the 6 reinforcement events. Available in the deployment queue."
+	picture = "SCW"
+	option = {
+		name = "To the Front!"
+		load_oob = SPR/SPR_reinforcements_5.txt
+		set_country_flag = SPR_reinforce5
+		manpower = 100
+		dissent = 15
+	}
+}
+country_event = {
+	id = 99015
+	is_triggered_only = yes
+	title = "The People are Mobilized"
+	desc = "6 more divisions to help us with our war efforts! Finial reinforcement event. Available in the deployment queue."
+	picture = "SCW"
+	option = {
+		name = "To the Front!"
+		load_oob = SPR/SPR_reinforcements_6.txt
+		set_country_flag = SPR_reinforce6
+		manpower = 125
+		dissent = 15
+	}
+}
+
+# Spanish Civil War Intervention #
+# Republican Spain #
+# FRANCE
+country_event = {
+	id = 99100
+	trigger = {
+		tag = FRA
+		has_country_flag = french_intervention_spanish_civil_war
+		not = {
+			has_country_flag = french_intervention_spanish_civil_war_OK
+			has_country_flag = french_intervention_spanish_civil_war_NO
+		}
+		exists = SPA
+		exists = SPR
+		SPA = {
+			war_with = SPR
+		}
+		not = {
+			alliance_with = SPA
+		}
+		SPR = {
+			not = {
+				faction = axis
+			}
+		}
+		SPA = {
+			not = {
+				faction = allies
+			}
+		}
+		not = {
+			government = national_socialism
+			government = fascist_republic
+			government = germanic_fascist_republic
+			government = right_wing_republic
+			government = hungarian_right_wing_republic
+			government = right_wing_autocrat
+			government = absolute_monarchy
+			government = imperial
+			dissent = 1
+			war_with = SPR
+			war_with = SOV
+			war_with = ENG
+			war_with = USA
+		}
+		date = 1936.7.20
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99100"
+	desc = "EVTDESC99100"
+	picture = "EVT-99100"
+	option = {
+		name = "EVTYES99100"
+		set_country_flag = french_intervention_spanish_civil_war_OK
+		relation = {
+			who = SPR
+			value = 5
+		}
+		relation = {
+			who = SPA
+			value = -15
+		}
+		SPR = {
+			country_event = 99201
+		}
+		dissent = 7
+		supplies = -2500
+		manpower = -1
+		fuel = -250
+		money = 1000 # Spanish gold
+		national_unity = -10
+		change_variable = {
+			which = "Allies_Axis_help"
+			value = 1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = "EVTNO99100"
+		set_country_flag = french_intervention_spanish_civil_war_NO
+		national_unity = 15
+		relation = {
+			who = SPR
+			value = -15
+		}
+		relation = {
+			who = SPA
+			value = 20
+		}
+		ai_chance = {
+			factor = 70
+		}
+	}
+}
+# UNITED KINGDOM
+country_event = {
+	id = 99101
+	trigger = {
+		tag = ENG
+		has_country_flag = british_intervention_spanish_civil_war
+		not = {
+			has_country_flag = british_intervention_spanish_civil_war_OK
+			has_country_flag = british_intervention_spanish_civil_war_no
+		}
+		exists = SPA
+		exists = SPR
+		SPA = {
+			war_with = SPR
+		}
+		not = {
+			alliance_with = SPA
+		}
+		SPR = {
+			controls = 4547
+			not = {
+				faction = axis
+			}
+		}
+		SPA = {
+			not = {
+				faction = allies
+			}
+		}
+		not = {
+			government = national_socialism
+			government = fascist_republic
+			government = germanic_fascist_republic
+			government = right_wing_republic
+			government = hungarian_right_wing_republic
+			government = right_wing_autocrat
+			war_with = SPR
+		}
+		date = 1936.7.20
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99101"
+	desc = "EVTDESC99101"
+	picture = "EVT-99101"
+	option = {
+		name = "EVTYES99101"
+		set_country_flag = british_intervention_spanish_civil_war_OK
+		relation = {
+			who = SPR
+			value = 5
+		}
+		relation = {
+			who = SPA
+			value = -15
+		}
+		SPR = {
+			country_event = 99202
+		}
+		dissent = 5
+		supplies = -2500
+		manpower = -1
+		fuel = -250
+		national_unity = -10
+		change_variable = {
+			which = "Allies_Axis_help"
+			value = 1
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+	option = {
+		name = "EVTNO99101"
+		set_country_flag = british_intervention_spanish_civil_war_NO
+		national_unity = 15
+		relation = {
+			who = SPR
+			value = -25
+		}
+		relation = {
+			who = SPA
+			value = 50
+		}
+		ai_chance = {
+			factor = 90
+		}
+	}
+}
+# SOVIET
+country_event = {
+	id = 99102
+	trigger = {
+		tag = SOV
+		has_country_flag = russian_intervention_spanish_civil_war
+		not = {
+			has_country_flag = russian_intervention_spanish_civil_war_OK
+			has_country_flag = russian_intervention_spanish_civil_war_NO
+		}
+		exists = SPA
+		exists = SPR
+		SPA = {
+			war_with = SPR
+		}
+		not = {
+			alliance_with = SPA
+		}
+		SPR = {
+			not = {
+				faction = axis
+			}
+		}
+		SPA = {
+			not = {
+				faction = allies
+			}
+		}
+		not = {
+			government = national_socialism
+			government = fascist_republic
+			government = germanic_fascist_republic
+			government = right_wing_republic
+			government = hungarian_right_wing_republic
+			government = right_wing_autocrat
+			government = absolute_monarchy
+			government = imperial
+			war_with = SPR
+			war_with = ENG
+			war_with = FRA
+			war_with = USA
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99102"
+	desc = "EVTDESC99102"
+	picture = "EVT-99102"
+	option = {
+		name = "EVTYES99102"
+		set_country_flag = russian_intervention_spanish_civil_war_OK
+		relation = {
+			who = SPR
+			value = 10
+		}
+		relation = {
+			who = SPA
+			value = -30
+		}
+		SPR = {
+			country_event = 99203
+		}
+		country_event = 99103 # Gold of Spain
+		dissent = -5
+		supplies = -2500
+		fuel = -250
+		national_unity = 5
+		neutrality = -3
+		change_variable = {
+			which = "Allies_Axis_help"
+			value = 1
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99102"
+		set_country_flag = russian_intervention_spanish_civil_war_NO
+		dissent = 5
+		relation = {
+			who = SPR
+			value = -15
+		}
+		relation = {
+			who = SPA
+			value = 20
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# MEXICO
+country_event = {
+	id = 99108
+	trigger = {
+		tag = MEX
+		has_country_flag = mexican_intervention_spanish_civil_war
+		not = {
+			has_country_flag = mexican_intervention_spanish_civil_war_OK
+			has_country_flag = mexican_intervention_spanish_civil_war_NO
+		}
+		exists = SPA
+		exists = SPR
+		SPA = {
+			war_with = SPR
+		}
+		not = {
+			alliance_with = SPA
+		}
+		SPR = {
+			not = {
+				faction = axis
+			}
+		}
+		SPA = {
+			not = {
+				faction = allies
+			}
+		}
+		not = {
+			government = national_socialism
+			government = fascist_republic
+			government = germanic_fascist_republic
+			government = right_wing_republic
+			government = hungarian_right_wing_republic
+			government = right_wing_autocrat
+			government = absolute_monarchy
+			government = imperial
+			war_with = SPR
+			war_with = SOV
+			war_with = ENG
+			war_with = USA
+		}
+		date = 1936.7.20
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99108"
+	desc = "EVTDESC99108"
+	picture = "EVT-99100"
+	option = {
+		name = "EVTYES99108"
+		set_country_flag = mexican_intervention_spanish_civil_war_OK
+		relation = {
+			who = SPR
+			value = 50
+		}
+		relation = {
+			who = SPA
+			value = -25
+		}
+		SPR = {
+			country_event = 99109
+		}
+		dissent = 7
+		supplies = -2500
+		money = -250
+		fuel = -250
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99108"
+		set_country_flag = mexican_intervention_spanish_civil_war_NO
+		national_unity = 5
+		relation = {
+			who = SPR
+			value = -15
+		}
+		relation = {
+			who = SPA
+			value = 20
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+country_event = {
+	id = 99103
+	is_triggered_only = yes
+	title = "EVTNAME99103"
+	desc = "EVTDESC99103"
+	picture = "EVT-99103"
+	option = {
+		name = "EVTYES99103"
+		money = 4500
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# Nationalist Spain #
+# GERMANY
+country_event = {
+	id = 99104
+	trigger = {
+		tag = GER
+		has_country_flag = german_intervention_spanish_civil_war
+		not = {
+			has_country_flag = german_intervention_spanish_civil_war_OK
+			has_country_flag = german_intervention_spanish_civil_war_NO
+		}
+		exists = SPA
+		exists = SPR
+		SPA = {
+			war_with = SPR
+			controls = 3610
+		}
+		not = {
+			alliance_with = SPR
+		}
+		SPR = {
+			not = {
+				faction = axis
+			}
+		}
+		SPA = {
+			not = {
+				faction = allies
+			}
+		}
+		or = {
+			government = national_socialism
+			government = fascist_republic
+			government = germanic_fascist_republic
+			government = right_wing_republic
+			government = hungarian_right_wing_republic
+			government = right_wing_autocrat
+			government = absolute_monarchy
+			government = imperial
+		}
+		not = {
+			war_with = SPA
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99104"
+	desc = "EVTDESC99104"
+	picture = "EVT-99104"
+	option = {
+		name = "EVTYES99104"
+		set_country_flag = german_intervention_spanish_civil_war_OK
+		relation = {
+			who = SPA
+			value = 100
+		}
+		relation = {
+			who = SPR
+			value = -50
+		}
+		SPA = {
+			country_event = 99204
+		}
+		dissent = -5
+		supplies = -5500
+		manpower = -30
+		money = -500
+		fuel = -500
+		national_unity = 5
+		change_variable = {
+			which = "Allies_Axis_help"
+			value = -1
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99104"
+		set_country_flag = german_intervention_spanish_civil_war_NO
+		dissent = 10
+		national_unity = -5
+		threat = {
+			who = all
+			value = -20
+		}
+		add_country_modifier = {
+			name = political_mistake
+			duration = 120
+		}
+		relation = {
+			who = SPR
+			value = 15
+		}
+		relation = {
+			who = SPA
+			value = -50
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# ITALY
+country_event = {
+	id = 99105
+	trigger = {
+		tag = ITA
+		has_country_flag = italian_intervention_spanish_civil_war
+		not = {
+			has_country_flag = italian_intervention_spanish_civil_war_OK
+			has_country_flag = italian_intervention_spanish_civil_war_NO
+		}
+		exists = SPA
+		exists = SPR
+		SPA = {
+			war_with = SPR
+			controls = 5125
+			controls = 5030
+		}
+		not = {
+			alliance_with = SPR
+		}
+		SPR = {
+			not = {
+				faction = axis
+			}
+		}
+		SPA = {
+			not = {
+				faction = allies
+			}
+		}
+		or = {
+			government = national_socialism
+			government = fascist_republic
+			government = germanic_fascist_republic
+			government = right_wing_republic
+			government = hungarian_right_wing_republic
+			government = right_wing_autocrat
+			government = absolute_monarchy
+			government = imperial
+		}
+		not = {
+			war_with = SPA
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99105"
+	desc = "EVTDESC99105"
+	picture = "EVT-99105"
+	option = {
+		name = "EVTYES99105"
+		set_country_flag = italian_intervention_spanish_civil_war_OK
+		relation = {
+			who = SPA
+			value = 100
+		}
+		relation = {
+			who = SPR
+			value = -70
+		}
+		SPA = {
+			country_event = 99205
+		}
+		supplies = -4000
+		manpower = -60
+		money = -400
+		fuel = -500
+		dissent = -5
+		national_unity = 5
+		change_variable = {
+			which = "Allies_Axis_help"
+			value = -1
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99105"
+		set_country_flag = italian_intervention_spanish_civil_war_NO
+		dissent = 10
+		national_unity = -5
+		threat = {
+			who = all
+			value = -10
+		}
+		add_country_modifier = {
+			name = political_mistake
+			duration = 120
+		}
+		relation = {
+			who = SPR
+			value = 15
+		}
+		relation = {
+			who = SPA
+			value = -50
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# PORTUGAL
+country_event = {
+	id = 99106
+	trigger = {
+		tag = POR
+		has_country_flag = portugal_intervention_spanish_civil_war
+		not = {
+			has_country_flag = portugal_intervention_spanish_civil_war_OK
+			has_country_flag = portugal_intervention_spanish_civil_war_NO
+		}
+		exists = SPA
+		exists = SPR
+		SPA = {
+			war_with = SPR
+			controls = 3877
+		}
+		not = {
+			alliance_with = SPR
+		}
+		SPR = {
+			not = {
+				faction = axis
+			}
+		}
+		SPA = {
+			not = {
+				faction = allies
+			}
+		}
+		or = {
+			government = national_socialism
+			government = fascist_republic
+			government = germanic_fascist_republic
+			government = right_wing_republic
+			government = hungarian_right_wing_republic
+			government = right_wing_autocrat
+			government = absolute_monarchy
+			government = imperial
+		}
+		not = {
+			war_with = SPA
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99106"
+	desc = "EVTDESC99106"
+	picture = "EVT-99104"
+	option = {
+		name = "EVTYES99106"
+		set_country_flag = portugal_intervention_spanish_civil_war_OK
+		relation = {
+			who = SPA
+			value = 100
+		}
+		relation = {
+			who = SPR
+			value = -50
+		}
+		SPA = {
+			country_event = 99107
+		}
+		dissent = -5
+		supplies = -4000
+		manpower = -30
+		money = -300
+		fuel = -500
+		national_unity = 5
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99106"
+		set_country_flag = portugal_intervention_spanish_civil_war_NO
+		dissent = 10
+		national_unity = -5
+		threat = {
+			who = all
+			value = -20
+		}
+		add_country_modifier = {
+			name = political_mistake
+			duration = 120
+		}
+		relation = {
+			who = SPR
+			value = 15
+		}
+		relation = {
+			who = SPA
+			value = -50
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+# Spanish Civil War Intervention #
+# Republican Spain #
+# FRANCE
+country_event = {
+	id = 99201
+	is_triggered_only = yes
+	title = "EVTNAME99201"
+	desc = "EVTDESC99201"
+	picture = "EVT-99100"
+	option = {
+		name = "EVTYES99201"
+		add_country_modifier = {
+			name = "morale_boost_help"
+			duration = 45
+		}
+		set_country_flag = french_help
+		supplies = 2500
+		fuel = 250
+		officer_pool = 300
+		manpower = 15
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# UNITED KINGDOM
+country_event = {
+	id = 99202
+	is_triggered_only = yes
+	title = "EVTNAME99202"
+	desc = "EVTDESC99202"
+	picture = "EVT-99101"
+	option = {
+		name = "EVTYES99202"
+		add_country_modifier = {
+			name = "morale_boost_help"
+			duration = 25
+		}
+		supplies = 2500
+		fuel = 250
+		officer_pool = 200
+		set_country_flag = english_help
+		load_oob = zDD-SPR-ENG_intervention.txt
+		manpower = 15
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# SOVIET
+country_event = {
+	id = 99203
+	is_triggered_only = yes
+	trigger = {
+		# SOV/zDD-SPR-SOV_intervention.txt places units here, so all must be held
+		controls = 4483 # Olot
+		controls = 4484 # Manresa
+		controls = 4546 # Cambrils
+		controls = 4547 # Tarragona
+		controls = 4548 # Barcelona
+	}
+	title = "EVTNAME99203"
+	desc = "EVTDESC99203"
+	picture = "EVT-99102"
+	option = {
+		name = "EVTYES99202"
+		add_country_modifier = {
+			name = "morale_boost_help"
+			duration = 50
+		}
+		supplies = 2500
+		fuel = 250
+		set_country_flag = soviet_help
+		officer_pool = 425
+		load_oob = SOV/zDD-SPR-SOV_intervention.txt
+		manpower = 35
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# MEXICO
+country_event = {
+	id = 99109
+	is_triggered_only = yes
+	title = "EVTNAME99109"
+	desc = "EVTDESC99109"
+	picture = "EVT-99100"
+	option = {
+		name = "EVTYES99109"
+		add_country_modifier = {
+			name = "morale_boost_help"
+			duration = 15
+		}
+		set_country_flag = mexican_help
+		supplies = 1500
+		fuel = 250
+		officer_pool = 100
+		manpower = 10
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# Nationalist Spain #
+# GERMANY
+country_event = {
+	id = 99204
+	is_triggered_only = yes
+	title = "EVTNAME99204"
+	desc = "EVTDESC99204"
+	picture = "EVT-99104"
+	option = {
+		name = "EVTYES99204"
+		add_country_modifier = {
+			name = "morale_bonus_10"
+			duration = 40
+		}
+		supplies = 2500
+		#techs
+		smallarms_technology = 360
+		infantry_at = 360
+		small_calibre_gun_design = 180
+		infantry_training = 360
+		armor_training = 180
+		strongpoint_tactics = 90
+		fighter_pilot_training = 180
+		cas_pilot_training = 180
+		ground_attack_tactics = 180
+		set_country_flag = german_help
+		set_country_flag = german_intervention_spanish_civil_war
+		load_oob = SPA/zDD-SPA_GER_intervention.txt
+		fuel = 500
+		organisation = 7
+		popularity = 7
+		manpower = 50
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# ITALY
+country_event = {
+	id = 99205
+	is_triggered_only = yes
+	title = "EVTNAME99205"
+	desc = "EVTDESC99205"
+	picture = "EVT-99105"
+	option = {
+		name = "EVTYES99205"
+		add_country_modifier = {
+			name = "morale_bonus_10"
+			duration = 35
+		}
+		supplies = 2500
+		set_country_flag = italian_help
+		SPA = {
+			military_access = ITA
+		}
+		load_oob = SPA/zDD-SPA_ITA_intervention.txt
+		5125 = {
+			fuel = 2000
+		}
+		5125 = {
+			supplies = 1500
+		}
+		organisation = 5
+		popularity = 5
+		manpower = 75
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# PORTUGAL
+country_event = {
+	id = 99107
+	is_triggered_only = yes
+	title = "EVTNAME99107"
+	desc = "EVTDESC99107"
+	picture = "EVT-99105"
+	option = {
+		name = "EVTYES99107"
+		add_country_modifier = {
+			name = "morale_bonus_10"
+			duration = 30
+		}
+		supplies = 2000
+		set_country_flag = portugal_help
+		load_oob = SPA/zDD-SPA_POR_intervention.txt
+		fuel = 500
+		organisation = 5
+		popularity = 5
+		manpower = 20
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# Spanish Civil War Victory	#
+# Republican Spain Wins #
+# FRANCE
+country_event = {
+	id = 99206
+	trigger = {
+		tag = FRA
+		controls = 4229
+		not = {
+			has_country_flag = republican_victory
+			exists = SPA
+		}
+		exists = SPR
+		year = 1938
+		has_country_flag = french_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPR_WIN_AL"
+	desc = "EVTDESC_SPR_WIN_AL"
+	picture = "EVT_SPR_WIN"
+	option = {
+		name = "EVTYES_SPR_WIN_AL"
+		set_country_flag = republican_victory
+		relation = {
+			who = SPR
+			value = 2
+		}
+		money = -500 # Spanish gold back
+		national_unity = 5
+		dissent = -5
+		load_oob = FRA/SPR-FRA_Victory.txt
+		smallarms_technology = 30
+		infantry_at = 30
+		infantry_training = 30
+		fighter_pilot_training = 30
+		cas_pilot_training = 30
+		ground_attack_tactics = 30
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# UNITED KINGDOM
+country_event = {
+	id = 99207
+	trigger = {
+		tag = ENG
+		controls = 5191
+		not = {
+			has_country_flag = republican_victory
+			exists = SPA
+		}
+		exists = SPR
+		year = 1938
+		has_country_flag = british_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPR_WIN_AL"
+	desc = "EVTDESC_SPR_WIN_AL"
+	picture = "EVT_SPR_WIN"
+	option = {
+		name = "EVTYES_SPR_WIN_AL"
+		set_country_flag = republican_victory
+		relation = {
+			who = SPR
+			value = 2
+		}
+		national_unity = 5
+		dissent = -5
+		load_oob = SPR-ENG_Victory.txt
+		supply_transportation = 60
+		supply_organisation = 60
+		fighter_pilot_training = 30
+		cas_pilot_training = 30
+		ground_attack_tactics = 30
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# SOVIET
+country_event = {
+	id = 99208
+	trigger = {
+		tag = SOV
+		controls = 3309
+		controls = 6708
+		not = {
+			has_country_flag = republican_victory
+			exists = SPA
+		}
+		exists = SPR
+		year = 1938
+		has_country_flag = russian_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPR_WIN_KO"
+	desc = "EVTDESC_SPR_WIN_KO"
+	picture = "EVT_SPR_WIN"
+	option = {
+		name = "EVTYES_SPR_WIN_KO"
+		set_country_flag = republican_victory
+		relation = {
+			who = SPR
+			value = 2
+		}
+		national_unity = 5
+		manpower = 40
+		money = -3000 # Spanish gold back
+		dissent = -5
+		load_oob = SOV/SPR-SOV_Victory.txt
+		smallarms_technology = 30
+		infantry_at = 30
+		small_calibre_gun_design = 30
+		infantry_training = 30
+		armor_training = 30
+		strongpoint_tactics = 30
+		fighter_pilot_training = 30
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# GERMANY
+country_event = {
+	id = 99209
+	trigger = {
+		tag = GER
+		controls = 1861
+		not = {
+			has_country_flag = republican_victory
+			exists = SPA
+		}
+		year = 1938
+		exists = SPR
+		has_country_flag = german_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPR_WIN_AX"
+	desc = "EVTDESC_SPR_WIN_AX"
+	picture = "EVT_SPR_WIN"
+	option = {
+		name = "EVTYES_SPR_WIN_AX"
+		set_country_flag = republican_victory
+		relation = {
+			who = SPR
+			value = -20
+		}
+		national_unity = -5
+		add_country_modifier = {
+			name = "propaganda_failure"
+			duration = 60
+		}
+		dissent = 3
+		add_country_modifier = {
+			name = "KG88_Action"
+			duration = 240
+		}
+		load_oob = Condor_Legion_Defeat.txt
+		smallarms_technology = 30
+		infantry_at = 30
+		small_calibre_gun_design = 30
+		infantry_training = 30
+		armor_training = 30
+		strongpoint_tactics = 30
+		fighter_pilot_training = 30
+		schwerpunkt = 30
+		blitzkrieg = 30
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# ITALY
+country_event = {
+	id = 99210
+	trigger = {
+		tag = ITA
+		not = {
+			has_country_flag = republican_victory
+			exists = SPA
+		}
+		year = 1938
+		exists = SPR
+		controls = 5445
+		has_country_flag = italian_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPR_WIN_AX"
+	desc = "EVTDESC_SPR_WIN_AX"
+	picture = "EVT_SPR_WIN"
+	option = {
+		name = "EVTYES_SPR_WIN_AX"
+		set_country_flag = republican_victory
+		relation = {
+			who = SPR
+			value = -20
+		}
+		national_unity = -5
+		add_country_modifier = {
+			name = "propaganda_failure"
+			duration = 60
+		}
+		dissent = 3
+		load_oob = SPA/SPA_ITA_Defeat.txt
+		smallarms_technology = 30
+		infantry_support = 30
+		infantry_guns = 30
+		infantry_at = 30
+		supply_production = 30
+		tac_pilot_training = 30
+		fighter_pilot_training = 30
+		#art_barrel_ammo = 30
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# Nationalist Spain Wins #
+# FRANCE
+country_event = {
+	id = 99211
+	trigger = {
+		tag = FRA
+		controls = 4229
+		not = {
+			has_country_flag = nationalist_victory
+			exists = SPR
+		}
+		exists = SPA
+		has_country_flag = french_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPA_WIN_AL"
+	desc = "EVTDESC_SPA_WIN_AL"
+	picture = "EVT_SPA_WIN"
+	option = {
+		name = "EVTYES_SPA_WIN_AL"
+		set_country_flag = nationalist_victory
+		relation = {
+			who = SPA
+			value = -50
+		}
+		national_unity = -5
+		dissent = 3
+		manpower = 50 # Rep who flee the contry
+		load_oob = FRA/SPR-FRA_Defeat.txt
+		smallarms_technology = 30
+		infantry_support  = 30
+		infantry_guns = 30
+		infantry_at = 30
+		tac_pilot_training = 30
+		fighter_pilot_training = 30
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# UNITED KINGDOM
+country_event = {
+	id = 99212
+	trigger = {
+		tag = ENG
+		controls = 5191
+		not = {
+			has_country_flag = nationalist_victory
+			exists = SPR
+		}
+		exists = SPA
+		has_country_flag = british_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPA_WIN_AL"
+	desc = "EVTDESC_SPA_WIN_AL"
+	picture = "EVT_SPA_WIN"
+	option = {
+		name = "EVTYES_SPA_WIN_AL"
+		set_country_flag = nationalist_victory
+		relation = {
+			who = SPA
+			value = -50
+		}
+		national_unity = -5
+		dissent = 3
+		load_oob = SPR-ENG_Defeat.txt
+		supply_transportation = 30
+		supply_organisation = 30
+		tac_pilot_training = 30
+		fighter_pilot_training = 30
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# SOVIET
+country_event = {
+	id = 99213
+	trigger = {
+		tag = SOV
+		controls = 3309
+		not = {
+			has_country_flag = nationalist_victory
+			exists = SPR
+		}
+		exists = SPA
+		has_country_flag = russian_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPA_WIN_KO"
+	desc = "EVTDESC_SPA_WIN_KO"
+	picture = "EVT_SPA_WIN"
+	option = {
+		name = "EVTYES_SPA_WIN_KO"
+		set_country_flag = nationalist_victory
+		relation = {
+			who = SPA
+			value = -50
+		}
+		national_unity = -5
+		dissent = 2
+		manpower = 50 # Rep who flee the country
+		load_oob = SOV/SPR-SOV_Defeat.txt
+		smallarms_technology = 30
+		infantry_support  = 30
+		infantry_guns = 30
+		infantry_at = 30
+		#lighttank_reliability = 30
+		#lighttank_gun = 30
+		#lighttank_engine = 30
+		#lighttank_armour = 30
+		tac_pilot_training = 30
+		fighter_pilot_training = 30
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# GERMANY
+country_event = {
+	id = 99214
+	trigger = {
+		tag = GER
+		controls = 1861
+		not = {
+			has_country_flag = nationalist_victory
+			exists = SPR
+		}
+		exists = SPA
+		has_country_flag = german_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPA_WIN_AX"
+	desc = "EVTDESC_SPA_WIN_AX"
+	picture = "EVT_SPA_WIN"
+	option = {
+		name = "EVTYES_SPA_WIN_AX"
+		set_country_flag = nationalist_victory
+		relation = {
+			who = SPA
+			value = 2
+		}
+		national_unity = 5
+		add_country_modifier = {
+			name = "patriotic_fervour"
+			duration = 60
+		}
+		add_country_modifier = {
+			name = "KG88_Action"
+			duration = 240
+		}
+		load_oob = Condor_Legion_Victory.txt
+		#lighttank_reliability = 60
+		#lighttank_gun = 60
+		#lighttank_engine = 60
+		#lighttank_armour = 60
+		tac_pilot_training = 60
+		fighter_pilot_training = 60
+		fighter_ground_control = 60
+		ground_attack_tactics = 60
+		schwerpunkt = 90
+		blitzkrieg = 90
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# ITALY
+country_event = {
+	id = 99215
+	trigger = {
+		tag = ITA
+		controls = 5445
+		not = {
+			has_country_flag = nationalist_victory
+			exists = SPR
+		}
+		exists = SPA
+		has_country_flag = italian_intervention_spanish_civil_war_OK
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME_SPA_WIN_AX"
+	desc = "EVTDESC_SPA_WIN_AX"
+	picture = "EVT_SPA_WIN"
+	option = {
+		name = "EVTYES_SPA_WIN_AX"
+		set_country_flag = nationalist_victory
+		relation = {
+			who = SPA
+			value = 2
+		}
+		national_unity = 5
+		add_country_modifier = {
+			name = "patriotic_fervour"
+			duration = 120
+		}
+		load_oob = SPA/SPA_ITA_Victory.txt
+		smallarms_technology = 60
+		infantry_support = 60
+		infantry_guns = 60
+		infantry_at = 60
+		supply_production = 60
+		tac_pilot_training = 60
+		fighter_pilot_training = 60
+		#art_barrel_ammo = 60
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# Spanish Gratitude #
+# Republican Spain Wins #
+country_event = {
+	id = 99216
+	trigger = {
+		tag = SPR
+		OR = {
+			check_variable = {
+				which = "Allies_Axis_help"
+				value = 1
+			}
+			check_variable = {
+				which = "Allies_Axis_help"
+				value = 2
+			}
+			check_variable = {
+				which = "Allies_Axis_help"
+				value = 3
+			}
+		}
+		not = {
+			exists = SPA
+			has_country_flag = republican_gratitude
+		}
+	}
+	mean_time_to_happen = {
+		months = 1
+	}
+	title = "EVTNAME99216"
+	desc = "EVTDESC99216"
+	picture = "EVT-99216"
+	option = {
+		name = "EVTTYES99216"
+		set_country_flag = republican_gratitude
+		neutrality = 10
+		add_country_modifier = {
+			name = "patriotic_fervour"
+			duration = 120
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# Nationalist Spain Wins #
+country_event = {
+	id = 99217
+	trigger = {
+		tag = SPA
+		OR = {
+			check_variable = {
+				which = "Allies_Axis_help"
+				value = -2
+			}
+			check_variable = {
+				which = "Allies_Axis_help"
+				value = -1
+			}
+		}
+		not = {
+			exists = SPR
+			has_country_flag = nationalist_gratitude
+		}
+	}
+	mean_time_to_happen = {
+		months = 1
+	}
+	title = "EVTNAME99217"
+	desc = "EVTDESC99217"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTTYES99217"
+		set_country_flag = nationalist_gratitude
+		neutrality = 10
+		add_country_modifier = {
+			name = "patriotic_fervour"
+			duration = 120
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# Balance the war #
+country_event = {
+	#Capital Loss
+	id = 99125
+	fire_only_once = yes
+	trigger = {
+		tag = SPA
+		exists = SPR
+		war_with = SPR
+		year = 1938
+		ai = yes
+		or = {
+			not = {
+				4540 = {
+					controlled_by = SPA
+				}
+			}
+			#Madrid
+			and = {
+				not = {
+					4218 = {
+						controlled_by = SPA
+					}
+				}
+				#Valladolid
+				not = {
+					4347 = {
+						controlled_by = SPA
+					}
+				}
+				#Salamanca
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 1
+	}
+	title = "SCW AI Defeat"
+	desc = "EVTDESC99217"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTTYES99217"
+		add_country_modifier = {
+			name = "scw_defeat"
+			duration = 365
+		}
+		ai_chance = {
+			factor = 100
+		}
+		national_unity = -50
+		manpower = -300
+	}
+}
+country_event = {
+	#Capital Loss
+	id = 99121
+	fire_only_once = yes
+	trigger = {
+		tag = SPR
+		exists = SPA
+		war_with = SPA
+		year = 1938
+		ai = yes
+		or = {
+			not = {
+				4540 = {
+					controlled_by = SPR
+				}
+			}
+			#Madrid
+			and = {
+				not = {
+					4548 = {
+						controlled_by = SPR
+					}
+				}
+				#Barcelona
+				not = {
+					4862 = {
+						controlled_by = SPR
+					}
+				}
+				#Valencia
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 1
+	}
+	title = "SCW AI Defeat"
+	desc = "EVTDESC99217"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTTYES99217"
+		add_country_modifier = {
+			name = "scw_defeat"
+			duration = 365
+		}
+		ai_chance = {
+			factor = 100
+		}
+		national_unity = -50
+		manpower = -300
+	}
+}
+
+# End of the war #
+country_event = {
+	id = 99218
+	fire_only_once = yes
+	trigger = {
+		has_country_flag = spanish_civil_war
+		year = 1937
+		or = {
+			tag = SPA
+			tag = SPR
+		}
+		not = {
+			or = {
+				war_with = SPA
+				war_with = SPR
+			}
+			has_country_flag = end_of_the_war
+			has_country_flag = Multiplayer
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99218"
+	desc = "EVTDESC99218"
+	picture = "EVT-99218"
+	option = {
+		name = "EVTOPTA99218"
+		set_country_flag = end_of_the_war
+		capital = 4540
+		manpower = -300
+		add_country_modifier = {
+			name = "SPA_postwar_timer_II"
+			duration = 730
+		}
+		add_country_modifier = {
+			name = "SPA_postwar_timer_I"
+			duration = 365
+		}
+		4540 = {
+			industry = -2
+		}
+		5030 = {
+			industry = -2
+		}
+		4862 = {
+			industry = -1
+		}
+		4548 = {
+			industry = -2
+		}
+		4155 = {
+			industry = -1
+		}
+		3610 = {
+			industry = -1
+		}
+		any_owned = {
+			land_fort = -7
+		}
+		any_owned = {
+			fortress = -1
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Politica Republicana
+country_event = {
+	id = 99990
+	trigger = {
+		tag = SPR
+		not = {
+			exists = SPA
+		}
+		date = 1936.2.16
+		war = no
+		not = {
+			has_country_flag = february_1936_elections
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99990"
+	desc = "EVTDESC99990"
+	picture = "SCW"
+	option = {
+		name = "EVTOPTA99990"  # Febrero 16 1936
+		set_country_flag = february_1936_elections
+		head_of_state = 11001   # Niceto Alcalá Zamora
+		head_of_government = 11033  # Manuel Azaña
+		foreign_minister = 11034  # Barcia Trelles
+		armament_minister = 11144  # Giner de los Rios
+		minister_of_security = 11183 # Amós Salvador Carreras
+		minister_of_intelligence = 11217# Balboa
+		chief_of_staff = 11007   # Miaja
+		chief_of_army = 11254   # Masquelet
+		chief_of_navy = 11067   # Giral
+		chief_of_air = 11321   # Hidalgo de Cisneros
+		dissent = 4
+	}
+}
+country_event = {
+	id = 99989
+	trigger = {
+		tag = SPR
+		not = {
+			exists = SPA
+		}
+		date = 1936.4.3
+		war = no
+		has_country_flag = february_1936_elections
+		not = {
+			has_country_flag = manuel_aza�a_president
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99989"
+	desc = "EVTDESC99989"
+	picture = "SCW"
+	option = {
+		name = "EVTOPTA99989"  # Abril
+		set_country_flag = manuel_aza�a_president
+		head_of_state = 11033   # Manuel Azaña
+		head_of_government = 11066  # Santiago Casares Quiroga
+		foreign_minister = 11034  # Barcia Trelles
+		armament_minister = 11144  # Giner de los Rios
+		minister_of_security = 11080
+		minister_of_intelligence = 11217 # Balboa
+		chief_of_staff = 11007   # Miaja
+		chief_of_army = 11066   # Santiago Casares Quiroga
+		chief_of_navy = 11067   # Giral
+		chief_of_air = 11321   # Hidalgo de Cisneros
+		dissent = 2
+	}
+}
+country_event = {
+	id = 99988
+	trigger = {
+		tag = SPR
+		has_country_flag = february_1936_elections
+		not = {
+			has_country_flag = agrarial_reforms
+			has_country_flag = no_agrarial_reforms
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99988"
+	desc = "EVTDESC99988"
+	picture = "agricultural_adjustment_act"
+	option = {
+		name = "EVTYES99988"  # Campesinos toman las tierras
+		agriculture = 360
+		dissent = 2
+		set_country_flag = agrarial_reforms
+		ai_chance = {
+			factor = 90
+		}
+	}
+	option = {
+		name = "EVTNO99988"  # Campesinos toman las tierras
+		dissent = 10
+		set_country_flag = no_agrarial_reforms
+		ai_chance = {
+			factor = 10
+		}
+	}
+}
+#Politica SCW
+country_event = {
+	id = 99987
+	trigger = {
+		tag = SPR
+		has_country_flag = largo_caballero_presidente
+		not = {
+			has_country_flag = nacionalizaci�n_industrial
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99987"
+	desc = "EVTDESC99987"
+	picture = "five_year_plan"
+	option = {
+		name = "EVTOPTA99987"  # Nacionalización de la industria
+		industral_efficiency = 360
+		industral_production = 360
+		set_country_flag = nacionalizaci�n_industrial
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Llamada Fin-Alzamiento
+country_event = {
+	id = 99986
+	trigger = {
+		tag = SPA
+		has_country_flag = new_units
+		not = {
+			has_country_flag = response
+		}
+		SPR= {
+			has_country_flag = new_units_2
+		}
+		SPR= {
+			has_country_flag = no_agrarial_reforms
+		}
+		date = 1936.7.20
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99986"
+	desc = "EVTDESC99986"
+	picture = "agricultural_adjustment_act"
+	option = {
+		name = "EVTYES99986" #Es muy tarde
+		set_country_flag = response
+		ai_chance = {
+			factor = 99
+		}
+	}
+	option = {
+		name = "EVTNO99986" #no
+		ai_chance = {
+			factor = 1
+		}
+		set_country_flag = response
+		SPR = {
+			set_country_flag = response  #this may carry to another scw depending on the next events that will be done
+			country_event = 99985
+		}
+	}
+}
+country_event = {
+	id = 99985
+	is_triggered_only = yes
+	trigger = {
+		tag = SPA
+		FROM = {
+			tag = SPR
+		}
+	}
+	title = "EVTNAME99985"
+	desc = "EVTDESC99985"
+	picture = "EVT-99216"
+	option = {
+		name = "EVTOPTA99985"
+		SPR = {
+			capital = 4540
+			organisation = 15
+			inherit = SPA
+		}
+		FROM = {
+			country_event = 514
+		}
+	}
+}
+#More Italian Help
+country_event = {
+	id = 99984
+	trigger = {
+		tag = ITA
+		has_country_flag = italian_intervention_spanish_civil_war
+		not = {
+			has_country_flag = italian_intervention_spanish_civil_war_second_wave
+		}
+		exists = SPA
+		exists = SPR
+		SPA = {
+			war_with = SPR
+			controls = 4856
+			controls = 5097
+			controls = 5125
+		}
+		not = {
+			alliance_with = SPR
+		}
+		SPR = {
+			not = {
+				faction = axis
+			}
+		}
+		SPA = {
+			not = {
+				faction = allies
+			}
+		}
+		not = {
+			5104 = {
+				controlled_by = SPA
+			}
+		}
+		not = {
+			4353 = {
+				controlled_by = SPA
+			}
+		}
+		or = {
+			government = national_socialism
+			government = fascist_republic
+			government = germanic_fascist_republic
+			government = right_wing_republic
+			government = hungarian_right_wing_republic
+			government = right_wing_autocrat
+			government = absolute_monarchy
+			government = imperial
+		}
+		not = {
+			war_with = SPA
+		}
+		date = 1938.1.1
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99984"
+	desc = "EVTDESC99984"
+	picture = "EVT-99105"
+	option = {
+		name = "EVTYES99984"
+		set_country_flag = italian_intervention_spanish_civil_war_second_wave
+		relation = {
+			who = SPA
+			value = 5
+		}
+		relation = {
+			who = SPR
+			value = -70
+		}
+		SPA = {
+			country_event = 99983
+		}
+		supplies = -4000
+		manpower = -40
+		money = -400
+		fuel = -250
+		dissent = 2
+		national_unity = 2
+		change_variable = {
+			which = "Allies_Axis_help"
+			value = -1
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99984"
+		set_country_flag = italian_intervention_spanish_civil_war_second_wave
+		dissent = 5
+		national_unity = -2
+		threat = {
+			who = all
+			value = -10
+		}
+		add_country_modifier = {
+			name = political_mistake
+			duration = 120
+		}
+		relation = {
+			who = SPR
+			value = 15
+		}
+		relation = {
+			who = SPA
+			value = -50
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+country_event = {
+	id = 99983
+	is_triggered_only = yes
+	title = "EVTNAME99205"
+	desc = "EVTDESC99205"
+	picture = "EVT-99105"
+	option = {
+		name = "EVTYES99205"
+		add_country_modifier = {
+			name = "morale_bonus_10"
+			duration = 60
+		}
+		supplies = 4000
+		crude_oil = 4000
+		SPA = {
+			military_access = ITA
+		}
+		load_oob = SPA/zDD-SPA_ITA_intervention_second_wave.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Politics SCW
+country_event = {
+	id = 99982
+	trigger = {
+		tag = SPR
+		date = 1936.7.25
+		not = {
+			has_country_flag = largo_caballero_presidente
+			has_country_flag = no_largo_caballero_presidente
+		}
+		exists = SPA
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99982"
+	desc = "EVTDESC99982"
+	picture = "SCW"
+	option = {
+		name = "EVTYES99982"
+		set_country_flag = largo_caballero_presidente
+		head_of_government = 11039  # Francisco Largo Caballero
+		dissent = -2
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99982"
+		set_country_flag = no_largo_caballero_presidente
+		dissent = 2
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+#Politics SPA win
+country_event = {
+	id = 99981
+	trigger = {
+		tag = SPA
+		not = {
+			exists = SPR
+			war_with = GER
+			war_with = ITA
+			has_country_flag = reunion_hendaya
+			faction = axis
+		}
+		ai = yes
+		date = 1940.10.23
+		GER = {
+			not = {
+				has_country_flag = foreign_ministry
+			}
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99981"
+	desc = "EVTDESC99981"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTYES99981"
+		set_country_flag = reunion_hendaya
+		dissent = 15
+		national_unity = -5
+		organisation = -10
+		popularity = -10
+		GER = {
+			country_event = 99980
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = "EVTNO99981"
+		set_country_flag = reunion_hendaya
+		set_country_flag = no_reunion_hendaya
+		dissent = -5
+		national_unity = 10
+		organisation = 10
+		popularity = 10
+		neutrality = 20
+		ai_chance = {
+			factor = 70
+		}
+	}
+}
+
+country_event = {
+	id = 999811
+	trigger = {
+		tag = SPA
+		not = {
+			exists = SPR
+			war_with = GER
+			war_with = ITA
+			has_country_flag = reunion_hendaya
+			faction = axis
+		}
+		ai = yes
+		date = 1940.10.23
+		GER = {
+			has_country_flag = foreign_ministry
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99981"
+	desc = "EVTDESC99981"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTYES99981"
+		set_country_flag = reunion_hendaya
+		dissent = 15
+		national_unity = -5
+		organisation = -10
+		popularity = -10
+		GER = {
+			country_event = 99980
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99981"
+		set_country_flag = reunion_hendaya
+		set_country_flag = no_reunion_hendaya
+		dissent = -5
+		national_unity = 10
+		organisation = 10
+		popularity = 10
+		neutrality = 20
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+country_event = {
+	id = 99980
+	is_triggered_only = yes
+	title = "EVTNAME99980"
+	desc = "EVTDESC99980"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTYES99980"
+		SPA = {
+			country_event = 99979
+		}
+		add_country_modifier = {
+			name = german_agreement_spa
+			duration = 360
+		}
+		supplies = -2000
+		manpower = -100
+		money = -500
+		rare_materials = -5000
+		crude_oil = -8000
+		energy = -8000
+		metal = -7000
+		national_unity = 5
+		relation = {
+			who = SPA
+			value = 30
+		}
+		relation = {
+			who = VIC
+			value = -30
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = "EVTNO99980" #Dismiss the proposal
+		relation = {
+			who = SPA
+			value = -50
+		}
+		SPA = {
+			country_event = 99978
+		}
+		ai_chance = {
+			factor = 60
+		}
+	}
+}
+#Politics SPA win2
+country_event = {
+	id = 99967
+	trigger = {
+		tag = SPA
+		ai = no
+		not = {
+			exists = SPR
+			faction = axis
+			has_country_flag = reunion_hendaya
+		}
+		date = 1940.10.23
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99981"
+	desc = "EVTDESC99981"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTYES99981"
+		set_country_flag = reunion_hendaya
+		dissent = 15
+		#national_unity = -20
+		organisation = -10
+		popularity = -10
+		GER = {
+			country_event = 99966
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = "EVTNO99981"
+		set_country_flag = reunion_hendaya
+		set_country_flag = no_reunion_hendaya
+		dissent = -5
+		national_unity = 10
+		organisation = 10
+		popularity = 10
+		neutrality = 20
+		ai_chance = {
+			factor = 70
+		}
+	}
+}
+country_event = {
+	id = 99966
+	is_triggered_only = yes
+	title = "EVTNAME99980"
+	desc = "EVTDESC99980"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTYES99980"
+		SPA = {
+			country_event = 99979
+		}
+		add_country_modifier = {
+			name = german_agreement_spa
+			duration = 360
+		}
+		supplies = -2000
+		manpower = -100
+		money = -500
+		rare_materials = -5000
+		crude_oil = -8000
+		energy = -8000
+		metal = -7000
+		national_unity = 5
+		relation = {
+			who = SPA
+			value = 30
+		}
+		relation = {
+			who = VIC
+			value = -30
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99980" #Dismiss the proposal
+		relation = {
+			who = SPA
+			value = -50
+		}
+		SPA = {
+			country_event = 99978
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+country_event = {
+	id = 99979
+	is_triggered_only = yes
+	title = "EVTNAME99979"
+	desc = "EVTDESC99979"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTOPTA99979"
+		national_unity = 5
+		rare_materials = 4000
+		crude_oil = 8000
+		supplies = 18000
+		energy = 7500
+		metal = 6000
+		money = 400
+		manpower = 100
+		set_country_flag = joined_axis
+		SPA = {
+			join_faction = axis
+		}
+		add_country_modifier = {
+			name = german_spa_ic
+			duration = 1080
+		}
+		random_owned = {
+			industry = 2
+		}
+		random_owned = {
+			industry = 2
+		}
+		random_owned = {
+			industry = 2
+		}
+		random_owned = {
+			industry = 2
+		}
+		random_owned = {
+			industry = 2
+		}
+	}
+}
+country_event = {
+	id = 99978
+	is_triggered_only = yes
+	title = "EVTNAME99978"
+	desc = "EVTDESC99978"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTOPTA99978"
+		national_unity = -10
+		dissent = 10
+		neutrality = 50
+		organisation = -10
+		popularity = -10
+	}
+}
+country_event = {
+	id = 99977
+	trigger = {
+		tag = SPA
+		has_country_flag = joined_axis
+		not = {
+			has_country_flag = gibraltar_given
+		}
+		5191 = {
+			controller = {
+				faction = axis
+			}
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99977"
+	desc = "EVTDESC99977"
+	picture = "SCW"
+	option = {
+		name = "EVTOPTA99977"
+		set_country_flag = gibraltar_given
+		dissent = -2
+		national_unity = 5
+		5191 = {
+			change_controller = SPA
+		}
+	}
+}
+country_event = {
+	id = 99976
+	trigger = {
+		tag = VIC
+		SPA = {
+			has_country_flag = joined_axis
+		}
+		not = {
+			has_country_flag = north_morocco
+		}
+		war = no
+	}
+	mean_time_to_happen = {
+		months = 2
+	}
+	title = "EVTNAME99976"
+	desc = "EVTDESC99976"
+	picture = "SCW"
+	option = {
+		name = "EVTOPTA99976"
+		set_country_flag = north_morocco
+		dissent = 10
+		national_unity = -10
+		9532 = {
+			secede_province = SPA
+		}
+		9533 = {
+			secede_province = SPA
+		}
+		9483 = {
+			secede_province = SPA
+		}
+		9452 = {
+			secede_province = SPA
+		}
+		9451 = {
+			secede_province = SPA
+		}
+		9421 = {
+			secede_province = SPA
+		}
+		5602 = {
+			secede_province = SPA
+		}
+		9390 = {
+			secede_province = SPA
+		}
+		5546 = {
+			secede_province = SPA
+		}
+		9357 = {
+			secede_province = SPA
+		}
+		9330 = {
+			secede_province = SPA
+		}
+		9302 = {
+			secede_province = SPA
+		}
+		9273 = {
+			secede_province = SPA
+		}
+		9303 = {
+			secede_province = SPA
+		}
+		9242 = {
+			secede_province = SPA
+		}
+		9274 = {
+			secede_province = SPA
+		}
+		9209 = {
+			secede_province = SPA
+		}
+		5326 = {
+			secede_province = SPA
+		}
+		5292 = {
+			secede_province = SPA
+		}
+		5291 = {
+			secede_province = SPA
+		}
+		5357 = {
+			secede_province = SPA
+		}
+		5325 = {
+			secede_province = SPA
+		}
+		5356 = {
+			secede_province = SPA
+		}
+		5290 = {
+			secede_province = SPA
+		}
+		5324 = {
+			secede_province = SPA
+		}
+		5377 = {
+			secede_province = SPA
+		}
+		5376 = {
+			secede_province = SPA
+		}
+		5354 = {
+			secede_province = SPA
+		}
+		5353 = {
+			secede_province = SPA
+		}
+		5375 = {
+			secede_province = SPA
+		}
+		9241 = {
+			secede_province = SPA
+		}
+		5395 = {
+			secede_province = SPA
+		}
+		9272 = {
+			secede_province = SPA
+		}
+		5320 = {
+			secede_province = SPA
+		}
+		5352 = {
+			secede_province = SPA
+		}
+		5374 = {
+			secede_province = SPA
+		}
+		5351 = {
+			secede_province = SPA
+		}
+		5350 = {
+			secede_province = SPA
+		}
+		5373 = {
+			secede_province = SPA
+		}
+		5412 = {
+			secede_province = SPA
+		}
+		5428 = {
+			secede_province = SPA
+		}
+		5441 = {
+			secede_province = SPA
+		}
+		5458 = {
+			secede_province = SPA
+		}
+		5479 = {
+			secede_province = SPA
+		}
+		5501 = {
+			secede_province = SPA
+		}
+		5500 = {
+			secede_province = SPA
+		}
+	}
+}
+country_event = {
+	id = 99975
+	is_triggered_only = yes
+	title = "EVTNAME99975"
+	desc = "EVTDESC99975"
+	picture = "EVT-99217"
+	option = {
+		name = "EVTYES99975"
+		national_unity = -15
+		dissent = 15
+		organisation = -20
+		popularity = -20
+		relation = {
+			who = GER
+			value = -10
+		}
+		SPA = {
+			join_faction = axis
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "EVTNO99975"
+		relation = {
+			who = GER
+			value = -50
+		}
+		national_unity = 20
+		dissent = -10
+		organisation = 15
+		popularity = 15
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 99974
+	trigger = {
+		tag = SPA
+		not = {
+			has_country_flag = division_azul
+			war_with = SOV
+			alliance_with = SOV
+		}
+		SPA = {
+			not = {
+				faction = comintern
+			}
+		}
+		SPA = {
+			not = {
+				faction = allies
+			}
+		}
+		GER = {
+			war_with = SOV
+		}
+		not = {
+			war_with = GER
+		}
+		SPA = {
+			controls = 4540
+			}
+		2496 = {
+			controller = {
+				faction = axis
+			}
+		}
+		1976 = {
+			controller = {
+				faction = axis
+			}
+		}
+		date = 1941.7.13
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99974"
+	desc = "EVTDESC99974"
+	picture = "EVT91136"
+	option = {
+		name = "EVTYES99974"
+		set_country_flag = division_azul
+		relation = {
+			who = GER
+			value = 3
+		}
+		relation = {
+			who = SOV
+			value = -70
+		}
+		GER = {
+			country_event = 99973
+		}
+		SPA = {
+			neutrality = 30
+		}
+		supplies = -2000
+		manpower = -50
+		money = -100
+		dissent = -2
+		national_unity = 5
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTNO99974"
+		set_country_flag = division_azul
+		dissent = 5
+		national_unity = -2
+		threat = {
+			who = all
+			value = -10
+		}
+		add_country_modifier = {
+			name = political_mistake
+			duration = 120
+		}
+		relation = {
+			who = SOV
+			value = 15
+		}
+		relation = {
+			who = GER
+			value = -50
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+country_event = {
+	id = 99973
+	is_triggered_only = yes
+	title = "EVTNAME99973"
+	desc = "EVTDESC99973"
+	picture = "EVT91136"
+	option = {
+		name = "Thank you Franco!"
+		supplies = 2000
+		money = 100
+		load_oob = GER/zDD-GER_SPA_intervention_division_azul.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 99972
+	trigger = {
+		tag = SPR
+		not = {
+			has_country_flag = help_france_invasion
+			war_with = GER
+			alliance_with = GER
+		}
+		SPR = {
+			not = {
+				faction = axis
+			}
+		}
+		SPR = {
+			not = {
+				faction = allies
+			}
+		}
+		not = {
+			war_with = FRA
+		}
+		FRA = {
+			war_with = GER
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99972"
+	desc = "EVTDESC99972"
+	picture = "partisan_revolt"
+	option = {
+		name = "EVTYES99972"
+		set_country_flag = help_france_invasion
+		relation = {
+			who = FRA
+			value = 2
+		}
+		relation = {
+			who = GER
+			value = -50
+		}
+		FRA = {
+			country_event = 99971
+		}
+		SPR = {
+			neutrality = 30
+		}
+		supplies = -4000
+		manpower = -30
+		money = -100
+		dissent = -2
+		national_unity = 5
+		ai_chance = {
+			factor = 70
+		}
+	}
+	option = {
+		name = "EVTNO99972"
+		set_country_flag = help_france_invasion
+		dissent = 5
+		national_unity = -2
+		threat = {
+			who = all
+			value = -10
+		}
+		add_country_modifier = {
+			name = political_mistake
+			duration = 120
+		}
+		relation = {
+			who = GER
+			value = 15
+		}
+		relation = {
+			who = FRA
+			value = -50
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+country_event = {
+	id = 99971
+	is_triggered_only = yes
+	title = "EVTNAME99971"
+	desc = "EVTDESC99971"
+	picture = "partisan_revolt"
+	option = {
+		name = "EVTYES99971"
+		supplies = 4000
+		money = 100
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 99970
+	trigger = {
+		tag = SPR
+		not = {
+			has_country_flag = help_sov_invasion
+			war_with = GER
+			alliance_with = GER
+		}
+		SPR = {
+			not = {
+				faction = axis
+			}
+		}
+		SPR = {
+			not = {
+				faction = comintern
+			}
+		}
+		not = {
+			war_with = SOV
+		}
+		SOV = {
+			war_with = GER
+			controls = 2857
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99970"
+	desc = "EVTDESC99970"
+	picture = "partisan_revolt"
+	option = {
+		name = "EVTYES99970"
+		set_country_flag = help_sov_invasion
+		relation = {
+			who = SOV
+			value = 5
+		}
+		relation = {
+			who = GER
+			value = -50
+		}
+		SOV = {
+			country_event = 99969
+		}
+		SPR = {
+			neutrality = 40
+		}
+		supplies = -5000
+		manpower = -50
+		money = -200
+		dissent = -5
+		national_unity = 10
+		ai_chance = {
+			factor = 90
+		}
+	}
+	option = {
+		name = "EVTNO99970"
+		set_country_flag = help_sov_invasion
+		dissent = 10
+		national_unity = -15
+		threat = {
+			who = all
+			value = -10
+		}
+		add_country_modifier = {
+			name = political_mistake
+			duration = 120
+		}
+		relation = {
+			who = GER
+			value = 15
+		}
+		relation = {
+			who = SOV
+			value = -50
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+}
+country_event = {
+	id = 99969
+	is_triggered_only = yes
+	title = "EVTNAME99969"
+	desc = "EVTDESC99969"
+	picture = "partisan_revolt"
+	option = {
+		name = "EVTOPTA99969"
+		supplies = 5000
+		money = 200
+		load_oob = SOV/zDD-SOV_SPR_republican_help.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# Exiliados Republicanos
+country_event = {
+	id = 99968
+	trigger = {
+		tag = FRA
+		controls = 4229
+		not = {
+			exists = SPR
+		}
+		war_with = GER
+		not = {
+			has_country_flag = exiliados_republicanos
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME99968"
+	desc = "EVTDESC99968"
+	picture = "partisan_revolt"
+	option = {
+		name = "EVTOPTA99968"
+		relation = {
+			who = SPA
+			value = -10
+		}
+		load_oob = FRA/zDD-FRA_SPR_exiles.txt
+		set_country_flag = exiliados_republicanos
+	}
+}
+country_event = {
+	id = 99114
+	trigger = {
+		tag = SPA
+		year = 1939
+		ITA = {
+			controls = 3971
+		}
+		not = {
+			has_country_flag = SPA_axis
+			war_with = GER
+			controls = 4540
+		}
+		#madrid
+		not = {
+			controls = 4155
+			controls = 3610
+		}
+		# La Coruna
+		not = {
+			controls = 5125
+		}
+		#cadiz
+	}
+	title = "EVTNAME99114"
+	desc = "EVTDESC99114"
+	picture = "SCW"
+	option = {
+		name = "EVTOPTA99114"
+		set_country_flag = SPA_axis
+		GER = {
+			country_event = 99882
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 99882
+	is_triggered_only = yes
+	title = "EVTNAME99882" #Nat spain joins axis
+	desc = "EVTDESC99882"
+	picture = "SCW"
+	option = {
+		name = "EVTOPTA99882" #yes
+		set_country_flag = SPA_joinsaxis
+		relation = {
+			who = SPA
+			value = -10
+		}
+		SPA = {
+			join_faction = axis
+		}
+		SPR = {
+			join_faction = allies
+		}
+		load_oob = Spanish_volunteers.txt
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "EVTOPTB99882" #no
+		set_country_flag = SPA_joinsaxis_no
+		SPR = {
+			inherit = SPA
+		}
+		load_oob = Spanish_volunteers.txt
+		dissent = 4
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 48851
+	trigger = {
+		tag = SPA
+		war = no
+		exists = yes
+		not = {
+			has_country_flag = SPA_addneutrality
+		}
+		has_country_flag = IMPOSSIBLE
+	}
+	title = "Back down"
+	desc = "We dont want a fight"
+	picture = "SCW"
+	option = {
+		name = "The war was hard." #
+		neutrality = 30
+		threat = {
+			who = all
+			value = -20
+		}
+		ENG = {
+			relation = {
+				who = SPA
+				value = 50
+			}
+		}
+		set_country_flag = SPA_addneutrality
+		ai_chance = {
+			factor = 99
+		}
+	}
+	option = {
+		name = "Onwards to victory."
+		set_country_flag = SPA_addneutrality
+		neutrality = -30
+		dissent = 10
+		ai_chance = {
+			factor = 1
+		}
+	}
+}
+#Axis trade
+country_event = {
+	id = 49410
+	is_triggered_only = yes
+	mean_time_to_happen = {
+		days = 20
+	}
+	title = "Supplies have arrived!"
+	desc = "Our Fascist brothers in Germany and Italy have sent much needed supplies and raw materials!"
+	picture = "Lend_Lease_Chi"
+	option = {
+		name = "Great!"
+		set_country_flag = axis_trade
+		supplies = 3000
+		fuel = 50
+		manpower = 50
+		metal = 300
+		rare_materials = 50
+		money = -200
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+#Battlecommanders
+country_event = {
+	id = 99110
+	trigger = {
+		tag = SPA
+		year = 1936
+		month = 7
+		not = {
+			has_country_flag = alcazar
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Sin novedad en el Alcazar"
+	desc = "EVTDESC99110"
+	picture = "EVT-99105"
+	option = {
+		name = "Long live Spain!"
+		set_country_flag = alcazar
+	}
+}
+country_event = {
+	id = 99111
+	trigger = {
+		tag = SPR
+		year = 1936
+		month = 7
+		not = {
+			has_country_flag = no_pasaran
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "No pasaran!"
+	desc = "EVTDESC99111"
+	picture = "EVT-99100"
+	option = {
+		name = "For the Republic!"
+		set_country_flag = no_pasaran
+	}
+}
+# Nationalist Militia Disbanding #
+country_event = {
+	id = 99112
+	trigger = {
+		tag = SPA
+		not = {
+			exists = SPR
+		}
+		has_country_flag = end_of_the_war
+		not = {
+			has_country_flag = remove_partisans1
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Partisans Please Disband"
+	desc = "Every month another Partisan Group will disband. First of two events."
+	picture = "EVT-99100"
+	option = {
+		name = "Disband Partisans"
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = remove_partisans1
+		officer_pool = -10000
+		remove_brigade = "1. 1a Milicia Nacional"
+		remove_brigade = "1. 2a Milicia Nacional"
+		remove_brigade = "1. 3a Milicia Nacional"
+		remove_brigade = "1. 4a Milicia Nacional"
+		remove_brigade = "1. 5a Milicia Nacional"
+		remove_brigade = "1. 6a Milicia Nacional"
+		remove_brigade = "1. 7a Milicia Nacional"
+		remove_brigade = "1. 8a Milicia Nacional"
+		remove_brigade = "1. 9a Milicia Nacional"
+		remove_brigade = "1. 10a Milicia Nacional"
+		remove_brigade = "1. 11a Milicia Nacional"
+		remove_brigade = "1. 12a Milicia Nacional"
+		remove_brigade = "1. 13a Milicia Nacional"
+		remove_brigade = "1. 14a Milicia Nacional"
+		remove_brigade = "1. 15a Milicia Nacional"
+		remove_brigade = "1. 16a Milicia Nacional"
+		remove_brigade = "1. 17a Milicia Nacional"
+		remove_brigade = "1. 18a Milicia Nacional"
+		remove_brigade = "1. 19a Milicia Nacional"
+		remove_brigade = "1. 20a Milicia Nacional"
+		remove_brigade = "1. 21a Milicia Nacional"
+		remove_brigade = "1. 22a Milicia Nacional"
+		remove_brigade = "1. 23a Milicia Nacional"
+		remove_brigade = "1. 24a Milicia Nacional"
+		remove_brigade = "1. 25a Milicia Nacional"
+		remove_brigade = "1. 26a Milicia Nacional"
+		remove_brigade = "1. 27a Milicia Nacional"
+		remove_brigade = "1. 28a Milicia Nacional"
+		remove_brigade = "1. 29a Milicia Nacional"
+		remove_brigade = "1. 30a Milicia Nacional"
+		remove_brigade = "1. 31a Milicia Nacional"
+		remove_brigade = "1. 32a Milicia Nacional"
+		remove_brigade = "1. 33a Milicia Nacional"
+		remove_brigade = "1. 34a Milicia Nacional"
+		remove_brigade = "1. 35a Milicia Nacional"
+		remove_brigade = "1. 36a Milicia Nacional"
+		remove_brigade = "1. 37a Milicia Nacional"
+		remove_brigade = "1. 38a Milicia Nacional"
+		remove_brigade = "1. 39a Milicia Nacional"
+		remove_brigade = "1. 40a Milicia Nacional"
+		remove_brigade = "1. 41a Milicia Nacional"
+		remove_brigade = "1. 42a Milicia Nacional"
+		remove_brigade = "1. 43a Milicia Nacional"
+		remove_brigade = "1. 44a Milicia Nacional"
+		remove_brigade = "1. 45a Milicia Nacional"
+		remove_brigade = "1. 46a Milicia Nacional"
+		remove_brigade = "2. 1a Milicia Nacional"
+		remove_brigade = "2. 2a Milicia Nacional"
+		remove_brigade = "2. 3a Milicia Nacional"
+		remove_brigade = "2. 4a Milicia Nacional"
+		remove_brigade = "2. 5a Milicia Nacional"
+		remove_brigade = "2. 6a Milicia Nacional"
+		remove_brigade = "2. 7a Milicia Nacional"
+		remove_brigade = "2. 8a Milicia Nacional"
+		remove_brigade = "2. 9a Milicia Nacional"
+		remove_brigade = "2. 10a Milicia Nacional"
+		remove_brigade = "2. 11a Milicia Nacional"
+		remove_brigade = "2. 12a Milicia Nacional"
+		remove_brigade = "2. 13a Milicia Nacional"
+		remove_brigade = "2. 14a Milicia Nacional"
+		remove_brigade = "2. 15a Milicia Nacional"
+		remove_brigade = "2. 16a Milicia Nacional"
+		remove_brigade = "2. 17a Milicia Nacional"
+		remove_brigade = "2. 18a Milicia Nacional"
+		remove_brigade = "2. 19a Milicia Nacional"
+		remove_brigade = "2. 20a Milicia Nacional"
+		remove_brigade = "2. 21a Milicia Nacional"
+		remove_brigade = "2. 22a Milicia Nacional"
+		remove_brigade = "2. 23a Milicia Nacional"
+		remove_brigade = "2. 24a Milicia Nacional"
+		remove_brigade = "2. 25a Milicia Nacional"
+		remove_brigade = "2. 26a Milicia Nacional"
+		remove_brigade = "2. 27a Milicia Nacional"
+		remove_brigade = "2. 28a Milicia Nacional"
+		remove_brigade = "2. 29a Milicia Nacional"
+		remove_brigade = "2. 30a Milicia Nacional"
+		remove_brigade = "2. 31a Milicia Nacional"
+		remove_brigade = "2. 32a Milicia Nacional"
+		remove_brigade = "2. 33a Milicia Nacional"
+		remove_brigade = "2. 34a Milicia Nacional"
+		remove_brigade = "2. 35a Milicia Nacional"
+		remove_brigade = "2. 36a Milicia Nacional"
+		remove_brigade = "2. 37a Milicia Nacional"
+		remove_brigade = "2. 38a Milicia Nacional"
+		remove_brigade = "2. 39a Milicia Nacional"
+		remove_brigade = "2. 40a Milicia Nacional"
+		remove_brigade = "2. 41a Milicia Nacional"
+		remove_brigade = "2. 42a Milicia Nacional"
+		remove_brigade = "2. 43a Milicia Nacional"
+		remove_brigade = "2. 44a Milicia Nacional"
+		remove_brigade = "2. 45a Milicia Nacional"
+		remove_brigade = "2. 46a Milicia Nacional"
+		remove_brigade = "3. 1a Milicia Nacional"
+		remove_brigade = "3. 2a Milicia Nacional"
+		remove_brigade = "3. 3a Milicia Nacional"
+		remove_brigade = "3. 4a Milicia Nacional"
+		remove_brigade = "3. 5a Milicia Nacional"
+		remove_brigade = "3. 6a Milicia Nacional"
+		remove_brigade = "3. 7a Milicia Nacional"
+		remove_brigade = "3. 8a Milicia Nacional"
+		remove_brigade = "3. 9a Milicia Nacional"
+		remove_brigade = "3. 10a Milicia Nacional"
+		remove_brigade = "3. 11a Milicia Nacional"
+		remove_brigade = "3. 12a Milicia Nacional"
+		remove_brigade = "3. 13a Milicia Nacional"
+		remove_brigade = "3. 14a Milicia Nacional"
+		remove_brigade = "3. 15a Milicia Nacional"
+		remove_brigade = "3. 16a Milicia Nacional"
+		remove_brigade = "3. 17a Milicia Nacional"
+		remove_brigade = "3. 18a Milicia Nacional"
+		remove_brigade = "3. 19a Milicia Nacional"
+		remove_brigade = "3. 20a Milicia Nacional"
+		remove_brigade = "3. 21a Milicia Nacional"
+		remove_brigade = "3. 22a Milicia Nacional"
+		remove_brigade = "3. 23a Milicia Nacional"
+		remove_brigade = "3. 24a Milicia Nacional"
+		remove_brigade = "3. 25a Milicia Nacional"
+		remove_brigade = "3. 26a Milicia Nacional"
+		remove_brigade = "3. 27a Milicia Nacional"
+		remove_brigade = "3. 28a Milicia Nacional"
+		remove_brigade = "3. 29a Milicia Nacional"
+		remove_brigade = "3. 30a Milicia Nacional"
+		remove_brigade = "3. 31a Milicia Nacional"
+		remove_brigade = "3. 32a Milicia Nacional"
+		remove_brigade = "3. 33a Milicia Nacional"
+		remove_brigade = "3. 34a Milicia Nacional"
+		remove_brigade = "3. 35a Milicia Nacional"
+		remove_brigade = "3. 36a Milicia Nacional"
+		remove_brigade = "3. 37a Milicia Nacional"
+		remove_brigade = "3. 38a Milicia Nacional"
+		remove_brigade = "3. 39a Milicia Nacional"
+		remove_brigade = "3. 40a Milicia Nacional"
+		remove_brigade = "3. 41a Milicia Nacional"
+		remove_brigade = "3. 42a Milicia Nacional"
+		remove_brigade = "3. 43a Milicia Nacional"
+		remove_brigade = "3. 44a Milicia Nacional"
+		remove_brigade = "3. 45a Milicia Nacional"
+		remove_brigade = "3. 46a Milicia Nacional"
+		remove_brigade = "4. 1a Milicia Nacional"
+		remove_brigade = "4. 2a Milicia Nacional"
+		remove_brigade = "4. 3a Milicia Nacional"
+		remove_brigade = "4. 4a Milicia Nacional"
+		remove_brigade = "4. 5a Milicia Nacional"
+		remove_brigade = "4. 6a Milicia Nacional"
+		remove_brigade = "4. 7a Milicia Nacional"
+		remove_brigade = "4. 8a Milicia Nacional"
+		remove_brigade = "4. 9a Milicia Nacional"
+		remove_brigade = "4. 10a Milicia Nacional"
+		remove_brigade = "4. 11a Milicia Nacional"
+		remove_brigade = "4. 12a Milicia Nacional"
+		remove_brigade = "4. 13a Milicia Nacional"
+		remove_brigade = "4. 14a Milicia Nacional"
+		remove_brigade = "4. 15a Milicia Nacional"
+		remove_brigade = "4. 16a Milicia Nacional"
+		remove_brigade = "4. 17a Milicia Nacional"
+		remove_brigade = "4. 18a Milicia Nacional"
+		remove_brigade = "4. 19a Milicia Nacional"
+		remove_brigade = "4. 20a Milicia Nacional"
+		remove_brigade = "4. 21a Milicia Nacional"
+		remove_brigade = "4. 22a Milicia Nacional"
+		remove_brigade = "4. 23a Milicia Nacional"
+		remove_brigade = "4. 24a Milicia Nacional"
+		remove_brigade = "4. 25a Milicia Nacional"
+		remove_brigade = "4. 26a Milicia Nacional"
+		remove_brigade = "4. 27a Milicia Nacional"
+		remove_brigade = "4. 28a Milicia Nacional"
+		remove_brigade = "4. 29a Milicia Nacional"
+		remove_brigade = "4. 30a Milicia Nacional"
+		remove_brigade = "4. 31a Milicia Nacional"
+		remove_brigade = "4. 32a Milicia Nacional"
+		remove_brigade = "4. 33a Milicia Nacional"
+		remove_brigade = "4. 34a Milicia Nacional"
+		remove_brigade = "4. 35a Milicia Nacional"
+		remove_brigade = "4. 36a Milicia Nacional"
+		remove_brigade = "4. 37a Milicia Nacional"
+		remove_brigade = "4. 38a Milicia Nacional"
+		remove_brigade = "4. 39a Milicia Nacional"
+		remove_brigade = "4. 40a Milicia Nacional"
+		remove_brigade = "4. 41a Milicia Nacional"
+		remove_brigade = "4. 42a Milicia Nacional"
+		remove_brigade = "4. 43a Milicia Nacional"
+		remove_brigade = "4. 44a Milicia Nacional"
+		remove_brigade = "4. 45a Milicia Nacional"
+		remove_brigade = "4. 46a Milicia Nacional"
+		remove_brigade = "5. 1a Milicia Nacional"
+		remove_brigade = "5. 2a Milicia Nacional"
+		remove_brigade = "5. 3a Milicia Nacional"
+		remove_brigade = "5. 4a Milicia Nacional"
+		remove_brigade = "5. 5a Milicia Nacional"
+		remove_brigade = "5. 6a Milicia Nacional"
+		remove_brigade = "5. 7a Milicia Nacional"
+		remove_brigade = "5. 8a Milicia Nacional"
+		remove_brigade = "5. 9a Milicia Nacional"
+		remove_brigade = "5. 10a Milicia Nacional"
+		remove_brigade = "5. 11a Milicia Nacional"
+		remove_brigade = "5. 12a Milicia Nacional"
+		remove_brigade = "5. 13a Milicia Nacional"
+		remove_brigade = "5. 14a Milicia Nacional"
+		remove_brigade = "5. 15a Milicia Nacional"
+		remove_brigade = "5. 16a Milicia Nacional"
+		remove_brigade = "5. 17a Milicia Nacional"
+		remove_brigade = "5. 18a Milicia Nacional"
+		remove_brigade = "5. 19a Milicia Nacional"
+		remove_brigade = "5. 20a Milicia Nacional"
+		remove_brigade = "5. 21a Milicia Nacional"
+		remove_brigade = "5. 22a Milicia Nacional"
+		remove_brigade = "5. 23a Milicia Nacional"
+		remove_brigade = "5. 24a Milicia Nacional"
+		remove_brigade = "5. 25a Milicia Nacional"
+		remove_brigade = "5. 26a Milicia Nacional"
+		remove_brigade = "5. 27a Milicia Nacional"
+		remove_brigade = "5. 28a Milicia Nacional"
+		remove_brigade = "5. 29a Milicia Nacional"
+		remove_brigade = "5. 30a Milicia Nacional"
+		remove_brigade = "5. 31a Milicia Nacional"
+		remove_brigade = "5. 32a Milicia Nacional"
+		remove_brigade = "5. 33a Milicia Nacional"
+		remove_brigade = "5. 34a Milicia Nacional"
+		remove_brigade = "5. 35a Milicia Nacional"
+		remove_brigade = "5. 36a Milicia Nacional"
+		remove_brigade = "5. 37a Milicia Nacional"
+		remove_brigade = "5. 38a Milicia Nacional"
+		remove_brigade = "5. 39a Milicia Nacional"
+		remove_brigade = "5. 40a Milicia Nacional"
+		remove_brigade = "5. 41a Milicia Nacional"
+		remove_brigade = "5. 42a Milicia Nacional"
+		remove_brigade = "5. 43a Milicia Nacional"
+		remove_brigade = "5. 44a Milicia Nacional"
+		remove_brigade = "5. 45a Milicia Nacional"
+		remove_brigade = "5. 46a Milicia Nacional"
+	}
+}
+country_event = {
+	id = 99113
+	trigger = {
+		tag = SPA
+		not = {
+			exists = SPR
+		}
+		has_country_flag = end_of_the_war
+		has_country_flag = remove_partisans1
+		not = {
+			has_country_flag = remove_partisans2
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Partisans Please Disband"
+	desc = "Every month another Partisan Group will disband. Second and final disbanding event."
+	picture = "EVT-99100"
+	option = {
+		name = "Disband Partisans"
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = remove_partisans2
+		officer_pool = -10000
+		remove_brigade = "1. 1a Milicia Falange"
+		remove_brigade = "1. 2a Milicia Falange"
+		remove_brigade = "1. 3a Milicia Falange"
+		remove_brigade = "1. 4a Milicia Falange"
+		remove_brigade = "1. 5a Milicia Falange"
+		remove_brigade = "1. 6a Milicia Falange"
+		remove_brigade = "1. 7a Milicia Falange"
+		remove_brigade = "1. 8a Milicia Falange"
+		remove_brigade = "1. 9a Milicia Falange"
+		remove_brigade = "1. 10a Milicia Falange"
+		remove_brigade = "1. 11a Milicia Falange"
+		remove_brigade = "1. 12a Milicia Falange"
+		remove_brigade = "1. 13a Milicia Falange"
+		remove_brigade = "1. 14a Milicia Falange"
+		remove_brigade = "1. 15a Milicia Falange"
+		remove_brigade = "1. 16a Milicia Falange"
+		remove_brigade = "1. 17a Milicia Falange"
+		remove_brigade = "1. 18a Milicia Falange"
+		remove_brigade = "1. 19a Milicia Falange"
+		remove_brigade = "1. 20a Milicia Falange"
+		remove_brigade = "1. 21a Milicia Falange"
+		remove_brigade = "1. 22a Milicia Falange"
+		remove_brigade = "1. 23a Milicia Falange"
+		remove_brigade = "1. 24a Milicia Falange"
+		remove_brigade = "1. 25a Milicia Falange"
+		remove_brigade = "1. 26a Milicia Falange"
+		remove_brigade = "1. 27a Milicia Falange"
+		remove_brigade = "1. 28a Milicia Falange"
+		remove_brigade = "1. 29a Milicia Falange"
+		remove_brigade = "2. 1a Milicia Falange"
+		remove_brigade = "2. 2a Milicia Falange"
+		remove_brigade = "2. 3a Milicia Falange"
+		remove_brigade = "2. 4a Milicia Falange"
+		remove_brigade = "2. 5a Milicia Falange"
+		remove_brigade = "2. 6a Milicia Falange"
+		remove_brigade = "2. 7a Milicia Falange"
+		remove_brigade = "2. 8a Milicia Falange"
+		remove_brigade = "2. 9a Milicia Falange"
+		remove_brigade = "2. 10a Milicia Falange"
+		remove_brigade = "2. 11a Milicia Falange"
+		remove_brigade = "2. 12a Milicia Falange"
+		remove_brigade = "2. 13a Milicia Falange"
+		remove_brigade = "2. 14a Milicia Falange"
+		remove_brigade = "2. 15a Milicia Falange"
+		remove_brigade = "2. 16a Milicia Falange"
+		remove_brigade = "2. 17a Milicia Falange"
+		remove_brigade = "2. 18a Milicia Falange"
+		remove_brigade = "2. 19a Milicia Falange"
+		remove_brigade = "2. 20a Milicia Falange"
+		remove_brigade = "2. 21a Milicia Falange"
+		remove_brigade = "2. 22a Milicia Falange"
+		remove_brigade = "2. 23a Milicia Falange"
+		remove_brigade = "2. 24a Milicia Falange"
+		remove_brigade = "2. 25a Milicia Falange"
+		remove_brigade = "2. 26a Milicia Falange"
+		remove_brigade = "2. 27a Milicia Falange"
+		remove_brigade = "2. 28a Milicia Falange"
+		remove_brigade = "2. 29a Milicia Falange"
+		remove_brigade = "3. 1a Milicia Falange"
+		remove_brigade = "3. 2a Milicia Falange"
+		remove_brigade = "3. 3a Milicia Falange"
+		remove_brigade = "3. 4a Milicia Falange"
+		remove_brigade = "3. 5a Milicia Falange"
+		remove_brigade = "3. 6a Milicia Falange"
+		remove_brigade = "3. 7a Milicia Falange"
+		remove_brigade = "3. 8a Milicia Falange"
+		remove_brigade = "3. 9a Milicia Falange"
+		remove_brigade = "3. 10a Milicia Falange"
+		remove_brigade = "3. 11a Milicia Falange"
+		remove_brigade = "3. 12a Milicia Falange"
+		remove_brigade = "3. 13a Milicia Falange"
+		remove_brigade = "3. 14a Milicia Falange"
+		remove_brigade = "3. 15a Milicia Falange"
+		remove_brigade = "3. 16a Milicia Falange"
+		remove_brigade = "3. 17a Milicia Falange"
+		remove_brigade = "3. 18a Milicia Falange"
+		remove_brigade = "3. 19a Milicia Falange"
+		remove_brigade = "3. 20a Milicia Falange"
+		remove_brigade = "3. 21a Milicia Falange"
+		remove_brigade = "3. 22a Milicia Falange"
+		remove_brigade = "3. 23a Milicia Falange"
+		remove_brigade = "3. 24a Milicia Falange"
+		remove_brigade = "3. 25a Milicia Falange"
+		remove_brigade = "3. 26a Milicia Falange"
+		remove_brigade = "3. 27a Milicia Falange"
+		remove_brigade = "3. 28a Milicia Falange"
+		remove_brigade = "3. 29a Milicia Falange"
+		remove_brigade = "4. 1a Milicia Falange"
+		remove_brigade = "4. 2a Milicia Falange"
+		remove_brigade = "4. 3a Milicia Falange"
+		remove_brigade = "4. 4a Milicia Falange"
+		remove_brigade = "4. 5a Milicia Falange"
+		remove_brigade = "4. 6a Milicia Falange"
+		remove_brigade = "4. 7a Milicia Falange"
+		remove_brigade = "4. 8a Milicia Falange"
+		remove_brigade = "4. 9a Milicia Falange"
+		remove_brigade = "4. 10a Milicia Falange"
+		remove_brigade = "4. 11a Milicia Falange"
+		remove_brigade = "4. 12a Milicia Falange"
+		remove_brigade = "4. 13a Milicia Falange"
+		remove_brigade = "4. 14a Milicia Falange"
+		remove_brigade = "4. 15a Milicia Falange"
+		remove_brigade = "4. 16a Milicia Falange"
+		remove_brigade = "4. 17a Milicia Falange"
+		remove_brigade = "4. 18a Milicia Falange"
+		remove_brigade = "4. 19a Milicia Falange"
+		remove_brigade = "4. 20a Milicia Falange"
+		remove_brigade = "4. 21a Milicia Falange"
+		remove_brigade = "4. 22a Milicia Falange"
+		remove_brigade = "4. 23a Milicia Falange"
+		remove_brigade = "4. 24a Milicia Falange"
+		remove_brigade = "4. 25a Milicia Falange"
+		remove_brigade = "4. 26a Milicia Falange"
+		remove_brigade = "4. 27a Milicia Falange"
+		remove_brigade = "4. 28a Milicia Falange"
+		remove_brigade = "4. 29a Milicia Falange"
+		remove_brigade = "5. 1a Milicia Falange"
+		remove_brigade = "5. 2a Milicia Falange"
+		remove_brigade = "5. 3a Milicia Falange"
+		remove_brigade = "5. 4a Milicia Falange"
+		remove_brigade = "5. 5a Milicia Falange"
+		remove_brigade = "5. 6a Milicia Falange"
+		remove_brigade = "5. 7a Milicia Falange"
+		remove_brigade = "5. 8a Milicia Falange"
+		remove_brigade = "5. 9a Milicia Falange"
+		remove_brigade = "5. 10a Milicia Falange"
+		remove_brigade = "5. 11a Milicia Falange"
+		remove_brigade = "5. 12a Milicia Falange"
+		remove_brigade = "5. 13a Milicia Falange"
+		remove_brigade = "5. 14a Milicia Falange"
+		remove_brigade = "5. 15a Milicia Falange"
+		remove_brigade = "5. 16a Milicia Falange"
+		remove_brigade = "5. 17a Milicia Falange"
+		remove_brigade = "5. 18a Milicia Falange"
+		remove_brigade = "5. 19a Milicia Falange"
+		remove_brigade = "5. 20a Milicia Falange"
+		remove_brigade = "5. 21a Milicia Falange"
+		remove_brigade = "5. 22a Milicia Falange"
+		remove_brigade = "5. 23a Milicia Falange"
+		remove_brigade = "5. 24a Milicia Falange"
+		remove_brigade = "5. 25a Milicia Falange"
+		remove_brigade = "5. 26a Milicia Falange"
+		remove_brigade = "5. 27a Milicia Falange"
+		remove_brigade = "5. 28a Milicia Falange"
+		remove_brigade = "5. 29a Milicia Falange"
+	}
+}
+# Nationalist Volunteers Disbanding #
+country_event = {
+	id = 99126
+	trigger = {
+		tag = SPA
+		not = {
+			exists = SPR
+		}
+		has_country_flag = end_of_the_war
+		POR = {
+			has_country_flag = portugal_intervention_spanish_civil_war_OK
+		}
+		not = {
+			has_country_flag = portugal_help_returned
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 7
+	}
+	title = "Portugese Volunteers"
+	desc = "With the fighting done, and having no reason to stay, our brave brothers-in-arms are heading back to Portugal."
+	picture = "EVT-99100"
+	option = {
+		name = "Nossos Irmaos!"
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = portugal_help_returned
+		officer_pool = -100
+		remove_brigade = "1. 1a Legiao Viriato"
+		remove_brigade = "2. 1a Legiao Viriato"
+		remove_brigade = "3. 1a Legiao Viriato"
+		remove_brigade = "4. 1a Legiao Viriato"
+		remove_brigade = "5. 1a Legiao Viriato"
+		remove_brigade = "1. 2a Legiao Viriato"
+		remove_brigade = "2. 2a Legiao Viriato"
+		remove_brigade = "3. 2a Legiao Viriato"
+		remove_brigade = "4. 2a Legiao Viriato"
+		remove_brigade = "5. 2a Legiao Viriato"
+	}
+}
+country_event = {
+	id = 99127
+	trigger = {
+		tag = SPA
+		not = {
+			exists = SPR
+		}
+		has_country_flag = end_of_the_war
+		GER = {
+			has_country_flag = german_intervention_spanish_civil_war
+		}
+		not = {
+			has_country_flag = german_intervention_spanish_civil_war_returned
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 7
+	}
+	title = "German Volunteers"
+	desc = "With the fighting done, and having no reason to stay, Germany recalls its support."
+	picture = "EVT-99100"
+	option = {
+		name = "Auf Wiedersehen!"
+		ai_chance = {
+			factor = 100
+		}
+		officer_pool = -100
+		set_country_flag = german_intervention_spanish_civil_war_returned
+		remove_brigade = "1. Kampfgruppe 88"
+		remove_brigade = "KG-88"
+		remove_brigade = "Fascist Gruppe"
+		remove_brigade = "4. Kampfgruppe 88"
+		remove_brigade = "5. Kampfgruppe 88"
+		remove_brigade = "6. Kampfgruppe 88"
+	}
+}
+country_event = {
+	id = 99128
+	trigger = {
+		tag = SPA
+		not = {
+			exists = SPR
+		}
+		has_country_flag = end_of_the_war
+		ITA = {
+			has_country_flag = italian_intervention_spanish_civil_war_OK
+		}
+		not = {
+			has_country_flag = italian_intervention_spanish_civil_war_OK_returned_1
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 7
+	}
+	title = "Italian Volunteers"
+	desc = "With the fighting done, and having no reason to stay, Italy recalls its support."
+	picture = "EVT-99100"
+	option = {
+		name = "Bella Ciao!"
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = italian_intervention_spanish_civil_war_OK_returned_1
+		officer_pool = -250
+		remove_brigade = "Comando Corpo Truppe Volontarie" #Corps
+		remove_brigade = "Rgpo Artiglieria di Corpo d'Armata"
+		remove_brigade = "Raggruppamento Carristi"
+		remove_brigade = "Genio di Corpo d'Armata"
+		remove_brigade = "5. Corpo Truppe Volontarie"
+		remove_brigade = "1. 1a Divisione CC.NN. 'Dio Lo Vuole'" #
+		remove_brigade = "2. 1a Divisione CC.NN. 'Dio Lo Vuole'"
+		remove_brigade = "3. 1a Divisione CC.NN. 'Dio Lo Vuole'"
+		remove_brigade = "4. 1a Divisione CC.NN. 'Dio Lo Vuole'"
+		remove_brigade = "5. 1a Divisione CC.NN. 'Dio Lo Vuole'"
+		remove_brigade = "1. 2a Divisione CC.NN. 'Fiamme Nere'" #
+		remove_brigade = "2. 2a Divisione CC.NN. 'Fiamme Nere'"
+		remove_brigade = "3. 2a Divisione CC.NN. 'Fiamme Nere'"
+		remove_brigade = "4. 2a Divisione CC.NN. 'Fiamme Nere'"
+		remove_brigade = "5. 2a Divisione CC.NN. 'Fiamme Nere'"
+		remove_brigade = "1. 3a Divisione CC.NN. 'Penne Nere'" #
+		remove_brigade = "2. 3a Divisione CC.NN. 'Penne Nere'"
+		remove_brigade = "3. 3a Divisione CC.NN. 'Penne Nere'"
+		remove_brigade = "4. 3a Divisione CC.NN. 'Penne Nere'"
+		remove_brigade = "5. 3a Divisione CC.NN. 'Penne Nere'"
+		remove_brigade = "Comando 4a Divisione 'Littorio'" #
+		remove_brigade = "1o Rgt. Fanteria d'Assalto"
+		remove_brigade = "2o Rgt. Fanteria d'Assalto"
+		remove_brigade = "3o Rgt. Art. 'Littorio'"
+		remove_brigade = "Supporto 4a Div. d'Assalto 'Littorio'"
+		remove_brigade = "Gruppo Trasporti 4a Div. d'Assalto"
+		remove_brigade = "1. Raggrupamento CC.NN. '23 Marzo'" #
+		remove_brigade = "4o Gpo Banderas"
+		remove_brigade = "5o Gpo Banderas"
+		remove_brigade = "4. Raggrupamento CC.NN. '23 Marzo'"
+		remove_brigade = "5. Raggrupamento CC.NN. '23 Marzo'"
+		remove_brigade = "6. Raggrupamento CC.NN. '23 Marzo'"
+	}
+}
+country_event = {
+	id = 99129
+	trigger = {
+		tag = SPA
+		not = {
+			exists = SPR
+		}
+		has_country_flag = end_of_the_war
+		ITA = {
+			has_country_flag = italian_intervention_spanish_civil_war_OK
+		}
+		not = {
+			has_country_flag = italian_intervention_spanish_civil_war_OK_returned_2
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 7
+	}
+	title = "Italian Volunteers"
+	desc = "With the fighting done, and having no reason to stay, Italy recalls its support."
+	picture = "EVT-99100"
+	option = {
+		name = "Bella Ciao!"
+		ai_chance = {
+			factor = 100
+		}
+		officer_pool = -250
+		set_country_flag = italian_intervention_spanish_civil_war_OK_returned_2
+		remove_brigade = "Comando II Corpo Truppe Volontarie" #Corps
+		remove_brigade = "1. 1a Divisione CC.NN. 'Dio Lo Vuole'" #
+		remove_brigade = "1o Gruppo Banderas"
+		remove_brigade = "Artiglieria 1a Div. CC.NN. 'Dio Lo Vuole'"
+		remove_brigade = "4. 1a Divisione CC.NN. 'Dio Lo Vuole'"
+		remove_brigade = "Gruppo Trasporti 1a Div. CC.NN. 'Dio Lo Vuole'"
+		remove_brigade = "1. 2a Divisione CC.NN. 'Fiamme Nere'" #
+		remove_brigade = "6o Gruppo Banderas"
+		remove_brigade = "Artiglieria 2a Div. CC.NN. 'Fiamme Nere'"
+		remove_brigade = "4. 2a Divisione CC.NN. 'Fiamme Nere'"
+		remove_brigade = "Gruppo Trasporti 2a Div. CC.NN. 'Fiamme Nere'"
+		remove_brigade = "1. 3a Divisione CC.NN. 'Penne Nere'" #
+		remove_brigade = "9o Gruppo Banderas"
+		remove_brigade = "Artiglieria 3a Div. CC.NN. 'Penne Nere'"
+		remove_brigade = "4. 3a Divisione CC.NN. 'Penne Nere'"
+		remove_brigade = "Gruppo Trasporti 3a Div. CC.NN. 'Penne Nere'"
+	}
+}
+# Republican Militia Disbanding #
+country_event = {
+	id = 99118
+	trigger = {
+		tag = SPR
+		not = {
+			exists = SPA
+		}
+		has_country_flag = end_of_the_war
+		not = {
+			has_country_flag = remove_partisans1
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Partisans Please Disband"
+	desc = "Every month another Partisan group will disband. First of six events."
+	picture = "EVT-99100"
+	option = {
+		name = "Disband Partisans"
+		ai_chance = {
+			factor = 100
+		}
+		officer_pool = -10000
+		remove_brigade = "1. 1a Milicia Roja"
+		remove_brigade = "1. 2a Milicia Roja"
+		remove_brigade = "1. 3a Milicia Roja"
+		remove_brigade = "1. 4a Milicia Roja"
+		remove_brigade = "1. 5a Milicia Roja"
+		remove_brigade = "1. 6a Milicia Roja"
+		remove_brigade = "1. 7a Milicia Roja"
+		remove_brigade = "1. 8a Milicia Roja"
+		remove_brigade = "1. 9a Milicia Roja"
+		remove_brigade = "1. 10a Milicia Roja"
+		remove_brigade = "1. 11a Milicia Roja"
+		remove_brigade = "1. 12a Milicia Roja"
+		remove_brigade = "1. 13a Milicia Roja"
+		remove_brigade = "1. 14a Milicia Roja"
+		remove_brigade = "1. 15a Milicia Roja"
+		remove_brigade = "1. 16a Milicia Roja"
+		remove_brigade = "1. 17a Milicia Roja"
+		remove_brigade = "1. 18a Milicia Roja"
+		remove_brigade = "1. 19a Milicia Roja"
+		remove_brigade = "1. 20a Milicia Roja"
+		remove_brigade = "1. 21a Milicia Roja"
+		remove_brigade = "1. 22a Milicia Roja"
+		remove_brigade = "1. 23a Milicia Roja"
+		remove_brigade = "1. 24a Milicia Roja"
+		remove_brigade = "1. 25a Milicia Roja"
+		remove_brigade = "1. 26a Milicia Roja"
+		remove_brigade = "1. 27a Milicia Roja"
+		remove_brigade = "1. 28a Milicia Roja"
+		remove_brigade = "1. 29a Milicia Roja"
+		remove_brigade = "1. 30a Milicia Roja"
+		remove_brigade = "1. 31a Milicia Roja"
+		remove_brigade = "1. 32a Milicia Roja"
+		remove_brigade = "2. 1a Milicia Roja"
+		remove_brigade = "2. 2a Milicia Roja"
+		remove_brigade = "2. 3a Milicia Roja"
+		remove_brigade = "2. 4a Milicia Roja"
+		remove_brigade = "2. 5a Milicia Roja"
+		remove_brigade = "2. 6a Milicia Roja"
+		remove_brigade = "2. 7a Milicia Roja"
+		remove_brigade = "2. 8a Milicia Roja"
+		remove_brigade = "2. 9a Milicia Roja"
+		remove_brigade = "2. 10a Milicia Roja"
+		remove_brigade = "2. 11a Milicia Roja"
+		remove_brigade = "2. 12a Milicia Roja"
+		remove_brigade = "2. 13a Milicia Roja"
+		remove_brigade = "2. 14a Milicia Roja"
+		remove_brigade = "2. 15a Milicia Roja"
+		remove_brigade = "2. 16a Milicia Roja"
+		remove_brigade = "2. 17a Milicia Roja"
+		remove_brigade = "2. 18a Milicia Roja"
+		remove_brigade = "2. 19a Milicia Roja"
+		remove_brigade = "2. 20a Milicia Roja"
+		remove_brigade = "2. 21a Milicia Roja"
+		remove_brigade = "2. 22a Milicia Roja"
+		remove_brigade = "2. 23a Milicia Roja"
+		remove_brigade = "2. 24a Milicia Roja"
+		remove_brigade = "2. 25a Milicia Roja"
+		remove_brigade = "2. 26a Milicia Roja"
+		remove_brigade = "2. 27a Milicia Roja"
+		remove_brigade = "2. 28a Milicia Roja"
+		remove_brigade = "2. 29a Milicia Roja"
+		remove_brigade = "2. 30a Milicia Roja"
+		remove_brigade = "2. 31a Milicia Roja"
+		remove_brigade = "2. 32a Milicia Roja"
+		remove_brigade = "3. 1a Milicia Roja"
+		remove_brigade = "3. 2a Milicia Roja"
+		remove_brigade = "3. 3a Milicia Roja"
+		remove_brigade = "3. 4a Milicia Roja"
+		remove_brigade = "3. 5a Milicia Roja"
+		remove_brigade = "3. 6a Milicia Roja"
+		remove_brigade = "3. 7a Milicia Roja"
+		remove_brigade = "3. 8a Milicia Roja"
+		remove_brigade = "3. 9a Milicia Roja"
+		remove_brigade = "3. 10a Milicia Roja"
+		remove_brigade = "3. 11a Milicia Roja"
+		remove_brigade = "3. 12a Milicia Roja"
+		remove_brigade = "3. 13a Milicia Roja"
+		remove_brigade = "3. 14a Milicia Roja"
+		remove_brigade = "3. 15a Milicia Roja"
+		remove_brigade = "3. 16a Milicia Roja"
+		remove_brigade = "3. 17a Milicia Roja"
+		remove_brigade = "3. 18a Milicia Roja"
+		remove_brigade = "3. 19a Milicia Roja"
+		remove_brigade = "3. 20a Milicia Roja"
+		remove_brigade = "3. 21a Milicia Roja"
+		remove_brigade = "3. 22a Milicia Roja"
+		remove_brigade = "3. 23a Milicia Roja"
+		remove_brigade = "3. 24a Milicia Roja"
+		remove_brigade = "3. 25a Milicia Roja"
+		remove_brigade = "3. 26a Milicia Roja"
+		remove_brigade = "3. 27a Milicia Roja"
+		remove_brigade = "3. 28a Milicia Roja"
+		remove_brigade = "3. 29a Milicia Roja"
+		remove_brigade = "3. 30a Milicia Roja"
+		remove_brigade = "3. 31a Milicia Roja"
+		remove_brigade = "3. 32a Milicia Roja"
+		remove_brigade = "4. 1a Milicia Roja"
+		remove_brigade = "4. 2a Milicia Roja"
+		remove_brigade = "4. 3a Milicia Roja"
+		remove_brigade = "4. 4a Milicia Roja"
+		remove_brigade = "4. 5a Milicia Roja"
+		remove_brigade = "4. 6a Milicia Roja"
+		remove_brigade = "4. 7a Milicia Roja"
+		remove_brigade = "4. 8a Milicia Roja"
+		remove_brigade = "4. 9a Milicia Roja"
+		remove_brigade = "4. 10a Milicia Roja"
+		remove_brigade = "4. 11a Milicia Roja"
+		remove_brigade = "4. 12a Milicia Roja"
+		remove_brigade = "4. 13a Milicia Roja"
+		remove_brigade = "4. 14a Milicia Roja"
+		remove_brigade = "4. 15a Milicia Roja"
+		remove_brigade = "4. 16a Milicia Roja"
+		remove_brigade = "4. 17a Milicia Roja"
+		remove_brigade = "4. 18a Milicia Roja"
+		remove_brigade = "4. 19a Milicia Roja"
+		remove_brigade = "4. 20a Milicia Roja"
+		remove_brigade = "4. 21a Milicia Roja"
+		remove_brigade = "4. 22a Milicia Roja"
+		remove_brigade = "4. 23a Milicia Roja"
+		remove_brigade = "4. 24a Milicia Roja"
+		remove_brigade = "4. 25a Milicia Roja"
+		remove_brigade = "4. 26a Milicia Roja"
+		remove_brigade = "4. 27a Milicia Roja"
+		remove_brigade = "4. 28a Milicia Roja"
+		remove_brigade = "4. 29a Milicia Roja"
+		remove_brigade = "4. 30a Milicia Roja"
+		remove_brigade = "4. 31a Milicia Roja"
+		remove_brigade = "4. 32a Milicia Roja"
+		remove_brigade = "5. 1a Milicia Roja"
+		remove_brigade = "5. 2a Milicia Roja"
+		remove_brigade = "5. 3a Milicia Roja"
+		remove_brigade = "5. 4a Milicia Roja"
+		remove_brigade = "5. 5a Milicia Roja"
+		remove_brigade = "5. 6a Milicia Roja"
+		remove_brigade = "5. 7a Milicia Roja"
+		remove_brigade = "5. 8a Milicia Roja"
+		remove_brigade = "5. 9a Milicia Roja"
+		remove_brigade = "5. 10a Milicia Roja"
+		remove_brigade = "5. 11a Milicia Roja"
+		remove_brigade = "5. 12a Milicia Roja"
+		remove_brigade = "5. 13a Milicia Roja"
+		remove_brigade = "5. 14a Milicia Roja"
+		remove_brigade = "5. 15a Milicia Roja"
+		remove_brigade = "5. 16a Milicia Roja"
+		remove_brigade = "5. 17a Milicia Roja"
+		remove_brigade = "5. 18a Milicia Roja"
+		remove_brigade = "5. 19a Milicia Roja"
+		remove_brigade = "5. 20a Milicia Roja"
+		remove_brigade = "5. 21a Milicia Roja"
+		remove_brigade = "5. 22a Milicia Roja"
+		remove_brigade = "5. 23a Milicia Roja"
+		remove_brigade = "5. 24a Milicia Roja"
+		remove_brigade = "5. 25a Milicia Roja"
+		remove_brigade = "5. 26a Milicia Roja"
+		remove_brigade = "5. 27a Milicia Roja"
+		remove_brigade = "5. 28a Milicia Roja"
+		remove_brigade = "5. 29a Milicia Roja"
+		remove_brigade = "5. 30a Milicia Roja"
+		remove_brigade = "5. 31a Milicia Roja"
+		remove_brigade = "5. 32a Milicia Roja"
+		set_country_flag = remove_partisans1
+	}
+}
+country_event = {
+	id = 99119
+	trigger = {
+		tag = SPR
+		not = {
+			exists = SPA
+		}
+		has_country_flag = end_of_the_war
+		has_country_flag = remove_partisans1
+		not = {
+			has_country_flag = remove_partisans2
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Partisans Please Disband"
+	desc = "Every month another Partisan Group will disband. Second of six events."
+	picture = "EVT-99100"
+	option = {
+		name = "Disband Partisans"
+		ai_chance = {
+			factor = 100
+		}
+		officer_pool = -10000
+		remove_brigade = "1. 1a Milicia Republicana"
+		remove_brigade = "1. 2a Milicia Republicana"
+		remove_brigade = "1. 3a Milicia Republicana"
+		remove_brigade = "1. 4a Milicia Republicana"
+		remove_brigade = "1. 5a Milicia Republicana"
+		remove_brigade = "1. 6a Milicia Republicana"
+		remove_brigade = "1. 7a Milicia Republicana"
+		remove_brigade = "1. 8a Milicia Republicana"
+		remove_brigade = "1. 9a Milicia Republicana"
+		remove_brigade = "1. 10a Milicia Republicana"
+		remove_brigade = "1. 11a Milicia Republicana"
+		remove_brigade = "1. 12a Milicia Republicana"
+		remove_brigade = "1. 13a Milicia Republicana"
+		remove_brigade = "1. 14a Milicia Republicana"
+		remove_brigade = "1. 15a Milicia Republicana"
+		remove_brigade = "1. 16a Milicia Republicana"
+		remove_brigade = "1. 17a Milicia Republicana"
+		remove_brigade = "1. 18a Milicia Republicana"
+		remove_brigade = "1. 19a Milicia Republicana"
+		remove_brigade = "1. 20a Milicia Republicana"
+		remove_brigade = "1. 21a Milicia Republicana"
+		remove_brigade = "1. 22a Milicia Republicana"
+		remove_brigade = "1. 23a Milicia Republicana"
+		remove_brigade = "1. 24a Milicia Republicana"
+		remove_brigade = "1. 25a Milicia Republicana"
+		remove_brigade = "1. 26a Milicia Republicana"
+		remove_brigade = "1. 27a Milicia Republicana"
+		remove_brigade = "1. 28a Milicia Republicana"
+		remove_brigade = "1. 29a Milicia Republicana"
+		remove_brigade = "1. 30a Milicia Republicana"
+		remove_brigade = "1. 31a Milicia Republicana"
+		remove_brigade = "1. 32a Milicia Republicana"
+		remove_brigade = "1. 33a Milicia Republicana"
+		remove_brigade = "1. 34a Milicia Republicana"
+		remove_brigade = "1. 35a Milicia Republicana"
+		remove_brigade = "1. 36a Milicia Republicana"
+		remove_brigade = "1. 37a Milicia Republicana"
+		remove_brigade = "1. 38a Milicia Republicana"
+		remove_brigade = "1. 39a Milicia Republicana"
+		remove_brigade = "1. 40a Milicia Republicana"
+		remove_brigade = "1. 41a Milicia Republicana"
+		remove_brigade = "1. 42a Milicia Republicana"
+		remove_brigade = "1. 43a Milicia Republicana"
+		remove_brigade = "1. 44a Milicia Republicana"
+		remove_brigade = "1. 45a Milicia Republicana"
+		remove_brigade = "1. 46a Milicia Republicana"
+		remove_brigade = "1. 47a Milicia Republicana"
+		remove_brigade = "1. 48a Milicia Republicana"
+		remove_brigade = "1. 49a Milicia Republicana"
+		remove_brigade = "1. 50a Milicia Republicana"
+		remove_brigade = "1. 51a Milicia Republicana"
+		remove_brigade = "1. 52a Milicia Republicana"
+		remove_brigade = "1. 53a Milicia Republicana"
+		remove_brigade = "1. 54a Milicia Republicana"
+		remove_brigade = "1. 55a Milicia Republicana"
+		remove_brigade = "1. 56a Milicia Republicana"
+		remove_brigade = "1. 57a Milicia Republicana"
+		remove_brigade = "2. 1a Milicia Republicana"
+		remove_brigade = "2. 2a Milicia Republicana"
+		remove_brigade = "2. 3a Milicia Republicana"
+		remove_brigade = "2. 4a Milicia Republicana"
+		remove_brigade = "2. 5a Milicia Republicana"
+		remove_brigade = "2. 6a Milicia Republicana"
+		remove_brigade = "2. 7a Milicia Republicana"
+		remove_brigade = "2. 8a Milicia Republicana"
+		remove_brigade = "2. 9a Milicia Republicana"
+		remove_brigade = "2. 10a Milicia Republicana"
+		remove_brigade = "2. 11a Milicia Republicana"
+		remove_brigade = "2. 12a Milicia Republicana"
+		remove_brigade = "2. 13a Milicia Republicana"
+		remove_brigade = "2. 14a Milicia Republicana"
+		remove_brigade = "2. 15a Milicia Republicana"
+		remove_brigade = "2. 16a Milicia Republicana"
+		remove_brigade = "2. 17a Milicia Republicana"
+		remove_brigade = "2. 18a Milicia Republicana"
+		remove_brigade = "2. 19a Milicia Republicana"
+		remove_brigade = "2. 20a Milicia Republicana"
+		remove_brigade = "2. 21a Milicia Republicana"
+		remove_brigade = "2. 22a Milicia Republicana"
+		remove_brigade = "2. 23a Milicia Republicana"
+		remove_brigade = "2. 24a Milicia Republicana"
+		remove_brigade = "2. 25a Milicia Republicana"
+		remove_brigade = "2. 26a Milicia Republicana"
+		remove_brigade = "2. 27a Milicia Republicana"
+		remove_brigade = "2. 28a Milicia Republicana"
+		remove_brigade = "2. 29a Milicia Republicana"
+		remove_brigade = "2. 30a Milicia Republicana"
+		remove_brigade = "2. 31a Milicia Republicana"
+		remove_brigade = "2. 32a Milicia Republicana"
+		remove_brigade = "2. 33a Milicia Republicana"
+		remove_brigade = "2. 34a Milicia Republicana"
+		remove_brigade = "2. 35a Milicia Republicana"
+		remove_brigade = "2. 36a Milicia Republicana"
+		remove_brigade = "2. 37a Milicia Republicana"
+		remove_brigade = "2. 38a Milicia Republicana"
+		remove_brigade = "2. 39a Milicia Republicana"
+		remove_brigade = "2. 40a Milicia Republicana"
+		remove_brigade = "2. 41a Milicia Republicana"
+		remove_brigade = "2. 42a Milicia Republicana"
+		remove_brigade = "2. 43a Milicia Republicana"
+		remove_brigade = "2. 44a Milicia Republicana"
+		remove_brigade = "2. 45a Milicia Republicana"
+		remove_brigade = "2. 46a Milicia Republicana"
+		remove_brigade = "2. 47a Milicia Republicana"
+		remove_brigade = "2. 48a Milicia Republicana"
+		remove_brigade = "2. 49a Milicia Republicana"
+		remove_brigade = "2. 50a Milicia Republicana"
+		remove_brigade = "2. 51a Milicia Republicana"
+		remove_brigade = "2. 52a Milicia Republicana"
+		remove_brigade = "2. 53a Milicia Republicana"
+		remove_brigade = "2. 54a Milicia Republicana"
+		remove_brigade = "2. 55a Milicia Republicana"
+		remove_brigade = "2. 56a Milicia Republicana"
+		remove_brigade = "2. 57a Milicia Republicana"
+		remove_brigade = "3. 1a Milicia Republicana"
+		remove_brigade = "3. 2a Milicia Republicana"
+		remove_brigade = "3. 3a Milicia Republicana"
+		remove_brigade = "3. 4a Milicia Republicana"
+		remove_brigade = "3. 5a Milicia Republicana"
+		remove_brigade = "3. 6a Milicia Republicana"
+		remove_brigade = "3. 7a Milicia Republicana"
+		remove_brigade = "3. 8a Milicia Republicana"
+		remove_brigade = "3. 9a Milicia Republicana"
+		remove_brigade = "3. 10a Milicia Republicana"
+		remove_brigade = "3. 11a Milicia Republicana"
+		remove_brigade = "3. 12a Milicia Republicana"
+		remove_brigade = "3. 13a Milicia Republicana"
+		remove_brigade = "3. 14a Milicia Republicana"
+		remove_brigade = "3. 15a Milicia Republicana"
+		remove_brigade = "3. 16a Milicia Republicana"
+		remove_brigade = "3. 17a Milicia Republicana"
+		remove_brigade = "3. 18a Milicia Republicana"
+		remove_brigade = "3. 19a Milicia Republicana"
+		remove_brigade = "3. 20a Milicia Republicana"
+		remove_brigade = "3. 21a Milicia Republicana"
+		remove_brigade = "3. 22a Milicia Republicana"
+		remove_brigade = "3. 23a Milicia Republicana"
+		remove_brigade = "3. 24a Milicia Republicana"
+		remove_brigade = "3. 25a Milicia Republicana"
+		remove_brigade = "3. 26a Milicia Republicana"
+		remove_brigade = "3. 27a Milicia Republicana"
+		remove_brigade = "3. 28a Milicia Republicana"
+		remove_brigade = "3. 29a Milicia Republicana"
+		remove_brigade = "3. 30a Milicia Republicana"
+		remove_brigade = "3. 31a Milicia Republicana"
+		remove_brigade = "3. 32a Milicia Republicana"
+		remove_brigade = "3. 33a Milicia Republicana"
+		remove_brigade = "3. 34a Milicia Republicana"
+		remove_brigade = "3. 35a Milicia Republicana"
+		remove_brigade = "3. 36a Milicia Republicana"
+		remove_brigade = "3. 37a Milicia Republicana"
+		remove_brigade = "3. 38a Milicia Republicana"
+		remove_brigade = "3. 39a Milicia Republicana"
+		remove_brigade = "3. 40a Milicia Republicana"
+		remove_brigade = "3. 41a Milicia Republicana"
+		remove_brigade = "3. 42a Milicia Republicana"
+		remove_brigade = "3. 43a Milicia Republicana"
+		remove_brigade = "3. 44a Milicia Republicana"
+		remove_brigade = "3. 45a Milicia Republicana"
+		remove_brigade = "3. 46a Milicia Republicana"
+		remove_brigade = "3. 47a Milicia Republicana"
+		remove_brigade = "3. 48a Milicia Republicana"
+		remove_brigade = "3. 49a Milicia Republicana"
+		remove_brigade = "3. 50a Milicia Republicana"
+		remove_brigade = "3. 51a Milicia Republicana"
+		remove_brigade = "3. 52a Milicia Republicana"
+		remove_brigade = "3. 53a Milicia Republicana"
+		remove_brigade = "3. 54a Milicia Republicana"
+		remove_brigade = "3. 55a Milicia Republicana"
+		remove_brigade = "3. 56a Milicia Republicana"
+		remove_brigade = "3. 57a Milicia Republicana"
+		remove_brigade = "4. 34a Milicia Republicana"
+		remove_brigade = "4. 35a Milicia Republicana"
+		remove_brigade = "4. 36a Milicia Republicana"
+		remove_brigade = "4. 37a Milicia Republicana"
+		remove_brigade = "4. 38a Milicia Republicana"
+		remove_brigade = "4. 39a Milicia Republicana"
+		remove_brigade = "4. 40a Milicia Republicana"
+		remove_brigade = "4. 41a Milicia Republicana"
+		remove_brigade = "4. 42a Milicia Republicana"
+		remove_brigade = "4. 43a Milicia Republicana"
+		remove_brigade = "4. 44a Milicia Republicana"
+		remove_brigade = "4. 45a Milicia Republicana"
+		remove_brigade = "4. 46a Milicia Republicana"
+		remove_brigade = "4. 47a Milicia Republicana"
+		remove_brigade = "4. 48a Milicia Republicana"
+		remove_brigade = "4. 49a Milicia Republicana"
+		remove_brigade = "4. 50a Milicia Republicana"
+		remove_brigade = "4. 51a Milicia Republicana"
+		remove_brigade = "4. 52a Milicia Republicana"
+		remove_brigade = "4. 53a Milicia Republicana"
+		remove_brigade = "4. 54a Milicia Republicana"
+		remove_brigade = "4. 55a Milicia Republicana"
+		remove_brigade = "4. 56a Milicia Republicana"
+		remove_brigade = "4. 57a Milicia Republicana"
+		remove_brigade = "5. 1a Milicia Republicana"
+		remove_brigade = "5. 2a Milicia Republicana"
+		remove_brigade = "5. 3a Milicia Republicana"
+		remove_brigade = "5. 4a Milicia Republicana"
+		remove_brigade = "5. 5a Milicia Republicana"
+		remove_brigade = "5. 6a Milicia Republicana"
+		remove_brigade = "5. 7a Milicia Republicana"
+		remove_brigade = "5. 8a Milicia Republicana"
+		remove_brigade = "5. 9a Milicia Republicana"
+		remove_brigade = "5. 10a Milicia Republicana"
+		remove_brigade = "5. 11a Milicia Republicana"
+		remove_brigade = "5. 12a Milicia Republicana"
+		remove_brigade = "5. 13a Milicia Republicana"
+		remove_brigade = "5. 14a Milicia Republicana"
+		remove_brigade = "5. 15a Milicia Republicana"
+		remove_brigade = "5. 16a Milicia Republicana"
+		remove_brigade = "5. 17a Milicia Republicana"
+		remove_brigade = "5. 18a Milicia Republicana"
+		remove_brigade = "5. 19a Milicia Republicana"
+		remove_brigade = "5. 20a Milicia Republicana"
+		remove_brigade = "5. 21a Milicia Republicana"
+		remove_brigade = "5. 22a Milicia Republicana"
+		remove_brigade = "5. 23a Milicia Republicana"
+		remove_brigade = "5. 24a Milicia Republicana"
+		remove_brigade = "5. 25a Milicia Republicana"
+		remove_brigade = "5. 26a Milicia Republicana"
+		remove_brigade = "5. 27a Milicia Republicana"
+		remove_brigade = "5. 28a Milicia Republicana"
+		remove_brigade = "5. 29a Milicia Republicana"
+		remove_brigade = "5. 30a Milicia Republicana"
+		remove_brigade = "5. 31a Milicia Republicana"
+		remove_brigade = "5. 32a Milicia Republicana"
+		remove_brigade = "5. 33a Milicia Republicana"
+		remove_brigade = "5. 34a Milicia Republicana"
+		remove_brigade = "5. 35a Milicia Republicana"
+		remove_brigade = "5. 36a Milicia Republicana"
+		remove_brigade = "5. 37a Milicia Republicana"
+		remove_brigade = "5. 38a Milicia Republicana"
+		remove_brigade = "5. 39a Milicia Republicana"
+		remove_brigade = "5. 40a Milicia Republicana"
+		remove_brigade = "5. 41a Milicia Republicana"
+		remove_brigade = "5. 42a Milicia Republicana"
+		remove_brigade = "5. 43a Milicia Republicana"
+		remove_brigade = "5. 44a Milicia Republicana"
+		remove_brigade = "5. 45a Milicia Republicana"
+		remove_brigade = "5. 46a Milicia Republicana"
+		remove_brigade = "5. 47a Milicia Republicana"
+		remove_brigade = "5. 48a Milicia Republicana"
+		remove_brigade = "5. 49a Milicia Republicana"
+		remove_brigade = "5. 50a Milicia Republicana"
+		remove_brigade = "5. 51a Milicia Republicana"
+		remove_brigade = "5. 52a Milicia Republicana"
+		remove_brigade = "5. 53a Milicia Republicana"
+		remove_brigade = "5. 54a Milicia Republicana"
+		remove_brigade = "5. 55a Milicia Republicana"
+		remove_brigade = "5. 56a Milicia Republicana"
+		remove_brigade = "5. 57a Milicia Republicana"
+		set_country_flag = remove_partisans2
+	}
+}
+# Republican Volunteers Disbanding #
+country_event = {
+	id = 99130
+	trigger = {
+		tag = SPR
+		not = {
+			exists = SPA
+		}
+		has_country_flag = end_of_the_war
+		SOV = {
+			has_country_flag = russian_intervention_spanish_civil_war_OK
+		}
+		not = {
+			has_country_flag = russian_intervention_spanish_civil_war_returned
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 7
+	}
+	title = "Russian Volunteers"
+	desc = "With the fighting done, and having no reason to stay, Stalin orders Soviet volunteers to return to the Union."
+	picture = "EVT-99100"
+	option = {
+		name = "Bezopasnyye Puteshestviya!"
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = russian_intervention_spanish_civil_war_returned
+		officer_pool = -100
+		remove_brigade = "Corpo Internacional HQ" #
+		remove_brigade = "1. Cuerpo Internacional I"
+		remove_brigade = "2. Cuerpo Internacional I"
+		remove_brigade = "3. Cuerpo Internacional I"
+		remove_brigade = "4. Cuerpo Internacional I"
+		remove_brigade = "5. Cuerpo Internacional I"
+		remove_brigade = "6. Cuerpo Internacional I"
+		remove_brigade = "1. Cuerpo Internacional II"
+		remove_brigade = "2. Cuerpo Internacional II"
+		remove_brigade = "3. Cuerpo Internacional II"
+		remove_brigade = "4. Cuerpo Internacional II"
+		remove_brigade = "5. Cuerpo Internacional II"
+		remove_brigade = "6. Cuerpo Internacional II"
+		remove_brigade = "1. Cuerpo Internacional III"
+		remove_brigade = "2. Cuerpo Internacional III"
+		remove_brigade = "3. Cuerpo Internacional III"
+		remove_brigade = "4. Cuerpo Internacional III"
+		remove_brigade = "1. Cuerpo Internacional IV"
+		remove_brigade = "2. Cuerpo Internacional IV"
+		remove_brigade = "3. Cuerpo Internacional IV"
+		remove_brigade = "4. Cuerpo Internacional IV"
+		remove_brigade = "5. Cuerpo Internacional IV"
+		remove_brigade = "6. Cuerpo Internacional IV"
+		kill_leader = 600767
+		kill_leader = 600768
+		kill_leader = 600769
+		kill_leader = 600770
+		kill_leader = 600771
+		kill_leader = 600772
+		kill_leader = 600775
+		kill_leader = 600776
+		kill_leader = 600777
+		kill_leader = 600778
+		kill_leader = 600779
+		kill_leader = 600780
+		kill_leader = 600781
+		kill_leader = 600782
+		kill_leader = 600792
+		kill_leader = 600793
+		kill_leader = 600802
+		kill_leader = 600803
+		kill_leader = 600804
+		kill_leader = 600805
+		kill_leader = 600806
+		kill_leader = 600807
+		kill_leader = 600808
+	}
+}
+country_event = {
+	id = 99131
+	trigger = {
+		tag = SPR
+		not = {
+			exists = SPA
+		}
+		has_country_flag = end_of_the_war
+		ENG = {
+			has_country_flag = british_intervention_spanish_civil_war_OK
+		}
+		not = {
+			has_country_flag = british_intervention_spanish_civil_war_returned
+		}
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 7
+	}
+	title = "English Volunteers"
+	desc = "With the fighting done, and having no reason to stay, London withdraws its forces."
+	picture = "EVT-99100"
+	option = {
+		name = "Tally ho, Lads!"
+		ai_chance = {
+			factor = 100
+		}
+		officer_pool = -10
+		set_country_flag = british_intervention_spanish_civil_war_returned
+		remove_brigade = "Corpo Internacional HQ" #
+		remove_brigade = "1. 1a Brigada Internacional"
+		remove_brigade = "XIV International Bde."
+		remove_brigade = "CXXX Inernational Bde."
+		remove_brigade = "4. 1a Brigada Internacional"
+		remove_brigade = "5. 1a Brigada Internacional"
+	}
+}
+
+country_event = {
+	id = 1377
+
+	is_triggered_only = yes
+	title = "SCW Choice"
+	desc = "Decide if you want to give either side a bonus."
+	picture = "SCW"
+	option = {
+		name = "Nationalist boost! (big)"
+		set_country_flag = SCW_difficulty_player_choice
+		SPA = {
+			add_country_modifier = {
+				name = "SCW_BOOST_BIG"
+				duration = 730	#2 years
+			}
+		}
+	}
+	option = {
+		name = "Nationalist boost! (small)"
+		set_country_flag = SCW_difficulty_player_choice
+		SPA = {
+			add_country_modifier = {
+				name = "SCW_BOOST_SMALL"
+				duration = 730	#2 years
+			}
+		}
+	}
+	option = {
+		name = "Republican boost! (big)"
+		set_country_flag = SCW_difficulty_player_choice
+		SPR = {
+			add_country_modifier = {
+				name = "SCW_BOOST_BIG"
+				duration = 730	#2 years
+			}
+		}
+	}
+	option = {
+		name = "Republican boost! (small)"
+		set_country_flag = SCW_difficulty_player_choice
+		SPR = {
+			add_country_modifier = {
+				name = "SCW_BOOST_SMALL"
+				duration = 730	#2 years
+			}
+		}
+	}
+	option = {
+		name = "No modifiers!"
+		set_country_flag = SCW_difficulty_player_choice
+	}
+}
+
+country_event = {
+	id = 99120
+	fire_only_once = yes
+	trigger = {
+		date = 1940.7.14
+		tag = SPA
+		not = {
+			has_country_flag = Spanish_Tangier
+		}
+	}
+	title = "The Spanish Occupation of Tangier"
+	desc = "Although Tangier was an international zone, after Italy entered the war Franco determined that it was possible to send troops to occupy the city. While under the guise of protection, the city was effectively annexed to the Spanish Protectorate in Morocco."
+	picture = "Tangier"
+	option = {
+		name = "Who is going to stop us?"
+		5258  = {
+			leadership = 0.25
+			change_manpower = 0.50
+			police_station = 2
+		}
+		set_country_flag = Spanish_Tangier
+	}
+}

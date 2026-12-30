@@ -1,0 +1,7496 @@
+infantry_tank_design = { # Infantry - tank			# ALL COUNTED
+	activate_unit = infantry_tank_brigade
+	allow = {
+		OR = {
+			AND = {
+				NOT = { infantry_tank_design = 1 } #34
+				tank_chassis_design = 1
+				riveted_armour = 5
+			}
+			AND = {
+				NOT = { infantry_tank_design = 2 } #37
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 2
+				artillery_support_gun_design = 1
+				riveted_armour = 6
+				armor_thickness = 1
+				OR = {
+					welded_armour = 1
+					cast_armour = 1
+				}
+			}
+			AND = {
+				NOT = { infantry_tank_design = 3 } #39
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 3
+				artillery_support_gun_design = 1
+				armor_thickness = 2
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+			}
+			AND = {
+				NOT = { infantry_tank_design = 4 } #41
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 1
+				artillery_support_gun_design = 2
+				armor_thickness = 3
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+			}
+			AND = {
+				NOT = { infantry_tank_design = 5 } #43
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				artillery_support_gun_design = 3
+				armor_thickness = 4
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				NOT = { infantry_tank_design = 6 } #45
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#at_aa_ammo = 5
+				#advanced_tank_chassis_design = 2
+				artillery_support_gun_design = 3
+				armor_thickness = 5
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				NOT = { infantry_tank_design = 7 } #47
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 3
+				artillery_support_gun_design = 4
+				armor_thickness = 6
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				NOT = { infantry_tank_design = 8 } #49
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#at_aa_ammo = 6
+				#advanced_tank_chassis_design = 3
+				artillery_support_gun_design = 4
+				armor_thickness = 7
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				NOT = { infantry_tank_design = 9 } #51
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				artillery_support_gun_design = 5
+				armor_thickness = 8
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				NOT = { infantry_tank_design = 10 } #53
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 4
+				artillery_support_gun_design = 5
+				armor_thickness = 9
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+		}
+	}
+	infantry_tank_brigade = {
+		toughness = 2.7
+		defensiveness = 1.2
+		soft_attack = 6.5
+		hard_attack = 1
+		maximum_speed = 0.32
+		ap_attack = 0
+		#build_time = 12.6
+		marsh = {
+			movement = 0.02
+			attack = 0.15
+			defence = 0.05
+		}
+		#soft_attack = 1.5
+		#hard_attack = 1.5
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.15
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 4
+	# common for all techs.
+	start_year = 1934
+	first_offset = 1936		# 2nd model is from 1937
+	additional_offset = 2	# one new every 2 years
+	max_level = 9
+	folder = armour_folder
+}
+# Armored car design
+armored_car_design = {
+	activate_unit = armored_car_brigade
+	allow = {
+		OR = {
+			AND = {
+				NOT = { armored_car_design = 1 } #35
+				OR = {
+					gasoline_engine_design = 0
+					diesel_engine_design = 0
+				}
+				Vehicle_reliability = 1
+				tank_chassis_design = 1
+				small_calibre_gun_design = 1
+			}
+			AND = {
+				NOT = { armored_car_design = 2 } #36
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				Vehicle_reliability = 2
+				tank_chassis_design = 2
+				small_calibre_gun_design = 1
+			}
+			AND = {
+				NOT = { armored_car_design = 3 } #37
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				Vehicle_reliability = 2
+				tank_chassis_design = 2
+				small_calibre_gun_design = 2
+			}
+			AND = {
+				NOT = { armored_car_design = 4 } #38
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				Vehicle_reliability = 3
+				tank_chassis_design = 3
+				small_calibre_gun_design = 2
+			}
+			AND = {
+				NOT = { armored_car_design = 5 } #39
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				Vehicle_reliability = 3
+				tank_chassis_design = 3
+				small_calibre_gun_design = 3
+			}
+			AND = {
+				NOT = { armored_car_design = 6 } #40
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				Vehicle_reliability = 4
+				tank_chassis_design = 4
+				small_calibre_gun_design = 3
+			}
+			AND = {
+				NOT = { armored_car_design = 7 } #41
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				Vehicle_reliability = 4
+				#advanced_tank_chassis_design = 1
+				small_calibre_gun_design = 4
+			}
+			AND = {
+				NOT = { armored_car_design = 8 } #42
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				Vehicle_reliability = 5
+				#advanced_tank_chassis_design = 2
+				small_calibre_gun_design = 4
+			}
+			AND = {
+				NOT = { armored_car_design = 9 } #43
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				Vehicle_reliability = 5
+				#advanced_tank_chassis_design = 2
+				small_calibre_gun_design = 5
+			}
+			AND = {
+				NOT = { armored_car_design = 10 } #44
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				Vehicle_reliability = 6
+				#advanced_tank_chassis_design = 3
+				small_calibre_gun_design = 5
+			}
+			AND = {
+				NOT = { armored_car_design = 11 } #45
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				Vehicle_reliability = 6
+				#advanced_tank_chassis_design = 3
+				small_calibre_gun_design = 6
+			}
+			AND = {
+				NOT = { armored_car_design = 12 } #46
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				Vehicle_reliability = 7
+				#advanced_tank_chassis_design = 4
+				small_calibre_gun_design = 6
+			}
+			AND = {
+				NOT = { armored_car_design = 13 } #47
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				Vehicle_reliability = 7
+				#advanced_tank_chassis_design = 4
+				small_calibre_gun_design = 7
+			}
+			AND = {
+				NOT = { armored_car_design = 14 } #48
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				Vehicle_reliability = 8
+				#advanced_tank_chassis_design = 5
+				small_calibre_gun_design = 6
+			}
+		}
+	}
+	armored_car_brigade = {
+		toughness = 1
+		soft_attack = 1.2
+		hard_attack = 0.5
+		maximum_speed = 0.23
+		ap_attack = 0
+		#build_time = 5.2
+		#marsh = {
+		#	movement = 0.02
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_armored_car_brigade = {
+		toughness = 1
+		soft_attack = 1.2
+		hard_attack = 0.5
+		maximum_speed = 0.23
+		ap_attack = 0
+		#build_time = 5.2
+		#marsh = {
+		#	movement = 0.02
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.2
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 1
+	# common for all techs.
+	start_year = 1935
+	first_offset = 1937
+	additional_offset = 1	# one new every year
+	max_level = 15
+	folder = armour_folder
+}
+#Armor designs
+light_armor_brigade_design = {
+	activate_unit = light_armor_brigade
+	activate_unit = light_armor_bat
+	allow = {
+		OR = {
+			AND = {
+				NOT = { light_armor_brigade_design = 1 } #35
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 1
+				small_calibre_gun_design = 1
+				riveted_armour = 5
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 2 } #37
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 2
+				small_calibre_gun_design = 2
+				riveted_armour = 6
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 3 } #38
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 3
+				small_calibre_gun_design = 2
+				OR = {
+					welded_armour = 1
+					cast_armour = 1
+				}
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 4 } #39
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 3
+				small_calibre_gun_design = 3
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 5 } #40
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 4
+				small_calibre_gun_design = 3
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+				armor_plate_design = 1
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 6 } #41
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				#advanced_tank_chassis_design = 1
+				small_calibre_gun_design = 4
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+				armor_plate_design = 2
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 7 } #42
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				small_calibre_gun_design = 4
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+				armor_plate_design = 3
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 8 } #43
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				small_calibre_gun_design = 5
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+				armor_plate_design = 4
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 9 } #44
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 3
+				small_calibre_gun_design = 5
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+				armor_plate_design = 5
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 10 } #45
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 3
+				small_calibre_gun_design = 6
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+				armor_plate_design = 6
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 11 } #46
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				small_calibre_gun_design = 6
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+				armor_plate_design = 7
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 12 } #47
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				small_calibre_gun_design = 7
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+				armor_plate_design = 8
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 13 } #47
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				small_calibre_gun_design = 7
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+				armor_plate_design = 9
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 14 } #47
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 6
+				small_calibre_gun_design = 8
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+				armor_plate_design = 10
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 15 } #47
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 7
+				small_calibre_gun_design = 8
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+				armor_plate_design = 11
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 16 } #47
+				OR = {
+					gasoline_engine_design = 6
+					diesel_engine_design = 6
+				}
+				#advanced_tank_chassis_design = 7
+				small_calibre_gun_design = 9
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+				armor_plate_design = 12
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 17 } #47
+				OR = {
+					gasoline_engine_design = 6
+					diesel_engine_design = 6
+				}
+				#advanced_tank_chassis_design = 7
+				small_calibre_gun_design = 9
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+				armor_plate_design = 12
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 18 } #47
+				OR = {
+					gasoline_engine_design = 6
+					diesel_engine_design = 6
+				}
+				#advanced_tank_chassis_design = 8
+				small_calibre_gun_design = 10
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 19 } #47
+				OR = {
+					gasoline_engine_design = 7
+					diesel_engine_design = 7
+				}
+				#advanced_tank_chassis_design = 8
+				small_calibre_gun_design = 10
+			}
+			AND = {
+				NOT = { light_armor_brigade_design = 20 } #47
+				OR = {
+					gasoline_engine_design = 7
+					diesel_engine_design = 7
+				}
+				#advanced_tank_chassis_design = 9
+				small_calibre_gun_design = 10
+			}
+		}
+	}
+	# gasoline/diesel_engine These should stay in their own tech because the engine have different values.
+	light_armor_brigade = {
+		toughness = 1.125
+		soft_attack = 1.8
+		hard_attack = 1.575
+		maximum_speed = 0.4
+		ap_attack = 0
+		#build_time = 14
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	light_armor_bat = {
+		toughness = 1.2
+		soft_attack = 1.2
+		hard_attack = 1.05
+		maximum_speed = 0.4
+		ap_attack = 0
+		#build_time = 7.3
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	captured_armor_brigade = {
+		toughness = 0.562
+		soft_attack = 0.9
+		hard_attack = 1.275
+		maximum_speed = 0.2
+		ap_attack = 0
+		#build_time = 9.9
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	combined_arms_brigade = {
+		toughness = 1.8
+		soft_attack = 1.1
+		hard_attack = 1.7
+		maximum_speed = 0.1
+		ap_attack = 0
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_light_armor_brigade = {
+		toughness = 1.125
+		soft_attack = 1.8
+		hard_attack = 1.575
+		maximum_speed = 0.4
+		ap_attack = 0
+		#build_time = 14
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_light_armor_bat = {
+		toughness = 1.2
+		soft_attack = 1.2
+		hard_attack = 1.05
+		maximum_speed = 0.4
+		ap_attack = 0
+		#build_time = 7.3
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	light_armor_recon = {
+		toughness = 1.2
+		soft_attack = 1.2
+		hard_attack = 1.05
+		maximum_speed = 0.4
+		ap_attack = 0
+		#build_time = 7.3
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_light_armor_recon = {
+		toughness = 1.2
+		soft_attack = 1.2
+		hard_attack = 1.05
+		maximum_speed = 0.4
+		ap_attack = 0
+		#build_time = 7.3
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.2
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1935
+	first_offset = 1937
+	additional_offset = 1	# one new every year
+	max_level = 15
+	folder = armour_folder
+}
+# main battle tank
+armor_brigade_design = {
+	activate_unit = armor_brigade
+	activate_unit = armor_bat
+	activate_unit = armored_support_brigade
+	allow = {
+		OR = {
+			AND = {
+				NOT = { armor_brigade_design = 1 } #37
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				light_armor_brigade_design = 2
+				tank_chassis_design = 2
+				small_calibre_gun_design = 2
+				#armor_thickness = 1
+				OR = {
+					welded_armour = 1
+					cast_armour = 1
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 2 } #38
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 3
+				small_calibre_gun_design = 2
+				medium_velocity_gun = 1
+				#armor_thickness = 1
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 3 } #39
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 3
+				small_calibre_gun_design = 3
+				medium_velocity_gun = 1
+				#armor_thickness = 1
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 4 } #40
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 4
+				small_calibre_gun_design = 3
+				medium_velocity_gun = 2
+				armor_plate_design = 1
+				#armor_thickness = 2
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 5 } #41
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				#advanced_tank_chassis_design = 1
+				small_calibre_gun_design = 4
+				medium_velocity_gun = 2
+				armor_plate_design = 2
+				#armor_thickness = 2
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 6 } #42
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				medium_velocity_gun = 3
+				high_velocity_gun = 1
+				armor_plate_design = 3
+				#armor_thickness = 3
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 7 } #43
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				medium_velocity_gun = 3
+				high_velocity_gun = 2
+				armor_plate_design = 4
+				#armor_thickness = 3
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 8 } #44
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 3
+				medium_velocity_gun = 4
+				high_velocity_gun = 2
+				armor_plate_design = 5
+				#armor_thickness = 4
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 9 } #45
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 3
+				medium_velocity_gun = 4
+				high_velocity_gun = 3
+				armor_plate_design = 6
+				#armor_thickness = 4
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 10 } #46
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				medium_velocity_gun = 5
+				high_velocity_gun = 3
+				armor_plate_design = 7
+				#armor_thickness = 5
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 11 } #47
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				medium_velocity_gun = 5
+				high_velocity_gun = 4
+				armor_plate_design = 8
+				#armor_thickness = 5
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 12 } #48
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				medium_velocity_gun = 5
+				high_velocity_gun = 4
+				armor_plate_design = 9
+				#armor_thickness = 6
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 13 } #49
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				medium_velocity_gun = 6
+				high_velocity_gun = 5
+				armor_plate_design = 10
+				#armor_thickness = 6
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 14 } #50
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				medium_velocity_gun = 6
+				high_velocity_gun = 5
+				armor_plate_design = 11
+				#armor_thickness = 7
+				OR = {
+					welded_armour = 8
+					cast_armour = 8
+				}
+			}
+			AND = {
+				NOT = { armor_brigade_design = 15 } #51
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 6
+				medium_velocity_gun = 6
+				high_velocity_gun = 5
+				armor_plate_design = 12
+				#armor_thickness = 7
+				OR = {
+					welded_armour = 8
+					cast_armour = 8
+				}
+			}
+		}
+	}
+	armor_brigade = {
+		toughness = 1.65
+		soft_attack = 2.737
+		hard_attack = 4.35
+		maximum_speed = 0.33
+		ap_attack = 0
+		#build_time = 15.7
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	armor_bat = {
+		toughness = 1.2
+		soft_attack = 2.45
+		hard_attack = 3.7
+		maximum_speed = 0.33
+		ap_attack = 0
+		#build_time = 9.4
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_armor_brigade = {
+		toughness = 1.65
+		soft_attack = 2.737
+		hard_attack = 4.35
+		maximum_speed = 0.33
+		ap_attack = 0
+		#build_time = 15.7
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_armor_bat = {
+		toughness = 1.2
+		soft_attack = 2.45
+		hard_attack = 3.7
+		maximum_speed = 0.33
+		ap_attack = 0
+		#build_time = 9.4
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	guard_armor_bat = {
+		toughness = 1.2
+		soft_attack = 2.45
+		hard_attack = 3.7
+		maximum_speed = 0.33
+		ap_attack = 0
+		#build_time = 9.4
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	guard_armor_brigade = {
+		toughness = 1.65
+		soft_attack = 2.737
+		hard_attack = 4.35
+		maximum_speed = 0.33
+		ap_attack = 0
+		#build_time = 15.7
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	captured_armor_brigade = {
+		toughness = 1.35
+		soft_attack = 1.875
+		hard_attack = 2.175
+		maximum_speed = 0.15
+		ap_attack = 0
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.22
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 4
+	# common for all techs.
+	start_year = 1937
+	first_offset = 1938
+	additional_offset = 1	# one new every 2 years
+	max_level = 14
+	folder = armour_folder
+}
+# heavy armor
+heavy_armor_brigade_design = {
+	activate_unit = heavy_armor_brigade
+	allow = {
+		OR = {
+			AND = {
+				not = { heavy_armor_brigade_design = 1 } #37
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 2
+				light_armor_brigade_design = 2
+				armor_brigade_design = 1
+				armor_thickness = 1
+				OR = {
+					welded_armour = 1
+					cast_armour = 1
+				}
+			}
+			AND = {
+				not = { heavy_armor_brigade_design = 2 } #38
+				OR = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 3
+				small_calibre_gun_design = 2
+				medium_velocity_gun = 1
+				armor_thickness = 2
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+			}
+			AND = {
+				not = { heavy_armor_brigade_design = 3 } #40
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 4
+				small_calibre_gun_design = 3
+				medium_velocity_gun = 2
+				armor_plate_design = 1
+				armor_thickness = 3
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+			}
+			AND = {
+				not = { heavy_armor_brigade_design = 4 } #42
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				medium_velocity_gun = 3
+				high_velocity_gun = 1
+				armor_plate_design = 3
+				armor_thickness = 4
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				not = { heavy_armor_brigade_design = 5 } #44
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 3
+				medium_velocity_gun = 4
+				high_velocity_gun = 2
+				armor_plate_design = 5
+				armor_thickness = 5
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				not = { heavy_armor_brigade_design = 6 } #46
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				medium_velocity_gun = 5
+				high_velocity_gun = 3
+				armor_plate_design = 7
+				armor_thickness = 6
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				not = { heavy_armor_brigade_design = 7 } #48
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				medium_velocity_gun = 6
+				high_velocity_gun = 4
+				armor_plate_design = 9
+				armor_thickness = 7
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				not = { heavy_armor_brigade_design = 8 } #50
+				OR = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 6
+				medium_velocity_gun = 7
+				high_velocity_gun = 5
+				armor_plate_design = 11
+				armor_thickness = 8
+				OR = {
+					welded_armour = 8
+					cast_armour = 8
+				}
+			}
+			AND = {
+				not = { heavy_armor_brigade_design = 9 } #52
+				OR = {
+					gasoline_engine_design = 6
+					diesel_engine_design = 6
+				}
+				#advanced_tank_chassis_design = 7
+				medium_velocity_gun = 8
+				high_velocity_gun = 6
+				armor_plate_design = 12
+				armor_thickness = 9
+				OR = {
+					welded_armour = 9
+					cast_armour = 9
+				}
+			}
+		}
+	}
+	heavy_armor_brigade = {
+		toughness = 3.8
+		defensiveness = 1
+		soft_attack = 6.4
+		hard_attack = 11.2
+		maximum_speed = 0.2
+		ap_attack = 0
+		#build_time = 14.7
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 3.8
+		defensiveness = 1
+		soft_attack = 6.4
+		hard_attack = 11.2
+		maximum_speed = 0.2
+		ap_attack = 0
+		#build_time = 14.7
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 3.8
+		defensiveness = 1
+		soft_attack = 6.4
+		hard_attack = 11.2
+		maximum_speed = 0.2
+		ap_attack = 0
+		#build_time = 14.7
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.25
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 6
+	# common for all techs.
+	start_year = 1937
+	first_offset = 1938
+	additional_offset = 2	# one new every 2 years
+	max_level = 8
+	folder = armour_folder
+}
+# SH armor
+super_heavy_tank_design = {
+	activate_unit = super_heavy_armor_brigade
+	allow = {
+		heavy_armor_brigade_design = 5
+		high_velocity_gun = 2
+	}
+	super_heavy_armor_brigade = {
+		toughness = 10
+		defensiveness = 7
+		soft_attack = 15
+		hard_attack = 25
+		maximum_speed = 0.01
+		ap_attack = 0
+		#build_time = 20
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.3
+	}
+	on_completion = automotive_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1944
+	first_offset = 1946
+	additional_offset = 2	# one new every 2 years
+	max_level = 4
+	folder = armour_folder
+}
+# Tank Destroyer designs
+tank_destroyer_brigade_activation = {
+	activate_unit = tank_destroyer_brigade
+	allow = {
+		OR = {
+			AND = {
+				not = { tank_destroyer_brigade_activation = 1 } #35
+				#at_aa_ammo = 1
+				tank_chassis_design = 1
+				small_calibre_gun_design = 1
+				riveted_armour = 5
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 2 } #36
+				or = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 2
+				small_calibre_gun_design = 1
+				riveted_armour = 6
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 3 } #37
+				or = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 2
+				small_calibre_gun_design = 2
+				OR = {
+					welded_armour = 1
+					cast_armour = 1
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 4 } #38
+				or = {
+					gasoline_engine_design = 1
+					diesel_engine_design = 1
+				}
+				tank_chassis_design = 2
+				small_calibre_gun_design = 2
+				medium_velocity_gun = 1
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 5 } #39
+				or = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 3
+				small_calibre_gun_design = 3
+				medium_velocity_gun = 1
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 6 } #40
+				or = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 4
+				small_calibre_gun_design = 3
+				medium_velocity_gun = 1
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 7 } #41
+				or = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 4
+				#advanced_tank_chassis_design = 1
+				small_calibre_gun_design = 4
+				medium_velocity_gun = 2
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 8 } #42
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				tank_chassis_design = 4
+				#advanced_tank_chassis_design = 1
+				small_calibre_gun_design = 4
+				medium_velocity_gun = 3
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 9 } #43
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				tank_chassis_design = 4
+				#advanced_tank_chassis_design = 2
+				small_calibre_gun_design = 5
+				medium_velocity_gun = 3
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 10 } #44
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				tank_chassis_design = 4
+				#advanced_tank_chassis_design = 3
+				small_calibre_gun_design = 5
+				medium_velocity_gun = 4
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 11 } #45
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				tank_chassis_design = 4
+				#advanced_tank_chassis_design = 3
+				small_calibre_gun_design = 6
+				medium_velocity_gun = 4
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 12 } #46
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				tank_chassis_design = 4
+				#advanced_tank_chassis_design = 4
+				small_calibre_gun_design = 6
+				medium_velocity_gun = 5
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				not = { tank_destroyer_brigade_activation = 13 } #47
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				tank_chassis_design = 4
+				#advanced_tank_chassis_design = 4
+				small_calibre_gun_design = 7
+				medium_velocity_gun = 5
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+		}
+	}
+	tank_destroyer_brigade = {
+		defensiveness = 0.5
+		soft_attack = 1.9
+		hard_attack = 5
+		toughness = 0.244
+		maximum_speed = 0.78
+		ap_attack = 0
+		#build_time = 8.4
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_light_tank_destroyer_brigade = {
+		defensiveness = 0.5
+		soft_attack = 1.9
+		hard_attack = 5
+		toughness = 0.244
+		maximum_speed = 0.78
+		ap_attack = 0
+		#build_time = 8.4
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.15
+	}
+	on_completion = automotive_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1935
+	first_offset = 1936
+	additional_offset = 2		# one new every 2 years
+	max_level = 9
+	folder = armour_folder
+}
+#Medium Tank Destroyer
+medium_tank_destroyer_brigade_activation = {
+	activate_unit = medium_tank_destroyer_brigade
+	allow = {
+		OR = {
+			AND = {
+				not = { medium_tank_destroyer_brigade_activation = 1 } #42
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				medium_velocity_gun = 3
+				high_velocity_gun = 1
+				armor_plate_design = 3
+				armor_thickness = 3
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				not = { medium_tank_destroyer_brigade_activation = 2 } #43
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				medium_velocity_gun = 3
+				high_velocity_gun = 2
+				armor_plate_design = 4
+				armor_thickness = 3
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				not = { medium_tank_destroyer_brigade_activation = 3 } #44
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 3
+				medium_velocity_gun = 4
+				high_velocity_gun = 2
+				armor_plate_design = 5
+				armor_thickness = 4
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				not = { medium_tank_destroyer_brigade_activation = 4 } #45
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 3
+				medium_velocity_gun = 4
+				high_velocity_gun = 3
+				armor_plate_design = 6
+				armor_thickness = 4
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				not = { medium_tank_destroyer_brigade_activation = 5 } #46
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				medium_velocity_gun = 5
+				high_velocity_gun = 3
+				armor_plate_design = 7
+				armor_thickness = 5
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				not = { medium_tank_destroyer_brigade_activation = 6 } #47
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				medium_velocity_gun = 5
+				high_velocity_gun = 4
+				armor_plate_design = 8
+				armor_thickness = 5
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				not = { medium_tank_destroyer_brigade_activation = 7 } #48
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				medium_velocity_gun = 6
+				high_velocity_gun = 4
+				armor_plate_design = 9
+				armor_thickness = 6
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				not = { medium_tank_destroyer_brigade_activation = 8 } #49
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				medium_velocity_gun = 6
+				high_velocity_gun = 5
+				armor_plate_design = 10
+				armor_thickness = 6
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				not = { medium_tank_destroyer_brigade_activation = 9 } #49
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				medium_velocity_gun = 6
+				high_velocity_gun = 5
+				armor_plate_design = 11
+				armor_thickness = 7
+				OR = {
+					welded_armour = 8
+					cast_armour = 8
+				}
+			}
+		}
+	}
+	medium_tank_destroyer_brigade = {
+		defensiveness = 4
+		soft_attack = 2.8
+		hard_attack = 10.5
+		toughness = 1.5
+		maximum_speed = 0.37
+		ap_attack = 0
+		#build_time = 10.5
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_tank_destroyer_brigade = {
+		defensiveness = 4
+		soft_attack = 2.8
+		hard_attack = 10.5
+		toughness = 1.5
+		maximum_speed = 0.37
+		ap_attack = 0
+		#build_time = 10.5
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.2
+	}
+	on_completion = automotive_theory
+	difficulty = 4
+	# common for all techs.
+	start_year = 1942
+	first_offset = 1943
+	additional_offset = 1		# one new every year
+	max_level = 9
+	folder = armour_folder
+}
+# Heavy Tank Destroyer
+heavy_tank_destroyer_brigade_activation = {
+	activate_unit = heavy_tank_destroyer_brigade
+	activate_unit = ss_heavy_tank_destroyer_brigade
+	allow = {
+		OR = {
+			AND = {
+				not = { heavy_tank_destroyer_brigade_activation = 1 } #43
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				high_velocity_gun = 2
+				#advanced_tank_chassis_design = 2
+				#at_aa_ammo = 5
+				armor_plate_design = 3
+				armor_thickness = 4
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				not = { heavy_tank_destroyer_brigade_activation = 2 } #44
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 3
+				high_velocity_gun = 2
+				armor_plate_design = 5
+				armor_thickness = 5
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				not = { heavy_tank_destroyer_brigade_activation = 3 } #45
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 3
+				high_velocity_gun = 3
+				#at_aa_ammo = 6
+				armor_plate_design = 5
+				armor_thickness = 5
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				not = { heavy_tank_destroyer_brigade_activation = 4 } #46
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				high_velocity_gun = 3
+				armor_plate_design = 7
+				armor_thickness = 6
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				not = { heavy_tank_destroyer_brigade_activation = 5 } #47
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				high_velocity_gun = 4
+				#at_aa_ammo = 7
+				armor_plate_design = 7
+				armor_thickness = 6
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				not = { heavy_tank_destroyer_brigade_activation = 6 } #48
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				high_velocity_gun = 4
+				armor_plate_design = 9
+				armor_thickness = 7
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				not = { heavy_tank_destroyer_brigade_activation = 7 } #49
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				high_velocity_gun = 5
+				#at_aa_ammo = 8
+				armor_plate_design = 9
+				armor_thickness = 7
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				not = { heavy_tank_destroyer_brigade_activation = 8 } #50
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 6
+				high_velocity_gun = 5
+				armor_plate_design = 11
+				armor_thickness = 8
+				OR = {
+					welded_armour = 8
+					cast_armour = 8
+				}
+			}
+			AND = {
+				not = { heavy_tank_destroyer_brigade_activation = 9 } #51
+				or = {
+					gasoline_engine_design = 6
+					diesel_engine_design = 6
+				}
+				#advanced_tank_chassis_design = 6
+				high_velocity_gun = 6
+				#at_aa_ammo = 9
+				armor_plate_design = 11
+				armor_thickness = 8
+				OR = {
+					welded_armour = 8
+					cast_armour = 8
+				}
+			}
+		}
+	}
+	heavy_tank_destroyer_brigade = {
+		defensiveness = 5
+		soft_attack = 3.07
+		hard_attack = 13.5
+		toughness = 3
+		maximum_speed = 0.01
+		ap_attack = 0
+		#build_time = 11.5
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		defensiveness = 5
+		soft_attack = 3.07
+		hard_attack = 13.5
+		toughness = 3
+		maximum_speed = 0.01
+		ap_attack = 0
+		#build_time = 11.5
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.2
+	}
+	on_completion = automotive_theory
+	difficulty = 5
+	# common for all techs.
+	start_year = 1943
+	first_offset = 1944
+	additional_offset = 1		# one new every year
+	max_level = 8
+	folder = armour_folder
+}
+# Assault Gun
+assault_gun_brigade_activation = {
+	activate_unit = assault_gun_brigade
+	activate_unit = ss_assault_gun_brigade
+	allow = {
+		OR = {
+			AND = {
+				not = { assault_gun_brigade_activation = 1 } #39
+				or = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				armor_brigade_design = 3
+				tank_chassis_design = 3
+				artillery_support_gun_design = 1
+				armor_thickness = 1
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 2 } #40
+				or = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 4
+				artillery_support_gun_design = 2
+				armor_plate_design = 1
+				armor_thickness = 2
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 3 } #41
+				or = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				#advanced_tank_chassis_design = 1
+				artillery_support_gun_design = 2
+				armor_plate_design = 2
+				armor_thickness = 2
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 4 } #42
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				artillery_support_gun_design = 3
+				high_velocity_gun = 1
+				armor_plate_design = 3
+				armor_thickness = 3
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 5 } #43
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				artillery_support_gun_design = 3
+				high_velocity_gun = 2
+				armor_plate_design = 4
+				armor_thickness = 3
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 6 } #44
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 3
+				artillery_support_gun_design = 4
+				high_velocity_gun = 2
+				armor_plate_design = 5
+				armor_thickness = 4
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 7 } #45
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 3
+				artillery_support_gun_design = 4
+				high_velocity_gun = 3
+				armor_plate_design = 6
+				armor_thickness = 4
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 8 } #46
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				artillery_support_gun_design = 5
+				high_velocity_gun = 3
+				armor_plate_design = 7
+				armor_thickness = 5
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 9 } #47
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				artillery_support_gun_design = 5
+				high_velocity_gun = 4
+				armor_plate_design = 8
+				armor_thickness = 5
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 10 } #48
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				artillery_support_gun_design = 6
+				high_velocity_gun = 4
+				armor_plate_design = 9
+				armor_thickness = 6
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 11 } #49
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				artillery_support_gun_design = 6
+				high_velocity_gun = 5
+				armor_plate_design = 10
+				armor_thickness = 6
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			AND = {
+				not = { assault_gun_brigade_activation = 12 } #50
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 6
+				artillery_support_gun_design = 7
+				high_velocity_gun = 5
+				armor_plate_design = 11
+				armor_thickness = 7
+				OR = {
+					welded_armour = 8
+					cast_armour = 8
+				}
+			}
+		}
+	}
+	assault_gun_brigade = {
+		toughness = 1.4
+		defensiveness = 1.8
+		soft_attack = 5.5
+		hard_attack = 2.5
+		maximum_speed = 0.37
+		ap_attack = 0
+		#build_time = 9.4
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+		#urban = {
+		#	attack = 0.015
+		#	defence = 0.01
+		#}
+	}
+	ss_assault_gun_brigade = {
+		toughness = 1.4
+		defensiveness = 1.8
+		soft_attack = 5.5
+		hard_attack = 2.5
+		maximum_speed = 0.37
+		ap_attack = 0
+		#build_time = 9.4
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+		#urban = {
+		#	attack = 0.015
+		#	defence = 0.01
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.15
+	}
+	on_completion = automotive_theory
+	difficulty = 3
+	# common for all techs.
+	start_year = 1939
+	first_offset = 1940
+	additional_offset = 1
+	max_level = 12
+	folder = armour_folder
+}
+# Heavy Assault Gun
+heavy_assault_gun_brigade_activation = {
+	activate_unit = heavy_assault_gun_brigade
+	activate_unit = ss_heavy_assault_gun_brigade
+	allow = {
+		or = {
+			and = {
+				not = { heavy_assault_gun_brigade_activation = 1 } #43
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				heavy_armor_brigade_design = 4
+				artillery_support_gun_design = 3
+				high_velocity_gun = 2
+				armor_plate_design = 4
+				armor_thickness = 4
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+			}
+			and = {
+				not = { heavy_assault_gun_brigade_activation = 2 } #44
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 3
+				artillery_support_gun_design = 4
+				high_velocity_gun = 2
+				armor_plate_design = 5
+				armor_thickness = 5
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			and = {
+				not = { heavy_assault_gun_brigade_activation = 3 } #45
+				or = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 3
+				artillery_support_gun_design = 5
+				high_velocity_gun = 3
+				armor_plate_design = 6
+				armor_thickness = 5
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+			}
+			and = {
+				not = { heavy_assault_gun_brigade_activation = 4 } #46
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				artillery_support_gun_design = 5
+				high_velocity_gun = 3
+				armor_plate_design = 7
+				armor_thickness = 6
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			and = {
+				not = { heavy_assault_gun_brigade_activation = 5 } #47
+				or = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				artillery_support_gun_design = 5
+				high_velocity_gun = 4
+				armor_plate_design = 8
+				armor_thickness = 6
+				OR = {
+					welded_armour = 6
+					cast_armour = 6
+				}
+			}
+			and = {
+				not = { heavy_assault_gun_brigade_activation = 6 } #48
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				artillery_support_gun_design = 6
+				high_velocity_gun = 3
+				armor_plate_design = 9
+				armor_thickness = 7
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			and = {
+				not = { heavy_assault_gun_brigade_activation = 7 } #49
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				artillery_support_gun_design = 6
+				high_velocity_gun = 4
+				armor_plate_design = 10
+				armor_thickness = 7
+				OR = {
+					welded_armour = 7
+					cast_armour = 7
+				}
+			}
+			and = {
+				not = { heavy_assault_gun_brigade_activation = 8 } #49
+				or = {
+					gasoline_engine_design = 5
+					diesel_engine_design = 5
+				}
+				#advanced_tank_chassis_design = 5
+				artillery_support_gun_design = 6
+				high_velocity_gun = 4
+				armor_plate_design = 11
+				armor_thickness = 8
+				OR = {
+					welded_armour = 8
+					cast_armour = 8
+				}
+			}
+		}
+	}
+	heavy_assault_gun_brigade = {
+		toughness = 3.8
+		defensiveness = 3.5
+		soft_attack = 12.12
+		hard_attack = 10.03
+		maximum_speed = 0.1
+		ap_attack = 0
+		#build_time = 11.5
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+		#urban = {
+		#	attack = 0.025
+		#	defence = 0.012
+		#}
+	}
+	ss_heavy_assault_gun_brigade = {
+		toughness = 3.8
+		defensiveness = 3.5
+		soft_attack = 12.12
+		hard_attack = 10.03
+		maximum_speed = 0.1
+		ap_attack = 0
+		#build_time = 11.5
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+		#urban = {
+		#	attack = 0.025
+		#	defence = 0.012
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.15
+	}
+	on_completion = infantry_theory
+	difficulty = 5
+	start_year = 1943
+	first_offset = 1944
+	additional_offset = 1
+	max_level = 8
+	folder = armour_folder
+}
+# amphibious armor
+amph_armour_brigade_activation = {
+	activate_unit = amph_armour_brigade
+	allow = {
+		amphibious_warfare_equipment = 1
+		light_armor_brigade_design = 5
+		or = {
+			AND = {
+				NOT = { amph_armour_brigade_activation = 1 } #40
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				tank_chassis_design = 4
+				small_calibre_gun_design = 3
+				OR = {
+					welded_armour = 2
+					cast_armour = 2
+				}
+				armor_plate_design = 1
+			}
+			AND = {
+				NOT = { amph_armour_brigade_activation = 2 } #41
+				OR = {
+					gasoline_engine_design = 2
+					diesel_engine_design = 2
+				}
+				#advanced_tank_chassis_design = 1
+				small_calibre_gun_design = 4
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+				armor_plate_design = 2
+			}
+			AND = {
+				NOT = { amph_armour_brigade_activation = 3 } #42
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				small_calibre_gun_design = 4
+				OR = {
+					welded_armour = 3
+					cast_armour = 3
+				}
+				armor_plate_design = 3
+			}
+			AND = {
+				NOT = { amph_armour_brigade_activation = 4 } #43
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 2
+				small_calibre_gun_design = 5
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+				armor_plate_design = 4
+			}
+			AND = {
+				NOT = { amph_armour_brigade_activation = 5 } #44
+				OR = {
+					gasoline_engine_design = 3
+					diesel_engine_design = 3
+				}
+				#advanced_tank_chassis_design = 3
+				small_calibre_gun_design = 5
+				OR = {
+					welded_armour = 4
+					cast_armour = 4
+				}
+				armor_plate_design = 5
+			}
+			AND = {
+				NOT = { amph_armour_brigade_activation = 6 } #45
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 3
+				small_calibre_gun_design = 6
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+				armor_plate_design = 6
+			}
+			AND = {
+				NOT = { amph_armour_brigade_activation = 7 } #46
+				OR = {
+					gasoline_engine_design = 4
+					diesel_engine_design = 4
+				}
+				#advanced_tank_chassis_design = 4
+				small_calibre_gun_design = 6
+				OR = {
+					welded_armour = 5
+					cast_armour = 5
+				}
+				armor_plate_design = 7
+			}
+		}
+	}
+	amph_armour_brigade = {
+		toughness = 1.7
+		defensiveness = 1
+		soft_attack = 5.4
+		hard_attack = 5.1
+		maximum_speed = 0.81
+		ap_attack = 0
+		#build_time = 12.6
+		#marsh = {
+		#	movement = 0.05
+		#	attack = 0.15
+		#	defence = 0.05
+		#}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.3
+		naval_engineering = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 4
+	start_year = 1940
+	first_offset = 1941
+	additional_offset = 2	# one new every 1 year
+	max_level = 6
+	folder = armour_folder
+}
+# Engine technologies
+gasoline_engine_design = {
+	allow = {
+		has_country_flag = gasoline_engine
+	}
+	hftrack_transport = {
+		maximum_speed = 1.65
+		default_organisation = 0.3
+	}
+	GER_hftrack_transport = {
+		maximum_speed = 1.65
+		default_organisation = 0.3
+	}
+	FRA_hftrack_transport = {
+		maximum_speed = 1.65
+		default_organisation = 0.3
+	}
+	truck_transport = {
+		maximum_speed = 1.75
+		default_organisation = 0.3
+	}
+	civilian_truck_transport = {
+		maximum_speed = 1.75
+		default_organisation = 0.3
+	}
+	ENG_truck_transport = {
+		maximum_speed = 1.75
+		default_organisation = 0.3
+	}
+	GER_truck_transport = {
+		maximum_speed = 1.75
+		default_organisation = 0.3
+	}
+	USA_truck_transport = {
+		maximum_speed = 1.75
+		default_organisation = 0.3
+	}
+	FRA_truck_transport = {
+		maximum_speed = 1.75
+		default_organisation = 0.3
+	}
+	light_transport = {
+		maximum_speed = 1.65
+		default_organisation = 0.3
+	}
+	GER_light_transport = {
+		maximum_speed = 1.65
+		default_organisation = 0.3
+	}
+	USA_light_transport = {
+		maximum_speed = 1.65
+		default_organisation = 0.3
+	}
+	ITA_light_transport = {
+		maximum_speed = 1.65
+		default_organisation = 0.3
+	}
+	armored_support_brigade = {
+		#	toughness = 0.07
+		maximum_speed = 1.7
+	}
+	ss_armored_support_brigade = {
+		#	toughness = 0.07
+		maximum_speed = 1.7
+	}
+	armored_car_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.65
+	}
+	ss_armored_car_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.65
+	}
+	captured_armor_brigade = {
+		toughness = 0.09
+		maximum_speed = 1.65
+	}
+	light_armor_brigade = {
+		toughness = 0.09
+		maximum_speed = 1.65
+	}
+	light_armor_bat = {
+		toughness = 0.12
+		maximum_speed = 1.65
+	}
+	light_armor_recon = {
+		toughness = 0.12
+		maximum_speed = 1.65
+	}
+	amph_armour_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.65
+	}
+	armor_brigade = {
+		toughness = 0.09
+		maximum_speed = 1.5
+	}
+	armor_bat = {
+		toughness = 0.12
+		maximum_speed = 1.5
+	}
+	ss_light_armor_brigade = {
+		toughness = 0.09
+		maximum_speed = 1.65
+	}
+	ss_light_armor_bat = {
+		toughness = 0.12
+		maximum_speed = 1.65
+	}
+	ss_light_armor_recon = {
+		toughness = 0.12
+		maximum_speed = 1.65
+	}
+	ss_armor_brigade = {
+		toughness = 0.09
+		maximum_speed = 1.5
+	}
+	ss_armor_bat = {
+		toughness = 0.12
+		maximum_speed = 1.5
+	}
+	guard_armor_bat = {
+		toughness = 0.12
+		maximum_speed = 1.5
+	}
+	guard_armor_brigade = {
+		toughness = 0.09
+		maximum_speed = 1.5
+	}
+	heavy_armor_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.55
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.55
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.55
+	}
+	super_heavy_armor_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.5
+	}
+	#armored_support_brigade = {
+	#	toughness = 0.07
+	#	maximum_speed = 0.25
+	#}
+	#ss_armored_support_brigade = {
+	#	toughness = 0.07
+	#	maximum_speed = 0.25
+	#}
+	infantry_tank_brigade = {
+		toughness = 0.048
+		maximum_speed = 1.3
+	}
+	combined_arms_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.55
+	}
+	motorized_engineer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.35
+	}
+	ss_motorized_engineer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.35
+	}
+	armored_engineer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.55
+	}
+	ss_armored_engineer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.55
+	}
+	assault_gun_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.6
+	}
+	ss_assault_gun_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.6
+	}
+	heavy_assault_gun_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.5
+	}
+	ss_heavy_assault_gun_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.5
+	}
+	tank_destroyer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.6
+	}
+	medium_tank_destroyer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.6
+	}
+	heavy_tank_destroyer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.6
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.6
+	}
+	ss_light_tank_destroyer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.6
+	}
+	ss_tank_destroyer_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.6
+	}
+	sp_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		maximum_speed = 1.5
+	}
+	ss_sp_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		maximum_speed = 1.5
+	}
+	sp_rct_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		maximum_speed = 1.5
+	}
+	ss_sp_rct_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		maximum_speed = 1.5
+	}
+	guard_sp_rct_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		maximum_speed = 1.5
+	}
+	sp_anti_air_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.7
+	}
+	ss_sp_anti_air_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.7
+	}
+	sp_heavy_anti_air_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.7
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		toughness = 0.12
+		maximum_speed = 1.7
+	}
+	change = no
+	stealable = no
+	research_bonus_from = {
+		automotive_theory = 0.3
+	}
+	on_completion = automotive_theory
+	difficulty = 4
+	# common for all techs.
+	start_year = 1935
+	first_offset = 1938
+	additional_offset = 3	# one new every 2 years
+	max_level = 6
+	folder = armour_folder
+	lend_lease_armor_brigade = {
+		maximum_speed = 1.5
+	}
+	lend_lease_armor_bat = {
+		maximum_speed = 1.5
+	}
+	lend_lease_medium_tank_destroyer_brigade = {
+		maximum_speed = 1.6
+	}
+}
+diesel_engine_design = {
+	allow = {
+		has_country_flag = diesel_engine
+	}
+	hftrack_transport = {
+		maximum_speed = 1.5
+		default_organisation = 0.3
+	}
+	GER_hftrack_transport = {
+		maximum_speed = 1.5
+		default_organisation = 0.3
+	}
+	FRA_hftrack_transport = {
+		maximum_speed = 1.5
+		default_organisation = 0.3
+	}
+	truck_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	civilian_truck_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	ENG_truck_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	GER_truck_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	USA_truck_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	FRA_truck_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	light_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	GER_light_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	USA_light_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	ITA_light_transport = {
+		maximum_speed = 1.6
+		default_organisation = 0.3
+	}
+	armored_car_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	armored_support_brigade = {
+		#	toughness = 0.07
+		maximum_speed = 1.65
+	}
+	ss_armored_support_brigade = {
+		#	toughness = 0.07
+		maximum_speed = 1.65
+	}
+	ss_armored_car_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	captured_armor_brigade = {
+		toughness = 0.18
+		maximum_speed = 1.45
+	}
+	light_armor_brigade = {
+		toughness = 0.18
+		maximum_speed = 1.45
+	}
+	light_armor_bat = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	light_armor_recon = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	amph_armour_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	armor_brigade = {
+		toughness = 0.18
+		maximum_speed = 1.3
+	}
+	armor_bat = {
+		toughness = 0.24
+		maximum_speed = 1.3
+	}
+	ss_armor_bat = {
+		toughness = 0.24
+		maximum_speed = 1.3
+	}
+	guard_armor_bat = {
+		toughness = 0.24
+		maximum_speed = 1.3
+	}
+	heavy_armor_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.52
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.52
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.52
+	}
+	super_heavy_armor_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.35
+	}
+	infantry_tank_brigade = {
+		toughness = 0.096
+		maximum_speed = 1.25
+	}
+	combined_arms_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	motorized_engineer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.3
+	}
+	ss_motorized_engineer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.3
+	}
+	armored_engineer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	ss_armored_engineer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	guard_armor_brigade = {
+		toughness = 0.18
+		maximum_speed = 1.3
+	}
+	ss_armor_brigade = {
+		toughness = 0.18
+		maximum_speed = 1.3
+	}
+	ss_light_armor_brigade = {
+		toughness = 0.18
+		maximum_speed = 1.45
+	}
+	ss_light_armor_bat = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	ss_light_armor_recon = {
+		toughness = 0.24
+		maximum_speed = 1.45
+	}
+	assault_gun_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.4
+	}
+	ss_assault_gun_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.4
+	}
+	heavy_assault_gun_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.3
+	}
+	ss_heavy_assault_gun_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.3
+	}
+	tank_destroyer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.5
+	}
+	medium_tank_destroyer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.5
+	}
+	heavy_tank_destroyer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.5
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.5
+	}
+	ss_light_tank_destroyer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.5
+	}
+	ss_tank_destroyer_brigade = {
+		toughness = 0.24
+		maximum_speed = 1.5
+	}
+	sp_artillery_brigade = {
+		toughness = 0.3
+		defensiveness = 0.3
+		maximum_speed = 1.2
+	}
+	sp_anti_air_brigade = {
+		toughness = 0.3
+		defensiveness = 0.3
+		maximum_speed = 1.6
+	}
+	sp_heavy_anti_air_brigade = {
+		toughness = 0.3
+		defensiveness = 0.3
+		maximum_speed = 1.6
+	}
+	sp_rct_artillery_brigade = {
+		toughness = 0.3
+		defensiveness = 0.3
+		maximum_speed = 1.2
+	}
+	guard_sp_rct_artillery_brigade = {
+		toughness = 0.3
+		defensiveness = 0.3
+		maximum_speed = 1.2
+	}
+	ss_sp_artillery_brigade = {
+		toughness = 0.3
+		defensiveness = 0.3
+		maximum_speed = 1.2
+	}
+	ss_sp_anti_air_brigade = {
+		toughness = 0.3
+		defensiveness = 0.3
+		maximum_speed = 1.6
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		toughness = 0.3
+		defensiveness = 0.3
+		maximum_speed = 1.6
+	}
+	ss_sp_rct_artillery_brigade = {
+		toughness = 0.3
+		defensiveness = 0.3
+		maximum_speed = 1.2
+	}
+	change = no
+	research_bonus_from = {
+		automotive_theory = 0.3
+	}
+	on_completion = automotive_theory
+	difficulty = 4
+	stealable = no
+	# common for all techs.
+	start_year = 1935
+	first_offset = 1938
+	additional_offset = 3		# one new every 2 years
+	max_level = 6
+	folder = armour_folder
+	lend_lease_armor_brigade = {
+		maximum_speed = 1.3
+	}
+	lend_lease_armor_bat = {
+		maximum_speed = 1.3
+	}
+	lend_lease_medium_tank_destroyer_brigade = {
+		maximum_speed = 1.5
+	}
+}
+
+# Advanced armour technologies
+tank_chassis_design = { #AFV Track and Suspension
+	allow = {
+	}
+	hftrack_transport = {
+		default_organisation = 0.3
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.3
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.3
+	}
+	infantry_tank_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	light_armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	light_armor_bat = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	captured_armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	combined_arms_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_light_armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_light_armor_bat = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	light_armor_recon = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_light_armor_recon = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	armor_bat = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_armor_bat = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	guard_armor_bat = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	guard_armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	heavy_armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_heavy_armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	guard_heavy_armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	super_heavy_armor_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	tank_destroyer_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_light_tank_destroyer_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	medium_tank_destroyer_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_tank_destroyer_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	heavy_tank_destroyer_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	assault_gun_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_assault_gun_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	heavy_assault_gun_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_heavy_assault_gun_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	amph_armour_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	sp_anti_air_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_sp_anti_air_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	sp_rct_artillery_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_sp_rct_artillery_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	armored_engineer_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_armored_engineer_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	sp_artillery_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	ss_sp_artillery_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	guard_sp_rct_artillery_brigade = {
+		plains = {
+			movement = 0.025
+		}
+		woods = {
+			movement = 0.025
+		}
+		forest = {
+			movement = 0.025
+		}
+		jungle = {
+			movement = 0.025
+		}
+		arctic = {
+			movement = 0.025
+		}
+		arctic_woods = {
+			movement = 0.025
+		}
+		arctic_forest = {
+			movement = 0.025
+		}
+		desert = {
+			movement = 0.025
+		}
+		highlands = {
+			movement = 0.025
+		}
+		highland_woods = {
+			movement = 0.025
+		}
+		highland_desert = {
+			movement = 0.025
+		}
+		highland_arctic = {
+			movement = 0.025
+		}
+		hills = {
+			movement = 0.025
+		}
+		hills_woods = {
+			movement = 0.025
+		}
+		hills_forest = {
+			movement = 0.025
+		}
+		hills_jungle = {
+			movement = 0.025
+		}
+		hills_desert = {
+			movement = 0.025
+		}
+		hills_arctic = {
+			movement = 0.025
+		}
+		mountain = {
+			movement = 0.025
+		}
+		mountain_woods = {
+			movement = 0.025
+		}
+		mountain_forest = {
+			movement = 0.025
+		}
+		mountain_jungle = {
+			movement = 0.025
+		}
+		mountain_arctic = {
+			movement = 0.025
+		}
+		mountain_desert = {
+			movement = 0.025
+		}
+		bocage = {
+			movement = 0.025
+		}
+		marsh = {
+			movement = 0.025
+		}
+		swamp = {
+			movement = 0.025
+		}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.2
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 3
+	# common for all techs.
+	start_year = 1934
+	first_offset = 1936
+	additional_offset = 2	# one new every 2 years
+	max_level = 9
+	folder = armour_folder
+}
+# Extra Wide Tank Tracks
+advanced_tank_chassis_design = {
+	allow = {
+		armor_brigade_design = 4
+		tank_chassis_design = 4
+	}
+	hftrack_transport = {
+		default_organisation = 0.4
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.4
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.4
+	}
+	infantry_tank_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	light_armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	light_armor_bat = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	captured_armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	combined_arms_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_light_armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_light_armor_bat = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	light_armor_recon = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_light_armor_recon = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	armor_bat = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_armor_bat = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	guard_armor_bat = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	guard_armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	heavy_armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_heavy_armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	guard_heavy_armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	super_heavy_armor_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	tank_destroyer_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_light_tank_destroyer_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	medium_tank_destroyer_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_tank_destroyer_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	heavy_tank_destroyer_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	assault_gun_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_assault_gun_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	heavy_assault_gun_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_heavy_assault_gun_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	amph_armour_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	sp_anti_air_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_sp_anti_air_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	sp_rct_artillery_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_sp_rct_artillery_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	guard_sp_rct_artillery_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	armored_engineer_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_armored_engineer_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	sp_artillery_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	ss_sp_artillery_brigade = {
+		urban = {
+			movement = -0.05
+		}
+		plains = {
+			movement = -0.05
+		}
+		arctic = {
+			movement = 0.05
+		}
+		desert = {
+			movement = 0.05
+		}
+		highlands = {
+			movement = -0.05
+		}
+		highland_desert = {
+			movement = 0.05
+		}
+		highland_arctic = {
+			movement = 0.05
+		}
+		marsh = {
+			movement = 0.1
+		}
+		swamp = {
+			movement = 0.1
+		}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.25
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 4
+	# common for all techs.
+	start_year = 1940
+	first_offset = 1942
+	additional_offset = 2	# one new every 2 years
+	max_level = 6
+	folder = armour_folder
+}
+
+light_armor_recon_activation = {
+	activate_unit = light_armor_recon
+	activate_unit = ss_light_armor_recon
+	allow = {
+		light_armor_brigade_design = 7
+		armor_brigade_design = 5
+		heavy_armor_brigade_design = 4
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.2
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1942
+	max_level = 1
+	folder = armour_folder
+}

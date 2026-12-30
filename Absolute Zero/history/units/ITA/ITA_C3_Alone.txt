@@ -1,0 +1,33 @@
+air = {
+	name = "Gruppo Autonomo Trasporto 'Operazione C3'"
+	base = 5269 # Catania
+	location = 5269
+	wing = { type = transport_plane name = "1o Gruppo Autonomo Trasporto Truppe" historical_model = 3 }
+	wing = { type = transport_plane name = "2o Gruppo Autonomo Trasporto Truppe" historical_model = 3 }
+	wing = { type = transport_plane name = "3o Gruppo Autonomo Trasporto Truppe" historical_model = 3 }
+	wing = { type = transport_plane name = "4o Gruppo Autonomo Trasporto Truppe" historical_model = 3 }
+	wing = { type = transport_plane name = "5o Gruppo Autonomo Trasporto Truppe" historical_model = 3 }
+	wing = { type = transport_plane name = "6o Gruppo Autonomo Trasporto Truppe" historical_model = 3 }
+}
+
+division = {
+	name = "Raggrupamento Speciale da Sbarco"
+	leader = 6910 #Quasimodo, Santi
+	location = 4869 #Taranto
+	regiment = { type = naval_infantry_brigade name = "Rgt. 'San Marco'" historical_model = 5 experience = 90}
+	regiment = { type = commando_brigade name = "Battaglione Loretto" historical_model = 3 experience = 80}
+	regiment = { type = fascist_militia_brigade name = "Bat. CC.NN. da Sbarco" historical_model = 8 experience = 100}
+	regiment = { type = pack_artillery_brigade name = "Art. di Rgpo Speciale da Sbarco" historical_model = 3 experience = 50}
+	regiment = { type = ITA_light_transport name = "Gruppo Trasporti" historical_model = 5 experience = 50}
+}
+navy = {
+	name = "Forza Navale Speciale"
+	leader = 7229 #Tur, Vittorio
+	base = 4869 #Taranto
+	location = 4869 #Taranto
+	ship = { type = landing_craft name = "Navi del Stretto di Messina" historical_model = 0 strength = 150 }
+	ship = { type = landing_craft name = "1. Motozattere tedeschi (MFP)" historical_model = 0 strength = 150}
+	ship = { type = landing_craft name = "2. Motozattere tedeschi (MFP)" historical_model = 0 strength = 150}
+	ship = { type = landing_craft name = "3. Motozattere tedeschi (MFP)" historical_model = 0 strength = 150}
+	ship = { type = landing_craft name = "4. Motozattere tedeschi (MFP)" historical_model = 0 strength = 150}
+}

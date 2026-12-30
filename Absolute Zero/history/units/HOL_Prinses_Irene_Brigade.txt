@@ -1,0 +1,9 @@
+division= {
+	name = "Prinses Irene Bde."
+	location = 1613 # Chester
+	leader = 7861 # Albert Cornelis de Ruyter Steveninck
+	expeditionary_owner = HOL
+	regiment = { type = motorized_infantry_bat name = "Prinses Irene Bde." historical_model = 0 builder = HOL }
+	regiment = { type = light_transport name = "Transport Bn." historical_model = 0 builder = HOL }
+	regiment = { type = division_hq_standard name = "Princess Irene Brigade Staff" historical_model = 0 builder = HOL }
+}

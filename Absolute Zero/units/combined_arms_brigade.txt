@@ -1,0 +1,196 @@
+combined_arms_brigade = {			#marked land
+	type = land
+	openhoi_counts_as = mechanized_brigade
+	sprite = Mech
+	active = no
+	unit_group = kampfgruppe_unit_type
+
+	#Size Definitions
+	max_strength = 20
+	default_organisation = 76
+	default_morale = 0.7
+	officers = 90
+
+	#Building Costs
+	build_cost_ic = 7.8
+	build_cost_manpower = 1.45
+	build_time = 100
+	repair_cost_multiplier = 0.15
+
+	#Misc Abilities
+	maximum_speed = 7
+	transport_weight = 40
+	supply_consumption = 0.8
+	fuel_consumption = 1.15
+	radio_strength = 1
+
+	#Defensive Abilities
+	defensiveness = 51
+	toughness = 70
+	softness = 0.3
+	air_defence = 20
+	armor_value = 0
+
+	#Offensive Abilities
+	suppression = 1
+	soft_attack = 38
+	hard_attack = 21
+	air_attack = 8
+	ap_attack = 20
+	river = {
+		attack = 0.4
+		movement = 0
+	}
+	amphibious = {
+		attack = 0.4
+		defence = 0
+	}
+	fort = {
+		attack = 0.8
+		defence = 0.1
+	}
+	plains = {
+		movement = 0.2
+		attack = 0
+		defence = 0.1
+	}
+	woods = {
+		movement = -0.05
+		attack = 0.05
+		defence = 0
+	}
+	forest = {
+		movement = 0
+		attack = 0.15
+		defence = 0
+	}
+	jungle = {
+		movement = 0.05
+		attack = 0.15
+		defence = 0
+	}
+	arctic = {
+		movement = 0.1
+		attack = 0.2
+		defence = 0
+	}
+	desert = {
+		movement = 0.2
+		attack = 0
+		defence = 0.1
+	}
+	arctic_woods = {
+		movement = 0
+		attack = 0.25
+		defence = 0
+	}
+	arctic_forest = {
+		movement = 0.1
+		attack = .35
+		defence = 0
+	}
+	highlands = {
+		movement = 0.2
+		attack = 0
+		defence = 0.1
+	}
+	highland_woods = {
+		movement = 0
+		attack = 0.05
+		defence = 0
+	}
+	highland_desert = {
+		movement = 0
+		attack = 0
+		defence = 0.1
+	}
+	highland_arctic = {
+		movement = 0.1
+		attack = 0.2
+		defence = 0
+	}
+	hills = {
+		movement = 0.05
+		attack = 0.05
+		defence = 0
+	}
+	hills_woods = {
+		movement = 0
+		attack = 0.1
+		defence = 0
+	}
+	hills_forest = {
+		movement = 0.05
+		attack = 0.15
+		defence = 0
+	}
+	hills_jungle = {
+		movement = 0.1
+		attack = 0.25
+		defence = 0
+	}
+	hills_desert = {
+		movement = 0.05
+		attack = 0.05
+		defence = 0
+	}
+	hills_arctic = {
+		movement = 0
+		attack = 0.2
+		defence = 0
+	}
+	mountain = {
+		movement = 0.05
+		attack = 0.15
+		defence = 0
+	}
+	mountain_woods = {
+		movement = 0.1
+		attack = 0.2
+		defence = 0
+	}
+	mountain_forest = {
+		movement = 0.15
+		attack = 0.25
+		defence = 0
+	}
+	mountain_jungle = {
+		movement = 0.2
+		attack = 0.3
+		defence = 0
+	}
+	mountain_arctic = {
+		movement = 0.05
+		attack = 0.15
+		defence = 0
+	}
+	mountain_desert = {
+		movement = 0.05
+		attack = 0.15
+		defence = 0
+	}
+	urban = {
+		movement = 0
+		attack = .55
+		defence = 0.3
+	}
+	bocage = {
+		movement = 0
+		attack = 0.1
+		defence = 0
+	}
+	marsh = {
+		movement = 0
+		attack = 0
+		defence = 0
+	}
+	swamp = {
+		movement = 0
+		attack = 0
+		defence = 0
+	}
+	combat_width = 100
+	completion_size = 0.6
+	on_completion = mobile_practical
+	priority = 100
+}

@@ -1,0 +1,2764 @@
+# Div Str +
+
+infantry_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		NOT = {
+			has_country_flag = Ordinamento_Pariani_Limitation
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+
+airborne_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		NOT = {
+			has_country_flag = Ordinamento_Pariani_Limitation
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+marine_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		NOT = {
+			has_country_flag = Ordinamento_Pariani_Limitation
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+mountain_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		NOT = {
+			has_country_flag = Ordinamento_Pariani_Limitation
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+
+mobile_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		NOT = {
+			has_country_flag = Ordinamento_Pariani_Limitation
+		}
+	}
+	change = no
+	on_completion = mobile_theory
+	difficulty = 5
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+armor_increase = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	change = no
+	on_completion = automotive_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+recon_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		OR = {
+			and = {
+				recon_increase = 0
+				not = {	recon_increase = 1 }
+			}
+			and = {
+				recon_increase = 1
+				not = {	recon_increase = 2 }
+			}
+			and = {
+				recon_increase = 2
+				not = {	recon_increase = 3 }
+			}
+			and = {
+				recon_decrease = 1
+				not = {	recon_increase = 4 }
+			}
+			and = {
+				recon_decrease = 2
+				not = {	recon_increase = 5 }
+			}
+			and = {
+				recon_decrease = 3
+				not = {	recon_increase = 6 }
+			}
+		}
+	}
+	recon_unit_type = 0.01
+	Recon_cavalry_brigade = {
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.05
+		build_cost_ic = 0.065
+		build_cost_manpower = 0.025
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 1
+	}
+	motorcycle_recon_brigade = {
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.015
+		fuel_consumption = 0.007
+		build_cost_ic = 0.1
+		build_cost_manpower = 0.06
+		default_morale = -0.1
+		transport_weight = 2
+		combat_width = 1
+	}
+	armored_car_brigade = {
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.04
+		fuel_consumption = 0.04
+		build_cost_ic = 0.175
+		build_cost_manpower = 0.06
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 1
+	}
+	light_armor_recon = {
+		max_strength = 2
+		officers = 12
+		supply_consumption = 0.08
+		fuel_consumption = 0.2
+		build_cost_ic = 0.7
+		build_cost_manpower = 0.15
+		default_morale = -0.1
+		transport_weight = 2.6
+		combat_width = 6
+	}
+	change = no
+	on_completion = mobile_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+artillery_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		OR = {
+			and = {
+				artillery_increase = 0
+				not = {	artillery_increase = 1 }
+			}
+			and = {
+				artillery_increase = 1
+				not = {	artillery_increase = 2 }
+			}
+			and = {
+				artillery_increase = 2
+				not = {	artillery_increase = 3 }
+			}
+			and = {
+				artillery_decrease = 1
+				not = {	artillery_increase = 4 }
+			}
+			and = {
+				artillery_decrease = 2
+				not = {	artillery_increase = 5 }
+			}
+			and = {
+				artillery_decrease = 3
+				not = {	artillery_increase = 6 }
+			}
+		}
+	}
+	artillery_brigade = {
+		defensiveness = -2
+		toughness = -1.5
+		soft_attack = 3
+		hard_attack = 1
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.15
+		build_cost_ic = 0.4
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 8
+		combat_width = 20
+	}
+	medium_artillery_brigade = {
+		defensiveness = -1.5
+		toughness = -1
+		soft_attack = 3.5
+		hard_attack = 1
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.3
+		build_cost_ic = 0.9
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 10
+		combat_width = 20
+	}
+	motorized_medium_artillery_brigade = {
+		defensiveness = -2
+		toughness = -1.5
+		soft_attack = 3
+		hard_attack = 1
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.15
+		build_cost_ic = 0.4
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 8
+		combat_width = 20
+	}
+	heavy_artillery_brigade = {
+		defensiveness = -1
+		toughness = -0.5
+		soft_attack = 4
+		hard_attack = 1
+		max_strength = 5
+		officers = 30
+		supply_consumption = 0.8
+		build_cost_ic = 0.55
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 15
+		combat_width = 20
+	}
+	sp_artillery_brigade = {
+		defensiveness = -2
+		toughness = -2
+		soft_attack = 4
+		hard_attack = 1
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.3
+		fuel_consumption = 0.45
+		build_cost_ic = 1.4
+		build_cost_manpower = 0.45
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 15
+	}
+	rocket_artillery_brigade = {
+		defensiveness = -2
+		toughness = -1.5
+		soft_attack = 2
+		max_strength = 5
+		officers = 15
+		supply_consumption = 0.3
+		build_cost_ic = 0.35
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 7
+		combat_width = 7
+	}
+	sp_rct_artillery_brigade = {
+		defensiveness = -2
+		toughness = -2
+		soft_attack = 3
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.5
+		fuel_consumption = 0.2
+		build_cost_ic = 1.2
+		build_cost_manpower = 0.45
+		default_morale = -0.1
+		transport_weight = 10
+		combat_width = 15
+	}
+	pack_artillery_brigade = {
+		defensiveness = -1
+		toughness = -1
+		soft_attack = 2
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.08
+		build_cost_ic = 0.4
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 3
+		combat_width = 10
+	}
+	change = no
+	on_completion = artillery_theory
+	difficulty = 3
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+armorsupport_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		OR = {
+			and = {
+				armorsupport_increase = 0
+				not = {	armorsupport_increase = 1 }
+			}
+			and = {
+				armorsupport_increase = 1
+				not = {	armorsupport_increase = 2 }
+			}
+			and = {
+				armorsupport_increase = 2
+				not = {	armorsupport_increase = 3 }
+			}
+			and = {
+				armorsupport_decrease = 1
+				not = {	armorsupport_increase = 4 }
+			}
+			and = {
+				armorsupport_decrease = 2
+				not = {	armorsupport_increase = 5 }
+			}
+			and = {
+				armorsupport_decrease = 3
+				not = {	armorsupport_increase = 6 }
+			}
+		}
+	}
+	# 1/4 #
+	amph_armour_brigade = {
+		softness = -0.05
+		max_strength = 2
+		officers = 20
+		supply_consumption = 0.1
+		fuel_consumption = 0.15
+		build_cost_ic = 1.35
+		build_cost_manpower = 0.4
+		default_morale = -0.1
+		transport_weight = 4
+		combat_width = 2
+	}
+	assault_gun_brigade = {
+		softness = -0.05
+		max_strength = 1
+		officers = 25
+		supply_consumption = 0.08
+		fuel_consumption = 0.25
+		build_cost_ic = 1.3
+		build_cost_manpower = 0.075
+		default_morale = -0.1
+		transport_weight = 5.5
+		combat_width = 2
+	}
+	ss_assault_gun_brigade = {
+		softness = -0.05
+		max_strength = 1
+		officers = 25
+		supply_consumption = 0.08
+		fuel_consumption = 0.25
+		build_cost_ic = 1.3
+		build_cost_manpower = 0.075
+		default_morale = -0.1
+		transport_weight = 5.5
+		combat_width = 2
+	}
+	heavy_assault_gun_brigade = {
+		softness = -0.1
+		max_strength = 1
+		officers = 25
+		supply_consumption = 0.3
+		fuel_consumption = 0.7
+		build_cost_ic = 3
+		build_cost_manpower = 0.075
+		default_morale = -0.1
+		transport_weight = 12.5
+		combat_width = 2
+	}
+	ss_heavy_assault_gun_brigade = {
+		softness = -0.1
+		max_strength = 1
+		officers = 25
+		supply_consumption = 0.3
+		fuel_consumption = 0.7
+		build_cost_ic = 3
+		build_cost_manpower = 0.075
+		default_morale = -0.1
+		transport_weight = 12.5
+		combat_width = 2
+	}
+	tank_destroyer_brigade = {
+		softness = -0.05
+		max_strength = 1
+		officers = 16
+		supply_consumption = 0.06
+		fuel_consumption = 0.14
+		build_cost_ic = 0.95
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 5
+		combat_width = 2
+	}
+	medium_tank_destroyer_brigade = {
+		softness = -0.05
+		max_strength = 1
+		officers = 16
+		supply_consumption = 0.25
+		fuel_consumption = 0.35
+		build_cost_ic = 1.45
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 6
+		combat_width = 2
+	}
+	heavy_tank_destroyer_brigade = {
+		softness = -0.1
+		max_strength = 1
+		officers = 20
+		supply_consumption = 0.25
+		fuel_consumption = 0.5
+		build_cost_ic = 2.375
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 10
+		combat_width = 2
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		softness = -0.1
+		max_strength = 1
+		officers = 20
+		supply_consumption = 0.25
+		fuel_consumption = 0.5
+		build_cost_ic = 2.375
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 10
+		combat_width = 2
+	}
+	armor_bat = {
+		softness = -0.05
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.09
+		fuel_consumption = 0.25
+		build_cost_ic = 1.125
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 3
+		combat_width = 6
+	}
+	light_armor_bat = {
+		softness = -0.05
+		max_strength = 1
+		officers = 9
+		supply_consumption = 0.07
+		fuel_consumption = 0.1
+		build_cost_ic = 0.337
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 3
+	}
+	change = no
+	on_completion = automotive_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+aa_at_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		OR = {
+			and = {
+				aa_at_increase = 0
+				not = {	aa_at_increase = 1 }
+			}
+			and = {
+				aa_at_increase = 1
+				not = {	aa_at_increase = 2 }
+			}
+			and = {
+				aa_at_increase = 2
+				not = {	aa_at_increase = 3 }
+			}
+			and = {
+				aa_at_decrease = 1
+				not = {	aa_at_increase = 4 }
+			}
+			and = {
+				aa_at_decrease = 2
+				not = {	aa_at_increase = 5 }
+			}
+			and = {
+				aa_at_decrease = 3
+				not = {	aa_at_increase = 6 }
+			}
+		}
+	}
+	# 1/3 #
+	anti_air_brigade = {
+		air_attack = 4
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.1
+		build_cost_ic = 0.2
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 5
+		combat_width = 1
+	}
+	towed_anti_air_brigade = {
+		air_attack = 4
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.1
+		build_cost_ic = 0.2
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 5
+		combat_width = 1
+	}
+	heavy_anti_air_brigade = {
+		air_attack = 4
+		max_strength = 2
+		officers = 15
+		supply_consumption = 0.075
+		fuel_consumption = 0.01
+		build_cost_ic = 0.275
+		build_cost_manpower = 0.15
+		default_morale = -0.1
+		transport_weight = 4.4
+		combat_width = 6
+	}
+	sp_anti_air_brigade = {
+		air_attack = 6
+		max_strength = 1
+		officers = 11
+		supply_consumption = 0.05
+		fuel_consumption = 0.06
+		build_cost_ic = 0.45
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 3
+		combat_width = 4
+	}
+	sp_heavy_anti_air_brigade = {
+		air_attack = 4
+		max_strength = 1
+		officers = 13
+		supply_consumption = 0.05
+		fuel_consumption = 0.07
+		build_cost_ic = 0.55
+		build_cost_manpower = 0.05
+		default_morale = -0.1
+		transport_weight = 4
+		combat_width = 4
+	}
+	# 1/4 #
+	anti_tank_brigade = {
+		hard_attack	= 4
+		max_strength = 1
+		officers = 7
+		supply_consumption = 0.05
+		build_cost_ic = 0.1
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 1.5
+	}
+	towed_anti_tank_brigade = {
+		hard_attack	= 4
+		max_strength = 1
+		officers = 7
+		supply_consumption = 0.05
+		build_cost_ic = 0.1
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 1.5
+	}
+	heavy_anti_tank_brigade = {
+		hard_attack	= 5
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.05
+		fuel_consumption = 0.01
+		build_cost_ic = 0.35
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 3
+		combat_width = 2
+	}
+	change = no
+	on_completion = artillery_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+engineers_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		OR = {
+			and = {
+				engineers_increase = 0
+				not = {	engineers_increase = 1 }
+			}
+			and = {
+				engineers_increase = 1
+				not = {	engineers_increase = 2 }
+			}
+			and = {
+				engineers_increase = 2
+				not = {	engineers_increase = 3 }
+			}
+			and = {
+				engineers_decrease = 1
+				not = {	engineers_increase = 4 }
+			}
+			and = {
+				engineers_decrease = 2
+				not = {	engineers_increase = 5 }
+			}
+			and = {
+				engineers_decrease = 3
+				not = {	engineers_increase = 6 }
+			}
+		}
+	}
+	# 1/4 #
+	engineer_brigade = {
+		river = {
+			attack = 0.1
+			movement = 0.1
+		}
+		fort = {
+			attack = 0.1
+			defence = 0.1
+		}
+		max_strength = 2
+		officers = 25
+		supply_consumption = 0.05
+		build_cost_ic = 0.34
+		build_cost_manpower = 0.15
+		default_morale = -0.1
+		transport_weight = 5
+		combat_width = 2
+	}
+	airborne_engineer_bat = {
+		fort = {
+			attack = 0.2
+			defence = 0.1
+		}
+		max_strength = 1
+		officers = 25
+		supply_consumption = 0.05
+		build_cost_ic = 0.275
+		build_cost_manpower = 0.075
+		transport_weight = 5
+		combat_width = 2
+	}
+	ss_airborne_engineer_bat = {
+		fort = {
+			attack = 0.2
+			defence = 0.1
+		}
+		max_strength = 1
+		officers = 25
+		supply_consumption = 0.05
+		build_cost_ic = 0.275
+		build_cost_manpower = 0.075
+		transport_weight = 5
+		combat_width = 2
+	}
+	motorized_engineer_brigade = {
+		river = {
+			attack = 0.1
+			movement = 0.1
+		}
+		fort = {
+			attack = 0.1
+			defence = 0.1
+		}
+		max_strength = 2
+		officers = 25
+		supply_consumption = 0.075
+		fuel_consumption = 0.125
+		build_cost_ic = 0.6
+		build_cost_manpower = 0.15
+		default_morale = -0.1
+		transport_weight = 6
+		combat_width = 2
+	}
+	armored_engineer_brigade = {
+		river = {
+			attack = 0.1
+			movement = 0.1
+		}
+		fort = {
+			attack = 0.1
+			defence = 0.1
+		}
+		max_strength = 2
+		officers = 40
+		supply_consumption = 0.1
+		fuel_consumption = 0.2
+		build_cost_ic = 0.825
+		build_cost_manpower = 0.2
+		default_morale = -0.1
+		transport_weight = 7.5
+		combat_width = 3
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 5
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+
+SS_guards_infantry_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+SS_guards_airborne_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+
+SS_guards_mountain_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+
+SS_guards_mobile_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = mobile_theory
+	difficulty = 5
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+SS_guards_armor_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = automotive_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+SS_guards_recon_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		has_country_flag = SS_Waffen_creation
+		or = {
+			has_country_flag = ss_starting
+			has_country_flag = ss_ahistorical
+		}
+		OR = {
+			and = {
+				SS_guards_recon_increase = 0
+				not = {	SS_guards_recon_increase = 1 }
+			}
+			and = {
+				SS_guards_recon_increase = 1
+				not = {	SS_guards_recon_increase = 2 }
+			}
+			and = {
+				SS_guards_recon_increase = 2
+				not = {	SS_guards_recon_increase = 3 }
+			}
+			and = {
+				SS_guards_recon_decrease = 1
+				not = {	SS_guards_recon_increase = 4 }
+			}
+			and = {
+				SS_guards_recon_decrease = 2
+				not = {	SS_guards_recon_increase = 5 }
+			}
+			and = {
+				SS_guards_recon_decrease = 3
+				not = {	SS_guards_recon_increase = 6 }
+			}
+		}
+	}
+	recon_unit_type = 0.005
+	ss_Recon_cavalry_brigade = {
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.05
+		build_cost_ic = 0.065
+		build_cost_manpower = 0.025
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 1
+	}
+	ss_motorcycle_recon_brigade = {
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.015
+		fuel_consumption = 0.007
+		build_cost_ic = 0.1
+		build_cost_manpower = 0.06
+		default_morale = -0.1
+		transport_weight = 2
+		combat_width = 1
+	}
+	ss_armored_car_brigade = {
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.04
+		fuel_consumption = 0.04
+		build_cost_ic = 0.175
+		build_cost_manpower = 0.06
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 1
+	}
+	ss_light_armor_recon = {
+		max_strength = 2
+		officers = 12
+		supply_consumption = 0.08
+		fuel_consumption = 0.2
+		build_cost_ic = 0.7
+		build_cost_manpower = 0.15
+		default_morale = -0.1
+		transport_weight = 2.6
+		combat_width = 6
+	}
+	change = no
+	on_completion = mobile_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+SS_guards_artillery_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+		OR = {
+			and = {
+				SS_guards_artillery_increase = 0
+				not = {	SS_guards_artillery_increase = 1 }
+			}
+			and = {
+				SS_guards_artillery_increase = 1
+				not = {	SS_guards_artillery_increase = 2 }
+			}
+			and = {
+				SS_guards_artillery_increase = 2
+				not = {	SS_guards_artillery_increase = 3 }
+			}
+			and = {
+				SS_guards_artillery_decrease = 1
+				not = {	SS_guards_artillery_increase = 4 }
+			}
+			and = {
+				SS_guards_artillery_decrease = 2
+				not = {	SS_guards_artillery_increase = 5 }
+			}
+			and = {
+				SS_guards_artillery_decrease = 3
+				not = {	SS_guards_artillery_increase = 6 }
+			}
+		}
+	}
+	ss_artillery_brigade = {
+		defensiveness = -2
+		toughness = -1.5
+		soft_attack = 3
+		hard_attack = 1
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.15
+		build_cost_ic = 0.4
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 8
+		combat_width = 20
+	}
+	ss_medium_artillery_brigade = {
+		defensiveness = -1.5
+		toughness = -1
+		soft_attack = 3.5
+		hard_attack = 1
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.3
+		build_cost_ic = 0.9
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 10
+		combat_width = 20
+	}
+	ss_motorized_medium_artillery_brigade = {
+		defensiveness = -2
+		toughness = -1.5
+		soft_attack = 3
+		hard_attack = 1
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.15
+		build_cost_ic = 0.4
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 8
+		combat_width = 20
+	}
+	ss_heavy_artillery_brigade = {
+		defensiveness = -1
+		toughness = -0.5
+		soft_attack = 4
+		hard_attack = 1
+		max_strength = 5
+		officers = 30
+		supply_consumption = 0.8
+		build_cost_ic = 0.55
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 15
+		combat_width = 20
+	}
+	ss_sp_artillery_brigade = {
+		defensiveness = -2
+		toughness = -2
+		soft_attack = 4
+		hard_attack = 1
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.3
+		fuel_consumption = 0.45
+		build_cost_ic = 1.4
+		build_cost_manpower = 0.45
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 15
+	}
+	ss_rocket_artillery_brigade = {
+		defensiveness = -2
+		toughness = -1.5
+		soft_attack = 2
+		max_strength = 5
+		officers = 15
+		supply_consumption = 0.3
+		build_cost_ic = 0.35
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 7
+		combat_width = 7
+	}
+	ss_sp_rct_artillery_brigade = {
+		defensiveness = -2
+		toughness = -2
+		soft_attack = 3
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.5
+		fuel_consumption = 0.2
+		build_cost_ic = 1.2
+		build_cost_manpower = 0.45
+		default_morale = -0.1
+		transport_weight = 10
+		combat_width = 15
+	}
+	ss_pack_artillery_brigade = {
+		defensiveness = -1
+		toughness = -1
+		soft_attack = 2
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.08
+		build_cost_ic = 0.4
+		build_cost_manpower = 0.6
+		default_morale = -0.1
+		transport_weight = 3
+		combat_width = 10
+	}
+	guard_sp_rct_artillery_brigade = {
+		defensiveness = -2
+		toughness = -2
+		soft_attack = 3
+		max_strength = 5
+		officers = 20
+		supply_consumption = 0.5
+		fuel_consumption = 0.2
+		build_cost_ic = 1.2
+		build_cost_manpower = 0.45
+		default_morale = -0.1
+		transport_weight = 10
+		combat_width = 15
+	}
+	change = no
+	on_completion = artillery_theory
+	difficulty = 3
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+SS_guards_armorsupport_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+		OR = {
+			and = {
+				SS_guards_armorsupport_increase = 0
+				not = {	SS_guards_armorsupport_increase = 1 }
+			}
+			and = {
+				SS_guards_armorsupport_increase = 1
+				not = {	SS_guards_armorsupport_increase = 2 }
+			}
+			and = {
+				SS_guards_armorsupport_increase = 2
+				not = {	SS_guards_armorsupport_increase = 3 }
+			}
+			and = {
+				SS_guards_armorsupport_decrease = 1
+				not = {	SS_guards_armorsupport_increase = 4 }
+			}
+			and = {
+				SS_guards_armorsupport_decrease = 2
+				not = {	SS_guards_armorsupport_increase = 5 }
+			}
+			and = {
+				SS_guards_armorsupport_decrease = 3
+				not = {	SS_guards_armorsupport_increase = 6 }
+			}
+		}
+	}
+	ss_light_tank_destroyer_brigade = {
+		softness = -0.05
+		max_strength = 1
+		officers = 16
+		supply_consumption = 0.06
+		fuel_consumption = 0.14
+		build_cost_ic = 0.95
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 5
+		combat_width = 2
+	}
+	ss_tank_destroyer_brigade = {
+		softness = -0.05
+		max_strength = 1
+		officers = 16
+		supply_consumption = 0.25
+		fuel_consumption = 0.35
+		build_cost_ic = 1.45
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 6
+		combat_width = 2
+	}
+	ss_light_armor_bat = {
+		softness = -0.05
+		max_strength = 1
+		officers = 9
+		supply_consumption = 0.07
+		fuel_consumption = 0.1
+		build_cost_ic = 0.675
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 3
+	}
+	ss_armor_bat = {
+		softness = -0.05
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.09
+		fuel_consumption = 0.25
+		build_cost_ic = 1.125
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 3
+		combat_width = 6
+	}
+	guard_armor_bat = {
+		softness = -0.05
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.09
+		fuel_consumption = 0.25
+		build_cost_ic = 1.125
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 3
+		combat_width = 6
+	}
+	change = no
+	on_completion = automotive_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+SS_guards_aa_at_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		has_country_flag = SS_Waffen_creation
+		or = {
+			has_country_flag = ss_starting
+			has_country_flag = ss_ahistorical
+		}
+		OR = {
+			and = {
+				SS_guards_aa_at_increase = 0
+				not = {	SS_guards_aa_at_increase = 1 }
+			}
+			and = {
+				SS_guards_aa_at_increase = 1
+				not = {	SS_guards_aa_at_increase = 2 }
+			}
+			and = {
+				SS_guards_aa_at_increase = 2
+				not = {	SS_guards_aa_at_increase = 3 }
+			}
+			and = {
+				SS_guards_aa_at_decrease = 1
+				not = {	SS_guards_aa_at_increase = 4 }
+			}
+			and = {
+				SS_guards_aa_at_decrease = 2
+				not = {	SS_guards_aa_at_increase = 5 }
+			}
+			and = {
+				SS_guards_aa_at_decrease = 3
+				not = {	SS_guards_aa_at_increase = 6 }
+			}
+		}
+	}
+	ss_anti_air_brigade = {
+		air_attack = 4
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.1
+		build_cost_ic = 0.2
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 5
+		combat_width = 1
+	}
+	ss_heavy_anti_air_brigade = {
+		air_attack = 4
+		max_strength = 2
+		officers = 15
+		supply_consumption = 0.075
+		fuel_consumption = 0.01
+		build_cost_ic = 0.55
+		build_cost_manpower = 0.15
+		default_morale = -0.1
+		transport_weight = 4.4
+		combat_width = 6
+	}
+	ss_sp_anti_air_brigade = {
+		air_attack = 6
+		max_strength = 1
+		officers = 11
+		supply_consumption = 0.05
+		fuel_consumption = 0.06
+		build_cost_ic = 0.45
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 3
+		combat_width = 4
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		air_attack = 4
+		max_strength = 1
+		officers = 13
+		supply_consumption = 0.05
+		fuel_consumption = 0.07
+		build_cost_ic = 0.55
+		build_cost_manpower = 0.05
+		default_morale = -0.1
+		transport_weight = 4
+		combat_width = 4
+	}
+	ss_anti_tank_brigade = {
+		hard_attack	= 4
+		max_strength = 1
+		officers = 7
+		supply_consumption = 0.05
+		build_cost_ic = 0.1
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 2.5
+		combat_width = 1.5
+	}
+	ss_heavy_anti_tank_brigade = {
+		hard_attack	= 5
+		max_strength = 1
+		officers = 10
+		supply_consumption = 0.05
+		fuel_consumption = 0.01
+		build_cost_ic = 0.35
+		build_cost_manpower = 0.07
+		default_morale = -0.1
+		transport_weight = 3
+		combat_width = 2
+	}
+	change = no
+	on_completion = artillery_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+SS_guards_engineers_increase = {
+	allow = {
+		has_country_flag = BlackICE
+		has_country_flag = SS_Waffen_creation
+		or = {
+			has_country_flag = ss_starting
+			has_country_flag = ss_ahistorical
+		}
+		OR = {
+			and = {
+				SS_guards_engineers_increase = 0
+				not = {	SS_guards_engineers_increase = 1 }
+			}
+			and = {
+				SS_guards_engineers_increase = 1
+				not = {	SS_guards_engineers_increase = 2 }
+			}
+			and = {
+				SS_guards_engineers_increase = 2
+				not = {	SS_guards_engineers_increase = 3 }
+			}
+			and = {
+				SS_guards_engineers_decrease = 1
+				not = {	SS_guards_engineers_increase = 4 }
+			}
+			and = {
+				SS_guards_engineers_decrease = 2
+				not = {	SS_guards_engineers_increase = 5 }
+			}
+			and = {
+				SS_guards_engineers_decrease = 3
+				not = {	SS_guards_engineers_increase = 6 }
+			}
+		}
+	}
+	ss_engineer_brigade = {
+		river = {
+			attack = 0.1
+			movement = 0.1
+		}
+		fort = {
+			attack = 0.1
+			defence = 0.1
+		}
+		max_strength = 2
+		officers = 25
+		supply_consumption = 0.05
+		build_cost_ic = 0.34
+		build_cost_manpower = 0.15
+		default_morale = -0.1
+		transport_weight = 5
+		combat_width = 2
+	}
+	ss_motorized_engineer_brigade = {
+		river = {
+			attack = 0.1
+			movement = 0.1
+		}
+		fort = {
+			attack = 0.1
+			defence = 0.1
+		}
+		max_strength = 2
+		officers = 25
+		supply_consumption = 0.075
+		fuel_consumption = 0.125
+		build_cost_ic = 0.6
+		build_cost_manpower = 0.15
+		default_morale = -0.1
+		transport_weight = 6
+		combat_width = 2
+	}
+	ss_armored_engineer_brigade = {
+		river = {
+			attack = 0.1
+			movement = 0.1
+		}
+		fort = {
+			attack = 0.1
+			defence = 0.1
+		}
+		max_strength = 2
+		officers = 40
+		supply_consumption = 0.1
+		fuel_consumption = 0.2
+		build_cost_ic = 0.825
+		build_cost_manpower = 0.2
+		default_morale = -0.1
+		transport_weight = 7.5
+		combat_width = 3
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 5
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 6
+	stealable = no
+	can_upgrade = yes
+	folder = division_increase_folder
+}
+
+infantry_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+airborne_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+marine_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+
+mountain_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+
+mobile_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	change = no
+	on_completion = mobile_theory
+	difficulty = 5
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+armor_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	change = no
+	on_completion = automotive_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+recon_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	recon_unit_type = -0.01
+	Recon_cavalry_brigade = {
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.05
+		build_cost_ic = -0.065
+		build_cost_manpower = -0.025
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -1
+	}
+	motorcycle_recon_brigade = {
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.015
+		fuel_consumption = -0.007
+		build_cost_ic = -0.1
+		build_cost_manpower = -0.06
+		default_morale = 0.1
+		transport_weight = -2
+		combat_width = -1
+	}
+	armored_car_brigade = {
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.04
+		fuel_consumption = -0.04
+		build_cost_ic = -0.175
+		build_cost_manpower = -0.06
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -1
+	}
+	light_armor_recon = {
+		max_strength = -2
+		officers = -12
+		supply_consumption = -0.08
+		fuel_consumption = -0.2
+		build_cost_ic = -0.7
+		build_cost_manpower = -0.15
+		default_morale = 0.1
+		transport_weight = -2.6
+		combat_width = -6
+	}
+	change = no
+	on_completion = mobile_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+artillery_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		not = {
+			tremendous_firepower_dev = 1
+		}
+	}
+	artillery_brigade = {
+		defensiveness = 2
+		toughness = 1.5
+		soft_attack = -3
+		hard_attack = -1
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.15
+		build_cost_ic = -0.4
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -8
+		combat_width = -20
+	}
+	medium_artillery_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = -3.5
+		hard_attack = -1
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.3
+		build_cost_ic = -0.9
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -10
+		combat_width = -20
+	}
+	motorized_medium_artillery_brigade = {
+		defensiveness = 2
+		toughness = 1.5
+		soft_attack = -3
+		hard_attack = -1
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.15
+		build_cost_ic = -0.4
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -8
+		combat_width = -20
+	}
+	heavy_artillery_brigade = {
+		defensiveness = 1
+		toughness = 0.5
+		soft_attack = -4
+		hard_attack = -1
+		max_strength = -5
+		officers = -30
+		supply_consumption = -0.8
+		build_cost_ic = -1.1
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -15
+		combat_width = -20
+	}
+	sp_artillery_brigade = {
+		defensiveness = 2
+		toughness = 2
+		soft_attack = -4
+		hard_attack = -1
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.3
+		fuel_consumption = -0.45
+		build_cost_ic = -1.4
+		build_cost_manpower = -0.45
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -15
+	}
+	rocket_artillery_brigade = {
+		defensiveness = 2
+		toughness = 1.5
+		soft_attack = -2
+		max_strength = -5
+		officers = -15
+		supply_consumption = -0.3
+		build_cost_ic = -0.35
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -7
+		combat_width = -7
+	}
+	sp_rct_artillery_brigade = {
+		defensiveness = 2
+		toughness = 2
+		soft_attack = -3
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.5
+		fuel_consumption = -0.2
+		build_cost_ic = -1.2
+		build_cost_manpower = -0.45
+		default_morale = 0.1
+		transport_weight = -10
+		combat_width = -15
+	}
+	pack_artillery_brigade = {
+		defensiveness = 1
+		toughness = 1
+		soft_attack = -2
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.08
+		build_cost_ic = -0.4
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -3
+		combat_width = -10
+	}
+	change = no
+	on_completion = artillery_theory
+	difficulty = 3
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+armorsupport_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	amph_armour_brigade = {
+		softness = 0.05
+		max_strength = -2
+		officers = -20
+		supply_consumption = -0.1
+		fuel_consumption = -0.15
+		build_cost_ic = -1.35
+		build_cost_manpower = -0.4
+		default_morale = 0.1
+		transport_weight = -4
+		combat_width = -2
+	}
+	assault_gun_brigade = {
+		softness = 0.05
+		max_strength = -1
+		officers = -25
+		supply_consumption = -0.08
+		fuel_consumption = -0.25
+		build_cost_ic = -1.3
+		build_cost_manpower = -0.075
+		default_morale = 0.1
+		transport_weight = -5.5
+		combat_width = -2
+	}
+	ss_assault_gun_brigade = {
+		softness = 0.05
+		max_strength = -1
+		officers = -25
+		supply_consumption = -0.08
+		fuel_consumption = -0.25
+		build_cost_ic = -1.3
+		build_cost_manpower = -0.075
+		default_morale = 0.1
+		transport_weight = -5.5
+		combat_width = -2
+	}
+	heavy_assault_gun_brigade = {
+		softness = 0.1
+		max_strength = -1
+		officers = -25
+		supply_consumption = -0.3
+		fuel_consumption = -0.7
+		build_cost_ic = -3
+		build_cost_manpower = -0.075
+		default_morale = 0.1
+		transport_weight = -12.5
+		combat_width = -2
+	}
+	ss_heavy_assault_gun_brigade = {
+		softness = 0.1
+		max_strength = -1
+		officers = -25
+		supply_consumption = -0.3
+		fuel_consumption = -0.7
+		build_cost_ic = -3
+		build_cost_manpower = -0.075
+		default_morale = 0.1
+		transport_weight = -12.5
+		combat_width = -2
+	}
+	tank_destroyer_brigade = {
+		softness = 0.05
+		max_strength = -1
+		officers = -16
+		supply_consumption = -0.06
+		fuel_consumption = -0.14
+		build_cost_ic = -0.95
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -5
+		combat_width = -2
+	}
+	medium_tank_destroyer_brigade = {
+		softness = 0.05
+		max_strength = -1
+		officers = -16
+		supply_consumption = -0.25
+		fuel_consumption = -0.35
+		build_cost_ic = -1.45
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -6
+		combat_width = -2
+	}
+	heavy_tank_destroyer_brigade = {
+		softness = 0.1
+		max_strength = -1
+		officers = -20
+		supply_consumption = -0.25
+		fuel_consumption = -0.5
+		build_cost_ic = -2.375
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -10
+		combat_width = -2
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		softness = 0.1
+		max_strength = -1
+		officers = -20
+		supply_consumption = -0.25
+		fuel_consumption = -0.5
+		build_cost_ic = -2.375
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -10
+		combat_width = -2
+	}
+	armor_bat = {
+		softness = 0.05
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.09
+		fuel_consumption = -0.25
+		build_cost_ic = -1.125
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -3
+		combat_width = -6
+	}
+	light_armor_bat = {
+		softness = 0.05
+		max_strength = -1
+		officers = -9
+		supply_consumption = -0.07
+		fuel_consumption = -0.1
+		build_cost_ic = -0.675
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -3
+	}
+	change = no
+	on_completion = automotive_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+aa_at_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	anti_air_brigade = {
+		air_attack = -4
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.1
+		build_cost_ic = -0.2
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -5
+		combat_width = -1
+	}
+	towed_anti_air_brigade = {
+		air_attack = -4
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.1
+		build_cost_ic = -0.2
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -5
+		combat_width = -1
+	}
+	heavy_anti_air_brigade = {
+		air_attack = -4
+		max_strength = -2
+		officers = -15
+		supply_consumption = -0.075
+		fuel_consumption = -0.01
+		build_cost_ic = -0.55
+		build_cost_manpower = -0.15
+		default_morale = 0.1
+		transport_weight = -4.4
+		combat_width = -6
+	}
+	sp_anti_air_brigade = {
+		air_attack = -6
+		max_strength = -1
+		officers = -11
+		supply_consumption = -0.05
+		fuel_consumption = -0.06
+		build_cost_ic = -0.45
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -3
+		combat_width = -4
+	}
+	sp_heavy_anti_air_brigade = {
+		air_attack = -4
+		max_strength = -1
+		officers = -13
+		supply_consumption = -0.05
+		fuel_consumption = -0.07
+		build_cost_ic = -0.55
+		build_cost_manpower = -0.05
+		default_morale = 0.1
+		transport_weight = -4
+		combat_width = -4
+	}
+	# 1/4 #
+	anti_tank_brigade = {
+		hard_attack	= -4
+		max_strength = -1
+		officers = -7
+		supply_consumption = -0.05
+		build_cost_ic = -0.1
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -1.5
+	}
+	towed_anti_tank_brigade = {
+		hard_attack	= -4
+		max_strength = -1
+		officers = -7
+		supply_consumption = -0.05
+		build_cost_ic = -0.1
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -1.5
+	}
+	heavy_anti_tank_brigade = {
+		hard_attack	= -5
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.05
+		fuel_consumption = -0.01
+		build_cost_ic = -0.35
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -3
+		combat_width = -2
+	}
+	change = no
+	on_completion = artillery_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	folder = division_decrease_folder
+}
+
+engineers_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+	}
+	engineer_brigade = {
+		river = {
+			attack = -0.1
+			movement = -0.1
+		}
+		fort = {
+			attack = -0.1
+			defence = -0.1
+		}
+		max_strength = -2
+		officers = -25
+		supply_consumption = -0.05
+		build_cost_ic = -0.337
+		build_cost_manpower = -0.15
+		default_morale = 0.1
+		transport_weight = -5
+		combat_width = -1
+	}
+	airborne_engineer_bat = {
+		fort = {
+			attack = -0.2
+			defence = -0.1
+		}
+		max_strength = -1
+		officers = -25
+		supply_consumption = -0.05
+		build_cost_ic = -0.275
+		build_cost_manpower = -0.075
+		transport_weight = -5
+		combat_width = -1
+	}
+	ss_airborne_engineer_bat = {
+		fort = {
+			attack = -0.2
+			defence = -0.1
+		}
+		max_strength = -1
+		officers = -25
+		supply_consumption = -0.05
+		build_cost_ic = -0.275
+		build_cost_manpower = -0.075
+		transport_weight = -5
+		combat_width = -1
+	}
+	motorized_engineer_brigade = {
+		river = {
+			attack = -0.1
+			movement = -0.1
+		}
+		fort = {
+			attack = -0.1
+			defence = -0.1
+		}
+		max_strength = -2
+		officers = -25
+		supply_consumption = -0.075
+		fuel_consumption = -0.125
+		build_cost_ic = -0.6
+		build_cost_manpower = -0.15
+		default_morale = 0.1
+		transport_weight = -6
+		combat_width = -2
+	}
+	armored_engineer_brigade = {
+		river = {
+			attack = -0.1
+			movement = -0.1
+		}
+		fort = {
+			attack = -0.1
+			defence = -0.1
+		}
+		max_strength = -2
+		officers = -40
+		supply_consumption = -0.1
+		fuel_consumption = -0.2
+		build_cost_ic = -0.825
+		build_cost_manpower = -0.2
+		default_morale = 0.1
+		transport_weight = -7.5
+		combat_width = -3
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 5
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+
+SS_guards_infantry_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+SS_guards_airborne_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+
+SS_guards_mountain_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+
+SS_guards_mobile_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = mobile_theory
+	difficulty = 5
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+SS_guards_armor_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	change = no
+	on_completion = automotive_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 1
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+SS_guards_recon_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		has_country_flag = SS_Waffen_creation
+		not = { has_country_flag = no_SS }
+	}
+	recon_unit_type = -0.005
+	ss_Recon_cavalry_brigade = {
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.05
+		build_cost_ic = -0.065
+		build_cost_manpower = -0.025
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -1
+	}
+	ss_motorcycle_recon_brigade = {
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.015
+		fuel_consumption = -0.007
+		build_cost_ic = -0.1
+		build_cost_manpower = -0.06
+		default_morale = 0.1
+		transport_weight = -2
+		combat_width = -1
+	}
+	ss_armored_car_brigade = {
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.04
+		fuel_consumption = -0.04
+		build_cost_ic = -0.175
+		build_cost_manpower = -0.06
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -1
+	}
+	ss_light_armor_recon = {
+		max_strength = -2
+		officers = -12
+		supply_consumption = -0.08
+		fuel_consumption = -0.2
+		build_cost_ic = -0.7
+		build_cost_manpower = -0.15
+		default_morale = 0.1
+		transport_weight = -2.6
+		combat_width = -6
+	}
+	change = no
+	on_completion = mobile_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+SS_guards_artillery_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+		not = {
+			tremendous_firepower_dev = 1
+		}
+	}
+	ss_artillery_brigade = {
+		defensiveness = 2
+		toughness = 1.5
+		soft_attack = -3
+		hard_attack = -1
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.15
+		build_cost_ic = -0.4
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -8
+		combat_width = -20
+	}
+	ss_medium_artillery_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = -3.5
+		hard_attack = -1
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.3
+		build_cost_ic = -0.9
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -10
+		combat_width = -20
+	}
+	ss_motorized_medium_artillery_brigade = {
+		defensiveness = 2
+		toughness = 1.5
+		soft_attack = -3
+		hard_attack = -1
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.15
+		build_cost_ic = -0.4
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -8
+		combat_width = -20
+	}
+	ss_heavy_artillery_brigade = {
+		defensiveness = 1
+		toughness = 0.5
+		soft_attack = -4
+		hard_attack = -1
+		max_strength = -5
+		officers = -30
+		supply_consumption = -0.8
+		build_cost_ic = -1.1
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -15
+		combat_width = -20
+	}
+	ss_sp_artillery_brigade = {
+		defensiveness = 2
+		toughness = 2
+		soft_attack = -4
+		hard_attack = -1
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.3
+		fuel_consumption = -0.45
+		build_cost_ic = -1.4
+		build_cost_manpower = -0.45
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -15
+	}
+	ss_rocket_artillery_brigade = {
+		defensiveness = 2
+		toughness = 1.5
+		soft_attack = -2
+		max_strength = -5
+		officers = -15
+		supply_consumption = -0.3
+		build_cost_ic = -0.35
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -7
+		combat_width = -7
+	}
+	ss_sp_rct_artillery_brigade = {
+		defensiveness = 2
+		toughness = 2
+		soft_attack = -3
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.5
+		fuel_consumption = -0.2
+		build_cost_ic = -1.2
+		build_cost_manpower = -0.45
+		default_morale = 0.1
+		transport_weight = -10
+		combat_width = -15
+	}
+	ss_pack_artillery_brigade = {
+		defensiveness = 1
+		toughness = 1
+		soft_attack = -2
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.08
+		build_cost_ic = -0.4
+		build_cost_manpower = -0.6
+		default_morale = 0.1
+		transport_weight = -3
+		combat_width = -10
+	}
+	guard_sp_rct_artillery_brigade = {
+		defensiveness = 2
+		toughness = 2
+		soft_attack = -3
+		max_strength = -5
+		officers = -20
+		supply_consumption = -0.5
+		fuel_consumption = -0.2
+		build_cost_ic = -1.2
+		build_cost_manpower = -0.45
+		default_morale = 0.1
+		transport_weight = -10
+		combat_width = -15
+	}
+	change = no
+	on_completion = artillery_theory
+	difficulty = 3
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+SS_guards_armorsupport_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		or = {
+			and = {
+				has_country_flag = SS_Waffen_creation
+				or = {
+					has_country_flag = ss_starting
+					has_country_flag = ss_ahistorical
+				}
+			}
+			has_country_flag = sovietguards
+		}
+	}
+	ss_light_tank_destroyer_brigade = {
+		softness = 0.05
+		max_strength = -1
+		officers = -16
+		supply_consumption = -0.06
+		fuel_consumption = -0.14
+		build_cost_ic = -0.95
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -5
+		combat_width = -2
+	}
+	ss_tank_destroyer_brigade = {
+		softness = 0.05
+		max_strength = -1
+		officers = -16
+		supply_consumption = -0.25
+		fuel_consumption = -0.35
+		build_cost_ic = -1.45
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -6
+		combat_width = -2
+	}
+	ss_light_armor_bat = {
+		softness = 0.05
+		max_strength = -1
+		officers = -9
+		supply_consumption = -0.07
+		fuel_consumption = -0.1
+		build_cost_ic = -0.675
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -3
+	}
+	ss_armor_bat = {
+		softness = 0.05
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.09
+		fuel_consumption = -0.25
+		build_cost_ic = -1.125
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -3
+		combat_width = -6
+	}
+	guard_armor_bat = {
+		softness = 0.05
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.09
+		fuel_consumption = -0.25
+		build_cost_ic = -1.125
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -3
+		combat_width = -6
+	}
+	change = no
+	on_completion = automotive_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+SS_guards_aa_at_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		has_country_flag = SS_Waffen_creation
+		not = { has_country_flag = no_SS }
+	}
+	ss_anti_air_brigade = {
+		air_attack = -4
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.1
+		build_cost_ic = -0.2
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -5
+		combat_width = -1
+	}
+	ss_heavy_anti_air_brigade = {
+		air_attack = -4
+		max_strength = -2
+		officers = -15
+		supply_consumption = -0.075
+		fuel_consumption = -0.01
+		build_cost_ic = -0.55
+		build_cost_manpower = -0.15
+		default_morale = 0.1
+		transport_weight = -4.4
+		combat_width = -6
+	}
+	ss_sp_anti_air_brigade = {
+		air_attack = -6
+		max_strength = -1
+		officers = -11
+		supply_consumption = -0.05
+		fuel_consumption = -0.06
+		build_cost_ic = -0.45
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -3
+		combat_width = -4
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		air_attack = -4
+		max_strength = -1
+		officers = -13
+		supply_consumption = -0.05
+		fuel_consumption = -0.07
+		build_cost_ic = -0.55
+		build_cost_manpower = -0.05
+		default_morale = 0.1
+		transport_weight = -4
+		combat_width = -4
+	}
+	ss_anti_tank_brigade = {
+		hard_attack	= -4
+		max_strength = -1
+		officers = -7
+		supply_consumption = -0.05
+		build_cost_ic = -0.1
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -2.5
+		combat_width = -1.5
+	}
+	ss_heavy_anti_tank_brigade = {
+		hard_attack	= -5
+		max_strength = -1
+		officers = -10
+		supply_consumption = -0.05
+		fuel_consumption = -0.01
+		build_cost_ic = -0.35
+		build_cost_manpower = -0.07
+		default_morale = 0.1
+		transport_weight = -3
+		combat_width = -2
+	}
+	change = no
+	on_completion = artillery_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}
+SS_guards_engineers_decrease = {
+	allow = {
+		has_country_flag = BlackICE
+		has_country_flag = SS_Waffen_creation
+		not = { has_country_flag = no_SS }
+	}
+	ss_engineer_brigade = {
+		river = {
+			attack = -0.1
+			movement = -0.1
+		}
+		fort = {
+			attack = -0.1
+			defence = -0.1
+		}
+		max_strength = -2
+		officers = -25
+		supply_consumption = -0.05
+		build_cost_ic = -0.337
+		build_cost_manpower = -0.15
+		default_morale = 0.1
+		transport_weight = -5
+		combat_width = -1
+	}
+	ss_motorized_engineer_brigade = {
+		river = {
+			attack = -0.1
+			movement = -0.1
+		}
+		fort = {
+			attack = -0.1
+			defence = -0.1
+		}
+		max_strength = -2
+		officers = -25
+		supply_consumption = -0.075
+		fuel_consumption = -0.125
+		build_cost_ic = -0.6
+		build_cost_manpower = -0.15
+		default_morale = 0.1
+		transport_weight = -6
+		combat_width = -2
+	}
+	ss_armored_engineer_brigade = {
+		river = {
+			attack = -0.1
+			movement = -0.1
+		}
+		fort = {
+			attack = -0.1
+			defence = -0.1
+		}
+		max_strength = -2
+		officers = -40
+		supply_consumption = -0.1
+		fuel_consumption = -0.2
+		build_cost_ic = -0.825
+		build_cost_manpower = -0.2
+		default_morale = 0.1
+		transport_weight = -7.5
+		combat_width = -3
+	}
+	change = no
+	on_completion = infantry_theory
+	difficulty = 5
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938
+	additional_offset = 1
+	max_level = 3
+	stealable = no
+	can_upgrade = yes
+	folder = division_decrease_folder
+}

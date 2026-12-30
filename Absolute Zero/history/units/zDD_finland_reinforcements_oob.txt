@@ -1,0 +1,282 @@
+division = {
+	name = "216. vuoristoalueiden Divisioona"
+	location = 739
+	is_reserve = no
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = ski_brigade name = "116th vuoristoalueiden Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "117th vuoristoalueiden Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = pack_artillery_brigade name = "117th vFA Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = armored_car_brigade name = "16th vuoristoalueiden Rgt." experience = 50 historical_model = 2}
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "19. vuoristoalueiden Divisioona"
+	location = 234
+	is_reserve = no
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = ski_brigade name = "125th vuoristoalueiden Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "126th vuoristoalueiden Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = pack_artillery_brigade name = "126th vFA Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = armored_car_brigade name = "19th vuoristoalueiden Rgt." experience = 50 historical_model = 2}
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "121. Divisioona"
+	location = 654
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "161st Infantry Rgt." historical_model = 4 }
+	regiment = { type = infantry_brigade name = "162nd Infantry Rgt." historical_model = 4 }
+	regiment = { type = artillery_brigade name = "121st FA Rgt." historical_model = 1 }
+	regiment = { type = anti_tank_brigade name = "101st AT Bn." historical_model = 3}
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "122. Divisioona"
+	location = 234
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "164th Infantry Rgt." historical_model = 4 }
+	regiment = { type = infantry_brigade name = "165th Infantry Rgt." historical_model = 4 }
+	regiment = { type = artillery_brigade name = "122nd FA Rgt." historical_model = 1 }
+	regiment = { type = anti_tank_brigade name = "21st AT Bn." historical_model = 3}
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "123. Divisioona"
+	location = 469
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "167th Infantry Rgt." historical_model = 4 }
+	regiment = { type = infantry_brigade name = "168th Infantry Rgt." historical_model = 4 }
+	regiment = { type = artillery_brigade name = "123rd FA Rgt." historical_model = 1 }
+	regiment = { type = anti_tank_brigade name = "31st AT Bn." historical_model = 3}
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division = {
+	name = "116. vuoristoalueiden Divisioona"
+	location = 739
+	is_reserve = no
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = ski_brigade name = "216th vuoristoalueiden Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "217th vuoristoalueiden Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = pack_artillery_brigade name = "217th vFA Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = armored_car_brigade name = "26th vuoristoalueiden Rgt." experience = 50 historical_model = 2}
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "119. vuoristoalueiden Divisioona"
+	location = 234
+	is_reserve = no
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = ski_brigade name = "225th vuoristoalueiden Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "226th vuoristoalueiden Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = pack_artillery_brigade name = "226th vFA Rgt." experience = 50 historical_model = 4 }
+	regiment = { type = armored_car_brigade name = "29th vuoristoalueiden Rgt." experience = 50 historical_model = 2}
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "221. Divisioona"
+	location = 654
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = light_infantry_brigade name = "261st Infantry Rgt." historical_model = 4 }
+	regiment = { type = anti_tank_brigade name = "41st AT Bn." historical_model = 3}
+	regiment = { type = artillery_brigade name = "262 FA Rgt." historical_model = 2 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "222. Divisioona"
+	location = 234
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = light_infantry_brigade name = "264th Infantry Rgt." historical_model = 4 }
+	regiment = { type = anti_tank_brigade name = "51st AT Bn." historical_model = 3}
+	regiment = { type = artillery_brigade name = "265th FA Rgt." historical_model = 2 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "223. Divisioona"
+	location = 469
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = light_infantry_brigade name = "267th Infantry Rgt." historical_model = 4 }
+	regiment = { type = anti_tank_brigade name = "61st AT Bn." historical_model = 3}
+	regiment = { type = artillery_brigade name = "268th FA Rgt." historical_model = 4 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division = {
+	name = "Erilliset Pataljoonat 18-19"
+	location = 252
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = ski_brigade name = "Erilliset Pataljoonat 18-19" historical_model = 4 experience = 45 }
+	regiment = { type = commando_brigade name = "4. Erilliset Pataljoona" historical_model = 2 }
+}
+division = {
+	name = "RT8"
+	location = 252
+	is_reserve = no
+	regiment = { type = garrison_brigade name = "RT8" historical_model = 4 }
+	regiment = { type = anti_tank_brigade name = "81st AT Bn." historical_model = 3}
+	regiment = { type = heavy_artillery_brigade name = "RT8" historical_model = 2 }
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}
+division= {
+	name = "Reserve. Divisioona"
+	location = 739
+	is_reserve = yes
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = infantry_brigade name = "reserve Infantry Rgt." historical_model = 0 }
+	regiment = { type = anti_tank_brigade name = "reserve AT Bn." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "Reserve FA Rgt." historical_model = 0 }
+	regiment = { type = SOV_horse_transport name = "" historical_model = 8}
+}

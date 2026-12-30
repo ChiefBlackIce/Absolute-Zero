@@ -1,0 +1,10 @@
+owner = ENG
+controller = ENG
+add_core = ENG
+add_core = IND
+terrain = urban
+points = 2
+industry = 1
+anti_air = 1
+infra = 6
+manpower = 2.00

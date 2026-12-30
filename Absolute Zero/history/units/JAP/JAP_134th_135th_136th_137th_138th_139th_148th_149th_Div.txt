@@ -1,0 +1,100 @@
+division = {
+	name = "Dai-134 Shidan 'Jewel'"
+	location = 4685 #Jiamusi
+	regiment = { type = jap_onehundredthirtyfourth_id name = "Dai-134 Shidan 'Jewel' Shireibu" historical_model = 1 experience = 30 }
+	regiment = { type = infantry_brigade name = "365 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "366 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "367 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = mixed_support_brigade name = "Dai-134 Konsei Ryodan" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = artillery_brigade name = "Dai-134 Yahohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = engineer_brigade name = "Dai-134 Kohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = horse_transport name = "Dai-134 Shichoheitai" historical_model = 5 experience = 30 }
+}
+division = {
+	name = "Dai-135 Shidan 'Cordiality'"
+	location = 4685 #Mudanjiang
+	regiment = { type = jap_onehundredthirtyfifth_id name = "Dai-135 Shidan 'Cordiality' Shireibu" historical_model = 1 experience = 30 }
+	regiment = { type = infantry_brigade name = "368 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "369 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "370 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = garrison_brigade name = "Dai-15 Kokkyo Shubitai Hoheitai" historical_model = 4 strength = 50 experience = 30 }
+	regiment = { type = mixed_support_brigade name = "Dai-135 Konsei Ryodan" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = heavy_artillery_brigade name = "Juhohei Rentai" historical_model = 2 strength = 50 experience = 30 }
+	regiment = { type = engineer_brigade name = "Dai-135 Kohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = horse_transport name = "Dai-135 Shichoheitai" historical_model = 5 experience = 30 }
+}
+division = {
+	name = "Dai-136 Shidan 'Invincible'"
+	location = 4685 #Benxi
+	regiment = { type = jap_onehundredthirtysixth_id name = "Dai-136 Shidan 'Invincible' Shireibu" historical_model = 1 experience = 30 }
+	regiment = { type = infantry_brigade name = "371 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "372 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "373 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = mixed_support_brigade name = "Dai-136 Konsei Ryodan" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = artillery_brigade name = "Dai-136 Yahohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = engineer_brigade name = "Dai-136 Kohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = horse_transport name = "Dai-136 Shichoheitai" historical_model = 5 experience = 30 }
+}
+division = {
+	name = "Dai-137 Shidan 'Fuyoku'"
+	leader = 101022 #Akiyama, Yoshimichi
+	location = 4685 #Hamhung
+	regiment = { type = jap_onehundredthirtyseventh_id name = "Dai-137 Shidan 'Invincible' Shireibu" historical_model = 1 experience = 30 }
+	regiment = { type = infantry_brigade name = "374 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "375 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "376 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = mixed_support_brigade name = "Dai-137 Konsei Ryodan" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = artillery_brigade name = "Dai-137 Yahohei Rentai" historical_model = 3 strength = 0 experience = 30 } #No guns when division formed
+	regiment = { type = engineer_brigade name = "Dai-137 Kohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = horse_transport name = "Dai-137 Shichoheitai" historical_model = 5 }
+}
+division = {
+	name = "Dai-138 Shidan 'Immovable'"
+	location = 4685 #Jilin
+	regiment = { type = jap_onehundredthirtyeighth_id name = "Dai-138 Shidan 'Immovable' Shireibu" historical_model = 1 experience = 30 }
+	regiment = { type = infantry_brigade name = "377 Hohei Rentai" historical_model = 5 strength = 10 experience = 40 }
+	regiment = { type = infantry_brigade name = "378 Hohei Rentai" historical_model = 5 strength = 10 experience = 40 }
+	regiment = { type = infantry_brigade name = "379 Hohei Rentai" historical_model = 5 strength = 10 experience = 40 } #Lack of weapons
+	regiment = { type = mixed_support_brigade name = "Dai-138 Konsei Ryodan" historical_model = 3 strength = 10 experience = 40 } #Lack of weapons
+	regiment = { type = artillery_brigade name = "Dai-138 Yahohei Rentai" historical_model = 3 strength = 0 experience = 40 } #No guns when division formed
+	regiment = { type = engineer_brigade name = "Dai-138 Kohei Rentai" historical_model = 3 strength = 50 experience = 40 }
+	regiment = { type = horse_transport name = "Dai-138 Shichoheitai" historical_model = 5 experience = 30 }
+}
+division = {
+	name = "Dai-139 Shidan 'Formidable'"
+	leader = 101933 #Tominaga, Kyoji
+	location = 4685 #Dunhua
+	regiment = { type = jap_onehundredthirtyninth_id name = "Dai-139 Shidan 'Formidable' Shireibu" historical_model = 1 experience = 30 }
+	regiment = { type = infantry_brigade name = "380 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "381 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "382 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = mixed_support_brigade name = "Dai-139 Konsei Ryodan" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = artillery_brigade name = "Dai-139 Yahohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = engineer_brigade name = "Dai-139 Kohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = horse_transport name = "Dai-139 Shichoheitai" historical_model = 5 experience = 30 }
+}
+division = {
+	name = "Dai-148 Shidan 'Fugaku'"
+	leader = 101826 #Suemitsu, Motohiro
+	location = 4685 #Changchun
+	regiment = { type = jap_onehundredfortyeighth_id name = "Dai-148 Shidan 'Fugaku' Shireibu" historical_model = 1 experience = 30 }
+	regiment = { type = infantry_brigade name = "383 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "384 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "385 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = mixed_support_brigade name = "Dai-148 Konsei Ryodan" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = artillery_brigade name = "Dai-148 Yahohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = engineer_brigade name = "Dai-148 Kohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = horse_transport name = "Dai-148 Shichoheitai" historical_model = 5 experience = 30 }
+}
+division = {
+	name = "Dai-149 Shidan 'Inflexible'"
+	location = 4685 #Qiqihar
+	regiment = { type = jap_onehundredfortyninth_id name = "Dai-149 Shidan 'Inflexible' Shireibu" historical_model = 1 experience = 30 }
+	regiment = { type = infantry_brigade name = "274 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "386 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "387 Hohei Rentai" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = mixed_support_brigade name = "Dai-149 Konsei Ryodan" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = artillery_brigade name = "Dai-149 Yahohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = engineer_brigade name = "Dai-149 Kohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = horse_transport name = "Dai-149 Shichoheitai" historical_model = 5 experience = 30 }
+}

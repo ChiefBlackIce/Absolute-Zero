@@ -1,0 +1,14 @@
+division= {
+	name = "§Y227. Infanterie-Division 'Rheinisch-Westfälische'§W"
+	location = 2141 #Krefeld
+	leader = 370 #Zickwolff
+	is_reserve = no
+	regiment = { type = GER_CCXXVII_ID name = "Stab 227. Infanterie-Division 'Rheinisch-Westfälische'" historical_model = 0 strength = 1 organisation = 1 }
+	regiment = { type = infantry_brigade name = "Inf.-Rgt.328" historical_model = 4 strength = 1 organisation = 1 }
+	regiment = { type = infantry_brigade name = "Inf.-Rgt.366" historical_model = 4 strength = 1 organisation = 1 }
+	regiment = { type = infantry_brigade name = "Inf.-Rgt.412" historical_model = 4 strength = 1 organisation = 1 }
+	regiment = { type = engineer_brigade name = "Pionier-Bat. 227" historical_model = 1 strength = 1 organisation = 1 }
+	regiment = { type = anti_tank_brigade name = "PzJgd.-Bat. 227" historical_model = 3 strength = 1 organisation = 1 }
+	regiment = { type = artillery_brigade name = "Art.-Rgt. 227. ID" historical_model = 4 strength = 1 organisation = 1 }
+	regiment = { type = horse_transport name = "Gefechtstross-Bat. 227" historical_model = 6 strength = 1 organisation = 1 }
+}

@@ -1,0 +1,31 @@
+division = {
+	name = "§Y13-ya Vozdushno-Desantnaya Brigada§W"
+	location = 2223 #Kiev
+	regiment = { type = division_hq_standard name = "Shtab-K. 13-y Vozdushno-Desantnoy Br." historical_model = 0 }
+	regiment = { type = paratrooper_brigade name = "6-y Vozdushno-Desantnyy B-n" historical_model = 0 }
+	regiment = { type = paratrooper_brigade name = "7-y Vozdushno-Desantnyy B-n" historical_model = 0 }
+	regiment = { type = commando_brigade name = "8-y Vozdushno-Desantnyy B-n" historical_model = 1 }
+	regiment = { type = commando_brigade name = "9-y Vozdushno-Desantnyy B-n" historical_model = 1 }
+	regiment = { type = airborne_engineer_bat name = "13-y Vozdushno-Desantnyy Sap'ornyy B-n" historical_model = 1 }
+	regiment = { type = motorcycle_recon_brigade name = "13-y Voz-D. Razvedovatelniy B-n" historical_model = 3 }
+}
+division = {
+	name = "§Y47-ya Vozdushno-Desantnaya Brigada§W"
+	location = 1694 #Minsk
+	regiment = { type = division_hq_standard name = "Shtab-K. 47-y Vozdushno-Desantnoy Br." historical_model = 0 }
+	regiment = { type = paratrooper_brigade name = "10-y Vozdushno-Desantnyy B-n" historical_model = 0 }
+	regiment = { type = paratrooper_brigade name = "11-y Vozdushno-Desantnyy B-n" historical_model = 0 }
+	regiment = { type = commando_brigade name = "12-y Vozdushno-Desantnyy B-n" historical_model = 1 }
+	regiment = { type = commando_brigade name = "13-y Vozdushno-Desantnyy B-n" historical_model = 1 }
+	regiment = { type = airborne_engineer_bat name = "47-y Vozdushno-Desantnyy Sap'ornyy B-n" historical_model = 1 }
+	regiment = { type = motorcycle_recon_brigade name = "47-y Voz-D. Razvedovatelniy B-n" historical_model = 3 }
+}
+division = {
+	name = "§YVozdushno-Desantnye Polki§W"
+	location = 7045 #Khabarovsk
+	regiment = { type = division_hq_standard name = "Shtab-K. Vozdushno-Desantnye Polki" historical_model = 0 }
+	regiment = { type = paratrooper_brigade name = "1-y Vozdushno-Desantnyy Polk" historical_model = 0 }
+	regiment = { type = paratrooper_brigade name = "2-y Vozdushno-Desantnyy Polk" historical_model = 0 }
+	regiment = { type = paratrooper_brigade name = "5-y Vozdushno-Desantnyy Polk" historical_model = 0 }
+	regiment = { type = motorcycle_recon_brigade name = "Voz-D. Razvedovatelniy B-n" historical_model = 3 }
+}

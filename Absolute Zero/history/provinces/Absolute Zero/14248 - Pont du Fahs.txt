@@ -1,0 +1,6 @@
+owner = FRA
+controller = FRA
+add_core = FRA
+air_base = 3
+fake_air_base = 3
+infra = 7

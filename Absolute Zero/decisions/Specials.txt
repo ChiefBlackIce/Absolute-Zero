@@ -1,0 +1,2784 @@
+diplomatic_decisions = {
+	Black_ICE = {
+		potential = {
+			not =  {
+				has_country_flag = blackICE
+			}
+			ai = no
+			year = 1936
+		}
+		effect = {
+			country_event = 48957
+			set_global_flag = blackICE
+			set_country_flag = blackICE
+			set_country_flag = turret_choice
+
+			USA = {
+				set_country_flag = mustang_tech_active
+				set_country_flag = Garand_tech_active
+				set_country_flag = Independence_class_active
+				set_country_flag = Fletcher_class_active
+				set_country_flag = sherman_tech
+				usa_activate_heavy_industry = 6000
+			}
+			SOV = {
+				set_country_flag = T_34_tech_active
+				set_country_flag = ppsh_41_pps_43_tech_active
+				set_country_flag = katyusha_tech_active
+				set_country_flag = collectivated_agricultural_industry
+				set_country_flag = sturmovik_tech_active
+			}
+			ENG = {
+				set_country_flag = mosquito_tech_active
+				set_country_flag = RP3_tech_active
+				set_country_flag = crocodile_tech_active
+				set_country_flag = hedgehog_dev_active
+				set_country_flag = allow_early_deck_armour
+				set_country_flag = allow_night_combat_training
+				set_country_flag = steel_not_flesh_active
+			}
+			GER = {
+				set_country_flag = assault_rifles_tech_active
+				set_country_flag = tiger_tech_active
+				set_country_flag = sp_HAA_tech_active
+				set_country_flag = allow_early_electro
+				set_country_flag = allow_pocket_battleship_doctrine
+				set_country_flag = kradschutzen_tech_active
+			}
+			JAP = {
+				set_country_flag = long_lance_tech_active
+				set_country_flag = allow_early_SHBB
+				set_country_flag = allow_night_combat_training
+			}
+			FRA = {
+				set_country_flag = charb1_tech_active
+			}
+			ITA = {
+				set_country_flag = alpini_tech_active
+				set_country_flag = motobomba_tech_active
+				set_country_flag = sp_HAA_tech_active
+				set_country_flag = serie_5_fighter_active
+			}
+			HUN = {
+				set_country_flag = nimrod_tech_active
+			}
+			CHC = {
+				set_country_flag = CHC_LINF_tech_active
+				set_country_flag = collectivism
+			}
+			CHI = {
+				set_country_flag = whampoa_tech_active
+				set_country_flag = collectivism
+			}
+			LIB = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+				set_country_flag = colonial_infantry_brigade_activation
+				set_country_flag = colonial_bergsjaeger_brigade_activation
+			}
+			YEM = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+			}
+			SIA = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+			}
+			OMN = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+			}
+			# Disabled since PHI is a keyword and cannot be used to open an effect scope (i.e. 'PHI = {}')
+			# PHI = {
+			# 	set_country_flag = colonial_cavalry_brigade_activation
+			# 	set_country_flag = colonial_militia_brigade_activation
+			# 	set_country_flag = colonial_garrison_brigade_activation
+			# 	set_country_flag = colonial_light_infantry_brigade_activation
+			# }
+			SAU = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+				set_country_flag = colonial_infantry_brigade_activation
+				set_country_flag = colonial_bergsjaeger_brigade_activation
+			}
+			ETH = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+				set_country_flag = colonial_infantry_brigade_activation
+				set_country_flag = colonial_bergsjaeger_brigade_activation
+			}
+			BHU = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+			}
+			EGY = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+				set_country_flag = colonial_infantry_brigade_activation
+				set_country_flag = colonial_bergsjaeger_brigade_activation
+			}
+			PER = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+				set_country_flag = colonial_infantry_brigade_activation
+				set_country_flag = colonial_bergsjaeger_brigade_activation
+			}
+			NEP = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+			}
+			IRQ = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+				set_country_flag = colonial_infantry_brigade_activation
+				set_country_flag = colonial_bergsjaeger_brigade_activation
+			}
+			BBU = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+			}
+			AFG = {
+				set_country_flag = colonial_cavalry_brigade_activation
+				set_country_flag = colonial_militia_brigade_activation
+				set_country_flag = colonial_garrison_brigade_activation
+				set_country_flag = colonial_light_infantry_brigade_activation
+			}
+		}
+	}
+	Black_ICE_game_start_events = {
+		potential = {
+			tag = OMG
+			not =  {
+				has_country_flag = Black_ICE_game_start_events
+			}
+		}
+		allow = {
+		}
+		effect = {
+			set_country_flag = Black_ICE_game_start_events
+			any_country = {
+				limit = {
+					not = {
+						tag = OMG
+					}
+				}
+				country_event = 600000
+				country_event = 600001
+				country_event = 600002
+				country_event = 600003
+				country_event = 48984
+				country_event = 48985
+				country_event = 40004
+				country_event = 48979
+			}
+			any_country = {
+				limit = {
+					ai = no
+					not = {
+						tag = OMG
+					}
+				}
+				country_event = 959595
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	our_finest_hour = {
+		potential = {
+			tag = ENG
+			not =  {
+				has_country_flag = our_finest_hour
+			}
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			GER = {
+				not = {
+					has_country_modifier = revenge
+				}
+			}
+		}
+		allow = {
+			ENG = {
+				war_with = GER
+			}
+			OR = {
+				FRA = {
+					government_in_exile = yes
+				}
+				not = {
+					exists = FRA
+				}
+			}
+			not = {
+				USA = {
+					war_with = GER
+				}
+				SOV = {
+					war_with = GER
+				}
+			}
+		}
+		effect = {
+			set_country_flag = our_finest_hour
+			add_country_modifier = {
+				name = "the_finest_hour"
+				duration = 720
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	the_united_nations = {
+		major = yes
+		potential = {
+			tag = ENG
+			not = {
+				has_country_flag = united_nations
+			}
+		}
+		allow = {
+			ENG = {
+				war_with = GER
+				war_with = JAP
+			}
+			USA = {
+				war_with = GER
+				war_with = JAP
+			}
+		}
+		effect = {
+			set_country_flag = united_nations
+			national_unity = 15
+			popularity = 20
+			add_country_modifier = {
+				name = "Fighting_chance"
+				duration = 700
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	the_end_of_the_begining = {
+		major = yes
+		potential = {
+			tag = ENG
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not =  {
+				has_country_flag = the_end_of_the_begining
+			}
+		}
+		allow = {
+			ENG = {
+				war_with = GER
+			}
+			USA = {
+				war_with = GER
+			}
+			ENG = {
+				controls = 5445
+				controls = 5483
+				controls = 5484
+			}
+			9942 = {
+				controller = {
+					faction = THIS
+				}
+			}
+			GER = {
+				controls = 1861
+			}
+		}
+		effect = {
+			set_country_flag = the_end_of_the_begining
+			add_country_modifier = {
+				name = "end_of_the_begining"
+				duration = 300
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	blitzkrieg_decision = {
+		major = yes
+		potential = {
+			tag = GER
+			ai = no
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = blitzkrieg
+			}
+		}
+		allow = {
+			GER = {
+				OR = {
+					war_with = FRA
+					war_with = POL
+				}
+				not = {
+					GER = {
+						controls = 2613
+					}
+				}
+				#Paris
+				not = {
+					war_with = SOV
+				}
+			}
+		}
+		effect = {
+			set_country_flag = blitzkrieg
+			neutrality = -20
+			add_country_modifier = {
+				name = "revenge"
+				duration = 400
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	destiny = {
+		major = yes
+		potential = {
+			tag = GER
+			ai = no
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = destiny
+			}
+			has_country_flag = operation_barbarossa
+			not = {
+				has_country_modifier = revenge
+			}
+		}
+		allow = {
+			GER = {
+				war_with = SOV
+			}
+		}
+		effect = {
+			set_country_flag = destiny
+			add_country_modifier = {
+				name = "german_destiny"
+				duration = 120
+			}
+			country_event = 50117
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	defence = {
+		major = yes
+		potential = {
+			tag = GER
+			ai = no
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = defence
+			}
+		}
+		allow = {
+			year = 1943
+			GER = {
+				war_with = SOV
+				war_with = USA
+				controls = 1861
+			}
+			OR = {
+				not = {
+					GER = {
+						controls = 1964
+					}
+				}
+				not = {
+					GER = {
+						controls = 782
+					}
+				}
+				not = {
+					GER = {
+						controls = 1409
+					}
+				}
+				not = {
+					GER = {
+						controls = 2857
+					}
+				}
+				not = {
+					GER = {
+						controls = 1536
+					}
+				}
+				not = {
+					GER = {
+						controls = 2223
+					}
+				}
+			}
+		}
+		effect = {
+			set_country_flag = defence
+			#manpower = 250
+			add_country_modifier = {
+				name = "german_defence"
+				duration = 180
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	blitzkrieg_decisionAI = {
+		potential = {
+			tag = GER
+			ai = yes
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = blitzkriegAI
+			}
+		}
+		allow = {
+			GER = {
+				OR = {
+					war_with = FRA
+					war_with = POL
+				}
+				not = {
+					GER = {
+						controls = 2613
+					}
+				}
+				#Paris
+				not = {
+					war_with = SOV
+				}
+			}
+		}
+		effect = {
+			set_country_flag = blitzkriegAI
+			manpower = 700
+			officer_pool = 15000
+			add_country_modifier = {
+				name = "revengeAI"
+				duration = 300
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	destinyAI = {
+		potential = {
+			tag = GER
+			ai = yes
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = destinyAI
+				has_country_modifier = revengeAI
+				has_country_modifier = revenge
+			}
+		}
+		allow = {
+			GER = {
+				war_with = SOV
+			}
+		}
+		effect = {
+			set_country_flag = destinyAI
+			manpower = 1550
+			officer_pool = 15000
+			add_country_modifier = {
+				name = "german_destinyAI"
+				duration = 365
+			}
+			add_country_modifier = {
+				name = "supply_throughput_bonus"
+				duration = 90
+			}
+			OMG = {
+				any_country = {
+					limit = {
+						tag = ROM
+						ai = yes
+					}
+					add_country_modifier = {
+						name = "german_destinyAI"
+						duration = 365
+					}
+				}
+			}
+			OMG = {
+				any_country = {
+					limit = {
+						tag = HUN
+						ai = yes
+					}
+					add_country_modifier = {
+						name = "german_destinyAI"
+						duration = 365
+					}
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	defenceAI = {
+		potential = {
+			tag = GER
+			ai = yes
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = defenceAI
+			}
+		}
+		allow = {
+			year = 1943
+			GER = {
+				war_with = SOV
+				war_with = USA
+				controls = 1861
+			}
+			OR = {
+				not = {
+					GER = {
+						controls = 1964
+					}
+				}
+				not = {
+					GER = {
+						controls = 782
+					}
+				}
+				not = {
+					GER = {
+						controls = 1409
+					}
+				}
+				not = {
+					GER = {
+						controls = 2857
+					}
+				}
+			}
+		}
+		effect = {
+			set_country_flag = defenceAI
+			manpower = 1500
+			officer_pool = 15000
+			add_country_modifier = {
+				name = "german_defenceAI"
+				duration = 180
+			}
+			2085 = {
+				change_manpower = 0.04
+			}
+			1857 = {
+				change_manpower = 0.05
+			}
+			2607 = {
+				change_manpower = 0.05
+			}
+			2256 = {
+				change_manpower = 0.05
+			}
+			2553 = {
+				change_manpower = 0.04
+			}
+			2687 = {
+				change_manpower = 0.04
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	for_the_mother_land = {
+		major = yes
+		potential = {
+			tag = SOV
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			SOV = {
+				ai = no
+			}
+			or = {
+				GER = {
+					ai = no
+				}
+				ITA = {
+					ai = no
+				}
+			}
+			not = {
+				has_global_flag = EastNoob
+			}
+			has_country_flag = 1936_purge
+			has_country_flag = 1937_purge
+			has_country_flag = the_great_officer_purge
+			has_country_flag = the_great_airforce_purge
+			not = {
+				has_country_flag = for_the_mother_land
+			}
+			GER = {
+				not = {
+					has_country_modifier = barbarossa_preparations
+				}
+			}
+		}
+		allow = {
+			SOV = {
+				war_with = GER
+			}
+			year = 1941
+			not = {
+				year = 1942
+			}
+		}
+		effect = {
+			set_country_flag = for_the_mother_land
+			relation = {
+				who = JAP
+				value = 80
+			}
+			OMG = {
+				any_country = {
+					limit = {
+						tag = SOV
+						ai = no
+					}
+					officer_pool = -25000
+				}
+			}
+			country_event = 14890
+			remove_country_modifier = army_purge
+			add_country_modifier = {
+				name = "FTM_bonus"
+				duration = -1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	for_the_mother_land_AI = {
+		potential = {
+			tag = SOV
+			ai = yes
+			GER = {
+				ai = yes
+			}
+			ITA = {
+				ai = yes
+			}
+			JAP = {
+				ai = yes
+			}
+			not = {
+				has_country_flag = for_the_mother_land_AI
+			}
+		}
+		allow = {
+			SOV = {
+				war_with = GER
+			}
+		}
+		effect = {
+			set_country_flag = for_the_mother_land_AI
+			officer_pool = 4500
+			manpower = 3000
+			add_country_modifier = {
+				name = "FTM_bonus"
+				duration = -1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	great_patriotic_war = {
+		major = yes
+		potential = {
+			tag = SOV
+			ai = no
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_global_flag = EastNoob
+				has_country_flag = great_patriotic_war
+			}
+		}
+		allow = {
+			SOV = {
+				war_with = GER
+			}
+			surrender_progress = 10
+		}
+		effect = {
+			set_country_flag = great_patriotic_war
+			officer_pool = 12500
+			manpower = 2500
+			dissent = -10
+			OMG = {
+				any_country = {
+					limit = {
+						tag = SOV
+						not = {
+							has_country_flag = BlackICE
+						}
+					}
+					#load_oob = Red_Reserves.txt
+				}
+			}
+			add_country_modifier = {
+				name = "GPW_bonus"
+				duration = -1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	great_patriotic_war_AI = {
+		major = yes
+		potential = {
+			tag = SOV
+			ai = yes
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = great_patriotic_war
+			}
+		}
+		allow = {
+			SOV = {
+				war_with = GER
+			}
+			surrender_progress = 15
+		}
+		effect = {
+			set_country_flag = great_patriotic_war
+			officer_pool = 12500
+			manpower = 2500
+			dissent = -10
+			OMG = {
+				any_country = {
+					limit = {
+						tag = SOV
+						not = {
+							has_country_flag = BlackICE
+						}
+					}
+					#load_oob = Red_Reserves.txt
+				}
+			}
+			add_country_modifier = {
+				name = "GPW_bonus"
+				duration = -1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	dissolution_of_the_third_international = {
+		potential = {
+			tag = SOV
+			not = {
+				has_country_flag = communism_rules
+			}
+		}
+		allow = {
+			SOV = {
+				war_with = GER
+			}
+			ENG = {
+				war_with = GER
+			}
+			year = 1943
+		}
+		effect = {
+			set_country_flag = communism_rules
+			BUL = {
+				stalinist ={
+					popularity = 10
+					organisation = 10
+				}
+			}
+			FRA = {
+				stalinist ={
+					popularity = 10
+					organisation = 10
+				}
+			}
+			HUN = {
+				stalinist ={
+					popularity = 10
+					organisation = 10
+				}
+			}
+			ITA = {
+				stalinist ={
+					popularity = 10
+					organisation = 10
+				}
+			}
+			POL = {
+				stalinist ={
+					popularity = 10
+					organisation = 10
+				}
+			}
+			ROM = {
+				stalinist ={
+					popularity = 10
+					organisation = 10
+				}
+			}
+			SOV = {
+				stalinist ={
+					popularity = 10
+					organisation = 10
+				}
+			}
+			YUG = {
+				stalinist ={
+					popularity = 10
+					organisation = 10
+				}
+			}
+		}
+	}
+	stab_in_the_back = {
+		major = yes
+		potential = {
+			tag = USA
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = stab_in_the_back
+			}
+		}
+		allow = {
+			or = {
+				ITA = {
+					war_with = FRA
+				}
+				ITA = {
+					war_with = ENG
+				}
+			}
+		}
+		effect = {
+			set_country_flag = stab_in_the_back
+			add_country_modifier= {
+				name = "love_of_freedom"
+				duration = 360
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	unlimted_national_emergency = {
+		major = yes
+		potential = {
+			tag = USA
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = unlimted_national_emergency
+			}
+		}
+		allow = {
+			OR = {
+				FRA = {
+					not = {
+						controls = 2613
+					}
+				}
+				FRA = {
+					faction = axis
+				}
+			}
+			OR = {
+				ENG = {
+					surrender_progress = 10
+				}
+				YUG = {
+					OR = {
+						government_in_exile = yes
+						faction = axis
+						exists = no
+					}
+				}
+			}
+		}
+		effect = {
+			set_country_flag = unlimted_national_emergency
+			add_country_modifier= {
+				name = "the_nation_expects"
+				duration = 360
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	day_of_infamy = {
+		major = yes
+		potential = {
+			tag = USA
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = day_of_infamy
+			}
+		}
+		allow = {
+			USA = {
+				war_with = JAP
+			}
+		}
+		effect = {
+			set_country_flag = day_of_infamy
+			national_unity = 5
+			neutrality = -70
+			manpower = 500
+			add_country_modifier = {
+				name = "infamous_day"
+				duration = -1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	popular_front = {
+		potential = {
+			tag = FRA
+			not = {
+				has_country_flag = popular_front
+			}
+		}
+		allow = {
+			year = 1936
+			month = 4
+		}
+		effect = {
+			set_country_flag = popular_front
+			national_unity = 5
+			money = 350
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	shame_of_defeat = {
+		major = yes
+		potential = {
+			tag = FRA
+			not = {
+				has_country_flag = shame
+			}
+		}
+		allow = {
+			government_in_exile = yes
+		}
+		effect = {
+			set_country_flag = shame
+			manpower = 250
+			add_country_modifier = {
+				name = "shamed"
+				duration = 300
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	liberation = {
+		major = yes
+		potential = {
+			tag = FRA
+			not = {
+				has_country_flag = liberation
+			}
+		}
+		allow = {
+			government_in_exile = yes
+			GER = {
+				controls = 2613
+				not = {
+					controls = 2612
+					controls = 2547
+					controls = 2613
+					controls = 2744
+					controls = 2874
+					controls = 2743
+				}
+			}
+		}
+		effect = {
+			set_country_flag = liberation
+			manpower = 500
+			add_country_modifier = {
+				name = "liberation_soon"
+				duration = 200
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	its_our_time = {
+		major = yes
+		potential = {
+			tag = ITA
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = its_our_time
+			}
+		}
+		allow = {
+			war_with = ENG
+			or = {
+				and = {
+					exists = VIC
+				}
+				and = {
+					not = {
+						exists = VIC
+					}
+					FRA = {
+						surrender_progress = 80
+					}
+				}
+			}
+		}
+		effect = {
+			set_country_flag = its_our_time
+			add_country_modifier = {
+				name = "our_time"
+				duration = 730
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	eight_million_bayonets = {
+		major = yes
+		potential = {
+			tag = ITA
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			has_country_flag = Hitler_Visits
+			not = {
+				has_country_flag = eight_million_bayonets
+			}
+		}
+		allow = {
+			faction = axis
+		}
+		effect = {
+			set_country_flag = eight_million_bayonets
+			add_country_modifier = {
+				name = "millions_of_bayonets"
+				duration = -1
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	trains_run_on_time = {
+		major = yes
+		potential = {
+			tag = ITA
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			has_country_flag = ETR_200
+			not = {
+				has_country_flag = trains
+			}
+		}
+		allow = {
+			not = {
+				popularity = 50
+			}
+		}
+		effect = {
+			set_country_flag = trains
+			popularity = 10
+			neutrality = 15
+			manpower = 250
+			add_country_modifier = {
+				name = "the_trains"
+				duration = 600
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	tora_tora = {
+		major = yes
+		potential = {
+			tag = JAP
+			not = { has_global_flag = early_war }
+			not = { has_global_flag = sov_jap_peace }
+			ai = no
+			not = {
+				USA = {
+					faction = axis
+				}
+			}
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = tora_tora
+			}
+		}
+		allow = {
+			or = {
+				war_with = USA
+				date = 1941.12.7
+			}
+		}
+		effect  = {
+			set_country_flag = tora_tora
+			manpower = 400
+			war = {
+				target = USA
+				attacker_goal = {
+					casus_belli = conquer
+				}
+			}
+			add_country_modifier = {
+				name = "tora"
+				duration = 30
+			}
+			OMG = {
+				any_country = {
+					limit = {
+						tag = USA
+						not = {
+							has_country_flag = BlackICE
+						}
+					}
+					transport_ships_speed_buff = 3000
+				}
+			}
+			remove_country_modifier = ENG_JAP_threat_fix_modifier
+			ENG = {
+				remove_country_modifier = ENG_JAP_threat_fix_modifier
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	tora_tora_AI = {
+		# USA IS PLAYER
+		major = yes
+		potential = {
+			or = {
+				war_with = USA
+				date = 1941.12.7
+			}
+			tag = JAP
+			ai = yes
+			exists = JAP
+			USA = {
+				ai = no
+			}
+			not = {
+				USA = {
+					faction = axis
+				}
+			}
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = tora_tora
+			}
+		}
+		allow = {
+			or = {
+				war_with = USA
+				date = 1941.12.7
+			}
+		}
+		effect  = {
+			set_country_flag = tora_tora
+			manpower = 400
+			war = {
+				target = USA
+				attacker_goal = {
+					casus_belli = conquer
+				}
+			}
+			add_country_modifier = {
+				name = "tora"
+				duration = 100
+			}
+			OMG = {
+				any_country = {
+					limit = {
+						tag = ENG
+						not = {
+							has_country_flag = BlackICE
+						}
+					}
+					transport_ships_speed_buff = 3000
+				}
+			}
+			remove_country_modifier = ENG_JAP_threat_fix_modifier
+			ENG = {
+				remove_country_modifier = ENG_JAP_threat_fix_modifier
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	tora_tora_AI_AI = {
+		# USA IS AI
+		major = yes
+		potential = {
+		
+			date = 1941.12.7
+			tag = JAP
+			exists = JAP
+			ai = yes
+			USA = {
+				ai = yes
+			}
+			not = {
+				USA = {
+					faction = axis
+				}
+			}
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = tora_tora
+			}
+		}
+		allow = {
+			or = {
+				war_with = USA
+				date = 1941.12.7
+			}
+		}
+		effect  = {
+			set_country_flag = tora_tora
+			manpower = 400
+			supplies = 99999
+			fuel = 99999
+			add_country_modifier = {
+				name = "japan_ai_supplies_tora"
+				duration = 720
+			}
+			war = {
+				target = USA
+				attacker_goal = {
+					casus_belli = conquer
+				}
+			}
+			add_country_modifier = {
+				name = "tora"
+				duration = 100
+			}
+			OMG = {
+				any_country = {
+					limit = {
+						tag = USA
+						not = {
+							has_country_flag = BlackICE
+						}
+					}
+					transport_ships_speed_buff = 3000
+				}
+			}
+			OMG = {
+				any_country = {
+					limit = {
+						tag = ENG
+						not = {
+							has_country_flag = BlackICE
+						}
+					}
+					transport_ships_speed_buff = 3000
+				}
+			}
+			remove_country_modifier = ENG_JAP_threat_fix_modifier
+			ENG = {
+				remove_country_modifier = ENG_JAP_threat_fix_modifier
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	kamikaze = {
+		major = yes
+		potential = {
+			tag = JAP
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			surrender_progress = 0.5
+			not = {
+				has_country_flag = divine_wind
+			}
+		}
+		allow = {
+			war_with = USA
+			not = {
+				controls = 10642
+				controls = 14188
+			}
+		}
+		effect = {
+			set_country_flag = divine_wind
+			manpower = 250
+			add_country_modifier = {
+				name = "divine_wind"
+				duration = 300
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	Chinese_decision = {
+		potential = {
+			tag = JAP
+			ai = yes
+			not =  {
+				has_global_flag = NO_MODIFIERS
+			}
+			not = {
+				has_country_flag = china_decision
+			}
+		}
+		allow = {
+			JAP = {
+				war_with = CHI
+			}
+			not = {
+				war_with = SOV
+			}
+		}
+		effect = {
+			set_country_flag = china_decision
+			manpower = 1600
+			fuel = 15000
+			officer_pool = 2500
+			rare_materials = 10000
+			#neutrality = -20
+			add_country_modifier = {
+				name = "china_incident"
+				duration = 90
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	prepare_for_war = {
+		potential = {
+			government_in_exile = no
+			has_global_flag = BICE_36
+			not = {
+				tag = JAP
+				tag = USA
+				tag = GER
+				tag = ENG
+				tag = ITA
+				tag = SOV
+				tag = FRA
+				tag = SPA
+				tag = SPR
+				has_country_flag = prepare_for_war
+				total_ic = 30
+			}
+		}
+		effect = {
+			set_country_flag = prepare_for_war
+			add_country_modifier = {
+				name = "prepare_for_war"
+				duration = 150
+			}
+		}
+	}
+	Total_war_decision = {
+		potential = {
+			not = {
+				tag = SOV
+			}
+			government_in_exile = no
+			lost_national = 10
+			surrender_progress = 5
+			war = yes
+			manpower = 750
+			not =  {
+				has_country_flag = Totalwar
+			}
+		}
+		effect = {
+			set_country_flag = Totalwar
+			officer_pool = 2500
+			add_country_modifier = {
+				name = "Total_war"
+				duration = 240
+			}
+		}
+	}
+	emergency_legislation_decision = {
+		potential = {
+			not = {
+				tag = SOV
+			}
+			government_in_exile = no
+			lost_national = 10
+			surrender_progress = 25
+			war = yes
+			manpower = 500
+			not =  {
+				has_country_flag = emergencylegislation
+			}
+		}
+		effect = {
+			set_country_flag = emergencylegislation
+			remove_country_modifier = Total_war
+			officer_pool = 3500
+			add_country_modifier = {
+				name = "emergency_legislation"
+				duration = 180
+			}
+		}
+	}
+	extreme_legislation_decision = {
+		potential = {
+			not = {
+				tag = SOV
+			}
+			government_in_exile = no
+			lost_national = 10
+			surrender_progress = 50
+			manpower = 250
+			war = yes
+			not =  {
+				has_country_flag = extremelegislation
+			}
+		}
+		effect = {
+			set_country_flag = extremelegislation
+			remove_country_modifier = emergency_legislation
+			officer_pool = 5500
+			add_country_modifier = {
+				name = "extreme_legislation"
+				duration = 90
+			}
+		}
+	}
+	world_bank_supplies = {
+		potential = {
+			not = {
+				tag = SCH
+			}
+			exists = SCH
+			SCH = {
+				is_subject = no
+			}
+			SCH = {
+				is_in_any_faction = no
+			}
+			government_in_exile = no
+			total_ic = 200
+		}
+		allow = {
+			not = {
+				has_country_modifier = BIS
+				has_country_modifier = BIS_MONEY
+				has_country_modifier = BIS_IC
+				has_country_modifier = BIS_LS
+				has_country_modifier = BIS_NO
+			}
+			or = {
+				and = {
+					has_country_flag = blackICE
+					ai = no
+				}
+				ai = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "BIS"
+				duration = 30
+			}
+			threat = {
+				who = SCH
+				value = -80
+			}
+			SCH = {
+				neutrality = 80
+			}
+			country_event = 48956
+		}
+	}
+	world_bank_supplies_lowIC = {
+		potential = {
+			not = {
+				tag = SCH
+			}
+			exists = SCH
+			SCH = {
+				is_subject = no
+			}
+			SCH = {
+				is_in_any_faction = no
+			}
+			government_in_exile = no
+			supplies = 2000
+			not = {
+				total_ic = 200
+			}
+		}
+		allow = {
+			not = {
+				has_country_modifier = BIS
+				has_country_modifier = BIS_MONEY
+				has_country_modifier = BIS_IC
+				has_country_modifier = BIS_LS
+				has_country_modifier = BIS_NO
+			}
+			or = {
+				and = {
+					has_country_flag = blackICE
+					ai = no
+				}
+				ai = yes
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "BIS"
+				duration = 30
+			}
+			threat = {
+				who = SCH
+				value = -80
+			}
+			SCH = {
+				neutrality = 80
+			}
+			country_event = 48962
+		}
+	}
+	IC_for_resources = {
+		potential = {
+			not = {
+				tag = SCH
+			}
+			exists = SCH
+			ai = no
+			SCH = {
+				is_subject = no
+			}
+			SCH = {
+				is_in_any_faction = no
+			}
+			government_in_exile = no
+			supplies = 20000
+			money = 10000
+			total_ic = 50
+		}
+		allow = {
+			not = {
+				has_country_modifier = IC_Resources
+				has_country_modifier = rares_IC
+				has_country_modifier = steel_IC
+				has_country_modifier = energy_IC
+				has_country_modifier = oil_IC
+				has_country_modifier = no_IC
+				has_country_modifier = never_IC
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "IC_Resources"
+				duration = 30
+			}
+			country_event = 48929
+		}
+	}
+	IC_for_resources_lowIC = {
+		potential = {
+			not = {
+				tag = SCH
+			}
+			ai = no
+			exists = SCH
+			SCH = {
+				is_subject = no
+			}
+			SCH = {
+				is_in_any_faction = no
+			}
+			government_in_exile = no
+			supplies = 2000
+			money = 1000
+			not = {
+				total_ic = 50
+			}
+		}
+		allow = {
+			not = {
+				has_country_modifier = IC_Resources_low
+				has_country_modifier = low_rares_IC
+				has_country_modifier = low_steel_IC
+				has_country_modifier = low_energy_IC
+				has_country_modifier = low_oil_IC
+				has_country_modifier = no_IC
+				has_country_modifier = never_IC
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = "IC_Resources_low"
+				duration = 30
+			}
+			country_event = 48931
+		}
+	}
+
+	OMG_Transports = {
+		potential = {
+			not =  {
+				has_country_flag = OMG_transports
+			}
+			ai = yes
+			year = 1936
+		}
+		effect = {
+			set_country_flag = OMG_transports
+			GER = {
+				set_country_flag = GER_transports
+			}
+			ENG = {
+				set_country_flag = ENG_transports
+			}
+			USA = {
+				set_country_flag = USA_transports
+			}
+			SOV = {
+				set_country_flag = SOV_transports
+			}
+			MON = {
+				set_country_flag = SOV_transports
+			}
+			MAN = {
+				set_country_flag = SOV_transports
+			}
+			ITA = {
+				set_country_flag = ITA_transports
+			}
+			FRA = {
+				set_country_flag = FRA_transports
+			}
+			FIN = {
+				set_country_flag = SOV_transports
+			}
+		}
+	}
+
+	War_Measures = {
+		potential = {
+			not =  {
+				has_country_modifier = War_Measures
+			}
+			not =  {
+				has_country_modifier = No_War_Measures
+			}
+		}
+		allow = {
+			war = yes
+			year = 1936
+			or = {
+				and = {
+					has_country_flag = blackICE
+					ai = no
+				}
+				ai = yes
+			}
+		}
+		effect = {
+			country_event = 49384
+			clr_country_flag = End_wartime
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	Desperate_Reinforcements_AI = {
+		potential = {
+			ai = yes
+			surrender_progress = 80
+			not = {
+				total_amount_of_brigades = 1000
+			}
+			not =  {
+				has_country_modifier = Desp_Rein_cooldown
+			}
+			not = {
+				tag = GER
+				tag = ITA
+				tag = JAP
+			}
+		}
+		allow = {
+		}
+		effect = {
+			add_country_modifier = {
+				name = "Desp_Rein"
+				duration = 30
+			}
+			add_country_modifier = {
+				name = "Desp_Rein_cooldown"
+				duration = 180
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	Divine_Wind_AI = {
+		potential = {
+			tag = JAP
+			war_with = USA
+			ai = yes
+			has_country_flag = tora_tora
+			has_country_flag = impossible
+			not =  {
+				has_country_flag = Desp_Jap
+			}
+		}
+		allow = {
+		}
+		effect = {
+			add_country_modifier = {
+				name = "Desp_Rein_cooldown_Jap"
+				duration = 30
+			}
+			set_country_flag = Desp_Jap
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# Canadian automotive industry
+	Canadian_auto_industry = {
+		potential = {
+			war = yes
+			year = 1936
+			ai = yes
+			faction = allies
+			CAN = {
+				faction = allies
+			}
+			not =  {
+				has_country_flag = Canadian_industrial_power
+			}
+		}
+		allow = {
+		}
+		effect = {
+			set_country_flag = Canadian_industrial_power
+			Canadian_autoindustry = 10000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# USA AI activates Arm Eng tech
+	USA_armored_engineers = {
+		potential = {
+			tag = USA
+			ai = yes
+			year = 1936
+			or = {
+				GER = {
+					ai = no
+				}
+				ITA = {
+					ai = no
+				}
+			}
+			not =  {
+				has_country_flag = USAarmeng
+			}
+		}
+		allow = {
+		}
+		effect = {
+			set_country_flag = USAarmeng
+			armored_engineer_brigade_activation = 10000
+			sp_artillery_brigade_design = 10000
+			pack_artillery_brigade = 10000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	USA_airforce_update = {
+		potential = {
+			tag = USA
+			ai = yes
+			year = 1936
+			war = yes
+			not =  {
+				has_country_flag = USAair_update
+			}
+		}
+		allow = {
+		}
+		effect = {
+			set_country_flag = USAair_update
+			single_engine_fighter_design = 400
+			multirole_fighter_design = 400
+			light_bomber_design = 400
+			twin_engine_bomber_design = 400
+			twin_engine_aircraft_armament = 400
+			twin_engine_airframe = 400
+			medium_fueltank = 400
+			advanced_aircraft_development = 400
+			single_engine_aircraft_armament = 400
+			single_engine_airframe = 400
+			small_fueltank = 400
+			aeroengine = 400
+			mg_focus = 400
+			wing_guns = 400
+			auto_cannons = 400
+			mg_cannon_combo = 400
+			ammo_capacity = 400
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	SOV_armored_engineers = {
+		potential = {
+			tag = SOV
+			ai = yes
+			year = 1936
+			or = {
+				GER = {
+					ai = no
+				}
+				ITA = {
+					ai = no
+				}
+			}
+			not =  {
+				has_country_flag = SOVarmeng
+			}
+		}
+		allow = {
+		}
+		effect = {
+			set_country_flag = SOVarmeng
+			armored_engineer_brigade_activation = 10000
+			sp_artillery_brigade_design = 10000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	# GER AI activates Arm Eng tech
+	GER_armored_engineers = {
+		potential = {
+			tag = GER
+			ai = yes
+			year = 1936
+			SOV = {
+				ai = no
+			}
+			not =  {
+				has_country_flag = GERarmeng
+			}
+		}
+		allow = {
+		}
+		effect = {
+			set_country_flag = GERarmeng
+			armored_engineer_brigade_activation = 10000
+			sp_artillery_brigade_design = 10000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	Send_help_to_Spain = {
+		potential = {
+			exists = SPR
+			exists = SPA
+			SPA = {
+				war_with = SPR
+			}
+			SPR = {
+				controls = 4540
+			}
+			# Madrid
+			SPA = {
+				controls = 3610
+			}
+			not = {
+				tag = SOV
+				tag = GER
+				tag = ENG
+				tag = ITA
+				tag = SPA
+				tag = SPR
+				tag = POR
+				tag = ITA
+				tag = FRA
+				war_with = SPR
+				war_with = SPA
+			}
+			ai = no
+			manpower = 60
+			supplies = 2500
+			not =  {
+				has_country_flag = Spanish_help
+			}
+		}
+		allow = {
+			exists = SPR
+			exists = SPA
+		}
+		effect = {
+			country_event = 49258
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	Send_help_to_china = {
+		potential = {
+			exists = CHI
+			exists = CYN
+			exists = CGX
+			exists = CXB
+			exists = CSX
+			exists = CHC
+			CHI = {
+				controls = 5681
+			}
+			JAP = {
+				war_with = CHI
+			}
+			not = {
+				tag = SOV
+				tag = GER
+				tag = JAP
+				tag = KOR
+				tag = MAN
+				tag = NJG
+				tag = MEN
+				tag = CHI
+				tag = CXB
+				tag = CYN
+				tag = CGX
+				tag = CSX
+			}
+			ai = no
+			manpower = 60
+			supplies = 2500
+			not = {
+				war_with = CHI
+				war_with = CXB
+				war_with = CYN
+				war_with = CGX
+				war_with = CHC
+				war_with = CSX
+				has_country_modifier = Chinese_help_cooldown
+			}
+			not =  {
+				has_country_flag = no_chinese_help
+			}
+		}
+		allow = {
+			exists = CHI
+			exists = CYN
+			exists = CGX
+			exists = CXB
+			exists = CSX
+			exists = CHC
+		}
+		effect = {
+			country_event = 49259
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	Send_help_to_abyssinia = {
+		potential = {
+			ITA = {
+				war_with = ETH
+			}
+			exists = ETH
+			ETH = {
+				controls = 9943
+			}
+			# addis ababa
+			not = {
+				tag = ITA
+				tag = ETH
+				war_with = ETH
+			}
+			ai = no
+			manpower = 60
+			supplies = 2500
+			not = {
+				has_country_flag = Multiplayer
+			}
+			not =  {
+				has_country_flag = abyssinia_help
+			}
+		}
+		allow = {
+			exists = ETH
+			or = {
+				and = {
+					has_country_flag = blackICE
+					ai = no
+				}
+				ai = yes
+			}
+		}
+		effect = {
+			country_event = 49260
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	vichy_leaves_allies = {
+		major = yes
+		potential = {
+			tag = VIC
+			ai = yes
+			exists = VIC
+			VIC = {
+				faction = allies
+			}
+			not = {
+				year = 1943
+			}
+		}
+		allow = {
+		}
+		effect = {
+			leave_faction = allies
+			GER = {
+				end_war = VIC
+			}
+			ITA = {
+				end_war = VIC
+			}
+			JAP = {
+				end_war = VIC
+			}
+			relation = {
+				who = ENG
+				value = 15
+			}
+			relation = {
+				who = GER
+				value = 50
+			}
+			relation = {
+				who = JAP
+				value = 50
+			}
+			relation = {
+				who = ITA
+				value = 50
+			}
+			relation = {
+				who = USA
+				value = -50
+			}
+			relation = {
+				who = ENG
+				value = -50
+			}
+			threat = {
+				who = USA
+				value = 35
+			}
+			threat = {
+				who = ENG
+				value = 35
+			}
+			neutrality = 100
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	mixed_support_start_decision = {
+		potential = {
+			is_subject = no	
+			not = {
+				has_country_flag = mix_supp_start
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = mix_supp_start
+			}
+			or = {
+				and = {
+					has_country_flag = blackICE
+					ai = no
+				}
+				ai = yes
+			}
+		}
+		effect = {
+			set_country_flag = mix_supp_start
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	mixed_support_decision = {
+		potential = {
+			has_country_flag = mix_supp_start
+			ai = no
+			not = {
+				has_country_flag = mix_supp_decision
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = mix_supp_decision
+			}
+		}
+		effect = {
+			set_country_flag = mix_supp_decision
+			country_event = 820200
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	mixed_support_decision_AI = {
+		potential = {
+			has_country_flag = mix_supp_start
+			and = {
+				ai = yes
+				not = {
+					tag = USA
+					tag = JAP
+					tag = SOV
+					tag = GER
+				}
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = mix_supp_decision
+			}
+		}
+		effect = {
+			set_country_flag = mix_supp_decision
+			set_country_flag = ENGINEERS_UPGRADES
+			set_country_flag = ARTILLERY_UPGRADES
+			set_country_flag = ANTI_TANK_UPGRADES
+			set_country_flag = RECON_UPGRADES
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	mixed_support_decision_AI_JAP_USA = {
+		potential = {
+			has_country_flag = mix_supp_start
+			and = {
+				ai = yes
+				or = {
+					tag = USA
+					tag = JAP
+				}
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = mix_supp_decision
+			}
+		}
+		effect = {
+			set_country_flag = mix_supp_decision
+			set_country_flag = INFANTRY_TANK_UPGRADES
+			set_country_flag = AMPHIBIOUS_ARMOR_UPGRADES
+			set_country_flag = ARTILLERY_UPGRADES
+			set_country_flag = ENGINEERS_UPGRADES
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	mixed_support_decision_AI_GER_SOV = {
+		potential = {
+			has_country_flag = mix_supp_start
+			and = {
+				ai = yes
+				or = {
+					tag = GER
+					tag = SOV
+				}
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = mix_supp_decision
+			}
+		}
+		effect = {
+			set_country_flag = mix_supp_decision
+			set_country_flag = ASSAULT_GUN_UPGRADES
+			set_country_flag = ANTI_AIR_UPGRADES
+			set_country_flag = ARTILLERY_UPGRADES
+			set_country_flag = ENGINEERS_UPGRADES
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	motorized_mixed_support_decision = {
+		potential = {
+			has_country_flag = mix_supp_start
+			motorized_infantry = 1
+			ai = no
+			not = {
+				has_country_flag = motorized_mix_supp_decision
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = motorized_mix_supp_decision
+			}
+		}
+		effect = {
+			set_country_flag = motorized_mix_supp_decision
+			country_event = 820100
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	motorized_mixed_support_decision_AI = {
+		potential = {
+			has_country_flag = mix_supp_start
+			motorized_infantry = 1
+			ai = yes
+			not = {
+				tag = JAP
+				tag = GER
+				tag = ITA
+				tag = SOV
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = motorized_mix_supp_decision
+			}
+		}
+		effect = {
+			set_country_flag = motorized_mix_supp_decision
+			set_country_flag = ARTILLERY_UPGRADES_MOTORIZED
+			set_country_flag = ANTI_TANK_UPGRADES_MOTORIZED
+			set_country_flag = ENGINEERS_UPGRADES_MOTORIZED
+			set_country_flag = RECON_UPGRADES_MOTORIZED
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	motorized_mixed_support_decision_AI_GER = {
+		potential = {
+			has_country_flag = mix_supp_start
+			motorized_infantry = 1
+			ai = yes
+			tag = GER
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = motorized_mix_supp_decision
+			}
+		}
+		effect = {
+			set_country_flag = motorized_mix_supp_decision
+			set_country_flag = ARTILLERY_UPGRADES_MOTORIZED
+			set_country_flag = ANTI_TANK_UPGRADES_MOTORIZED
+			set_country_flag = ENGINEERS_UPGRADES_MOTORIZED
+			set_country_flag = ASSAULT_GUN_UPGRADES_MOTORIZED
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	motorized_mixed_support_decision_AI_JAP_ITA = {
+		potential = {
+			has_country_flag = mix_supp_start
+			motorized_infantry = 1
+			ai = yes
+			or = {
+				tag = ITA
+				tag = JAP
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = motorized_mix_supp_decision
+			}
+		}
+		effect = {
+			set_country_flag = motorized_mix_supp_decision
+			set_country_flag = ARTILLERY_UPGRADES_MOTORIZED
+			set_country_flag = ANTI_TANK_UPGRADES_MOTORIZED
+			set_country_flag = ENGINEERS_UPGRADES_MOTORIZED
+			set_country_flag = RECON_UPGRADES_MOTORIZED
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	motorized_mixed_support_decision_AI_SOV = {
+		potential = {
+			has_country_flag = mix_supp_start
+			motorized_infantry = 1
+			ai = yes
+			tag = SOV
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = motorized_mix_supp_decision
+			}
+		}
+		effect = {
+			set_country_flag = motorized_mix_supp_decision
+			set_country_flag = ARTILLERY_UPGRADES_MOTORIZED
+			set_country_flag = ANTI_TANK_UPGRADES_MOTORIZED
+			set_country_flag = MEDIUM_ARMOR_UPGRADES_MOTORIZED
+			set_country_flag = ASSAULT_GUN_UPGRADES_MOTORIZED
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	armored_mixed_support_decision = {
+		potential = {
+			has_country_flag = mix_supp_start
+			armor_brigade_design = 1
+			ai = no
+			not = {
+				has_country_flag = armored_mixed_support_decision
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = armored_mixed_support_decision
+			}
+		}
+		effect = {
+			set_country_flag = armored_mixed_support_decision
+			country_event = 820000
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	armored_mixed_support_decision_AI_Generic = {
+		potential = {
+			has_country_flag = mix_supp_start
+			armor_brigade_design = 1
+			ai = yes
+			not = {
+				tag = USA
+				tag = ENG
+				tag = FRA
+				tag = GER
+				tag = ITA
+				tag = JAP
+				tag = SOV
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = armored_mixed_support_decision
+			}
+		}
+		effect = {
+			set_country_flag = armored_mixed_support_decision
+			set_country_flag = ARTILLERY_UPGRADES_ARMORED
+			set_country_flag = ANTI_TANK_UPGRADES_ARMORED
+			set_country_flag = RECON_UPGRADES_ARMORED
+			set_country_flag = ANTI_AIR_UPGRADES_ARMORED
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	armored_mixed_support_decision_AI_Allies = {
+		potential = {
+			has_country_flag = mix_supp_start
+			armor_brigade_design = 1
+			ai = yes
+			or = {
+				tag = USA
+				tag = ENG
+				tag = FRA
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = armored_mixed_support_decision
+			}
+		}
+		effect = {
+			set_country_flag = armored_mixed_support_decision
+			set_country_flag = ARTILLERY_UPGRADES_ARMORED
+			set_country_flag = ANTI_TANK_UPGRADES_ARMORED
+			set_country_flag = RECON_UPGRADES_ARMORED
+			set_country_flag = ARMOUR_UPGRADES_ARMORED
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	armored_mixed_support_decision_AI_Axis_SOV = {
+		potential = {
+			has_country_flag = mix_supp_start
+			armor_brigade_design = 1
+			ai = yes
+			or = {
+				tag = GER
+				tag = ITA
+				tag = JAP
+				tag = SOV
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = armored_mixed_support_decision
+			}
+		}
+		effect = {
+			set_country_flag = armored_mixed_support_decision
+			set_country_flag = ARTILLERY_UPGRADES_ARMORED
+			set_country_flag = ANTI_TANK_UPGRADES_ARMORED
+			set_country_flag = AssAULT_GUN_UPGRADES_ARMORED
+			set_country_flag = ARMOUR_UPGRADES_ARMORED
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	airborne_mixed_support_decision = {
+		potential = {
+			has_country_flag = mix_supp_start
+			airborne_artillery_brigade_activation = 1
+			ai = no
+			not = {
+				has_country_flag = airborne_mixed_support_decision
+			}
+		}
+		allow = {
+			date = 1936.1.1
+			not = {
+				has_country_flag = airborne_mixed_support_decision
+			}
+		}
+		effect = {
+			set_country_flag = airborne_mixed_support_decision
+			country_event = 820300
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Transport activation decisions
+	trucks = {
+		potential = {
+			not = {
+				tag = GER
+				tag = USA
+				tag = FRA
+				tag = ENG
+				has_country_flag = trucks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			motorized_infantry = 1
+		}
+		effect = {
+			country_event = 15050
+		}
+	}
+	GERtrucks = {
+		potential = {
+			tag = GER
+			not = {
+				has_country_flag = GERtrucks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			motorized_infantry = 1
+		}
+		effect = {
+			country_event = 15051
+		}
+	}
+	USAtrucks = {
+		potential = {
+			tag = USA
+			not = {
+				has_country_flag = USAtrucks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			motorized_infantry = 1
+		}
+		effect = {
+			country_event = 15052
+		}
+	}
+	FRAtrucks = {
+		potential = {
+			tag = FRA
+			not = {
+				has_country_flag = FRAtrucks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			motorized_infantry = 1
+		}
+		effect = {
+			country_event = 15053
+		}
+	}
+	ENGtrucks = {
+		potential = {
+			tag = ENG
+			not = {
+				has_country_flag = ENGtrucks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			motorized_infantry = 1
+		}
+		effect = {
+			country_event = 15054
+		}
+	}
+	Lt_trucks = {
+		potential = {
+			not = {
+				tag = GER
+				tag = USA
+				tag = ITA
+				has_country_flag = Lt_trucks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			semi_motorization = 1
+		}
+		effect = {
+			country_event = 15055
+		}
+	}
+	GERLt_trucks = {
+		potential = {
+			tag = GER
+			not = {
+				has_country_flag = GERLt_trucks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			semi_motorization = 1
+		}
+		effect = {
+			country_event = 15056
+		}
+	}
+	USALt_trucks = {
+		potential = {
+			tag = USA
+			not = {
+				has_country_flag = USALt_trucks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			semi_motorization = 1
+		}
+		effect = {
+			country_event = 15057
+		}
+	}
+	ITALt_trucks = {
+		potential = {
+			tag = ITA
+			not = {
+				has_country_flag = ITALt_trucks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			semi_motorization = 1
+		}
+		effect = {
+			country_event = 15058
+		}
+	}
+	Hf_tracks = {
+		potential = {
+			not = {
+				tag = GER
+				tag = FRA
+				has_country_flag = Hf_tracks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			mechanised_infantry = 1
+		}
+		effect = {
+			country_event = 15059
+		}
+	}
+	GERHf_tracks = {
+		potential = {
+			tag = GER
+			not = {
+				has_country_flag = GERHf_tracks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			mechanised_infantry = 1
+		}
+		effect = {
+			country_event = 15060
+		}
+	}
+	FRAHf_tracks = {
+		potential = {
+			tag = FRA
+			not = {
+				has_country_flag = FRAHf_tracks
+			}
+			has_global_flag = BICE_36
+		}
+		allow = {
+			mechanised_infantry = 1
+		}
+		effect = {
+			country_event = 15061
+		}
+	}
+}

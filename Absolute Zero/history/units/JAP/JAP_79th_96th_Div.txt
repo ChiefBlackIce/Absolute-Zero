@@ -1,0 +1,23 @@
+division= {
+	name = "Dai-79 Shidan 'Play'"
+	location = 5315
+	regiment = { type = jap_seventyninth_id name = "Dai-79 Shidan 'Play' Shireibu" historical_model = 3 experience = 15 }
+	regiment = { type = infantry_brigade name = "289 Hohei Rentai" historical_model = 5 experience = 15 }
+	regiment = { type = infantry_brigade name = "290 Hohei Rentai" historical_model = 5 experience = 15 }
+	regiment = { type = infantry_brigade name = "291 Hohei Rentai" historical_model = 5 experience = 15 }
+	regiment = { type = mixed_support_brigade name = "Dai-79 Konsei Ryodan" historical_model = 4 experience = 15 }
+	regiment = { type = pack_artillery_brigade name = "Dai-79 Sampohei Rentai" historical_model = 5 experience = 15 }
+	regiment = { type = engineer_brigade name = "Dai-79 Kohei Rentai" historical_model = 4 experience = 15 }
+	regiment = { type = Recon_cavalry_brigade name = "Dai-79 Kihei Rentai" historical_model = 5 experience = 15 }
+	regiment = { type = horse_transport name = "Dai-79 Shichoheitai" historical_model = 8 experience = 15 }
+}
+division= {
+	name = "Dai-96 Shidan 'Mystery 22001'"
+	location = 5315
+	regiment = { type = jap_ninetysixth_id name = "Dai-96 Shidan 'Mystery 22001' Shireibu" historical_model = 3 }
+	regiment = { type = infantry_brigade name = "292 Hohei Rentai" historical_model = 5 }
+	regiment = { type = infantry_brigade name = "293 Hohei Rentai" historical_model = 5 }
+	regiment = { type = infantry_brigade name = "294 Hohei Rentai" historical_model = 5 }
+	regiment = { type = mixed_support_brigade name = "Dai-96 Konsei Ryodan" historical_model = 4 }
+	regiment = { type = horse_transport name = "Dai-96 Shichoheitai" historical_model = 8 }
+}

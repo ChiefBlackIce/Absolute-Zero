@@ -1,0 +1,37 @@
+corps = {
+	name = "SS-TV Inspektorat"
+	location = 2952
+	leader = 497 #Eicke
+	regiment = { type = ss_hq_brigade name = "SS-TV Inspektorat" historical_model = 0 }
+}
+
+military_construction = {
+	country = GER
+	name = "§Y1. SS-Totenkopf-Standarte 'Oberbayern'§W"
+	is_reserve = no
+	ss_garrison_brigade = { name = "1. SS-Totenkopf-Standarte 'Oberbayern'" historical_model = 2 }
+	ss_police_brigade = { name = "SS-SD 'Oberbayern'" historical_model = 3 }
+	cost = 3.8
+	duration = 110
+	progress = 50
+}
+military_construction = {
+	country = GER
+	name = "§Y2. SS-Totenkopf-Standarte 'Brandenburg'§W"
+	is_reserve = no
+	ss_garrison_brigade = { name = "2. SS-Totenkopf-Standarte 'Brandenburg'" historical_model = 2 }
+	ss_police_brigade = { name = "SS-SD 'Brandenburg'" historical_model = 3 }
+	cost = 3.8
+	duration = 110
+	progress = 50
+}
+military_construction = {
+	country = GER
+	name = "§Y3. SS-Totenkopf-Standarte 'Thuringen'§W"
+	is_reserve = no
+	ss_garrison_brigade = { name = "3. SS-Totenkopf-Standarte 'Thuringen'" historical_model = 2 }
+	ss_police_brigade = { name = "SS-SD 'Thuringen'" historical_model = 3 }
+	cost = 3.8
+	duration = 110
+	progress = 50
+}

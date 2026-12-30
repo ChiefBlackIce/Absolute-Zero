@@ -1,0 +1,11 @@
+owner = AUS
+controller = AUS
+add_core = AUS
+terrain = urban
+infra = 7
+points = 1
+manpower = 2.00
+industry = 2
+metal = 1.00
+energy = 2.00
+crude_oil = 1.00

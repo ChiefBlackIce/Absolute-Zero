@@ -1,0 +1,13 @@
+division= {
+	name = "6th Infantry Division 'Sightseeing Sixth'" #Commie Jew Division
+	location = 4530
+	regiment = { type = usa_sixth_id name = "6th Infantry Division HQ" historical_model = 0 experience = 35 }
+	regiment = { type = semi_motorized_brigade name = "1 Infantry Rgt." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = semi_motorized_brigade name = "20 Infantry Rgt." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = semi_motorized_brigade name = "63 Infantry Rgt." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorcycle_recon_brigade name = "6th Recon Troop" historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = anti_tank_brigade name = "6th Anti Tank Bn." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_medium_artillery_brigade name = "1/51/53/80 Field Artillery Bns." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_engineer_brigade name = "6th Engineer Combat Bn." historical_model = 1 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = USA_truck_transport name = "6th Quartermaster Company" historical_model = 7 strength = 10 organisation = 1 experience = 35 }
+}

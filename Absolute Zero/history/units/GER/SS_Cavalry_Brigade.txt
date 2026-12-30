@@ -1,0 +1,10 @@
+division= {
+	name = "SS Kavallerie Bde."
+	location = 1861
+	leader = 600137 # Fegelein
+	regiment = { type = ss_cavalry_brigade name = "SS Kavallerie-Regiment 1" historical_model = 4 experience = 10 }
+	regiment = { type = ss_cavalry_brigade name = "SS Kavallerie-Regiment 2" historical_model = 4 experience = 10 }
+	regiment = { type = ss_Recon_cavalry_brigade name ="1. SS-Reiter Abteilung" historical_model = 3 experience = 10 }
+	regiment = { type = ss_Recon_cavalry_brigade name ="2. SS-Reiter Abteilung" historical_model = 3 experience = 10 }
+	regiment = { type = ss_motorized_support_brigade name ="SS-Reiter Unterstutz.-Gruppe (mot)" historical_model = 2 experience = 10 }
+}

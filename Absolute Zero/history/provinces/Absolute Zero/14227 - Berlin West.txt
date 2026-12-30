@@ -1,0 +1,10 @@
+owner = GER
+controller = GER
+add_core = GER
+terrain = urban
+anti_air = 1
+infra = 10
+points = 4
+leadership = 1.00
+manpower = 2.00
+industry = 1

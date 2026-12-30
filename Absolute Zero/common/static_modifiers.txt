@@ -1,0 +1,232 @@
+# All global modifiers are here. They are applied from certain game-features.
+# Effects are fully scriptable here.
+# these names can NOT be removed or changed
+
+# Difficulty Modifiers
+very_easy_player = {
+}
+easy_player = {
+}
+normal_player = {
+
+	global_manpower_modifier = 0.0025
+}
+hard_player = {
+}
+very_hard_player = {
+}
+very_easy_ai = {
+
+	territorial_pride = 0.1
+
+	org_regain = 0.05
+
+	ruling_party_support = 0.05
+
+	land_organisation = 0.05
+
+	naval_organisation = 0.05
+
+	air_organisation = 0.05
+
+	air_intercept = 0.05
+
+	research_efficiency = 0.05
+
+	industrial_efficiency = 0.05
+}
+easy_ai = {
+
+	dissent = -0.025
+
+
+	territorial_pride = 0.1
+
+	org_regain = 0.05
+
+	supply_consumption = -0.10
+
+	ruling_party_support = 0.05
+
+	land_organisation = 0.05
+
+	naval_organisation = 0.05
+
+	air_organisation = 0.05
+
+	national_unity = 0.10
+
+	air_intercept = 0.05
+
+	research_efficiency = 0.05
+
+	industrial_efficiency = 0.05
+}
+normal_ai = {
+
+	global_manpower_modifier = 0.1
+}
+hard_ai = {
+
+	dissent = -0.030
+
+
+	territorial_pride = 0.20
+
+	org_regain = 0.15
+
+	supply_consumption = -0.25
+
+	ruling_party_support = 0.15
+
+	land_organisation = 0.15
+
+	naval_organisation = 0.15
+
+	air_organisation = 0.15
+}
+very_hard_ai = {
+}
+
+# Provincial Static Modifiers
+overseas = {
+	#local_manpower_modifier = -0.55		# 75% penalty on manpower.
+	#local_leadership_modifier = -0.65	# 75% on leadership.
+}
+coastal = {
+	attrition = 1
+}
+non_coastal = {
+	attrition = 1
+}
+coastal_sea = {
+	attrition = 1
+}
+sea_zone = {
+	attrition = 1
+}
+land_province = {
+	attrition = 3
+}
+blockaded = {
+}
+no_adjacent_controlled = {
+}
+non_core = {
+	local_manpower_modifier = -0.8
+	local_leadership_modifier = -0.75
+	local_ic = -0.5
+	local_resources = -0.4
+
+	local_revolt_risk = 12
+}
+occupied = {
+	local_revolt_risk = 12			# 2% revolt risk
+}
+revolt_risk = {
+	local_manpower_modifier = -0.07
+	local_resources = -0.05
+}
+nationalism = {
+	local_revolt_risk = 0.5			# 0.3% for each year revolt risk
+	minimum_revolt_risk = 0.1		# 0.3% for each year revolt risk
+}
+manpower = {
+}
+dissent = {
+	#ic_efficiency = -0.01
+
+	national_unity = -0.025
+}
+neutrality = {
+	drift_speed = 0.025
+}
+
+# Global Static Modifiers
+base_values = {
+	war_consumer_goods_demand = 0.1
+	peace_consumer_goods_demand = 0.1
+	global_leadership = 10.5
+	ic = 1
+	global_manpower = 0
+	industrial_efficiency = -0.06
+}
+war = {
+	max_war_exhaustion = 1		# base max at war.
+	war_exhaustion = 0		# about 1/24 increase each month
+}
+peace = {
+	max_war_exhaustion = 1		# base max at peace.
+}
+war_exhaustion = {
+}
+luck = {
+}
+badboy = {
+}
+prestige = {
+}
+land_maintenance = {
+}
+naval_maintenance = {
+}
+initial_mobilization = {
+	reinforcement_bonus = 1.33		# each reinforcement produced also produces one bonus reinforcement
+}
+government_in_exile = {
+}
+fractured_government = {
+	
+
+	ruling_party_support = -0.025
+}
+
+# Diplomacy Static Modifiers
+align_towards_axis = {
+	align_towards = 15
+}
+align_towards_allies = {
+	align_towards = 15
+}
+align_towards_comintern = {
+	align_towards = 15
+}
+
+# Espionage Modifiers
+spy_lower_national_unity = {
+	national_unity = -0.25
+}
+spy_raise_national_unity = {
+	national_unity = 0.30
+}
+disrupt_production = {
+	unit_repair = -0.05
+}
+disrupt_research = {
+	research_efficiency = -0.03
+}
+spy_lower_neutrality = {
+	neutrality_change = -0.015
+}
+spy_support_resistance = {
+	partisan_efficiency = 7
+}
+
+# covert ops mission modifiers
+covertopsmod_sabotage = {
+	local_unit_speed = -0.2
+}
+covertopsmod_scout = {
+	local_unit_speed = 0.2
+}
+covertopsmod_partisan_resupply = {
+}
+covertopsmod_damage_resource = {
+	strategic_resource_efficiency = -0.99
+}
+covertopsmod_revolt = {
+	partisan_efficiency = 15
+}
+covertopsmod_scorched_earth = {
+	supply_throughput = -0.75
+}

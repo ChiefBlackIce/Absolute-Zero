@@ -1,0 +1,12 @@
+division = {
+	name = "§Y61-ya Otd. Leg. Tankovaya Brigada§W"
+	location = 782 #Leningrad
+	leader = 14937 #Khrustitskii, Vladislav V.
+	regiment = { type = division_hq_standard name = "Shtab-K. 61-y Otd. Leg. Tank. Brigady" historical_model = 0 }
+	regiment = { type = light_armor_brigade name = "548-y Otdel'nyy Tankovyy B-n" historical_model = 5 experience = 35 }
+	regiment = { type = light_armor_brigade name = "549-y Otdel'nyy Tankovyy B-n" historical_model = 5 experience = 35 }
+	regiment = { type = motorized_infantry_bat name = "Mot.-Pulemetnyy B-n 61-y Tank. Brigady" historical_model = 5 experience = 35 }
+	regiment = { type = anti_tank_brigade name = "Istr.-Protivotankovyy D-n 61-y Tank. Brigady" historical_model = 4 experience = 35 }
+	regiment = { type = armored_car_brigade name = "61-ya Broneavtomobilniy B-n" historical_model = 4 experience = 35 }
+	regiment = { type = truck_transport name = "Transportnyy B-n 61-y Tank. Brigady" historical_model = 8 }
+}

@@ -1,0 +1,10 @@
+owner = SOV
+controller = SOV
+add_core = SOV
+terrain = urban
+land_fort = 2
+anti_air = 2
+naval_base = 8
+coastal_fort = 3
+infra = 6
+points = 1

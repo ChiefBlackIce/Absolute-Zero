@@ -1,0 +1,9 @@
+division = {
+	name = "§YDetasamentul Mixt Graniceresc§W"
+	location = 3778 #Ploesti
+	regiment = { type = division_hq_veteran name = "Cartier Detasamentul Mixt Gr." historical_model = 0 }
+	regiment = { type = infantry_brigade name = "Regiment 2 Graniseresc" historical_model = 4 experience = 30 }
+	regiment = { type = infantry_brigade name = "Regiment 3 Graniseresc" historical_model = 4 experience = 30 }
+	regiment = { type = infantry_brigade name = "Regiment 4 Graniseresc" historical_model = 4 experience = 30 }
+	regiment = { type = artillery_brigade name = "Regiment 70 Artilerie" historical_model = 4 experience = 30 }
+}

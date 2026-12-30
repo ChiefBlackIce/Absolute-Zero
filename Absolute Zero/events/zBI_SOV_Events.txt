@@ -1,0 +1,1691 @@
+# Stalin Constitution established #
+country_event = {
+	id = 45944
+	trigger = {
+		tag = SOV
+		year = 1936
+		month = 11
+		not = {
+			has_country_flag = Stalin_Constitution
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME45944"
+	desc = "EVTDESC45944"
+	picture = "officer_purge"
+	option = {
+		name = "EVTOPTA45944"
+		set_country_flag = Stalin_Constitution
+		national_unity = 5
+		dissent = -2
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# 1937 Census #
+country_event = {
+	id = 45945
+	trigger = {
+		tag = SOV
+		year = 1937
+		not = {
+			has_country_flag = 1937_Census
+		}
+	}
+	mean_time_to_happen = {
+		days = 5
+	}
+	title = "EVTNAME45945"
+	desc = "EVTDESC45945"
+	picture = "election"
+	option = {
+		name = "Stalin's wrath!"
+		set_country_flag = 1937_Census
+		dissent = 2
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Igor Moiseyev#
+country_event = {
+	id = 45946
+	trigger = {
+		tag = SOV
+		year = 1937
+		month = 9
+		not = {
+			has_country_flag = Igor_Moiseyev
+		}
+	}
+	mean_time_to_happen = {
+		days = 7
+	}
+	title = "EVTNAME45946"
+	desc = "EVTDESC45946"
+	picture = "IgorMoiseyev"
+	option = {
+		name = "Stalin smiles!"
+		set_country_flag = Igor_Moiseyev
+		dissent = -2
+		#revolt_risk = -1
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#USSR expelled from League of Nations#
+country_event = {
+	id = 45947
+	trigger = {
+		tag = SOV
+		has_country_flag = the_finnish_winter_war
+		not = {
+			has_country_flag = USSR_expelled
+		}
+		year = 1939
+		month = 11
+	}
+	mean_time_to_happen = {
+		days = 5
+	}
+	title = "EVTNAME45947"
+	desc = "EVTDESC45947"
+	picture = "russia_expelled_leage_nations"
+	option = {
+		name = "Capitalist swine!"
+		set_country_flag = USSR_expelled
+		dissent = 3
+		threat = {
+			who = all
+			value = 3
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#1939 Census#
+country_event = {
+	id = 45948
+	trigger = {
+		tag = SOV
+		year = 1939
+		not = {
+			has_country_flag = 1939_Census
+		}
+	}
+	mean_time_to_happen = {
+		days = 5
+	}
+	title = "EVTNAME45948"
+	desc = "EVTDESC45948"
+	picture = "election"
+	option = {
+		name = "Fudge the figures"
+		set_country_flag = 1939_Census
+		dissent = -2
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+#Soviet Polish war
+country_event = {
+	id = 48997
+	is_triggered_only = yes
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Fight the Poles, Not Allies"
+	desc = "Peace with the Allies"
+	picture = "Invade_Poland"
+	option = {
+		name = "Good"
+		set_country_flag = Soviet_peace
+		SOV = {
+			war = {
+				target = POL
+			}
+		}
+		POL = {
+			join_faction = allies
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Fight the Allies"
+		set_country_flag = Soviet_peace
+		SOV = {
+			war = {
+				target = POL
+			}
+			war = {
+				target = ENG
+			}
+			war = {
+				target = FRA
+			}
+		}
+		POL = {
+			join_faction = allies
+		}
+
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Give Peace a chance"
+		set_country_flag = Soviet_peace
+		POL = {
+			join_faction = allies
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+#Fall Blau shock_AI
+country_event = {
+	id = 91202
+	is_triggered_only = yes
+	title = "Retreat"
+	desc = ""
+	#picture = "officer_purge"
+	option = {
+		name = "Damn"
+		set_country_flag = fallblaushock_ai
+		add_country_modifier = {
+			name = "fall_blau_shock_ai"
+			duration = 180
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+country_event = {
+	id = 92096
+	trigger = {
+		tag = SOV
+		war_with = GER
+		ai = yes
+		GER = {
+			ai = no
+		}
+		not = {
+			has_country_flag = War_resources
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Synthetic Oil Plants"
+	desc = "Build them"
+	picture = "ResourceExchange"
+	option = {
+		name = "Excellent"
+		set_country_flag = War_resources
+		supplies = -5000
+		add_country_modifier = {
+			name = "industry_works"
+			duration = 90
+		}
+		3464 = {
+			energy = 35
+			change_manpower = 0.08
+		}
+		7307 = {
+			change_manpower = 0.08
+		}
+		8528 = {
+			change_manpower = 0.10
+			energy = 35
+			metal = 25
+		}
+		8366 = {
+			metal = 22
+			energy = 25
+		}
+		8529 = {
+			metal = 22
+			change_manpower = 0.08
+			energy = 50
+		}
+		8562 = {
+			metal = 25
+			change_manpower = 0.08
+			energy = 50
+		}
+		8496 = {
+			change_manpower = 0.08
+			metal = 36
+		}
+		8743 = {
+			energy = 50
+			change_manpower = 0.08
+			metal = 25
+		}
+		8409 = {
+			energy = 50
+			metal = 25
+		}
+		8228 = {
+			change_manpower = 0.08
+			energy = 25
+			metal = 22
+		}
+		set_country_flag = Synth_36
+	}
+}
+#Communist Militia#
+country_event = {
+	id = 2105
+	trigger = {
+		ideology_group = communism
+		not = {
+			has_country_flag = Communist_militia_brigade_activation
+			has_country_flag = no_Communist_militia_brigade_activation
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Communist Militia Brigade"
+	desc = "EVTDESC2105"
+	picture = "comm_militia"
+	option = {
+		name = "Create them!"
+		set_country_flag = Communist_militia_brigade_activation
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name="No need"
+		set_country_flag = no_Communist_militia_brigade_activation
+		clr_country_flag = Communist_militia_brigade_activation
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+# The End of Tannu Tuva #
+country_event = {
+	id = 2101
+	trigger = {
+		tag = TAN
+		exists = SOV
+		faction = comintern
+		date = 1944.8.17
+		controls = 8793
+		controls = 8767
+		controls = 8794
+		controls = 8741
+		controls = 8768
+		controls = 8820
+	}
+	mean_time_to_happen = {
+		months = 2
+	}
+	title = "EVTNAME2101"
+	desc = "EVTDESC2101"
+	picture = "tannu_tuva"
+	option = {
+		name = "EVTOPTA2101"   # Sign the agreement
+		ai_chance = {
+			factor = 100
+		}
+		dissent = -5
+		leave_faction = comintern
+		SOV = {
+			country_event = 2102
+		}
+	}
+	option = {
+		name = "EVTOPTB2101"   # Reject the agreement
+		dissent = 1
+		money = -25
+	}
+}
+# Tannu Tuva Signs the Agreement
+country_event = {
+	id = 2102
+	is_triggered_only = yes
+	title = "EVTNAME2102"
+	desc = "EVTDESC2102"
+	picture = "tannu_tuva"
+	option = {
+		name = "EVTOPTA2102"
+		ai_chance = {
+			factor = 100
+		}
+		relation = {
+			who = CHI
+			value = -100
+		}
+		inherit = TAN
+		add_core = 8793
+		add_core = 8767
+		add_core = 8794
+		add_core = 8741
+		add_core = 8768
+		add_core = 8820
+		dissent = -1
+		money = 100
+	}
+	option = {
+		name = "EVTOPTB2102"
+		dissent = -1
+		money = -200
+	}
+}
+
+# The Great Patriotic War #
+country_event = {
+	id = 2103
+	title = "EVTNAME2103"
+	desc = "EVTDESC2103"
+	picture = "GPW"
+	trigger = {
+		tag = SOV
+		not = {
+			has_global_flag = NO_MODIFIERS
+		}
+		not = {
+			has_global_flag = EastNoob
+		}
+		war_with = GER
+		not = {
+			has_country_flag = Soviet_MP
+		}
+		GER = {
+			or = {
+				controls = 1534
+				controls = 2223
+				controls = 1991
+				controls = 3175
+				controls = 1535
+				controls = 1182
+				controls = 1102
+				controls = 909
+				controls = 782
+			}
+		}
+		#or = {
+		#	not = {
+		#		has_country_modifier = rodina_one_high
+		#		has_country_modifier = rodina_one_low
+		#	}
+		#}
+	}
+	option = {
+		name = "EVTOPTA2103" #Crush the invader!
+		ai_chance = {
+			factor = 100
+		}
+		national_unity = 5
+		manpower = 500
+		set_country_flag = Soviet_MP
+		add_country_modifier = {
+			name = "great_patriotic_war"
+			duration = 1100
+		}
+	}
+}
+
+# NOT ONE STEP BACK - ORDER NO 227
+country_event = {
+	id = 91200
+	trigger = {
+		tag = SOV
+		war_with = GER
+		not = {
+			3309 = {
+				controlled_by = SOV
+			}
+		}
+		#Odessa
+		not = {
+			2223 = {
+				controlled_by = SOV
+			}
+		}
+		#Kiev
+		not = {
+			1535 = {
+				controlled_by = SOV
+			}
+		}
+		#Smolensk
+		not = {
+			has_country_flag = Order_227
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91200"
+	desc = "EVTDESC91200"
+	picture = "Order_227"
+	option = {
+		name = "EVTOPTA91200"
+		set_country_flag = Order_227
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# REVERSE - ORDER NO 227
+country_event = {
+	id = 91201
+	trigger = {
+		tag = SOV
+		war_with = GER
+		has_country_flag = Order_227
+		SOV = {
+			controls = 3309 #Odessa
+			controls = 2223 #Kiev
+			controls = 1535 #Smolensk
+		}
+		not = {
+			has_country_flag = reverse_order_227
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91201"
+	desc = "EVTDESC91201"
+	picture = "Order_227"
+	option = {
+		name = "EVTOPTA91201"
+		set_country_flag = reverse_order_227
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# FORTIFY STRATEGIC POINTS
+# FORTIFY STALIN LINE
+country_event = {
+	id = 91203
+	trigger = {
+		tag = SOV
+		GER = {
+			war_with = FRA
+		}
+		FRA = {
+			not = {
+				controls = 2678
+			}
+			#Paris
+			not = {
+				controls = 3613
+			}
+			#Bordeaux
+		}
+		SOV = {
+			controls = 3309 #Odessa
+			controls = 2223 #Kiev
+			controls = 1535 #Smolensk
+		}
+		not = {
+			has_country_flag = fortify_stalin_line
+		}
+	}
+	mean_time_to_happen = {
+		days = 7
+	}
+	title = "EVTNAME91203"
+	desc = "EVTDESC91203"
+	picture = "su_stalin_line"
+	option = {
+		name = "EVTOPTA91203"
+		set_country_flag = fortify_stalin_line
+		ai_chance = {
+			factor = 95
+		}
+		3309 = {
+			land_fort = 2
+		}
+		2223 = {
+			land_fort = 4
+		}
+		1535 = {
+			land_fort = 6
+		}
+		add_country_modifier = {
+			name = "build_medium_forts"
+			duration = 220
+		}
+	}
+	option = {
+		name = "EVTOPTB90135"
+		ai_chance = {
+			factor = 5
+		}
+		set_country_flag = fortify_stalin_line
+	}
+}
+# FORTIFY MOLOTOV LINE
+country_event = {
+	id = 91205
+	trigger = {
+		tag = SOV
+		year = 1940
+		month = 5
+		eastern_poland = {
+			controlled_by = SOV
+		}
+		not = {
+			year = 1941
+			war_with = GER
+			has_country_flag = fortify_molotov_line
+			has_country_flag = fortify_molotov_line_no
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91205"
+	desc = "EVTDESC91205"
+	picture = "su_molotov"
+	option = {
+		name = "EVTOPTA91102"
+		set_country_flag = fortify_molotov_line
+		ai_chance = {
+			factor = 50
+		}
+		1307 = {
+			land_fort = 4
+		}
+		1529 = {
+			land_fort = 4
+		}
+		1751 = {
+			land_fort = 4
+		}
+		1986 = {
+			land_fort = 4
+		}
+		2509 = {
+			land_fort = 4
+		}
+		1753 = {
+			land_fort = 4
+		}
+		1442 = {
+			land_fort = 4
+		}
+		2769 = {
+			land_fort = 4
+		}
+		add_country_modifier = {
+			name = "build_heavy_forts"
+			duration = 220
+		}
+		supplies = -6000
+	}
+	option = {
+		name = "EVTOPTB91008"
+		ai_chance = {
+			factor = 50
+		}
+		set_country_flag = fortify_molotov_line_no
+	}
+}
+# FORTIFY MOLOTOV LINE II
+country_event = {
+	id = 91206
+	trigger = {
+		tag = SOV
+		year = 1941
+		month = 6
+		not = {
+			year = 1942
+		}
+		controls = 1218
+		controls = 1487
+		controls = 1691
+		controls = 1751
+		controls = 1986
+		controls = 2509
+		controls = 2702
+		eastern_poland = {
+			controlled_by = SOV
+		}
+		not = {
+			war_with = GER
+		}
+		has_country_flag = fortify_molotov_line
+		not = {
+			has_country_flag = fortify_molotov_line_ii
+			has_country_flag = fortify_molotov_line_no
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91206"
+	desc = "EVTDESC91206"
+	picture = "su_molotov"
+	option = {
+		name = "EVTOPTA91103"
+		set_country_flag = fortify_molotov_line_ii
+		ai_chance = {
+			factor = 50
+		}
+		2509 = {
+			land_fort = 4
+		}
+		1753 = {
+			land_fort = 4
+		}
+		1442 = {
+			land_fort = 4
+		}
+		2769 = {
+			land_fort = 4
+		}
+		2702 = {
+			land_fort = 4
+		}
+		1691 = {
+			land_fort = 4
+		}
+		1487 = {
+			land_fort = 4
+		}
+		1218 = {
+			land_fort = 4
+		}
+		add_country_modifier = {
+			name = "build_heavy_forts"
+			duration = 220
+		}
+		supplies = -6000
+	}
+	option = {
+		name = "EVTOPTB91008"
+		ai_chance = {
+			factor = 50
+		}
+		set_country_flag = fortify_molotov_line_no
+	}
+}
+# FIVE YEAR PLAN
+country_event = {
+	id = 91211
+	trigger = {
+		tag = SOV
+		year = 1938
+		month = 2
+		war = no
+		not = {
+			has_country_flag = five_year_plan_1938
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91211"
+	desc = "EVTDESC91211"
+	picture = "five_year_plan"
+	option = {
+		name = "EVTOPTA91211"
+		add_country_modifier = {
+			name = "five_year_plan_industry"
+			duration = 1800
+		}
+		set_country_flag = five_year_plan_1938
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTOPTB91211"
+		add_country_modifier = {
+			name = "five_year_plan_supply"
+			duration = 1800
+		}
+		set_country_flag = five_year_plan_1938
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "EVTOPTC91211"
+		add_country_modifier = {
+			name = "five_year_plan_manpower"
+			duration = 1800
+		}
+		set_country_flag = five_year_plan_1938
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# END OF THE FIVE YEAR PLAN 1938
+country_event = {
+	id = 91212
+	trigger = {
+		tag = SOV
+		war_with = GER
+		not = {
+			has_country_flag = end_five_year_plan_1938
+		}
+	}
+	mean_time_to_happen = {
+		months = 1
+	}
+	title = "EVTNAME91212"
+	desc = "EVTDESC91212"
+	picture = "five_year_plan"
+	option = {
+		name = "EVTOPTA91212"
+		remove_country_modifier = five_year_plan_manpower
+		remove_country_modifier = five_year_plan_supply
+		remove_country_modifier = five_year_plan_industry
+		add_country_modifier = {
+			name = "five_year_plan_war"
+			duration = 720
+		}
+		set_country_flag = end_five_year_plan_1938
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# STAVKA
+country_event = {
+	id = 91213
+	trigger = {
+		tag = SOV
+		war_with = GER
+		not = {
+			has_country_flag = stavka
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91213"
+	desc = "EVTDESC91213"
+	picture = "stavka"
+	option = {
+		name = "EVTOPTA91213"
+		add_country_modifier = {
+			name = "STAVKA"
+			duration = 120
+		}
+		set_country_flag = SOV_STAVKA_oob
+		set_country_flag = stavka
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# HELP TO THE CHINAS
+country_event = {
+	id = 91214
+	trigger = {
+		tag = SOV
+		date = 1938.05.01
+		exists = CHI
+		CHI = {
+			war_with = JAP
+			controls = 9415
+		}
+		CHC = {
+			controls = 7417
+		}
+		not = {
+			has_country_flag = help_the_chinas
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91214"
+	desc = "EVTDESC91214"
+	picture = "soviet_helps_china"
+	option = {
+		name = "EVTOPTA91214"
+		dissent = -2
+		supplies = -10000
+		CHI = {
+			country_event = 91215
+		}
+		CHC = {
+			country_event = 91216
+		}
+		set_country_flag = help_the_chinas
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTOPTB91214"
+		dissent = 5
+		set_country_flag = help_the_chinas
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+# General Winter reporting for duty
+# Activation 41
+country_event = {
+	id = 91217
+	trigger = {
+		tag = SOV
+		not = {
+			has_global_flag = NO_MODIFIERS
+		}
+		date = 1941.11.21
+		not = {
+			date = 1942.3.21
+		}
+		war_with = GER
+		not = {
+			has_country_flag = general_winter_41
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91217"
+	desc = "EVTDESC91217"
+	picture = "general_winter"
+	option = {
+		name = "EVTOPTA91217"
+		national_unity = 5
+		add_country_modifier = {
+			name = "general_winter_41"
+			duration = -1
+		}
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = general_winter_41
+	}
+}
+# de-Activation 42
+country_event = {
+	id = 91218
+	trigger = {
+		tag = SOV
+		not = {
+			has_global_flag = NO_MODIFIERS
+		}
+		date = 1942.3.21
+		not = {
+			has_country_flag = general_winter_42_stop
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91218"
+	desc = "EVTDESC91218"
+	picture = "general_winter_off"
+	option = {
+		name = "EVTOPTA91218"
+		remove_country_modifier = "general_winter_41"
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = general_winter_42_stop
+	}
+}
+
+# Post Purge Military Reorganisation
+# Reinstate Dual-command System
+country_event = {
+	id = 91219
+	trigger = {
+		tag = SOV
+		has_country_flag = Red_Army_purge
+		not = {
+			has_country_flag = Dual_command
+			has_country_flag = No_Dual_command
+		}
+	}
+	mean_time_to_happen = {
+		days = 10
+	}
+	title = "EVTNAME91219"
+	desc = "EVTDESC91219"
+	picture = "Dual_command"
+	option = {
+		name = "EVTOPTA91219"
+		set_country_flag = Dual_command
+		add_country_modifier = {
+			name = "Dual_command"
+			duration = -1
+		}
+		national_unity = 5 #Increase in unity after purge
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# Rescind Dual Command System
+country_event = {
+	id = 91220
+	trigger = {
+		tag = SOV
+		has_country_flag = Dual_command
+		date = 1942.10.1 # Dual Command was not fully rescinded until 9 Oct 1942
+		not = {
+			has_country_flag = rescind_Dual_command
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME91220"
+	desc = "EVTDESC91220"
+	picture = "rescind_Dual_command"
+	option = {
+		name = "EVTOPTA91220"
+		set_country_flag = rescind_Dual_command
+		# delete the dual command malus
+		remove_country_modifier = "Dual_command"
+		officer_pool = 15000 #more officers available, less paperwork!
+		dissent = 5
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# SOVIET JAPANESE NEUTRALITY PACT
+# JAP RESPONSE
+country_event = {
+	id = 50054
+	is_triggered_only = yes
+	title = "EVTNAME50054"
+	desc = "EVTDESC50054"
+	picture = "soviet_japanese_neutrality_pact"
+	option = {
+		name = "EVTOPTA50054"
+		SOV = {
+			country_event = 50055
+		}
+		JAP = {
+			relation = {
+				who = SOV
+				value = 25
+			}
+		}
+		MAN = {
+			relation = {
+				who = SOV
+				value = 25
+			}
+		}
+		JAP = {
+			relation = {
+				who = MON
+				value = 25
+			}
+		}
+		set_country_flag = soviet_japanese_neutrality_pact
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTOPTB50054"
+		SOV = {
+			country_event = 50056
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# SOV RESPONSE
+country_event = {
+	id = 50055
+	is_triggered_only = yes
+	title = "EVTNAME50055"
+	desc = "EVTDESC50055"
+	picture = "soviet_japanese_neutrality_pact"
+	option = {
+		name = "OK"
+		non_aggression_pact = JAP
+		non_aggression_pact = MAN
+		JAP = {
+			non_aggression_pact = MON
+		}
+		set_country_flag = soviet_japanese_neutrality
+		relation = {
+			who = CHI
+			value = -15
+		}
+		relation = {
+			who = CHC
+			value = -20
+		}
+		JAP = {
+			set_country_flag = soviet_japanese_neutrality
+		}
+		JAP = {
+			add_country_modifier = {
+				name = "soviet_japanese_neutrality"
+				duration = 1825 #it'll last five years unless revoked via decision
+			}
+		}
+		SOV = {
+			add_country_modifier = {
+				name = "soviet_japanese_neutrality"
+				duration = 1825 #it'll last five years unless revoked via decision
+			}
+		}
+	}
+}
+country_event = {
+	id = 50056
+	is_triggered_only = yes
+	title = "EVTNAME50056"
+	desc = "EVTDESC50056"
+	option = {
+		name = "Their fault if we attack them..."
+		relation = {
+			who = JAP
+			value = -20
+		}
+	}
+}
+country_event = {
+	id = 50057
+	is_triggered_only = yes
+	title = "EVTNAME50057"
+	desc = "EVTDESC50057"
+	picture = "soviet_japanese_neutrality_pact"
+	option = {
+		name = "We should honour our agreement"
+	}
+}
+country_event = {
+	id = 50058
+	trigger = {
+		not = {
+			has_country_modifier = soviet_japanese_neutrality
+		}
+		has_country_flag = soviet_japanese_neutrality
+	}
+	title = "EVTNAME50058"
+	desc = "EVTDESC50058"
+	picture = "soviet_japanese_neutrality_pact"
+	option = {
+		name = "Good to know"
+		clr_country_flag = soviet_japanese_neutrality
+		SOV = {
+			end_non_aggression_pact = JAP
+		}
+		SOV = {
+			end_non_aggression_pact = MAN
+		}
+		JAP = {
+			end_non_aggression_pact = MON
+		}
+	}
+}
+country_event = {
+	id = 48849
+	title = "Rebellious Cossacks!"
+	desc = "Comrades, we must crush the cossacks!"
+	picture = "Crotia_Partisan"
+	trigger = {
+		tag = SOV
+		GER = {
+			has_country_flag = op_fall_blau
+		}
+		not = {
+			year = 1943
+			has_country_modifier = wait
+		}
+	}
+	mean_time_to_happen = {
+		days = 6
+	}
+	option = {
+		name = "Kill them!"
+		random_list = {
+			25 = {
+				2854 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				3055 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				3190 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				2854 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+			}
+			25 = {
+				2663 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				2474 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				2729 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				2854 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+			}
+			25 = {
+				2355 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				2242 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				2354 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				2854 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+			}
+			25 = {
+				3252 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				3185 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				3454 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+				2854 = {
+					limit = {
+						controlled_by = SOV
+					}
+					create_revolt = 6
+				}
+			}
+		}
+		add_country_modifier = {
+			name = "wait"
+			duration = 30
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 492871
+	title = "Soviet Military Techs"
+	desc = ""
+	picture = "mass_production_t_34"
+	trigger = {
+		tag = SOV
+		ai = yes
+		controls = 6708
+		GER = {
+			controls = 1861
+		}
+		not = {
+			has_global_flag = EastNoob
+		}
+		GER = {
+			has_country_flag = german_prep_barbarossa
+		}
+		war_with = GER
+		not = {
+			has_country_flag = Military_advances
+		}
+		not = {
+			has_global_flag = NO_MODIFIERS
+		}
+	}
+	mean_time_to_happen = {
+		months = 1
+	}
+	option = {
+		name = "Techs"
+		ww1_warfare = 360
+		cavalry_pursuit_tactics = 360
+		artillery_barrage = 360
+		human_wave = 360
+		deep_battle_doctrine = 360
+		armygroup_command_structure = 360
+		supreme_command_coordination = 360
+		advanced_tank_chassis_design = 180
+		armor_brigade_design = 180
+		heavy_armor_brigade_design = 180
+		armor_sloped_design = 180
+		armor_plate_design = 180
+		diesel_engine_design = 180
+		art_barrel_ammo = 360
+		gun_carriage = 360
+		medium_velocity_gun = 180
+		rocket_art_ammo = 360
+		GER = {
+			country_event = 38746
+		}
+		set_country_flag = Military_advances
+	}
+}
+country_event = {
+	id = 38747
+	title = "The Leningrad Ice Road"
+	desc = "EVTDESC38747"
+	picture = "eastern4"
+	is_triggered_only = yes
+	option = {
+		name = "Road Of Life"
+		random_list = {
+			25 = {
+				782 = {
+					supplies = 5000
+				}
+			}
+			25 = {
+				782 = {
+					supplies = 2000
+				}
+			}
+			25 = {
+				782 = {
+					supplies = 1000
+				}
+			}
+			25 = {
+				782 = {
+					supplies = 8000
+				}
+			}
+		}
+		add_country_modifier = {
+			name = "Ice_Road"
+			duration = 60
+		}
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = Leningrad_iceroad
+	}
+}
+country_event = {
+	id = 14877
+	title = "Demobilisation of red army"
+	desc = "EVTDESC14877"
+	picture = "eastern4"
+	fire_only_once = yes
+	trigger = {
+		tag = SOV
+		GER = {
+			has_country_flag = peace_with_russia
+		}
+	}
+	option = {
+		name = "the conscripts go home"
+		remove_country_modifier = The_NKVD_42
+		remove_country_modifier = The_NKVD_43
+		remove_country_modifier = The_NKVD_44
+		remove_country_modifier = The_NKVD_45
+	}
+}
+country_event = {
+	id = 14878
+	title = "Demobilisation of red army"
+	desc = "EVTDESC14877"
+	picture = "eastern4"
+	fire_only_once = yes
+	trigger = {
+		tag = SOV
+		GER = {
+			has_country_flag = peace_with_russia_II
+		}
+	}
+	option = {
+		name = "the conscripts go home"
+		remove_country_modifier = The_NKVD_42
+		remove_country_modifier = The_NKVD_43
+		remove_country_modifier = The_NKVD_44
+		remove_country_modifier = The_NKVD_45
+	}
+}
+country_event = {
+	id = 14890
+	title = "Where is Stalin ?"
+	desc = "EVTDESC14890"
+	picture = "Dacha"
+	is_triggered_only = yes
+	option = {
+		name = "Stalin in his Dacha"
+		add_country_modifier = {
+			name = "Stalin_Dacha"
+			duration = 14
+		}
+	}
+}
+country_event = {
+	id = 14936
+	title = "Stalin Arrived Safely"
+	desc = ""
+	picture = ""
+	is_triggered_only = yes
+	option = {
+		name = "Man Of Steel"
+		set_country_flag = stalin_escapes
+		remove_brigade = "Stalin HQ"
+		remove_brigade = "§RStalin§W"
+		remove_brigade = "Stalin Bat."
+		remove_brigade = "Stalin GUARD"
+		remove_brigade = "Stalin-AA"
+		remove_brigade = "Stalin HQ Razvedovatelniy Bat."
+		remove_brigade = "Stalin HQ Protivo Bat."
+		GER = {
+			set_country_flag = Commando_stalin
+		}
+	}
+}
+country_event = {
+	id = 1003
+	trigger = {
+		tag = SOV
+		date = 1945.01.16
+		1141 = {
+			controlled_by = SOV
+		}
+		not = {
+			has_country_flag = Pytalovo
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Renaming Abrene"
+	desc = "EVTDESC1003"
+	picture = "abrenes_pytalovo"
+	option = {
+		name = "Renaming Abrene to Pytalovo"
+		1141 = {
+			change_province_name = Pytalovo
+		}
+		set_country_flag = Pytalovo
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 1004
+	is_triggered_only = yes
+	title = "WAR"
+	desc = ""
+	picture = ""
+	option = {
+		name = "WAR"
+		war = {
+			target = GER
+			attacker_goal = {
+				casus_belli = conquer
+			}
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = "NO WAR"
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+country_event = {
+	id = 1005
+	is_triggered_only = yes
+	title = "WAR"
+	desc = ""
+	picture = ""
+	option = {
+		name = "WAR"
+		war = {
+			target = ENG
+			attacker_goal = {
+				casus_belli = conquer
+			}
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = "NO WAR"
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+country_event = {
+	id = 1006
+	is_triggered_only = yes
+	title = "WAR"
+	desc = ""
+	picture = ""
+	option = {
+		name = "WAR"
+		war = {
+			target = ITA
+			attacker_goal = {
+				casus_belli = conquer
+			}
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = "NO WAR"
+		ai_chance = {
+			factor = 50
+		}
+	}
+}
+
+# Demolition of the Dnieper Dam
+country_event = {
+    id = 37000
+    title = "EVTNAME37000"
+    desc = "EVTDESC37000"
+    picture = "dnieper_dam"
+    fire_only_once = yes
+    is_triggered_only = yes
+    trigger = {
+        tag = SOV
+        war_with = GER
+       3244 = {
+			controller = {
+			faction = axis
+			}
+	   	}
+        SOV = {
+			controls = 3245
+		}
+    }
+    option = {
+        name = "EVTOPTA37000" #demolish
+        supplies = -2000
+		dissent = 1
+		national_unity = -0.1
+        GER = { country_event = 37001 }
+		ai_chance = {
+			factor = 100
+		}
+    }
+    option = {
+        name = "EVTOPTB37000" #preserve
+		national_unity = 0.1
+    }
+}
+
+# German Reaction Event
+country_event = {
+    id = 37001
+    title = "EVTNAME37001"
+    desc = "EVTDESC37001"
+    picture = "dnieper_dam"
+    is_triggered_only = yes
+    option = {
+        name = "EVTOPTA37001"
+        3245 = { infra = -2 }
+		3311 = { infra = -2 }
+		2653 = { infra = -2 }
+		3122 = { infra = -2 }
+		2716 = { infra = -2 }
+    }
+}
+# Kalinin historical resignation due to serious ilness on 20th of March 1946
+country_event = {
+	id = 485011
+	fire_only_once = yes
+	trigger = {
+		tag = SOV
+		minister_alive = 4001 # Mikhail I. Kalinin
+		date = 1946.03.20
+	}
+	title = "EVTNAME485011"
+	desc = "EVTDESC485011"
+	picture = "kalinin-resignation"
+	option = {
+		name = "EVTOPTA485011"
+		remove_minister = 4001 # Mikhail I. Kalinin
+		head_of_state = 4070 # Nikolai M. Shvernik
+	}
+}
+country_event = {
+
+		id = 32010
+
+		is_triggered_only = yes
+		title = "Peace of Vladivostock"
+		desc = "Following their occupation of Manchuria and Korea, the Soviet Union has formally sent us an offer of surrender."
+		picture = "soviet_japanese_neutrality_pact"
+		option = {
+			name = "Accept their offer "
+			heihe_region = { secede_province = SOV }
+			xingan_region = { secede_province = SOV }
+			nenjiang_region = { secede_province = SOV }
+			songjiang_region = { secede_province = SOV }
+			jiandao_region = { secede_province = SOV }
+			andong_region = { secede_province = SOV }
+			rehe_region = { secede_province = SOV }
+			liaonning_region = { secede_province = SOV }
+			north_korea_region = { secede_province = SOV }
+			south_korea_region = { secede_province = SOV }
+			fengtian_region = { secede_province = SOV }
+			sakhalin_region = { secede_province = SOV }
+			heilongjiang_region = { secede_province = SOV }
+			jilin_region = { secede_province = SOV }
+			leave_faction = axis
+			MEN = { leave_faction = axis }
+			national_unity = -25
+			fascistic = {
+			organisation = -30
+			popularity = -40
+			}
+			relation = { who = GER value = -300 }
+			relation = { who = ITA value = -300 }
+			relation = { who = SLO value = -300 }
+			relation = { who = ROM value = -300 }
+			relation = { who = HUN value = -300 }
+			relation = { who = BUL value = -300 }
+			relation = { who = FIN value = -300 }
+			threat = { who = ALL value = -50 }
+			SOV = { threat = { who = JAP value = -200 }}
+			SOV = { threat = { who = all value = 50 }}
+			MON = { threat = { who = JAP value = -25 }}
+			do_election = THIS
+			set_country_flag = sov_jap_peace	
+			set_global_flag = sov_jap_peace
+			ai_chance = { factor = 100 }
+			add_country_modifier = {
+				name = "peace_of_vladivostock"
+				duration = 365
+			}
+			add_country_modifier = {
+				name = "peace_of_vladivostock_drift"
+				duration = 7
+			}
+		}
+		option = {
+			name = "We will never surrender Manchuria!"
+			ai_chance = { factor = 0 }
+			set_country_flag = sov_jap_nopeace
+		}
+	}

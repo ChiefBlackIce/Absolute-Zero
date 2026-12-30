@@ -1,0 +1,678 @@
+# Do not change tags in here without changing every other reference to them.
+# If adding new buildings, make sure they are uniquely named.
+# Order in here matters for selection priority if icons are overlapping, so leave bases on top
+
+# cost = x #==> cost in ic to build (subject to other modifiers)
+# time = x #==> number of day to build.
+#
+# Left side column
+
+air_base = {					# building no.1 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	cost = 4
+	time = 45
+	max_level = 20
+	visibility = no
+}
+
+naval_base = {					# building no.2
+	on_completion = construction_practical
+	completion_size = 0.08
+	naval_capacity = 1
+	capital = yes
+	onmap = yes
+	port = yes
+	cost = 8
+	time = 210
+	max_level = 20
+	visibility = yes
+	damage_factor = 0.05
+}
+coastal_fort = {				# building no.3
+	on_completion = construction_practical
+	completion_size = 0.08
+	coastal_fort_level = 0.65
+	onmap = yes
+	visibility = yes
+	port = yes
+	orientation = yes
+	cost = 9
+	time = 330
+	max_level = 20
+}
+beach_defence = {				# building no.4
+	on_completion = construction_practical
+	completion_size = 0.01
+	coastal_fort_level = 0.3
+	capital = no
+	onmap = no
+	port = yes
+	cost = 4.5
+	time = 30
+	max_level = 20
+	damage_factor = 0.1
+}
+land_fort = { 					# building no.5
+	on_completion = militia_theory
+	completion_size = 0.01
+	fort_level = 0.24
+	onmap = yes
+	visibility = yes
+	cost = 6
+	time = 45
+	max_level = 20
+	damage_factor = 0.5
+}
+fortress = {					# building no.6
+	on_completion = construction_practical
+	completion_size = 0.065
+	fort_level = 0.65
+	onmap = yes
+	visibility = yes
+	cost = 12
+	time = 330
+	max_level = 20
+	damage_factor = 0.05
+}
+anti_air = {					# building no.7
+	completion_size = 0.01
+	on_completion = artillery_practical
+	local_anti_air = 8
+	capital = yes
+	onmap = yes
+	visibility = yes
+	cost = 14
+	time = 80
+	max_level = 20
+	damage_factor = 0.2
+}
+radar_station = {				# building no.8
+	on_completion = electronic_engineering_practical
+	completion_size = 0.5
+	radar_level = 1
+	capital = yes
+	onmap = yes
+	visibility = yes
+	cost = 9
+	time = 90
+	max_level = 20
+	damage_factor = 0.1
+}
+industry = {					# building no.10	9
+	on_completion = industry_practical
+	completion_size = 0.5
+	ic = 1
+	capital = yes
+	onmap = no
+	cost = 13
+	time = 240			# 6 months
+	max_level = 20
+	damage_factor = 0.5
+
+}
+heavy_industry = {				# building no.10
+	on_completion = industry_practical
+	completion_size = 1.5
+		# 25% -> actual effect is done in LUA. Check ai_variable.lua
+	capital = yes
+	onmap = no
+	cost = 39
+	time = 240			# 6 months
+	max_level = 20
+	damage_factor = 0.5
+	repair = yes
+
+	ic = 3
+
+}
+steel_factory = {				# building no.11
+	on_completion = industry_practical
+	completion_size = 0.5
+	local_metal = 0.15
+	capital = yes
+	onmap = no
+	cost = 10
+	time = 150
+	max_level = 20
+	damage_factor = 0.5
+}
+coal_mining = {					# building no.12
+	on_completion = industry_practical
+	completion_size = 0.5
+	local_energy = 0.15
+	capital = yes
+	onmap = no
+	cost = 6.3
+	time = 150
+	max_level = 20
+	damage_factor = 0.5
+
+	show_for_province = yes
+}
+sourcing_rares = {				# building no.13
+	on_completion = industry_practical
+	completion_size = 0.5
+	local_rare_materials = 0.15
+	capital = yes
+	onmap = no
+	cost = 10.8
+	time = 150
+	max_level = 20
+	damage_factor = 0.5
+}
+oil_well = {					# building no.14
+	on_completion = industry_practical
+	completion_size = 0.5
+	local_crude_oil = 0.15
+	capital = yes
+	onmap = no
+	cost = 12
+	time = 150
+	max_level = 20
+	damage_factor = 0.5
+}
+oil_refinery = {			# building no.15
+	on_completion = chemical_engineering
+	completion_size = 0.05
+	fuel_conversion = 0.035
+	capital = yes
+	onmap = no
+	cost = 10.8
+	time = 420
+	max_level = 10
+	damage_factor = 0.5
+}
+supplies_factory = {				# building no.16
+	on_completion = industry_practical
+	completion_size = 0.35
+	capital = yes
+	onmap = no
+	cost = 9
+	time = 120
+	max_level = 20
+	damage_factor = 0.5
+	repair = yes
+}
+military_college = {				# building no.17 # COUNT IT - won't work on non core
+	on_completion = grand_battleplan_theory
+	completion_size = 0.025
+	officer_recruitment = 0.04 #WORKS
+	capital = yes
+	onmap = no
+	cost = 5
+	time = 180
+	max_level = 20
+	damage_factor = 0.5
+	repair = yes
+}
+research_lab = {				# building no.18 # COUNT IT - won't work on non core
+	on_completion = industry_practical
+	completion_size = 1
+	capital = yes
+	onmap = no
+	cost = 18
+	time = 180
+	max_level = 20
+	damage_factor = 0.1
+	repair = yes
+
+	local_leadership = 1
+}
+hospital = {					# building no.19 # COUNT IT
+	on_completion = land_doctrine_practical
+	completion_size = 0.025
+	capital = yes
+	onmap = yes
+	cost = 10		# Unbuildable
+	time = 240
+	max_level = 20
+	damage_factor = 0.5
+	repair = yes
+}
+police_station = {				# building no.20
+	on_completion = land_doctrine_practical
+	completion_size = 0.1
+	local_revolt_risk = -2
+	capital = yes
+	onmap = yes
+	cost = 4
+	time = 120
+	max_level = 20
+	damage_factor = 0.5
+}
+infra = {					# building no.21
+	on_completion = construction_practical
+	completion_size = 0.05
+	infrastructure = 0.1
+	onmap = no
+	cost = 3.6
+	time = 90
+	max_level = 10
+	damage_factor = 0.4
+}
+rail_terminus = {				# building no.22		#region supply throughput
+	on_completion = construction_practical
+	completion_size = 0.05
+	#supply_throughput = 0.02
+	capital = yes
+	onmap = yes
+	cost = 10
+	time = 365
+	max_level = 10
+	damage_factor = 0.5
+	repair = yes
+}
+nuclear_reactor = {				# building no.23 #experimental_nuclear_reactor
+	on_completion = nuclear_physics
+	completion_size = 0.2
+	capital = yes
+	onmap = yes
+	visibility = yes
+	cost = 80
+	time = 365
+	max_level = 20
+
+	local_energy = 1.25
+}
+rocket_test = {					# building no.24
+	on_completion = rocket_practical
+	completion_size = 6
+	capital = yes
+	onmap = yes
+	visibility = yes
+	cost = 22
+	time = 180
+	max_level = 20
+}
+small_ship_shipyard = {					# building no.25 # COUNT IT
+	on_completion = naval_doctrine_practical
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	port = yes
+	cost = 10
+	time = 450
+	max_level = 10
+	damage_factor = 0.1
+	repair = yes
+}
+medium_ship_shipyard = {					# building no.26 # COUNT IT
+	on_completion = naval_doctrine_practical
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	port = yes
+	cost = 10
+	time = 450
+	max_level = 10
+	damage_factor = 0.1
+	repair = yes
+}
+request_airbase = {					# building no.27
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = no
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = no
+	show_for_province = no
+}
+request_infra = {					# building no.28
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = no
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = no
+	show_for_province = no
+}
+request_coal_mining = {					# building no.29
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = no
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = no
+	show_for_province = no
+}
+request_steel_factory = {					# building no.30
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = no
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = no
+	show_for_province = no
+}
+capital_ship_shipyard = {					# building no.31 # COUNT IT
+	on_completion = naval_doctrine_practical
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	port = yes
+	cost = 10
+	time = 450
+	max_level = 10
+	damage_factor = 0.1
+	repair = yes
+}
+submarine_shipyard = {					# building no.32 # COUNT IT
+	on_completion = submarine_engineering
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	port = yes
+	cost = 10
+	time = 450
+	max_level = 10
+	damage_factor = 0.1
+	repair = yes
+}
+smallarms_factory = {				# building no.33 # COUNT IT
+	on_completion = infantry_theory
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	cost = 12
+	time = 240
+	max_level = 20
+	damage_factor = 0.5
+	repair = yes
+}
+automotive_factory = {				# building no.34 # COUNT IT
+	on_completion = automotive_theory
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	cost = 8
+	time = 240
+	max_level = 10
+	damage_factor = 0.5
+	repair = yes
+}
+artillery_factory = {				# building no.35 # COUNT IT
+	on_completion = artillery_theory
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	cost = 8
+	time = 240
+	max_level = 10
+	damage_factor = 0.5
+	repair = yes
+}
+tank_factory = {				# building no.36 # COUNT IT
+	on_completion = automotive_theory
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	cost = 12
+	time = 240
+	max_level = 20
+	damage_factor = 0.5
+	repair = yes
+}
+light_aircraft_factory = {				# building no.37 # COUNT IT
+	on_completion = aeronautic_engineering
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	cost = 8
+	time = 240
+	max_level = 10
+	damage_factor = 0.5
+	repair = yes
+}
+medium_aircraft_factory = {				# building no.38 # COUNT IT
+	on_completion = aeronautic_engineering
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	cost = 8
+	time = 240
+	max_level = 10
+	damage_factor = 0.5
+	repair = yes
+}
+heavy_aircraft_factory = {				# building no.39 # COUNT IT
+	on_completion = aeronautic_engineering
+	completion_size = 0.025
+	capital = yes
+	onmap = no
+	cost = 8
+	time = 240
+	max_level = 10
+	damage_factor = 0.5
+	repair = yes
+}
+underground = {					# building no.40
+	onmap = yes
+	capital = yes
+	local_underground = 1
+	visibility = yes
+	cost = 2
+	time = 90
+	on_completion = militia_theory
+	completion_size = 0.1
+	max_level = 1
+	show_for_province = no
+	repair = no
+}
+weather_fort = {					# building no.41
+	on_completion = militia_theory
+	completion_size = 0
+	fort_level = 0.3
+	onmap = no
+	visibility = no
+	cost = 1
+	time = 1
+	max_level = 10
+}
+mass_livestock_building = {					# building no.42 - desperate_defence was dropped and its slot swapped with weather_fort
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+fake_air_base = {					# building no.43 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	air_capacity = 1
+	capital = yes
+	onmap = yes
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+	show_for_province = no
+}
+
+# STRATEGIC RESOURCE BUILDINGS #
+chromite_building = {					# building no.44 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+aluminium_building = {					# building no.45 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+rubber_building = {					# building no.46 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+synthetic_rubber_building = {					# building no.47 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+tungsten_building = {					# building no.48 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+uranium_building = {					# building no.49 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+gold_building = {					# building no.50 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+nickel_building = {					# building no.51 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+copper_building = {					# building no.52 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+zinc_building = {					# building no.53 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+manganese_building = {					# building no.54 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+molybdenum_building = {					# building no.55 (don't change order as event OOBs use this order)
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = yes
+}
+graphite_nuclear_reactor = {				# building no.56 (6)
+	on_completion = nuclear_bomb
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	visibility = no
+	cost = 50
+	time = 180
+	max_level = 10
+}
+heavy_water_nuclear_reactor = {				# building no.57
+	on_completion = nuclear_bomb
+	completion_size = 0.01
+	capital = yes
+	onmap = no
+	visibility = no
+	cost = 50
+	time = 180
+	max_level = 10
+}
+request_sourcing_rares = {					# building no.58
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = no
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = no
+	show_for_province = no
+}
+request_oil_well = {					# building no.59
+	on_completion = construction_practical
+	completion_size = 0.01
+	capital = no
+	onmap = no
+	cost = 2
+	time = 60
+	max_level = 10
+	visibility = no
+	show_for_province = no
+}
+extra_infra = {					# building no.60 - never built by hand, decisions/extra_infra_rail_terminus.txt hands it out
+	on_completion = construction_practical
+	completion_size = 0
+	infrastructure = 0.05				# the same as infra, level for level
+	capital = no
+	onmap = no
+	cost = 3.6
+	time = 90
+	max_level = 10
+	visibility = no
+}

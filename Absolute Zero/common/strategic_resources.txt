@@ -1,0 +1,108 @@
+# If you add types, and use those tags, do not change them without changing everywhere they are used.
+# Uses all 'modifiers' possible thats exported as a Modifier.
+
+#	NOTE
+#	When adding/removing strategic resources, add/remove them from Strat_resource_purchases checks for existing strategic resources in province
+#	"has_strategic_resource = no" does not work for some reason
+
+aluminium = {
+}
+
+rubber = {
+}
+
+heavy_water = {
+}
+
+uranium = {
+}
+
+tungsten = {
+}
+
+fur = {
+}
+
+black_soil = {
+}
+
+cinchona = {
+}
+
+helium = {
+}
+
+gold = {
+}
+
+horses = {
+}
+
+antibiotics = {
+}
+
+ballbearings = {
+
+	industrial_efficiency = 0.05
+}
+
+prefab_ship_facilities = {
+}
+
+dockyard_facilities = {
+
+	supply_throughput = 0.1
+}
+
+oil_refinery = {
+
+	global_fuel = 0.15
+}
+
+automotive_industry = {
+
+	
+}
+
+nylon = {
+}
+
+mass_livestock = {
+
+	global_supplies = 0.20
+}
+
+chromite = {
+}
+
+military_academy = {
+	officer_recruitment = 0.25
+	global_money = -0.1
+}
+
+synthetic_industry = {
+	global_metal = 0.05
+	global_rare_materials = 0.05
+}
+
+national_monument = {
+	national_unity = 0.5
+}
+
+pacific_momentum = {
+	national_unity = 0.001
+}
+
+nickel = {}
+
+copper = {}
+
+zinc = {}
+
+manganese = {}
+
+molybdenum = {}
+
+synthetic_rubber = {}
+
+nickel_copper = {}

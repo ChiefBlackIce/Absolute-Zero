@@ -1,0 +1,172 @@
+capital = 1442
+government = right_wing_republic
+ideology = paternal_autocrat
+head_of_state = 28001
+head_of_government = 28002
+foreign_minister = 28003
+armament_minister = 28004
+minister_of_security = 28001
+minister_of_intelligence = 28006
+chief_of_staff = 28007
+chief_of_army = 28008
+chief_of_navy = 28009
+chief_of_air = 28010
+alignment = { x = 80 y = 78.9 }
+neutrality = 100
+national_unity = 64
+oob = "LIT_1936.txt"
+# Absolute Zero: Industry II starting levels
+scientific_management = 1 high_speed_steel = 1 facilities_design = 1 manufacturing_support_systems = 1 interchangeable_parts = 1 basic_machine_tools = 1 line_shaft_steam = 1 specialized_machine_tools = 1 factory_electrification = 1 individiual_electric_drives = 1
+hidden_coal_to_oil_base_counter = 1
+infantry_theory = 2.5
+infantry_practical = 2.5
+militia_theory = 2.5
+militia_practical = 2.5
+mobile_theory = 1
+mobile_practical = 1
+artillery_theory = 1
+artillery_practical = 1
+rocket_science = 0
+rocket_practical = 0
+naval_engineering = 0
+destroyer_practical = 0
+cruiser_practical = 0
+capitalship_practical = 0
+carrier_practical = 0
+submarine_engineering = 0
+submarine_practical = 0
+electronic_engineering_theory = 0
+electronic_engineering_practical = 0
+automotive_theory = 0
+armour_practical = 0
+aeronautic_engineering = 1
+single_engine_aircraft_practical = 1
+twin_engine_aircraft_practical = 0
+four_engine_aircraft_practical = 0
+spearhead_theory = 0
+superior_firepower_theory = 0
+grand_battleplan_theory = 2
+human_wave_theory = 0
+land_doctrine_practical= 0
+naval_doctrine_practical = 0
+base_strike_doctrine = 0
+fleet_in_being_doctrine = 0
+sealane_interdiction_doctrine = 0
+air_doctrine_practical = 0
+industry_practical = 2
+heavy_armour_practical = 0
+fighter_focus = 1
+cas_focus = 1
+tac_focus = 0
+nav_focus = 0
+strategic_air_focus = 0
+mechanicalengineering_theory = 3
+chemical_engineering = 1
+jetengine_theory = 0
+jetengine_practical = 0
+nuclear_physics = 0
+nuclear_bomb = 0
+transport_practical = 0
+infantry_radios = 1
+infantry_activation = 1
+single_engine_fighter_design = 1
+coal_processing_technologies = 1
+special_forces_upgrade = 0
+officers_ratio = 0.65
+money = 250
+energy = 160
+metal = 160
+rare_materials = 80
+popularity = {
+	national_socialist = 0
+	fascistic = 2
+	paternal_autocrat = 38
+	social_conservative = 25
+	market_liberal = 15
+	social_liberal = 10
+	social_democrat = 10
+	left_wing_radical = 0
+	leninist = 0
+	stalinist = 0
+}
+organization = {
+	national_socialist = 0
+	fascistic = 0
+	paternal_autocrat = 50
+	social_conservative = 35
+	market_liberal = 30
+	social_liberal = 25
+	social_democrat = 20
+	left_wing_radical = 0
+	leninist = 0
+	stalinist = 0
+}
+
+press_laws = censored_press
+industrial_policy_laws = consumer_product_orientation
+education_investment_law = average_education_investment
+economic_law = full_civilian_economy
+conscription_law = volunteer_army
+conscription_law_two = standard_conscription
+civil_law = legalistic_restrictions
+
+1938.9.1 = {
+	head_of_state = 28001
+	head_of_government = 28044
+	foreign_minister = 28058
+	armament_minister = 28072
+	minister_of_security = 28085
+	minister_of_intelligence = 28006
+	chief_of_staff = 28008
+	chief_of_army = 28007
+	chief_of_navy = 28009
+	chief_of_air = 28010
+}
+1939.9.1 = {
+	head_of_state = 28001
+	head_of_government = 28045
+	foreign_minister = 28058
+	armament_minister = 28001
+	minister_of_security = 28044
+	minister_of_intelligence = 28102
+	chief_of_staff = 28008
+	chief_of_army = 28007
+	chief_of_navy = 28009
+	chief_of_air = 28010
+}
+1939.10.10 = { neutrality = 40 } # Military Agreement with the Soviet Union
+
+# Tech Pack: low_dev
+basic_education = 3
+civil_medicine = 4
+industral_production = 1
+industral_efficiency = 1
+supply_production = 1
+food_rations_production = 1
+construction_engineering = 1
+advanced_construction_engineering = 1
+industry_tech = 1
+agriculture = 2
+construction_practical = 3
+
+# Tech Pack: ww1_exp
+brigade_command_structure = 1
+divisonal_command_structure = 1
+infantry_training = 1
+infantry_command_and_control = 1
+land_defence_engineering = 1
+
+# Tech Pack: interwar_aviation
+basic_aircraft_design = 1
+recon_aircraft_design = 1
+basic_aircraft_machinegun = 1
+wing_guns = 1
+sync_machinegun = 1
+basic_bomb = 1
+small_bomb = 1
+basic_single_engine_airframe = 1
+basic_twin_engine_airframe = 1
+basic_small_fueltank = 1
+basic_medium_fueltank = 1
+basic_aeroengine = 1
+aerodynamics = 1

@@ -1,0 +1,48 @@
+division = {
+	name = "Dai-100 Shidan 'Occupation'"
+	leader = 101122 #Harada, Jiro
+	location = 6326 #Davao
+	regiment = { type = jap_onehundredth_id name = "Dai-100 Shidan 'Occupation' Shireibu" historical_model = 1 experience = 25 }
+	regiment = { type = infantry_brigade name = "75 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = infantry_brigade name = "76 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = mixed_support_brigade name = "Dai-100 Konsei Ryodan" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = artillery_brigade name = "Dai-100 Yahohei Rentai" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = engineer_brigade name = "Dai-100 Kohei Rentai" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = horse_transport name = "Dai-100 Shichoheitai" historical_model = 5 experience = 25 }
+}
+division = {
+	name = "Dai-102 Shidan 'Uproot'"
+	leader = 101092 #Fukei, Shinpei
+	location = 6261 #Tacloban
+	regiment = { type = jap_onehundredsecond_id name = "Dai-102 Shidan 'Uproot' Shireibu" historical_model = 1 experience = 25 }
+	regiment = { type = infantry_brigade name = "77 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = infantry_brigade name = "78 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = mixed_support_brigade name = "Dai-102 Konsei Ryodan" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = artillery_brigade name = "Dai-102 Yahohei Rentai" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = engineer_brigade name = "Dai-102 Kohei Rentai" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = horse_transport name = "Dai-102 Shichoheitai" historical_model = 5 experience = 25 }
+}
+division = {
+	name = "Dai-103 Shidan 'Steed'"
+	leader = 101557 #Muraoka, Yutaka
+	location = 6101 #Luzon
+	regiment = { type = jap_onehundredthird_id name = "Dai-103 Shidan 'Steed' Shireibu" historical_model = 1 experience = 25 }
+	regiment = { type = infantry_brigade name = "79 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = infantry_brigade name = "80 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = mixed_support_brigade name = "Dai-103 Konsei Ryodan" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = artillery_brigade name = "Dai-103 Yahohei Rentai" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = engineer_brigade name = "Dai-103 Kohei Rentai" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = horse_transport name = "Dai-103 Shichoheitai" historical_model = 5 experience = 25 }
+}
+division = {
+	name = "Dai-105 Shidan 'Diligent'"
+	leader = 101949 #Tsuda, Yoshitake
+	location = 6142 #Manila
+	regiment = { type = jap_onehundredfifth_id name = "Dai-105 Shidan 'Diligent' Shireibu" historical_model = 1 experience = 25 }
+	regiment = { type = infantry_brigade name = "81 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = infantry_brigade name = "82 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = mixed_support_brigade name = "Dai-105 Konsei Ryodan" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = artillery_brigade name = "Dai-105 Yahohei Rentai" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = engineer_brigade name = "Dai-105 Kohei Rentai" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = horse_transport name = "Dai-105 Shichoheitai" historical_model = 5 experience = 25 }
+}

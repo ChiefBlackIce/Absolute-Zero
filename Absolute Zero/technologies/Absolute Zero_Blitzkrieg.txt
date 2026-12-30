@@ -1,0 +1,1014 @@
+# Chief's Blitzkrieg doctrine
+
+blitzkrieg = {
+	allow = {
+		has_global_flag = BICE_36
+		not = { grand_battle_plan = 1}
+		not = { deep_battle_doctrine = 1}
+		not = { superior_firepower = 1}
+	}
+	tactic_blitz = 1
+	tactic_breakthrough = 0.5
+	tactic_encirclement = 1.5
+	attack_movement_speed = 0.02
+	attack_delay = 10
+	change = no
+	division_size = 3
+    research_bonus_from = {
+		spearhead_theory = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+schwerpunkt = {
+	allow = {  has_global_flag = BICE_36
+		blitzkrieg = 1
+	}	
+	tactic_blitz = 5
+	tactic_super_blitz = 5
+	tactic_breakthrough = 5
+	tactic_encirclement = 5
+	attack_movement_speed = 0.025
+	attack_delay = 10
+	armor_brigade = {
+		combat_width = -45
+	}
+	ss_armor_brigade = {
+		combat_width = -45
+	}
+	light_armor_brigade = {
+        combat_width = -37.5
+    }
+	ss_light_armor_brigade = {
+        combat_width = -37.5
+    }
+	heavy_armor_brigade = {
+		combat_width = -40
+	}
+	ss_heavy_armor_brigade = {
+		combat_width = -40
+	}
+   	captured_armor_brigade = {
+        combat_width = -37.5
+    }
+	change = no
+    research_bonus_from = {
+        spearhead_theory = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+spearhead = {
+	allow = {  has_global_flag = BICE_36
+		blitzkrieg = 1
+		or ={
+		armor_brigade_design = 1
+		light_armor_brigade_design = 1
+		}
+	}
+	tactic_blitz = 5
+	tactic_superior_breakthrough = 5
+	tactic_breakthrough = 5
+	tactic_encirclement = 5
+	attack_delay = 10
+	armor_brigade = {
+		default_organisation = 5		
+	}
+	ss_armor_brigade = {
+		default_organisation = 5		
+	}
+	armor_bat = {
+		default_organisation = 5		
+	}
+	ss_armor_bat = {
+		default_organisation = 5		
+	}
+    heavy_armor_brigade = {
+		default_organisation = 5
+	}
+	ss_heavy_armor_brigade = {
+		default_organisation = 5
+	}
+    light_armor_brigade = {
+		default_organisation = 5
+	}
+	ss_light_armor_brigade = {
+		default_organisation = 5
+	}
+	light_armor_bat = {
+		default_organisation = 5
+	}
+	ss_light_armor_bat = {
+		default_organisation = 5
+	}
+    super_heavy_armor_brigade = {
+		default_organisation = 5
+	}
+	change = no
+    research_bonus_from = {
+        spearhead_theory = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+kesselschlacht = {
+	allow = {  has_global_flag = BICE_36
+		schwerpunkt = 1
+	}	
+	attack_movement_speed = 0.04
+	tactic_breakthrough = 3
+	tactic_superior_breakthrough = 3
+	tactic_encirclement = 3
+	tactic_blitz = 1.5
+	tactic_super_blitz = 1.5
+	change = no
+    research_bonus_from = {
+        spearhead_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+    first_offset = 1938 	
+    additional_offset = 1   
+	max_level = 5
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+mobile_warfare = {
+	allow = {  has_global_flag = BICE_36
+		Auftragstaktik = 1
+		spearhead = 1
+		OR = {
+		motorized_infantry = 1
+		semi_motorization = 1
+		mechanised_infantry = 1
+		}
+		OR = {
+			armor_brigade_design = 1
+			light_armor_brigade_design = 1
+		}
+	}
+	tactic_blitz = 1.5
+	tactic_breakthrough = 1
+	tactic_encirclement = 1.5
+	attack_movement_speed = 0.04
+	attack_delay = 2.5
+    research_bonus_from = {
+        spearhead_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+	stealable = no
+    start_year = 1938
+    first_offset = 1941 
+    additional_offset = 1   
+    max_level = 12
+    folder = blitzkrieg_folder
+}
+
+interservice_coordinationBK = {
+	allow = {  has_global_flag = BICE_36
+		schwerpunkt = 1
+		mobile_integration = 1
+		artillery_integration = 1
+		armor_integration = 1
+		direct_fire_integration = 1
+	}
+	infantry_unit_type = 0.02
+	mobile_unit_type = 0.02
+	mixed_support_unit_type = 0.02
+	tank_support_unit_type = 0.02
+	direct_fire_unit_type = 0.02
+	armor_unit_type = 0.02
+	assault_unit_type = 0.02
+	recon_unit_type = 0.02
+	combat_efficiency = 0.02
+	attack_delay = 2.5
+	armor_brigade = {
+		default_organisation = 5		
+	}
+	armor_bat = {
+		default_organisation = 5		
+	}
+	ss_armor_bat = {
+		default_organisation = 5
+	}
+	ss_light_armor_brigade = {
+		default_organisation = 5		
+	}
+	ss_light_armor_bat = {
+		default_organisation = 5	
+	}
+    heavy_armor_brigade = {
+		default_organisation = 5
+	}
+	ss_heavy_armor_brigade = {
+		default_organisation = 5
+	}
+    light_armor_brigade = {
+		default_organisation = 5
+	}
+	light_armor_bat = {
+		default_organisation = 5
+	}
+    super_heavy_armor_brigade = {
+		default_organisation = 5
+	}
+    ss_armor_brigade = {
+		default_organisation = 5
+	}
+	captured_armor_brigade = {
+		default_organisation = 5
+	}
+	change = no
+	stealable=no 
+    research_bonus_from = {
+		spearhead_theory = 0.5
+		automotive_theory = 0.5
+		mobile_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+	first_offset = 1937 	
+    additional_offset = 2   
+	max_level = 10
+    folder = blitzkrieg_folder
+}
+
+assault_concentration = {
+	allow = {  has_global_flag = BICE_36
+		spearhead = 1
+	}
+	reinforce_chance = 0.1
+	unit_cooperation = 0.05
+	tactic_shock = 2
+	artillery_unit_type = 0.01
+	mixed_support_unit_type = 0.01
+	tank_support_unit_type = 0.01
+	tactic_assault = 4
+	tactic_reckless_assault = 1
+	attack_delay = 2.5
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+       land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+    first_offset = 1937 	
+    additional_offset = 2   
+	max_level = 10
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+stormtrooper_tactics = {
+	allow = {  has_global_flag = BICE_36
+		blitzkrieg = 1
+	}
+	attack_movement_speed = 0.025 
+	tactic_assault = 4
+	tactic_shock = 2
+	tactic_infiltration = 1
+	tactic_breakthrough = 1
+	light_infantry_brigade = {
+		soft_attack = 0.25
+	}	
+	colonial_light_infantry_brigade = {
+		soft_attack = 0.167
+	}	
+	elite_light_infantry_brigade = {
+		soft_attack = 0.267
+	}
+	elite_light_infantry_battalion = {
+		soft_attack = 0.8
+	}
+	change = no
+    research_bonus_from = {
+        spearhead_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    	start_year = 1916
+	first_offset = 1924 	
+   	additional_offset = 1
+	max_level = 4
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+infiltration = {
+	allow = {  has_global_flag = BICE_36
+		stormtrooper_tactics = 2
+	OR = {	
+	AND = {
+				NOT = { infiltration = 4 }
+				has_country_flag = hideki_tojo
+			}
+			AND = {
+				NOT = { infiltration = 5 }
+				has_country_flag = hideki_tojo
+			}
+			AND = {
+				NOT = { infiltration = 6 }
+				has_country_flag = hideki_tojo
+			}
+			AND = {
+				NOT = { infiltration = 7 }
+				has_country_flag = hideki_tojo
+			}
+			AND = {
+				NOT = { infiltration = 8 }
+				has_country_flag = hideki_tojo
+			}
+			AND = {
+				NOT = { infiltration = 9 }
+				has_country_flag = hideki_tojo
+			}
+			AND = {
+				NOT = { infiltration = 10 }
+				has_country_flag = hideki_tojo
+			}
+}			
+	}
+	tactic_infiltration = 2
+	tactic_shock = 2
+	light_infantry_brigade = {
+		soft_attack = 0.25
+	}	
+	colonial_light_infantry_brigade = {
+		soft_attack = 0.167
+	}	
+	elite_light_infantry_brigade = {
+		soft_attack = 0.267
+	}
+	elite_light_infantry_battalion = {
+		soft_attack = 0.8
+	}
+	change = no
+	research_bonus_from = {
+        spearhead_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1917
+    first_offset = 1930 	
+  	additional_offset = 2
+	max_level = 10
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+Auftragstaktik = {
+	allow = {  has_global_flag = BICE_36
+		blitzkrieg = 1
+		stormtrooper_tactics = 1
+		not = { BefehlstaktikGB = 1}
+		not = { Befehlstaktik = 1}
+		not = { BefehlstaktikSF = 1}
+	}
+	infantry_unit_type = 0.01
+	mobile_unit_type = 0.01
+	mixed_support_unit_type = 0.01
+	tank_support_unit_type = 0.01
+	direct_fire_unit_type = 0.01
+	armor_unit_type = 0.01
+	assault_unit_type = 0.01
+	recon_unit_type = 0.005
+	kampfgruppe_unit_type = 0.01
+	attack_delay = 4
+	combat_efficiency = 0.01
+	tactic_chaos = -0.15
+	infantry_brigade = {
+		toughness = 0.667
+	}
+	colonial_infantry_brigade = {
+		toughness = 0.667
+	}
+	infantry_bat = {
+		toughness = 1
+	}
+	ss_infantry_bat = {
+		toughness = 1
+	}
+	luftwaffe_brigade = {
+		toughness = 1.2 
+	}
+	ss_infantry_brigade = {
+		toughness = 0.778 
+	}
+	light_infantry_brigade = {
+		toughness = 1 
+	}
+	colonial_light_infantry_brigade = {
+		toughness = 0.667 
+	}
+	elite_light_infantry_brigade = {
+		toughness = 0.667 
+	}
+	elite_light_infantry_battalion = {
+		toughness = 2 
+	}
+	semi_motorized_brigade = {
+		toughness = 0.667 
+	}
+	motorized_brigade = { toughness = 1  }
+	ss_motorized_brigade = { toughness = 1  }
+	grossdeutschland_brigade  = { toughness = 1.5  }
+	afrika_brigade = { toughness = 1  }
+	lehr_brigade  = { toughness = 1.167  }
+	goering_brigade  = { toughness = 1.167  }
+	ss_wiking = { toughness = 1.333  }
+	ss_totenkopf = { toughness = 1  }
+	ss_lssah = { toughness = 1.167  }
+	ss_dasreich = { toughness = 1.167  }
+	ss_hitlerjugend = { toughness = 1.333  }
+	ss_hohenstaufen = { toughness = 1  }
+	ss_frundsberg = { toughness = 1  }
+	ski_brigade = { toughness = 1  }
+	ss_ski_brigade = { toughness = 1  }
+	mechanized_brigade = { toughness = 1  }
+	ss_mechanized_brigade = { toughness = 1  }
+	paratrooper_brigade = { toughness = 1   }
+	airborne_combined_arms_brigade = { toughness = 2   }
+	ss_paratrooper_brigade = { toughness = 1  }
+	bergsjaeger_brigade = { toughness = 1  }
+	colonial_bergsjaeger_brigade = { toughness = 1  }
+	ss_bergsjaeger_brigade = { toughness = 1  }
+	marine_brigade = { toughness = 1  }
+	ss_marine_brigade = { toughness = 1  }
+	naval_infantry_brigade = { toughness = 1  }
+	ss_naval_infantry_brigade = { toughness = 1  }
+	commando_brigade = { toughness = 2  }
+	mechanized_infantry_bat = { toughness = 1.5  }
+	motorized_infantry_bat = { toughness = 1.5  }
+	ss_commando_brigade = { toughness = 2  }
+	ss_mechanized_infantry_bat = { toughness = 1.5  }
+	ss_motorized_infantry_bat = { toughness = 1.5  }
+	airlanding_infantry_brigade = { toughness = 2  }
+	change = no
+    research_bonus_from = {
+        spearhead_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1937
+    first_offset = 1939 	
+    additional_offset = 2
+	max_level = 5
+	stealable=no 
+    folder = blitzkrieg_folder
+}
+
+elastic_defense = {
+	allow = {  has_global_flag = BICE_36
+		Local_Counterattacks = 2
+	}
+	tactic_counterattack = 2
+	tactic_elastic_defence = 4
+	tactic_tactical_withdrawal = 1
+	tactic_basic_defend = -3
+	change = no
+    research_bonus_from = {
+        spearhead_theory = 0.5
+		artillery_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+    first_offset = 1938 	
+    additional_offset = 2   
+	max_level = 10
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+artillery_flexiblity = {
+	allow = {  has_global_flag = BICE_36
+		blitzkrieg = 1
+		artillery_command_and_control = 3
+		artillery_training = 3
+	}
+	tactic_delay = 1
+	tactic_slower_delay = 2
+	tactic_elastic_defence = 2
+	tactic_counterattack = 2
+	artillery_unit_type = 0.01
+	attack_delay = 2
+	artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	medium_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.3
+	}
+	motorized_medium_artillery_brigade = {
+		defensiveness = 0.2
+		maximum_speed = 0.2
+	}
+	heavy_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	sp_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.4
+	}
+	pack_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	rocket_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	sp_rct_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	ss_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	ss_medium_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.3
+	}
+	ss_motorized_medium_artillery_brigade = {
+		defensiveness = 0.2
+		maximum_speed = 0.2
+	}
+	ss_heavy_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	ss_sp_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.4
+	}
+	ss_pack_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_rocket_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	ss_sp_rct_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	mixed_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	airborne_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_airborne_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	motorized_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	armored_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_mixed_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_motorized_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_armored_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+       artillery_theory = 0.5
+       land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+    first_offset = 1938 	
+    additional_offset = 2   
+	max_level = 6
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+Tactical_Reconnaissance = {
+	allow = {  has_global_flag = BICE_36
+		blitzkrieg = 1
+	}
+	recon_unit_type = 0.015
+	attack_movement_speed = 0.03
+	attack_delay = 2.5
+	armored_car_brigade = {
+		default_organisation = 4
+		build_time = 2.5
+		urban = {
+				movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		desert = {
+				movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		woods = { 			
+				movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		forest = { 			
+				movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		jungle = { 			
+				movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		hills = {			   
+				movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		mountain = { 		
+				movement = 0.05 defence = 0.1 attack = 0.1
+		}		
+		marsh = { 			
+				movement = 0.05 defence = 0.1 attack = 0.1
+		}
+	}
+	motorcycle_recon_brigade  = {
+		default_organisation = 4
+		build_time = 2.5
+		urban = {
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		desert = {
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		woods = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		forest = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		jungle = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		hills = {			   
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		mountain = { 		
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}		
+		marsh = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+	}
+	ss_armored_car_brigade = {
+		default_organisation = 4
+		build_time = 2.5
+		urban = {
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		desert = {
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		woods = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		forest = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		jungle = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		hills = {			   
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		mountain = { 		
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}		
+		marsh = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+	}
+	ss_motorcycle_recon_brigade  = {
+		default_organisation = 4
+		build_time = 2.5
+		urban = {
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		desert = {
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		woods = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		forest = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		jungle = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		hills = {			   
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+		mountain = { 		
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}		
+		marsh = { 			
+			movement = 0.05 defence = 0.1 attack = 0.1
+		}
+	}
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+       mobile_theory = 0.15
+       land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+    first_offset = 1938 	
+    additional_offset = 2   
+	max_level = 6
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+delay_doctrine = {
+	allow = {  has_global_flag = BICE_36
+		blitzkrieg = 1
+	}
+    tactic_delay = 2
+	tactic_slower_delay = 1
+	tactic_basic_defend = -3
+    research_bonus_from = {
+        spearhead_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+    first_offset = 1937 
+    additional_offset = 1   
+    max_level = 6
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+Local_Counterattacks = {
+	allow = {  has_global_flag = BICE_36
+		blitzkrieg = 1
+		Auftragstaktik = 1
+	}
+	tactic_counterattack = 2
+	tactic_elastic_defence = 1
+	tactic_basic_defend = -3
+	tactic_breakout = 1
+	tactic_tactical_withdrawal =1
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+       artillery_theory = 0.5
+       land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+    first_offset = 1938 	
+    additional_offset = 2   
+	max_level = 6
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+Mobile_Reserves = {
+	allow = {  has_global_flag = BICE_36
+		elastic_defense = 2
+	}
+	reinforce_chance = 0.1
+	tactic_counterattack = 4
+	tactic_elastic_defence = 2
+	tactic_backhand_blow = 1
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+       mobile_theory = 0.5
+       land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1938
+    first_offset = 1940 	
+    additional_offset = 2   
+	max_level = 6
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+Combined_Arms_Defense = {
+	allow = {  has_global_flag = BICE_36
+		elastic_defense = 2
+	}
+	tactic_elastic_defence = 2
+	tactic_backhand_blow = 2
+	tactic_delay = 1
+	tactic_slower_delay = 2
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+	   automotive_theory = 0.5
+       mobile_theory = 0.5
+       land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1940
+    first_offset = 1941 	
+    additional_offset = 2   
+	max_level = 6
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+pakfront = {
+	allow = {  has_global_flag = BICE_36
+		Combined_Arms_Defense = 1
+		defense_work_designs = 3
+	}	
+	tactic_ambush = 4
+	tactic_delay = 2
+	tactic_slower_delay = 2
+	tactic_elastic_defence = 2
+	direct_fire_unit_type = 0.04
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+	   artillery_theory = 0.5
+       land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1942
+    first_offset = 1943 	
+    additional_offset = 1   
+	max_level = 6
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+defense_in_depth = {
+	allow = {  has_global_flag = BICE_36
+		Combined_Arms_Defense = 1
+		defense_work_designs = 2
+	}
+	tactic_delay = 2
+	tactic_slower_delay = 2
+	tactic_elastic_defence = 2
+	tactic_tactical_withdrawal = 1
+	tactic_counterattack = 1
+	tactic_breakout = 1
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+	   artillery_theory = 0.5
+       land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1941
+    first_offset = 1942 	
+    additional_offset = 1   
+	max_level = 6
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+air_liason = {
+	allow = {has_global_flag = BICE_36
+		blitzkrieg = 1
+		or = {infantry_radios = 2 
+		tank_radios =2}
+	}	
+	ground_attack = { efficiency = 0.075 }
+	frontline_focus = 0.075
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+	   air_doctrine_practical = 0.5
+	   cas_focus = 0.25
+	   tac_focus = 0.25
+	}
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1936
+    first_offset = 1938 	
+    additional_offset = 3   
+	max_level = 10
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+artillery_liason = {
+	allow = {has_global_flag = BICE_36
+		blitzkrieg = 1
+		or = {infantry_radios = 2 
+		tank_radios =2}
+	}	
+	artillery_unit_type = 0.05
+	change = no
+    research_bonus_from = {
+       spearhead_theory = 0.5
+	   artillery_theory = 0.5
+	   land_doctrine_practical = 0.5
+	}
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1938
+    first_offset = 1940 	
+    additional_offset = 3   
+	max_level = 10
+	stealable = no
+    folder = blitzkrieg_folder
+}
+
+interservice_communicationBK = {  
+	allow = {  has_global_flag = BICE_36
+		blitzkrieg = 1
+		Auftragstaktik = 1
+		mechanised_infantry = 1
+		armor_brigade_design = 1
+		assault_concentration = 3
+	} 
+    mobile_unit_type = 0.01
+	armor_unit_type = 0.01
+	assault_unit_type = 0.01
+	mixed_support_unit_type = 0.01
+	tank_support_unit_type = 0.01
+	kampfgruppe_unit_type = 0.025
+	ss_mechanized_infantry_bat = {
+		default_organisation = 1.50
+	}
+	motorized_infantry_bat = {
+		default_organisation = 1.50
+	}
+	ss_motorized_infantry_bat = {
+		default_organisation = 1.50
+	}
+	ss_mechanized_brigade = {
+		default_organisation = 1.50
+	}
+	motorized_brigade = {
+		default_organisation = 1.50
+	}
+	ss_motorized_brigade = {
+		default_organisation = 1.50
+	}
+	mechanized_brigade = {
+		default_organisation = 1.50
+	}
+	mechanized_infantry_bat = {
+		default_organisation = 1.50
+	}
+	change = no
+   research_bonus_from = {
+    spearhead_theory = 0.5
+	automotive_theory = 0.25
+	mobile_theory = 0.25
+    land_doctrine_practical = 0.5
+    }
+    on_completion = spearhead_theory
+    difficulty = 12
+    start_year = 1940
+	stealable = no
+    folder = blitzkrieg_folder
+}

@@ -1,0 +1,146 @@
+ENG_towed_anti_tank_brigade_0;OQF 2Pdr Mk.IX;;;;;;;;;;;;;x
+ENG_towed_anti_tank_brigade_1;OQF 2Pdr Mk.IX;;;;;;;;;;;;;x
+ENG_towed_anti_tank_brigade_2;OQF 6Pdr Mk.II;;;;;;;;;;;;;x
+ENG_towed_anti_tank_brigade_3;OQF 6Pdr Mk.IV;;;;;;;;;;;;;x
+ENG_towed_anti_tank_brigade_4;OQF 17Pdr Mk.I Gun;;;;;;;;;;;;;x
+ENG_towed_anti_tank_brigade_5;OQF 17Pdr Mk.IV Gun;;;;;;;;;;;;;x
+ENG_towed_anti_tank_brigade_6;OQF 20Pdr. Mk.I Gun;;;;;;;;;;;;;x
+ENG_towed_anti_tank_brigade_7;L2 BAT;;;;;;;;;;;;;x
+ENG_towed_anti_tank_brigade_8;L4 MoBAT;;;;;;;;;;;;;x
+ENG_towed_anti_air_brigade_0;OQF 2Pdr Pom-Pom Mk.I;;;;;;;;;;;;;x
+ENG_towed_anti_air_brigade_1;OQF Oerlikon 20 mm cannon;;;;;;;;;;;;;x
+ENG_towed_anti_air_brigade_2;OQF 3in 20 cwt;;;;;;;;;;;;;x
+ENG_towed_anti_air_brigade_3;OQF 40mm Bofors Mk.III;;;;;;;;;;;;;x
+ENG_towed_anti_air_brigade_4;OQF 3.7in Mk.I;;;;;;;;;;;;;x
+ENG_towed_anti_air_brigade_5;OQF 3.7in Mk.II;;;;;;;;;;;;;x
+ENG_towed_anti_air_brigade_6;OQF 40mm L/70 Bofors Mk.II;;;;;;;;;;;;;x
+ENG_towed_anti_air_brigade_7;OQF 40mm L/70 Bofors Mk.III;;;;;;;;;;;;;x
+FRA_towed_anti_tank_brigade_0;25mm SA-L;;;;;;;;;;;;;x
+FRA_towed_anti_tank_brigade_1;47mm SA 37/39;;;;;;;;;;;;;x
+FRA_towed_anti_tank_brigade_2;55inch AT Rifle Mk.I;;;;;;;;;;;;;x
+FRA_towed_anti_tank_brigade_4;17Pdr. Gun;;;;;;;;;;;;;x
+GER_towed_anti_tank_brigade_0;Tankgewehr M1918;;;;;;;;;;;;;x
+GER_towed_anti_tank_brigade_1;3.7 cm PaK 35/36;;;;;;;;;;;;;x
+GER_towed_anti_tank_brigade_2;3.7 cm PaK 36 L/45;;;;;;;;;;;;;x
+GER_towed_anti_tank_brigade_3;5 cm PaK 38;;;;;;;;;;;;;x
+GER_towed_anti_tank_brigade_4;7.5 cm PaK 40 L/46;;;;;;;;;;;;;x
+GER_towed_anti_tank_brigade_5;8 cm PAW 600;;;;;;;;;;;;;x
+GER_towed_anti_tank_brigade_6;10 cm PWK 10 H64;;;;;;;;;;;;;x
+GER_towed_anti_tank_brigade_7;10 cm PWK 10 H64;;;;;;;;;;;;;x
+GER_towed_anti_tank_brigade_8;10 cm PWK 10 H64;;;;;;;;;;;;;x
+GER_towed_anti_air_brigade_0;20mm FlaK 30;;;;;;;;;;;;;x
+GER_towed_anti_air_brigade_1;37mm FlaK 36/37;;;;;;;;;;;;;x
+GER_towed_anti_air_brigade_2;20mm FlaK 38;;;;;;;;;;;;;x
+GER_towed_anti_air_brigade_3;2cm Flakvierling 38;;;;;;;;;;;;;x
+GER_towed_anti_air_brigade_4;3.7cm FlaK 43;;;;;;;;;;;;;x
+GER_towed_anti_air_brigade_5;3cm FlaK 103/38 Jaboschreck;;;;;;;;;;;;;x
+GER_towed_anti_air_brigade_6;3cm Flakvierling 103/38;;;;;;;;;;;;;x
+GER_towed_anti_air_brigade_7;5.5cm FlaK (VG2) Gerät 58;;;;;;;;;;;;;x
+ITA_towed_anti_tank_brigade_0;M1918 fucile anticarro;;;;;;;;;;;;;x
+ITA_towed_anti_tank_brigade_1;Breda 30 fucile anticarro;;;;;;;;;;;;;x
+ITA_towed_anti_tank_brigade_2;37mm PaK35/36;;;;;;;;;;;;;x
+ITA_towed_anti_tank_brigade_4;47mm M35;;;;;;;;;;;;;x
+JAP_towed_anti_tank_brigade_0;Type 2 AT Rifle Grenade;;;;;;;;;;;;;x
+JAP_towed_anti_tank_brigade_1;Type 97 anti-tank rifle;;;;;;;;;;;;;x
+JAP_towed_anti_tank_brigade_2;37mm Type 94;;;;;;;;;;;;;x
+JAP_towed_anti_tank_brigade_3;47mm Type 1;;;;;;;;;;;;;x
+JAP_towed_anti_tank_brigade_4;Type 11 37 mm infantry gun;;;;;;;;;;;;;x
+JAP_towed_anti_tank_brigade_5;Type 1 37 mm anti-tank gun;;;;;;;;;;;;;x
+JAP_towed_anti_tank_brigade_6;Type 4 70 mm AT Rocket Launcher;;;;;;;;;;;;;x
+JAP_towed_anti_tank_brigade_7;Type 4 70 mm AT Rocket Launcher;;;;;;;;;;;;;x
+JAP_towed_anti_air_brigade_0;Type 98 20 mm AA;;;;;;;;;;;;;x
+JAP_towed_anti_air_brigade_1;Type 98 20 mm AA;;;;;;;;;;;;;x
+JAP_towed_anti_air_brigade_2;Type 2 20 mm AA;;;;;;;;;;;;;x
+JAP_towed_anti_air_brigade_3;Type 2 20 mm AA;;;;;;;;;;;;;x
+JAP_towed_anti_air_brigade_4;Type 88 75 mm AA;;;;;;;;;;;;;x
+JAP_towed_anti_air_brigade_5;Type 88 75 mm AA;;;;;;;;;;;;;x
+JAP_towed_anti_air_brigade_6;Type 4 20 mm twin AA;;;;;;;;;;;;;x
+JAP_towed_anti_air_brigade_7;Type 4 20 mm twin AA;;;;;;;;;;;;;x
+SOV_towed_anti_tank_brigade_0;37mm PTP obr.30;;;;;;;;;;;;;x
+SOV_towed_anti_tank_brigade_1;45mm PTP obr.37;;;;;;;;;;;;;x
+SOV_towed_anti_tank_brigade_2;76mm M1936;;;;;;;;;;;;;x
+SOV_towed_anti_tank_brigade_3;57mm PTP obr.41 ZiS-2;;;;;;;;;;;;;x
+SOV_towed_anti_tank_brigade_4;76.2mm ZiS-3E;;;;;;;;;;;;;x
+SOV_towed_anti_tank_brigade_5;85mm D-44;;;;;;;;;;;;;x
+SOV_towed_anti_tank_brigade_6;85mm D-44;;;;;;;;;;;;;x
+SOV_towed_anti_tank_brigade_7;85mm SD-44;;;;;;;;;;;;;x
+SOV_towed_anti_air_brigade_0;DShK M1938;;;;;;;;;;;;;x
+SOV_towed_anti_air_brigade_1;DShK M1938;;;;;;;;;;;;;x
+SOV_towed_anti_air_brigade_2;37mm M1939 (61-K);;;;;;;;;;;;;x
+SOV_towed_anti_air_brigade_3;37mm M1939 (61-K);;;;;;;;;;;;;x
+SOV_towed_anti_air_brigade_4;25mm M1940 (72-K);;;;;;;;;;;;;x
+SOV_towed_anti_air_brigade_5;37mm M1944 (V-47);;;;;;;;;;;;;x
+SOV_towed_anti_air_brigade_6;57mm AZP S-60;;;;;;;;;;;;;x
+SOV_towed_anti_air_brigade_7;57mm AZP S-60;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_0;37mm Gun M3;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_1;37mm Gun M3;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_2;37mm Gun M3;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_3;37mm Gun M3;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_4;57mm M1 Antitank Gun;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_5;57mm M1 Antitank Gun;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_6;57mm M1 Antitank Gun;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_7;3 Inch Gun M5;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_8;3 Inch Gun M5;;;;;;;;;;;;;x
+USA_towed_anti_tank_brigade_9;90mm Gun M2;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_0;3-Inch Gun M1918;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_1;3-Inch Gun M1918;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_2;37mm Gun M1;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_3;37mm Gun M1;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_4;37mm Gun M1;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_5;40mm Bofors;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_6;40mm Bofors;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_7;40mm Bofors;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_8;90mm Gun M1;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_9;90mm Gun M1;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_10;120mm Gun M1;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_11;120mm Gun M1;;;;;;;;;;;;;x
+USA_towed_anti_air_brigade_12;120mm Gun M1;;;;;;;;;;;;;x
+AST_towed_anti_tank_brigade_0;Rifle, Anti-Tank, .55in, Boys;;;;;;;;;;;;;x
+AST_towed_anti_tank_brigade_1;Ordnance QF 2pdr Gun Mk X;;;;;;;;;;;;;x
+AST_towed_anti_tank_brigade_2;Ordnance QF 6pdr Gun Mk I;;;;;;;;;;;;;x
+AST_towed_anti_tank_brigade_3;Ordnance QF 17pdr Gun Mk I;;;;;;;;;;;;;x
+AST_towed_anti_tank_brigade_4;Ordnance QF 17pdr Gun Mk I;;;;;;;;;;;;;x
+AST_towed_anti_tank_brigade_5;Ordnance QF 17pdr Gun Mk I;;;;;;;;;;;;;x
+AST_towed_anti_air_brigade_0;OQF 2Pdr Pom-Pom Mk.I;;;;;;;;;;;;;x
+AST_towed_anti_air_brigade_1;OQF Oerlikon 20 mm cannon;;;;;;;;;;;;;x
+AST_towed_anti_air_brigade_2;OQF 3in 20 cwt;;;;;;;;;;;;;x
+AST_towed_anti_air_brigade_3;OQF 40mm Bofors Mk.III;;;;;;;;;;;;;x
+AST_towed_anti_air_brigade_4;OQF 3.7in Mk.I;;;;;;;;;;;;;x
+AST_towed_anti_air_brigade_5;OQF 3.7in Mk.II;;;;;;;;;;;;;x
+AST_towed_anti_air_brigade_6;OQF 40mm L/70 Bofors Mk.II;;;;;;;;;;;;;x
+AST_towed_anti_air_brigade_7;OQF 40mm L/70 Bofors Mk.III;;;;;;;;;;;;;x
+CAN_towed_anti_tank_brigade_0;2Pdr.OQF Mk.IX;;;;;;;;;;;;;x
+CAN_towed_anti_tank_brigade_1;6Pdr.OQF Mk.II;;;;;;;;;;;;;x
+CAN_towed_anti_tank_brigade_2;55inch AT Rifle;;;;;;;;;;;;;x
+CAN_towed_anti_tank_brigade_4;17Pdr. Gun;;;;;;;;;;;;;x
+CAN_towed_anti_tank_brigade_7;PIAT Mk.I;;;;;;;;;;;;;x
+CAN_towed_anti_air_brigade_0;OQF 2Pdr Pom-Pom Mk.I;;;;;;;;;;;;;x
+CAN_towed_anti_air_brigade_1;OQF Oerlikon 20 mm cannon;;;;;;;;;;;;;x
+CAN_towed_anti_air_brigade_2;OQF 3in 20 cwt;;;;;;;;;;;;;x
+CAN_towed_anti_air_brigade_3;OQF 40mm Bofors Mk.III;;;;;;;;;;;;;x
+CAN_towed_anti_air_brigade_4;OQF 3.7in Mk.I;;;;;;;;;;;;;x
+CAN_towed_anti_air_brigade_5;OQF 3.7in Mk.II;;;;;;;;;;;;;x
+CAN_towed_anti_air_brigade_6;OQF 40mm L/70 Bofors Mk.II;;;;;;;;;;;;;x
+CAN_towed_anti_air_brigade_7;OQF 40mm L/70 Bofors Mk.III;;;;;;;;;;;;;x
+FIN_towed_anti_tank_brigade_0;Lahti L-39;;;;;;;;;;;;;x
+FIN_towed_anti_tank_brigade_1;37mm K/36;;;;;;;;;;;;;x
+FIN_towed_anti_tank_brigade_2;45mm 20K m.1932;;;;;;;;;;;;;x
+FIN_towed_anti_tank_brigade_3;7.62cm PaK36(R);;;;;;;;;;;;;x
+FIN_towed_anti_tank_brigade_4;7.5cm PaK40;;;;;;;;;;;;;x
+FIN_towed_anti_tank_brigade_5;8.8cm PaK43;;;;;;;;;;;;;x
+FIN_towed_anti_tank_brigade_6;12.8cm PaK44;;;;;;;;;;;;;x
+NZL_towed_anti_tank_brigade_0;2Pdr.OQF Mk.IX;;;;;;;;;;;;;x
+NZL_towed_anti_tank_brigade_1;6Pdr.OQF Mk.II;;;;;;;;;;;;;x
+NZL_towed_anti_tank_brigade_2;17Pdr. Gun;;;;;;;;;;;;;x
+NZL_towed_anti_air_brigade_0;OQF 2Pdr Pom-Pom Mk.I;;;;;;;;;;;;;x
+NZL_towed_anti_air_brigade_1;OQF Oerlikon 20 mm cannon;;;;;;;;;;;;;x
+NZL_towed_anti_air_brigade_2;OQF 3in 20 cwt;;;;;;;;;;;;;x
+NZL_towed_anti_air_brigade_3;OQF 40mm Bofors Mk.III;;;;;;;;;;;;;x
+NZL_towed_anti_air_brigade_4;OQF 3.7in Mk.I;;;;;;;;;;;;;x
+NZL_towed_anti_air_brigade_5;OQF 3.7in Mk.II;;;;;;;;;;;;;x
+NZL_towed_anti_air_brigade_6;OQF 40mm L/70 Bofors Mk.II;;;;;;;;;;;;;x
+NZL_towed_anti_air_brigade_7;OQF 40mm L/70 Bofors Mk.III;;;;;;;;;;;;;x
+towed_anti_tank_brigade;Anti Tank Bn. (Towed);;;;;;;;;;;;;;x
+towed_anti_tank_brigade_short;Anti Tank Bn. (Towed);;;;;;;;;;;;;;x
+towed_anti_air_brigade;Anti-Air Bn. (Towed);;;;;;;;;;;;;;x
+towed_anti_air_brigade_short;Anti-Air Bn. (Towed);;;;;;;;;;;;;;x

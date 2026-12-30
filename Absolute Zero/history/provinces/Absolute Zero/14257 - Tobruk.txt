@@ -1,0 +1,11 @@
+owner = ITA
+controller = ITA
+add_core = ITA
+terrain = urban
+land_fort = 2
+fortress = 1
+air_base = 2
+fake_air_base = 2
+anti_air = 1
+infra = 6
+points = 2

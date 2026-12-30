@@ -1,0 +1,9 @@
+owner = GER
+controller = GER
+add_core = GER
+naval_base = 1
+infra = 10
+rail_terminus = 1
+supplies_factory = 1
+manpower = 0.33
+terrain = plains

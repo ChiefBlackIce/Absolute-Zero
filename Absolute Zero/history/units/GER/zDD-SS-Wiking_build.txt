@@ -1,0 +1,16 @@
+military_construction = {
+	country = GER
+	name = "SS-Division 'Wiking'"
+	is_reserve = no
+	division_hq_ss_elite = { name = "SS-Wiking-Stab" historical_model = 0 }
+	ss_wiking = { name = "SS-Regiment Germania" historical_model = 2 experience = 40 }
+	ss_wiking = { name = "SS-Regiment Nordland" historical_model = 2 experience = 40 }
+	ss_wiking = { name = "SS-Regiment Westland" historical_model = 2 experience = 40 }
+	infantry_bat = { name = "373. (Wallonische) Inf-. Bat" historical_model = 2 experience = 40 }
+	ss_artillery_brigade = { name = "SS-Artillerie-Rgt 'Wiking'" historical_model = 1 experience = 40 }
+	ss_armored_car_brigade = { name = "SS-Aufklarungs-Abteilung 'Wiking'" historical_model = 4 experience = 40 }
+	GER_truck_transport = { name = "Gefechtstross-Bat 'Wiking'" historical_model = 9 }
+	cost = 25.3
+	duration = 130
+	progress = 45.5
+}

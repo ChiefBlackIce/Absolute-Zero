@@ -1,0 +1,13 @@
+division = {
+	name = "Dai-24 Dokuritsu Konsei Ryodan"
+	location = 5020
+	is_reserve = yes
+	regiment = { type = division_hq_standard name = "Dai-24 Dokuritsu Konsei Ryodan Shireibu" historical_model = 0 experience = 25}
+	regiment = { type = elite_light_infantry_brigade name = "14 Hohei Rentai" historical_model = 2 experience = 25}
+	regiment = { type = elite_light_infantry_brigade name = "24 Hohei Rentai" historical_model = 2 experience = 25}
+	regiment = { type = elite_light_infantry_brigade name = "46 Hohei Rentai" historical_model = 2 experience = 25}
+	regiment = { type = elite_light_infantry_brigade name = "48 Hohei Rentai" historical_model = 2 experience = 25}
+	regiment = { type = pack_artillery_brigade name = "Dai-3 Dokuritsu Sampohei Rentai" historical_model = 1 experience = 25}
+	regiment = { type = mixed_support_brigade name = "Dai-8 Konsei Ryodan" historical_model = 1 experience = 25}
+	regiment = { type = horse_transport name = "Dai-24 Dokuritsu Sichoheitai" historical_model = 3 experience = 25}
+}

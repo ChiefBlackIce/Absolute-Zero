@@ -1,0 +1,11 @@
+division = {
+	name = "§Y192-ya Tankovaya Brigada§W"
+	location = 1201 #Gorkiy
+	leader = 11614 #Petrov, Ivan I.
+	regiment = { type = division_hq_standard name = "Shtab-K. 192-y Tank. Brigady" historical_model = 0 }
+	regiment = { type = armor_brigade name = "416-y Otdel'nyy Tankovyy B-n" historical_model = 5 experience = 45 }
+	regiment = { type = armor_brigade name = "417-y Otdel'nyy Tankovyy B-n" historical_model = 5 experience = 45 }
+	regiment = { type = motorized_infantry_bat name = "Mot.-Pulemetnyy B-n 192-y Tank. Brigady" historical_model = 5 experience = 45 }
+	regiment = { type = anti_tank_brigade name = "Istr.-Protivotankovyy D-n 192-y Tank. Brigady" historical_model = 4 experience = 45 }
+	regiment = { type = truck_transport name = "Transportnyy B-n 192-y Tank. Brigady" historical_model = 8 }
+}

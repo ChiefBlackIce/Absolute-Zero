@@ -1,0 +1,8 @@
+owner = EGY
+controller = EGY
+add_core = ENG
+add_core = EGY
+terrain = plains
+land_fort = 1
+fortress = 1
+infra = 6

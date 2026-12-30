@@ -1,0 +1,301 @@
+infantry_brigade;Infantry Rgt.;;;;;;;;;;;;;x
+infantry_brigade_short;Infantry Rgt.;;;;;;;;;;;;;x
+infantry_bat;Infantry Bn.;;;;;;;;;;;;;x
+infantry_bat_short;Infantry Bn.;;;;;;;;;;;;;x
+light_infantry_brigade;Light Infantry Rgt.;;;;;;;;;;;;;x
+light_infantry_brigade_short;Light Infantry Rgt.;;;;;;;;;;;;;x
+semi_motorized_brigade;Semi-Motorized Infantry Rgt.;;;;;;;;;;;;;x
+semi_motorized_brigade_short;Semi-Motorized Infantry Rgt.;;;;;;;;;;;;;x
+motorized_brigade;Motorised Infantry Rgt.;;;;;;;;;;;;;x
+motorized_brigade_short;Motorized Infantry Rgt.;;;;;;;;;;;;;x
+motorized_infantry_bat;Motorized Infantry Bn.;;;;;;;;;;;;;x
+motorized_infantry_bat_short;Motorized Infantry Bn.;;;;;;;;;;;;;x
+mechanized_brigade;Mechanised Infantry Rgt.;;;;;;;;;;;;;x
+mechanized_brigade_short;Mechanized Infantry Rgt.;;;;;;;;;;;;;x
+mechanized_infantry_bat;Mechanized Infantry Bn.;;;;;;;;;;;;;x
+mechanized_infantry_bat_short;Mechanized Infantry Bn.;;;;;;;;;;;;;x
+elite_light_infantry_brigade;Elite Light Infantry Rgt.;;;;;;;;;;;;;x
+elite_light_infantry_brigade_short;Elite Light Infantry Rgt.;;;;;;;;;;;;;x
+elite_light_infantry_battalion;Elite Light Infantry Bn.;;;;;;;;;;;;;x
+elite_light_infantry_battalion_short;Elite Light Infantry Bn.;;;;;;;;;;;;;x
+bergsjaeger_brigade;Mountain Infantry Rgt.;;;;;;;;;;;;;x
+bergsjaeger_brigade_short;Mountain Infantry Rgt.;;;;;;;;;;;;;x
+ski_brigade;Ski Infantry Rgt.;;;;;;;;;;;;;x
+ski_brigade_short;Ski Infantry Rgt.;;;;;;;;;;;;;x
+marine_brigade;Marine Rgt.;;;;;;;;;;;;;x
+marine_brigade_short;Marine Rgt.;;;;;;;;;;;;;x
+JAP_marine_brigade;SNLF Rgt.;;;;;;;;;;;;;x
+JAP_marine_brigade_short;SNLF Rgt.;;;;;;;;;;;;;x
+naval_infantry_brigade;Naval Infantry Rgt.;;;;;;;;;;;;;x
+naval_infantry_brigade_short;Naval Infantry Rgt.;;;;;;;;;;;;;x
+paratrooper_brigade;Airborne Infantry Rgt.;;;;;;;;;;;;;x
+paratrooper_brigade_short;Airborne Infantry Rgt.;;;;;;;;;;;;;x
+airlanding_infantry_brigade;Airlanding Infantry Rgt.;;;;;;;;;;;;;x
+airlanding_infantry_brigade_short;Airlanding Infantry Rgt.;;;;;;;;;;;;;x
+commando_brigade;Commando Bn.;;;;;;;;;;;;;x
+commando_brigade_short;SF;;;;;;;;;;;;;x
+anzac_brigade;ANZAC Rgt.;;;;;;;;;;;;;x
+anzac_brigade_short;ANZAC Rgt.;;;;;;;;;;;;;x
+colonial_infantry_brigade;Colonial Infantry Rgt.;;;;;;;;;;;;;x
+colonial_infantry_brigade_short;C-Inf;;;;;;;;;;;;;x
+colonial_light_infantry_brigade;Colonial Light Infantry Rgt.;;;;;;;;;;;;;x
+colonial_light_infantry_brigade_short;C-LInf;;;;;;;;;;;;;x
+colonial_bergsjaeger_brigade;Colonial Mountain Infantry Rgt.;;;;;;;;;;;;;x
+colonial_bergsjaeger_brigade_short;C-MtInf;;;;;;;;;;;;;x
+luftwaffe_brigade;Luftwaffe Infantry Rgt.;;;;;;;;;;;;;x
+luftwaffe_brigade_short;LW INF;;;;;;;;;;;;;x
+garrison_brigade;Garrison Rgt.;;;;;;;;;;;;;x
+garrison_brigade_short;Garrison Rgt.;;;;;;;;;;;;;x
+garrison_detachment;Garrison Bn.;;;;;;;;;;;;;x
+garrison_detachment_short;Garrison Bn.;;;;;;;;;;;;;x
+tropical_island_garrison_brigade;Tropical Island Garrison Bde.;;;;;;;;;;;;;x
+tropical_island_garrison_brigade_short;Tropical Island Garrison Bde.;;;;;;;;;;;;;x
+cavalry_brigade;Cavalry Rgt.;;;;;;;;;;;;;x
+cavalry_brigade_short;Cavalry Rgt.;;;;;;;;;;;;;x
+Recon_cavalry_brigade;Recon Cavalry Bn.;;;;;;;;;;;;;x
+Recon_cavalry_brigade_short;Recon Bn.;;;;;;;;;;;;;x
+motorcycle_recon_brigade;Motorcycle Recon Bn.;;;;;;;;;;;;;x
+motorcycle_recon_brigade_short;Motorcycle Recon Bn.;;;;;;;;;;;;;x
+armored_car_brigade;Armored Car Bn.;;;;;;;;;;;;;x
+armored_car_brigade_short;Armored Car Bn.;;;;;;;;;;;;;x
+armor_brigade;Armor Rgt.;;;;;;;;;;;;;x
+armor_brigade_short;Armor Rgt.;;;;;;;;;;;;;x
+armor_bat;Armor Bn.;;;;;;;;;;;;;x
+armor_bat_short;Armor Bn.;;;;;;;;;;;;;x
+light_armor_brigade;Light Armor Rgt.;;;;;;;;;;;;;x
+light_armor_brigade_short;Light Armor Rgt.;;;;;;;;;;;;;x
+light_armor_bat;Light Armor Bn.;;;;;;;;;;;;;x
+light_armor_bat_short;Light Armor Bn.;;;;;;;;;;;;;x
+heavy_armor_brigade;Heavy Armor Bn.;;;;;;;;;;;;;x
+heavy_armor_brigade_short;Heavy Armor Bn.;;;;;;;;;;;;;x
+infantry_tank_brigade;Infantry Tank Bn.;;;;;;;;;;;;;x
+infantry_tank_brigade_short;Infantry Tank Bn.;;;;;;;;;;;;;x
+assault_gun_brigade;Assault Gun Bn.;;;;;;;;;;;;;x
+assault_gun_brigade_short;Assault Gun Bn.;;;;;;;;;;;;;x
+GER_assault_gun_brigade;Assault Gun Bn.;;;;;;;;;;;;;x
+GER_assault_gun_brigade_short;Assault Gun Bn.;;;;;;;;;;;;;x
+heavy_assault_gun_brigade;Heavy Assault Gun Bn.;;;;;;;;;;;;;x
+heavy_assault_gun_brigade_short;Heavy Assault Gun Bn.;;;;;;;;;;;;;x
+tank_destroyer_brigade;Tank Destroyer Bn.;;;;;;;;;;;;;x
+tank_destroyer_brigade_short;Tank Destroyer Bn.;;;;;;;;;;;;;x
+medium_tank_destroyer_brigade;Medium Tank Destroyer Bn.;;;;;;;;;;;;;x
+medium_tank_destroyer_brigade_short;Medium Tank Destroyer Bn.;;;;;;;;;;;;;x
+heavy_tank_destroyer_brigade;Heavy Tank Destroyer Bn.;;;;;;;;;;;;;x
+heavy_tank_destroyer_brigade_short;Heavy Tank Destroyer Bn.;;;;;;;;;;;;;x
+artillery_brigade;Artillery Rgt.;;;;;;;;;;;;;x
+artillery_brigade_short;Artillery Rgt.;;;;;;;;;;;;;x
+medium_artillery_brigade;Artillery Rgt. (Medium);;;;;;;;;;;;;x
+medium_artillery_brigade_short;Artillery Rgt. (Medium);;;;;;;;;;;;;x
+heavy_artillery_brigade;Heavy Artillery Rgt.;;;;;;;;;;;;;x
+heavy_artillery_brigade_short;Heavy Artillery Rgt.;;;;;;;;;;;;;x
+pack_artillery_brigade;Pack Artillery Rgt.;;;;;;;;;;;;;x
+pack_artillery_brigade_short;Pack Artillery Rgt.;;;;;;;;;;;;;x
+rocket_artillery_brigade;Rocket Artillery Rgt.;;;;;;;;;;;;;x
+rocket_artillery_brigade_short;Rocket Artillery Rgt.;;;;;;;;;;;;;x
+sp_artillery_brigade;Self-Propelled Artillery Rgt.;;;;;;;;;;;;;x
+sp_artillery_brigade_short;Self-Propelled Artillery Rgt.;;;;;;;;;;;;;x
+sp_rct_artillery_brigade;Self-Propelled Rocket Artillery Rgt.;;;;;;;;;;;;;x
+sp_rct_artillery_brigade_short;Self-Propelled Rocket Artillery Rgt.;;;;;;;;;;;;;x
+anti_tank_brigade;Anti-tank Bn.;;;;;;;;;;;;;x
+anti_tank_brigade_short;Anti-tank Bn.;;;;;;;;;;;;;x
+heavy_anti_tank_brigade;Heavy Anti-Tank Bn.;;;;;;;;;;;;;x
+heavy_anti_tank_brigade_short;Heavy Anti-Tank Bn.;;;;;;;;;;;;;x
+anti_air_brigade;Anti-Air Bn.;;;;;;;;;;;;;x
+anti_air_brigade_short;Anti-Air Bn.;;;;;;;;;;;;;x
+heavy_anti_air_brigade;Heavy Anti-Air Bn.;;;;;;;;;;;;;x
+heavy_anti_air_brigade_short;Heavy Anti-Air Bn.;;;;;;;;;;;;;x
+sp_anti_air_brigade;Self-Propelled AA Bn.;;;;;;;;;;;;;x
+sp_anti_air_brigade_short;Self-Propelled Anti-Air Bn.;;;;;;;;;;;;;x
+engineer_brigade;Engineer Bn.;;;;;;;;;;;;;x
+engineer_brigade_short;Engineer Bn.;;;;;;;;;;;;;x
+motorized_engineer_brigade;Motorized Engineer Bn.;;;;;;;;;;;;;x
+motorized_engineer_brigade_short;Motorized Engineer Bn.;;;;;;;;;;;;;x
+mixed_support_brigade;Mixed-Support Bn.;;;;;;;;;;;;;x
+mixed_support_brigade_short;Mixed-Support Bn.;;;;;;;;;;;;;x
+motorized_support_brigade;Motorized-Support Bn.;;;;;;;;;;;;;x
+motorized_support_brigade_short;Motorized-Support Bn.;;;;;;;;;;;;;x
+armored_support_brigade;Armored-Support Bn.;;;;;;;;;;;;;x
+armored_support_brigade_short;Armored-Support Bn.;;;;;;;;;;;;;x
+airborne_artillery_brigade;Airborne Mixed Support Bn.;;;;;;;;;;;;;x
+airborne_artillery_brigade_short;Airborne Mixed Support Bn.;;;;;;;;;;;;;x
+airborne_combined_arms_brigade;Airborne Combined Arms Group;;;;;;;;;;;;;x
+airborne_combined_arms_brigade_short;Airborne Combined Arms Group;;;;;;;;;;;;;x
+division_hq_standard;Division Headquarters;;;;;;;;;;;;;x
+division_hq_standard_short;Division Headquarters;;;;;;;;;;;;;x
+division_hq_veteran;Veteran Division Headquarters;;;;;;;;;;;;;x
+division_hq_veteran_short;Veteran DivHQ;;;;;;;;;;;;;x
+guard_infantry_brigade;Guards Infantry Rgt.;;;;;;;;;;;;;x
+guard_infantry_brigade_short;Guards Infantry Rgt.;;;;;;;;;;;;;x
+guard_motorized_brigade;Guards Motorized Infantry Rgt.;;;;;;;;;;;;;x
+guard_motorized_brigade_short;Guards Motorized Infantry Rgt.;;;;;;;;;;;;;x
+guard_motorized_infantry_bat;Guards Motorized Infantry Bn.;;;;;;;;;;;;;x
+guard_motorized_infantry_bat_short;Guards Motorized Infantry Bn.;;;;;;;;;;;;;x
+guard_mechanized_brigade;Guards Mechanized Infantry Rgt.;;;;;;;;;;;;;x
+guard_mechanized_brigade_short;Guards Mechanized Infantry Rgt.;;;;;;;;;;;;;x
+guard_mechanized_infantry_bat;Guards Mechanized Infantry Bn.;;;;;;;;;;;;;x
+guard_mechanized_infantry_bat_short;Guards Mechanized Infantry Bn.;;;;;;;;;;;;;x
+guard_cavalry_brigade;Guards Cavalry Rgt.;;;;;;;;;;;;;x
+guard_cavalry_brigade_short;Guards Cavalry Rgt.;;;;;;;;;;;;;x
+guard_paratrooper_brigade;Guards Airborne Bn.;;;;;;;;;;;;;x
+guard_paratrooper_brigade_short;Guards Airborne Bn.;;;;;;;;;;;;;x
+guard_armor_brigade;Guards Armor Rgt.;;;;;;;;;;;;;x
+guard_armor_brigade_short;Guards Armor Rgt.;;;;;;;;;;;;;x
+guard_armor_bat;Guards Armor Bn.;;;;;;;;;;;;;x
+guard_armor_bat_short;Guards Armour Bn.;;;;;;;;;;;;;x
+guard_heavy_armor_brigade;Guards Heavy Armor Bn.;;;;;;;;;;;;;x
+guard_heavy_armor_brigade_short;Guards Heavy Armor Bn.;;;;;;;;;;;;;x
+guard_sp_rct_artillery_brigade;Guards Katyusha Artillery Rgt.;;;;;;;;;;;;;x
+guard_sp_rct_artillery_brigade_short;Guards Katyusha Artillery Rgt.;;;;;;;;;;;;;x
+guard_hq_brigade;Guards HQ;;;;;;;;;;;;;x
+guard_hq_brigade_short;Gds HQ;;;;;;;;;;;;;x
+ss_infantry_brigade;SS-Infanterie Rgt.;;;;;;;;;;;;;x
+ss_infantry_brigade_short;SS-Infanterie Rgt.;;;;;;;;;;;;;x
+ss_infantry_bat;SS-Infanterie Abt.;;;;;;;;;;;;;x
+ss_infantry_bat_short;SS-Infanterie Abteilung;;;;;;;;;;;;;x
+ss_motorized_brigade;SS-Schützen Rgt.;;;;;;;;;;;;;x
+ss_motorized_brigade_short;SS-Schützen Rgt.;;;;;;;;;;;;;x
+ss_motorized_infantry_bat;SS-Schützen Abt.;;;;;;;;;;;;;x
+ss_motorized_infantry_bat_short;SS-Schützen Abteilung;;;;;;;;;;;;;x
+ss_mechanized_brigade;SS-PanzerGrenadier Rgt.;;;;;;;;;;;;;x
+ss_mechanized_brigade_short;SS-PanzerGrenadier Rgt.;;;;;;;;;;;;;x
+ss_mechanized_infantry_bat;SS-PanzerGrenadier Abt.;;;;;;;;;;;;;x
+ss_mechanized_infantry_bat_short;SS-PanzerGrenadier Abteilung;;;;;;;;;;;;;x
+ss_bergsjaeger_brigade;SS-Gebirgsjäger Rgt.;;;;;;;;;;;;;x
+ss_bergsjaeger_brigade_short;SS-Gebirgsjäger Rgt.;;;;;;;;;;;;;x
+ss_ski_brigade;SS-Skijäger Rgt.;;;;;;;;;;;;;x
+ss_ski_brigade_short;SS-Skijäger Rgt.;;;;;;;;;;;;;x
+ss_cavalry_brigade;SS-Kavallerie Rgt.;;;;;;;;;;;;;x
+ss_cavalry_brigade_short;SS-Kavallerie Rgt.;;;;;;;;;;;;;x
+ss_Recon_cavalry_brigade;SS-Reiter-Abt.;;;;;;;;;;;;;x
+ss_Recon_cavalry_brigade_short;SS-Reiter-Abteilung;;;;;;;;;;;;;x
+ss_motorcycle_recon_brigade;SS-Kradschutzen-Abt.;;;;;;;;;;;;;x
+ss_motorcycle_recon_brigade_short;SS-Kradschutzen-Abteilung;;;;;;;;;;;;;x
+ss_armored_car_brigade;SS-Aufklaerungs-Abt.;;;;;;;;;;;;;x
+ss_armored_car_brigade_short;SS-Aufklaerungs-Abteilung;;;;;;;;;;;;;x
+ss_armor_brigade;SS-Panzer Rgt.;;;;;;;;;;;;;x
+ss_armor_brigade_short;SS-Panzer Rgt.;;;;;;;;;;;;;x
+ss_armor_bat;SS-Panzer Abt.;;;;;;;;;;;;;x
+ss_armor_bat_short;SS-Panzer Abteilung;;;;;;;;;;;;;x
+ss_light_armor_brigade;SS-Panzer Rgt. (Leicht);;;;;;;;;;;;;x
+ss_light_armor_brigade_short;SS-Panzer Rgt. (Leicht);;;;;;;;;;;;;x
+ss_light_armor_bat;SS-Panzer Abt. (Leicht);;;;;;;;;;;;;x
+ss_light_armor_bat_short;SS-Panzer Abteilung (Leicht);;;;;;;;;;;;;x
+ss_heavy_armor_brigade;SS-Schwere Panzer Abt.;;;;;;;;;;;;;x
+ss_heavy_armor_brigade_short;SS-Schwere Panzer Abteilung;;;;;;;;;;;;;x
+ss_light_tank_destroyer_brigade;SS-Pz-Jäger Abt.;;;;;;;;;;;;;x
+ss_light_tank_destroyer_brigade_short;SS-Pz-Jäger Abteilung;;;;;;;;;;;;;x
+ss_tank_destroyer_brigade;SS-Pz-Jäger Abt. (Mittel);;;;;;;;;;;;;x
+ss_tank_destroyer_brigade_short;SS-Pz-Jäger Abteilung (Mittel);;;;;;;;;;;;;x
+ss_artillery_brigade;SS-Artillerie Rgt.;;;;;;;;;;;;;x
+ss_artillery_brigade_short;SS-Artillerie Rgt.;;;;;;;;;;;;;x
+ss_medium_artillery_brigade;SS-Artillerie Rgt. (Mittel);;;;;;;;;;;;;x
+ss_medium_artillery_brigade_short;SS-Artillerie Rgt. (Mittel);;;;;;;;;;;;;x
+ss_heavy_artillery_brigade;SS-Schwere Artillery Rgt.;;;;;;;;;;;;;x
+ss_heavy_artillery_brigade_short;SS-Schwere Artillery Rgt.;;;;;;;;;;;;;x
+ss_pack_artillery_brigade;SS-Sonderverbande Artillerie Rgt.;;;;;;;;;;;;;x
+ss_pack_artillery_brigade_short;SS-Sonderverbande Artillerie Rgt.;;;;;;;;;;;;;x
+ss_rocket_artillery_brigade;SS-Werfer Rgt.;;;;;;;;;;;;;x
+ss_rocket_artillery_brigade_short;SS-Werfer Rgt.;;;;;;;;;;;;;x
+ss_sp_artillery_brigade;SS-Panzer Artillerie Rgt.;;;;;;;;;;;;;x
+ss_sp_artillery_brigade_short;SS-Panzer Artillerie Rgt.;;;;;;;;;;;;;x
+ss_sp_rct_artillery_brigade;SS-Panzer Werfer Rgt.;;;;;;;;;;;;;x
+ss_sp_rct_artillery_brigade_short;SS-Panzer Werfer Rgt.;;;;;;;;;;;;;x
+ss_anti_tank_brigade;SS-Pz-Jäger Abt.;;;;;;;;;;;;;x
+ss_anti_tank_brigade_short;SS-Pz-Jäger Abteilung;;;;;;;;;;;;;x
+ss_heavy_anti_tank_brigade;SS-Schwere Pz-Jäger Abt.;;;;;;;;;;;;;x
+ss_heavy_anti_tank_brigade_short;SS-Schwere Pz-Jäger Abteilung;;;;;;;;;;;;;x
+ss_anti_air_brigade;SS-Flak-Abt.;;;;;;;;;;;;;x
+ss_anti_air_brigade_short;SS-Flak-Abteilung;;;;;;;;;;;;;x
+ss_heavy_anti_air_brigade;SS-Schwere Flak-Abt.;;;;;;;;;;;;;x
+ss_heavy_anti_air_brigade_short;SS-Schwere Flak-Abteilung;;;;;;;;;;;;;x
+ss_sp_anti_air_brigade;SS-Panzer-Flak-Abt.;;;;;;;;;;;;;x
+ss_sp_anti_air_brigade_short;SS-Self-Propelled Anti-Air Bn.;;;;;;;;;;;;;x
+ss_engineer_brigade;SS-Pionier-Abt.;;;;;;;;;;;;;x
+ss_engineer_brigade_short;SS-Pionier-Abteilung;;;;;;;;;;;;;x
+ss_motorized_engineer_brigade;SS-Motor-Pionier-Abt.;;;;;;;;;;;;;x
+ss_motorized_engineer_brigade_short;SS-Motor-Pionier-Abteilung;;;;;;;;;;;;;x
+ss_mixed_support_brigade;SS-Unterstützungs-Abt.;;;;;;;;;;;;;x
+ss_mixed_support_brigade_short;SS-Unterstützungs-Abteilung;;;;;;;;;;;;;x
+ss_motorized_support_brigade;SS-Motor-Unterstützungs-Abt.;;;;;;;;;;;;;x
+ss_motorized_support_brigade_short;SS-Motor-Unterstützungs-Abteilung;;;;;;;;;;;;;x
+ss_armored_support_brigade;SS-Panzer-Unterstützungs-Abt.;;;;;;;;;;;;;x
+ss_armored_support_brigade_short;SS-Panzer-Unterstützungs-Abteilung;;;;;;;;;;;;;x
+ss_mot_hq_brigade;SS-HQ (Mot.);;;;;;;;;;;;;x
+ss_mot_hq_brigade_short;SS-HQ (Mot.);;;;;;;;;;;;;x
+interceptor;Interceptor Grp.;;;;;;;;;;;;;x
+interceptor_short;Interceptor;;;;;;;;;;;;;x
+multi_role;Fighter-Bomber Grp.;;;;;;;;;;;;;x
+multi_role_short;Fighter;;;;;;;;;;;;;x
+rocket_interceptor;Jet Fighter Grp.;;;;;;;;;;;;;x
+rocket_interceptor_short;Jet Fighter;;;;;;;;;;;;;x
+cas;Dive Bomber Grp.;;;;;;;;;;;;;x
+cas_short;Dive Bomber;;;;;;;;;;;;;x
+light_bomber;Light Bomber Grp.;;;;;;;;;;;;;x
+light_bomber_short;Light Bomber;;;;;;;;;;;;;x
+tactical_bomber;Medium Bomber Grp.;;;;;;;;;;;;;x
+tactical_bomber_short;Medium Bomber;;;;;;;;;;;;;x
+strategic_bomber;Heavy Bomber Grp.;;;;;;;;;;;;;x
+strategic_bomber_short;Heavy Bomber;;;;;;;;;;;;;x
+jet_bomber;Jet Bomber Grp.;;;;;;;;;;;;;x
+jet_bomber_short;Jet Bomber;;;;;;;;;;;;;x
+naval_bomber;Naval Bomber Grp.;;;;;;;;;;;;;x
+naval_bomber_short;Naval Bomber;;;;;;;;;;;;;x
+Flying_boat;Flying Boat Grp.;;;;;;;;;;;;;x
+Flying_boat_short;Flying Boat;;;;;;;;;;;;;x
+transport_plane;Transport Grp.;;;;;;;;;;;;;x
+transport_plane_short;Transport Plane;;;;;;;;;;;;;x
+quad_engine_transport;Heavy Transport Grp.;;;;;;;;;;;;;x
+quad_engine_transport_short;Heavy Transport;;;;;;;;;;;;;x
+usa_fourth_composite_group;4th Composite Group;;;;;;;;;;;;;x
+usa_fourth_composite_group_short;4CG;;;;;;;;;;;;;x
+usa_fifth_composite_group;5th Composite Group;;;;;;;;;;;;;x
+usa_fifth_composite_group_short;5CG;;;;;;;;;;;;;x
+usa_sixth_composite_group;6th Composite Group;;;;;;;;;;;;;x
+usa_sixth_composite_group_short;6CG;;;;;;;;;;;;;x
+usaac_first_wing;USAAC 1st Wing;;;;;;;;;;;;;x
+usaac_first_wing_short;1 FW;;;;;;;;;;;;;x
+usaac_second_wing;USAAC 2nd Wing;;;;;;;;;;;;;x
+usaac_second_wing_short;2 FW;;;;;;;;;;;;;x
+usaac_third_wing;USAAC 3rd Wing;;;;;;;;;;;;;x
+usaac_third_wing_short;3 FW;;;;;;;;;;;;;x
+flying_bomb;Flying Bomb;;;;;;;;;;;;;x
+flying_bomb_short;V1;;;;;;;;;;;;;x
+flying_rocket;Flying Rocket;;;;;;;;;;;;;x
+flying_rocket_short;V2;;;;;;;;;;;;;x
+command_battleship_short;CB;;;;;;;;;;;;;x
+transport_ship_short;Transport;;;;;;;;;;;;;x
+REGIMENT_NAME;$NUM$$ORDER$ $TYPE$;;;;;;;;;;;;;x
+AIR_NAME;$NUM$$ORDER$ $TYPE$ Wing;;;;;;;;;;;;;x
+THEATRE_NAME;$NUM$$ORDER$ Theatre;;;;;;;;;;;;;x
+light_transport;Light Vehicle Motor Pool;;;;;;;;;;;;;x
+light_transport_short;Light Vehicle Motor Pool;;;;;;;;;;;;;x
+GER_light_transport;Light Vehicle Motor Pool;;;;;;;;;;;;;x
+GER_light_transport_short;Light Vehicle Motor Pool;;;;;;;;;;;;;x
+USA_light_transport;Light Vehicle Motor Pool;;;;;;;;;;;;;x
+USA_light_transport_short;Light Vehicle Motor Pool;;;;;;;;;;;;;x
+ITA_light_transport;Light Vehicle Motor Pool;;;;;;;;;;;;;x
+ITA_light_transport_short;Light Vehicle Motor Pool;;;;;;;;;;;;;x
+truck_transport;Truck Motor Pool;;;;;;;;;;;;;x
+truck_transport_short;Truck Motor Pool;;;;;;;;;;;;;x
+USA_truck_transport;Truck Motor Pool;;;;;;;;;;;;;x
+USA_truck_transport_short;Truck Motor Pool;;;;;;;;;;;;;x
+GER_truck_transport;Truck Motor Pool;;;;;;;;;;;;;x
+GER_truck_transport_short;Truck Motor Pool;;;;;;;;;;;;;x
+ENG_truck_transport;Truck Motor Pool;;;;;;;;;;;;;x
+ENG_truck_transport_short;Truck Motor Pool;;;;;;;;;;;;;x
+FRA_truck_transport;Truck Motor Pool;;;;;;;;;;;;;x
+FRA_truck_transport_short;Truck Motor Pool;;;;;;;;;;;;;x
+hftrack_transport;Half-Track Motor Pool;;;;;;;;;;;;;x
+hftrack_transport_short;Half-Track Motor Pool;;;;;;;;;;;;;x
+GER_hftrack_transport;Half-Track Motor Pool;;;;;;;;;;;;;x
+GER_hftrack_transport_short;Half-Track Motor Pool;;;;;;;;;;;;;x
+FRA_hftrack_transport;Half-Track Motor Pool;;;;;;;;;;;;;x
+FRA_hftrack_transport_short;Half-Track Motor Pool;;;;;;;;;;;;;x
+horse_transport;Horse Drawn Transport;;;;;;;;;;;;;x
+horse_transport_short;Horse Drawn Transport;;;;;;;;;;;;;x
+SOV_horse_transport;Horse Drawn Transport;;;;;;;;;;;;;x
+SOV_horse_transport_short;Horse Drawn Transport;;;;;;;;;;;;;x
+civilian_truck_transport;Civilian Truck Motor Pool;;;;;;;;;;;;;x
+civilian_truck_transport_short;Civilian Truck Motor Pool;;;;;;;;;;;;;x
+camel_transport;Camel Drawn Transport;;;;;;;;;;;;;x
+camel_transport_short;Camel Drawn Transport;;;;;;;;;;;;;x

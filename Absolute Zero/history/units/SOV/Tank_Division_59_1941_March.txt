@@ -1,0 +1,14 @@
+division = {
+	name = "§Y59-ya Otd. Tankovaya Diviziya§W"
+	location = 8697 #Zavitaya Station
+	leader = 10186 #Chernobai, Semion P.
+	is_reserve = yes
+	regiment = { type = division_hq_standard name = "Shtab-K. 59-y Tankovoy Divizii" historical_model = 0}
+	regiment = { type = armor_brigade name = "118-y Tankovyy Polk" historical_model = 3 strength = 90}
+	regiment = { type = armor_brigade name = "119-y Tankovyy Polk" historical_model = 3 strength = 90}
+	regiment = { type = motorized_infantry_bat name = "59-y Motostrelkovyy Polk" historical_model = 2 strength = 90}
+	regiment = { type = motorized_medium_artillery_brigade name = "59-y Mot.-Artilleriyskiy Polk" historical_model = 2 strength = 90}
+	regiment = { type = motorized_engineer_brigade name = "59-y Mot.-Sap'ornyy B-n" historical_model = 2 strength = 90}
+	regiment = { type = motorized_support_brigade name = "59-y PT/Zen.Art./Raz. Bataliony" historical_model = 1 strength = 90}
+	regiment = { type = truck_transport name = "59-y Avtotransportnyy B-n" historical_model = 2 strength = 90}
+}

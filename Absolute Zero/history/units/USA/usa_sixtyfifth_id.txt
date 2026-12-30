@@ -1,0 +1,13 @@
+division= {
+	name = "65th Infantry Division"
+	location = 7440 # Camp Shelby, Mississipi
+	regiment = { type = usa_sixtyfifth_id name = "65th Infantry Division HQ" historical_model = 0 strength = 50 experience = 35 }
+	regiment = { type = semi_motorized_brigade name = "259 Infantry Rgt." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = semi_motorized_brigade name = "260 Infantry Rgt." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = semi_motorized_brigade name = "261 Infantry Rgt." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorcycle_recon_brigade name = "65th Recon Troop" historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = anti_tank_brigade name = "65th Anti Tank Bn." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_medium_artillery_brigade name = "720/867/868/869 Field Artillery Bns." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_engineer_brigade name = "265th Engineer Combat Bn." historical_model = 1 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = USA_truck_transport name = "65th Quartermaster Company" historical_model = 7 strength = 10 organisation = 1 experience = 35 }
+}

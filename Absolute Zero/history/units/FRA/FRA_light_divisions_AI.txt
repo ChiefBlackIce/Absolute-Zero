@@ -1,0 +1,107 @@
+division = {
+	name = "1ère Division Légère d'Infanterie"
+	leader = 24444 #Malivoire-Filhol de Camas, Paul René
+	location = 2613
+	regiment = { type = fra_first_id_light name = "QG 1ère DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "43ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "110ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "327ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = horse_transport name = "Cie de Transport 1ère DLI" historical_model = 3 }
+}
+division = {
+	name = "17ème Division Légère d'Infanterie"
+	leader = 24055 #Darde, René
+	location = 2613
+	regiment = { type = fra_seventeenth_id_light name = "QG 17ème DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "90ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "114ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "97ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = Recon_cavalry_brigade name = "121ème GRDI" historical_model = 4 }
+	regiment = { type = horse_transport name = "Cie de Transport 17ème DLI" historical_model = 3 }
+}
+division = {
+	name = "53ème Division Légère d'Infanterie"
+	leader = 24507 #Lascroux, Georges Eugène Joseph
+	location = 2613
+	regiment = { type = division_hq_standard name = "QG 17ème DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "208ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "329ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "22ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = Recon_cavalry_brigade name = "66ème GRDI" historical_model = 4 }
+	regiment = { type = horse_transport name = "Cie de Transport 53ème DLI" historical_model = 3 }
+}
+division = {
+	name = "235ème Division Légère d'Infanterie"
+	location = 2613
+	regiment = { type = fra_twohundredthirtyfifth_id_light name = "QG 235ème DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "9ème RI" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "108ème RIA" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "323ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = horse_transport name = "Cie de Transport 235ème DLI" historical_model = 3 }
+}
+division = {
+	name = "236ème Division Légère d'Infanterie"
+	leader = 24560 #Deligne, Agathon
+	location = 2613
+	regiment = { type = fra_twohundredthirtysixth_id_light name = "QG 236ème DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "64ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "118ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "90ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = Recon_cavalry_brigade name = "123ème GRDI" historical_model = 4 }
+	regiment = { type = horse_transport name = "Cie de Transport 236ème DLI" historical_model = 3 }
+}
+division = {
+	name = "237ème Division Légère d'Infanterie"
+	leader = 24074 #François, Henri-Nicholas
+	location = 2613
+	regiment = { type = fra_twohundredthirtyseventh_id_light name = "QG 237ème DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "236ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "274ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "95ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = Recon_cavalry_brigade name = "124ème GRDI" historical_model = 4 }
+	regiment = { type = horse_transport name = "Cie de Transport 237ème DLI" historical_model = 3 }
+}
+division = {
+	name = "238ème Division Légère d'Infanterie"
+	leader = 24056 #Debeney, Marie
+	location = 2613
+	regiment = { type = fra_twohundredthirtyeighth_id_light name = "QG 238ème DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "25ème RI" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "145ème RIA" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "324ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = horse_transport name = "Cie de Transport 238ème DLI" historical_model = 3 }
+}
+division = {
+	name = "239ème Division Légère d'Infanterie"
+	leader = 24068 #Dunoyer de Segonzac, Eugène
+	location = 2613
+	regiment = { type = fra_twohundredthirtyninth_id_light name = "QG 239ème DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "59ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "138ème Régiment d'Infanterie" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "325ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = Recon_cavalry_brigade name = "129ème GRDI" historical_model = 4 }
+	regiment = { type = horse_transport name = "Cie de Transport 239ème DLI" historical_model = 3 }
+}
+division = {
+	name = "240ème Division Légère d'Infanterie"
+	leader = 24302 #Boucher, Jean
+	location = 2613
+	regiment = { type = fra_twohundredfortieth_id_light name = "QG 240ème DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "40ème DBNA" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "42ème RIC" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "326ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = horse_transport name = "Cie de Transport 240ème DLI" historical_model = 3 }
+}
+division = {
+	name = "241ème Division d'Infanterie Légère"
+	leader = 24585 #Lhéritier, Jacques
+	location = 2613
+	regiment = { type = fra_twohundredfortyfirst_id_light name = "QG 241ème DLI" historical_model = 1 }
+	regiment = { type = light_infantry_brigade name = "219ème RI" historical_model = 4 }
+	regiment = { type = light_infantry_brigade name = "264ème RI" historical_model = 4 }
+	regiment = { type = infantry_bat name = "404ème Régiment de Pionniers" historical_model = 1}
+	regiment = { type = infantry_bat name = "441ème Régiment de Pionniers" historical_model = 1}
+	regiment = { type = artillery_brigade name = "98ème Régiment d'Artillerie div." historical_model = 3 }
+	regiment = { type = Recon_cavalry_brigade name = "122ème GRDI" historical_model = 4 }
+	regiment = { type = horse_transport name = "Cie de Transport 241ème DLI" historical_model = 3 }
+}

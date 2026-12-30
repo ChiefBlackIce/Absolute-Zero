@@ -1,0 +1,72 @@
+ENG_motorized_medium_artillery_brigade_0;75 mm Field Gun;;;;;;;;;;;;;x
+ENG_motorized_medium_artillery_brigade_1;BL 60 pounder Field Gun;;;;;;;;;;;;;x
+ENG_motorized_medium_artillery_brigade_2;QF 18 pounder;;;;;;;;;;;;;x
+ENG_motorized_medium_artillery_brigade_3;QF 25 pounder Gun-Howitzer;;;;;;;;;;;;;x
+ENG_motorized_medium_artillery_brigade_4;BL 4.5 Inch Gun Mk.1;;;;;;;;;;;;;x
+ENG_motorized_medium_artillery_brigade_5;BL 5.5 Inch Gun Mk.1;;;;;;;;;;;;;x
+ENG_motorized_medium_artillery_brigade_6;BL 5.5 inch Gun Mk.2;;;;;;;;;;;;;x
+FRA_motorized_medium_artillery_brigade_0;Canon de 105 mle 1913;;;;;;;;;;;;;x18
+FRA_motorized_medium_artillery_brigade_1;Canon de 105 court mle 1934;;;;;;;;;;;;;x34
+FRA_motorized_medium_artillery_brigade_2;Canon de 105 court mle 1935 B;;;;;;;;;;;;;x36
+FRA_motorized_medium_artillery_brigade_3;Canon de 105 mle 1936;;;;;;;;;;;;;x38
+GER_motorized_medium_artillery_brigade_0;7.5 cm FK 16;;;;;;;;;;;;;x
+GER_motorized_medium_artillery_brigade_1;7.5 cm FK 18;;;;;;;;;;;;;x
+GER_motorized_medium_artillery_brigade_2;75mm Field Gun;;;;;;;;;;;;;x
+GER_motorized_medium_artillery_brigade_3;75mm fk 38;;;;;;;;;;;;;x
+GER_motorized_medium_artillery_brigade_4;100 mm K 17;;;;;;;;;;;;;x
+GER_motorized_medium_artillery_brigade_5;Skoda 100 mm houfnice vz.14;;;;;;;;;;;;;x
+GER_motorized_medium_artillery_brigade_6;105mm LEHFH 18;;;;;;;;;;;;;x
+GER_motorized_medium_artillery_brigade_7;105mm sk18;;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade_0;7.5 cm FK 16;;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade_1;7.5 cm FK 18;;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade_2;75mm Field Gun;;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade_3;75mm fk 38;;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade_4;100 mm K 17;;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade_5;Skoda 100 mm houfnice vz.14;;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade_6;105mm LEHFH 18;;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade_7;105mm sk18;;;;;;;;;;;;;x
+ITA_motorized_medium_artillery_brigade_0;Cannone da 75/27;;;;;;;;;;;;;x
+ITA_motorized_medium_artillery_brigade_1;Cannone da 75/18 modello 37;;;;;;;;;;;;;x
+ITA_motorized_medium_artillery_brigade_2;Cannone da 105/32;;;;;;;;;;;;;x
+ITA_motorized_medium_artillery_brigade_3;Cannone da 105/32;;;;;;;;;;;;;x
+ITA_motorized_medium_artillery_brigade_4;Cannone da 105/28;;;;;;;;;;;;;x
+ITA_motorized_medium_artillery_brigade_5;Cannone da 105/28;;;;;;;;;;;;;x
+ITA_motorized_medium_artillery_brigade_6;Cannone da 105/28;;;;;;;;;;;;;x
+JAP_motorized_medium_artillery_brigade_0;75mm Type 31 Field Gun;;;;;;;;;;;;;x
+JAP_motorized_medium_artillery_brigade_1;75mm Type 31 Field Gun;;;;;;;;;;;;;x
+JAP_motorized_medium_artillery_brigade_2;75mm Type 38 Field Gun;;;;;;;;;;;;;x
+JAP_motorized_medium_artillery_brigade_3;75mm Type 38 Improved Field Gun;;;;;;;;;;;;;x
+JAP_motorized_medium_artillery_brigade_4;75mm Type 41 Cavalry Gun;;;;;;;;;;;;;x
+JAP_motorized_medium_artillery_brigade_5;75mm Type 90 Field Gun;;;;;;;;;;;;;x
+JAP_motorized_medium_artillery_brigade_6;75mm Type 95 Field Gun;;;;;;;;;;;;;x
+JAP_motorized_medium_artillery_brigade_7;105mm Remodeled Type 14 Field Howitzer;;;;;;;;;;;;;x
+JAP_motorized_medium_artillery_brigade_8;105mm Type 91 Field Howitzer;;;;;;;;;;;;;x
+SOV_motorized_medium_artillery_brigade_0;122 mm Howitzer M1909/37;;;;;;;;;;;;;x18
+SOV_motorized_medium_artillery_brigade_1;76,2 mm Divisional gun M1902/30;;;;;;;;;;;;;x34
+SOV_motorized_medium_artillery_brigade_2;76,2 mm Divisional gun M1936(F-22);;;;;;;;;;;;;x36
+SOV_motorized_medium_artillery_brigade_3;122 mm Divisional Howitzer M1938(M-30);;;;;;;;;;;;;x38
+SOV_motorized_medium_artillery_brigade_4;76,2 mm Divisional gun M1942(ZiS-3);;;;;;;;;;;;;x42
+SOV_motorized_medium_artillery_brigade_5;76,2 mm Divisional gun M1942(ZiS-3);;;;;;;;;;;;;x44
+SOV_motorized_medium_artillery_brigade_6;85mm Divisional Gun D-44;;;;;;;;;;;;;x46
+USA_motorized_medium_artillery_brigade_0;M1 75mm Field Howitzer;;;;;;;;;;;;;x
+USA_motorized_medium_artillery_brigade_1;M1 75mm Field Howitzer;;;;;;;;;;;;;x
+USA_motorized_medium_artillery_brigade_2;M1 105mm Howitzer;;;;;;;;;;;;;x
+USA_motorized_medium_artillery_brigade_3;M1 105mm Howitzer;;;;;;;;;;;;;x
+USA_motorized_medium_artillery_brigade_4;M2A1 105mm Howitzer;;;;;;;;;;;;;x
+USA_motorized_medium_artillery_brigade_5;M2A1 105mm Howitzer;;;;;;;;;;;;;x
+USA_motorized_medium_artillery_brigade_6;4.5 Inch Gun M1;;;;;;;;;;;;;x
+USA_motorized_medium_artillery_brigade_7;4.5 Inch Gun M1;;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_0;Ordnance QF 18pdr Field Gun Mk I;;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_1;Ordnance QF 18pdr Field Gun Mk II (Box Trail);;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_2;Ordnance QF 18pdr Field Gun Mk II (Box Trail);;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_3;Ordnance QF 18/25pdr Field Gun Mk I (18/25pdr);;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_4;Ordnance QF 25pdr Field Gun Mk II;;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_5;Ordnance QF 25pdr Field Gun Mk II;;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_6;Ordnance QF 25pdr Field Gun Mk II;;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_7;Ordnance QF 25pdr Field Gun Mk II;;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_8;Ordnance QF 25pdr Field Gun Mk II;;;;;;;;;;;;;x
+AST_motorized_medium_artillery_brigade_9;Ordnance QF 25pdr Field Gun Mk II;;;;;;;;;;;;;x
+motorized_medium_artillery_brigade;Artillery Rgt. (Mot.);;;;;;;;;;;;;x
+motorized_medium_artillery_brigade_short;Artillery Rgt. (Mot.);;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade;SS-Artillerie Rgt. (Mot.);;;;;;;;;;;;;x
+ss_motorized_medium_artillery_brigade_short;SS-Artillerie Rgt. (Mot.);;;;;;;;;;;;;x

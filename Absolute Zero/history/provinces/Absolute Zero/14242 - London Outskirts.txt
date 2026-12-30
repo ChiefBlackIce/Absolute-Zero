@@ -1,0 +1,7 @@
+owner = ENG
+controller = ENG
+add_core = ENG
+points = 4
+terrain = urban
+anti_air = 2
+infra = 10

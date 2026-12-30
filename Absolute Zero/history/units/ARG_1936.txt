@@ -1,0 +1,90 @@
+theatre = {
+	name = "Ejercito d'Argentina"
+	location = 7899
+	regiment = { type = hq_brigade name = "Ejercito d'Argentina HQ" historical_model = 0 }
+	corps = {
+		name = "I Cuerpo de Ejército"
+		location = 7899
+		regiment = { type = hq_brigade name = "I Cuerpo de Ejército HQ" historical_model = 0 }
+		division= {
+			name = "III Brigada 'Pellegrini'"
+			location = 7899
+			is_reserve = yes
+			regiment = { type = light_infantry_brigade historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		}
+		division= {
+			name = "II Brigada 'San Martín'"
+			location = 7899
+			is_reserve = yes
+			regiment = { type = light_infantry_brigade historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		}
+		division= {
+			name = "I Brigada 'Ing. Krausse'"
+			location = 7899
+			is_reserve = yes
+			regiment = { type = light_infantry_brigade historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		}
+	}
+	corps = {
+		name = "II Cuerpo de Ejército"
+		location = 7899
+		regiment = { type = hq_brigade name = "II Cuerpo de Ejército HQ" historical_model = 0 }
+		division= {
+			name = "VI Brigada de Montaña 'Villegas'"
+			location = 7899
+			is_reserve = yes
+			regiment = { type = bergsjaeger_brigade historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		}
+		division= {
+			name = "IV Brigada de Infantería"
+			location = 7899
+			is_reserve = yes
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = infantry_brigade historical_model = 0 }
+			regiment = { type = anti_air_brigade historical_model = 0 }
+			regiment = { type = artillery_brigade historical_model = 0 }
+			regiment = { type = horse_transport name = "" historical_model = 0 }
+		}
+	}
+}
+navy = {
+	name = "Armada de Argentina"
+	base = 7945
+	location = 7945
+	ship = { type = heavy_cruiser name = "ARA Veinticinco De Mayo" historical_model = 2 strength = 216.5}
+	ship = { type = heavy_cruiser name = "ARA Almirante Brown" historical_model = 2 strength = 216.5}
+	ship = { type = battleship name = "ARA Moreno" historical_model = 0 strength = 271.25}
+	ship = { type = battleship name = "ARA Rivadavia" historical_model = 0 strength = 271.25}
+	ship = { type = coastal_battleship name = "ARA Independencia" historical_model = 0 strength = 230 pride = yes }
+	ship = { type = coastal_battleship name = "ARA Libertad" historical_model = 0 strength = 230}
+	ship = { type = light_cruiser name = "ARA Generale Pueyrredon" historical_model = 0 strength = 155}
+	ship = { type = destroyer_actual name = "ARA Mendoza" historical_model = 2 strength = 133.8}
+	ship = { type = destroyer_actual name = "ARA La Rioja" historical_model = 2 strength = 133.8}
+	ship = { type = destroyer_actual name = "ARA Tucumán" historical_model = 2 strength = 133.8}
+	ship = { type = destroyer_actual name = "ARA Cervantes" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "ARA Juan de Garay" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "ARA Córdoba" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "ARA La Plata" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "ARA Catamarca" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "ARA Jujuy" historical_model = 0 strength = 127.5}
+	ship = { type = submarine name = "ARA Santa Fe" historical_model = 2 strength = 141}
+	ship = { type = submarine name = "ARA Santiago del Estero" historical_model = 2 strength = 141}
+	ship = { type = submarine name = "ARA Salta" historical_model = 2 strength = 141}
+}
+air = {
+	name = "Aviación del Ejército"
+	base = 7899
+	location = 7899
+	wing = { type = interceptor name = "Grupo Aérea Nro. 1" historical_model = 0 }
+	wing = { type = interceptor name = "Grupo Aérea Nro. 2" historical_model = 0 }
+}
+air = {
+	name = "Aviación Naval"
+	base = 7899
+	location = 7899
+	wing = { type = naval_bomber name = "Fuerza Aeronaval Nro. 1" historical_model = 0 }
+}

@@ -1,0 +1,180 @@
+motorcycle_recon_brigade = {			#marked land
+	type = land
+	sprite = Infantry
+	active = no
+	is_mobile = yes
+	can_paradrop = yes
+	unit_group = recon_unit_type
+
+	#Size Definitions
+	max_strength = 2
+	default_organisation = 75
+	default_morale = 0.6
+	officers = 45
+
+	#Building Costs
+	build_cost_ic = 1.4
+	build_cost_manpower = 0.133
+	build_time = 50
+	repair_cost_multiplier = 0.1
+
+	#Misc Abilities
+	maximum_speed = 10
+	transport_weight = 12
+	supply_consumption = 0.1
+	fuel_consumption = 0.05
+	radio_strength = 1
+
+	#Defensive Abilities
+	defensiveness = 5	# was 3.33
+	toughness = 35
+	softness = 0.95
+	air_defence = 14
+
+	#Offensive Abilities
+	suppression = 3
+	soft_attack = 3
+	hard_attack = 1
+	air_attack = 0.5
+	ap_attack = 0
+	river = {
+	}
+	amphibious = {
+		attack = -0.15
+		defence = -0.15
+	}
+	fort = {
+		attack = 0.15
+	}
+	plains = {
+		movement = 0.2
+		attack = 0.2
+	}
+	woods = {
+		movement = 0.2
+		attack = 0.15
+	}
+	forest = {
+		movement = 0.2
+		attack = 0.15
+	}
+	jungle = {
+		movement = 0.2
+		attack = 0.2
+		attrition = 8
+	}
+	arctic = {
+		movement = 0.2
+		attack = 0.35
+		attrition = 7
+	}
+	desert = {
+		movement = 0.2
+		attack = 0.2
+	}
+	arctic_woods = {
+		movement = 0.2
+		attack = 0.3
+		attrition = 7
+	}
+	arctic_forest = {
+		movement = 0.2
+		attack = 0.4
+		attrition = 7
+	}
+	highlands = {
+		movement = 0.2
+		attack = 0.2
+	}
+	highland_woods = {
+		movement = 0.2
+		attack = 0.15
+	}
+	highland_desert = {
+		movement = 0.2
+		attack = 0.2
+	}
+	highland_arctic = {
+		movement = 0.2
+		attack = 0.35
+		attrition = 7
+	}
+	hills = {
+		movement = 0.2
+		attack = 0.1
+	}
+	hills_woods = {
+		movement = 0.2
+		attack = 0.15
+	}
+	hills_forest = {
+		movement = 0.2
+		attack = 0.2
+	}
+	hills_jungle = {
+		movement = 0.2
+		attack = 0.275
+		attrition = 6
+	}
+	hills_desert = {
+		movement = 0.2
+		attack = 0.1
+	}
+	hills_arctic = {
+		movement = 0.2
+		attack = 0.35
+	}
+	mountain = {
+		movement = 0.2
+		attack = 0.2
+		attrition = 2
+	}
+	mountain_woods = {
+		movement = 0.2
+		attack = 0.25
+		attrition = 2
+	}
+	mountain_forest = {
+		movement = 0.2
+		attack = 0.3
+		attrition = 3
+	}
+	mountain_jungle = {
+		movement = 0.2
+		attack = 0.35
+		attrition = 10
+	}
+	mountain_arctic = {
+		movement = 0.2
+		attack = 0.475
+		attrition = 12
+	}
+	mountain_desert = {
+		movement = 0.2
+		attack = 0.2
+		attrition = 2
+	}
+	urban = {
+		movement = 0.2
+		attack = 0.6
+		attrition = 1
+	}
+	bocage = {
+		movement = 0.2
+		attack = 0.25
+	}
+	marsh = {
+		movement = 0.2
+		attack = 0.45
+		attrition = 5
+	}
+	swamp = {
+		movement = 0.2
+		attack = 0.55
+		attrition = 5
+	}
+	combat_width = 10
+	completion_size = 0.1
+	on_completion = mobile_practical
+	priority = 16
+}

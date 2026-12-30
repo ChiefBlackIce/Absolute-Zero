@@ -1,0 +1,30 @@
+corps = {
+	name = "SS-TV Inspektorat"
+	location = 2952
+	leader = 497 #Eicke
+	regiment = { type = ss_hq_brigade name = "SS-TV Inspektorat" historical_model = 0 }
+
+	division= {
+		name = "1. SS-Totenkopf-Standarte 'Oberbayern'"
+		location = 2952 # Dachau
+		is_reserve = no
+		regiment = { type = ss_garrison_brigade name = "1. SS-Totenkopf-Standarte 'Oberbayern'" historical_model = 2 }
+		regiment = { type = ss_police_brigade name = "SS-SD 'Oberbayern'" historical_model = 3 }
+	}
+	division= {
+		name = "2. SS-Totenkopf-Standarte 'Brandenburg'"
+		location = 1861 # Oranienburg
+		leader = 600109 # Lippert
+		is_reserve = no
+		regiment = { type = ss_garrison_brigade name = "2. SS-Totenkopf-Standarte 'Brandenburg'" historical_model = 2 }
+		regiment = { type = ss_police_brigade name = "SS-SD 'Brandenburg'" historical_model = 3 }
+	}
+	division= {
+		name = "3. SS-Totenkopf-Standarte 'Thuringen'"
+		location = 2206 # Buchenwald
+		leader = 600370 # Nostitz
+		is_reserve = no
+		regiment = { type = ss_garrison_brigade name = "3. SS-Totenkopf-Standarte 'Thuringen'" historical_model = 2 }
+		regiment = { type = ss_police_brigade name = "SS-SD 'Thuringen'" historical_model = 3 }
+	}
+}

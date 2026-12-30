@@ -1,0 +1,162 @@
+"EVTDESC5010;Today the Parliament will consider last week's proposal for outlawing the Fascist Party made by a Member of Parliament known for his liberalism.  ""The tendencies are""", comments our political specialist," ""that this proposal will fail because too few members really want to limit freedom of speech to this degree."";;;;;;;;;;;;;x",,,,,,,,,,,,,,,,,,,,,
+ALLIES;Allies:;Alliés :;Verbündete:;Sojusze;Aliados:;Alleati:;Szövettségesek:;Spojenci:;;;;;;x
+UNIT_PANEL;;Réorganiser l'unité;Einheit reorganisieren;Reorganizuj jednostkê;Reorganizar unidad;Riorganizzare le unità;Egység átszervezése;Reorganizovat jednotku;;;;;;x
+RULING_IDEOLOGY;Ideology;Idéologie dominante;Vorherrschende Ideologie;;Ideología de Gobierno;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+chief_of_staff;Chief of the General Staff;Chef d'état-major;Generalstabschef;;Jefe Estado Mayor;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+chief_of_army;Commander-in-Chief of the Army;Chef de l'armée de terre;Armee-Oberfehlshaber;;Jefe del Ejército de Tierra;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+political_parties_laws;Political Parties;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+political_parties_allowed;Political Parties Allowed;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+political_parties_allowed_desc;Opposition parties exist freely.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+reppresed_opposition;Repressed Opposition;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+reppresed_opposition_desc;Opposition parties are harassed or repressed outright.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+radical_parties_suppressed;Radical Parties Suppressed;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+radical_parties_suppressed_desc;Only the extreme parties such as the fascists and communists are actively suppressed.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+single_party_state;One Party State;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+single_party_state_desc;All other parties are either outlawed or allowed to take only a limited and controlled participation in elections.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+military_budget_policy;Military Budget;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+no_military_budget;Minimal;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+no_military_budget_desc;Establish a minimal military budget.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+low_military_budget;Low;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+low_military_budget_desc;Established a low military budget.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+medium_military_budget;Medium;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+medium_military_budget_desc;Established a medium military budget.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+high_military_budget;High;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+high_military_budget_desc;Established a high military budget.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+veryhigh_military_budget;Very High;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+veryhigh_military_budget_desc;Established a very high military budget.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+military_budget_law;Military Budget Focus;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+research_and_development;Research and Development;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+research_and_development_desc;Focus our efforts on prioritizing research and development of new technology.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+ground_forces_focus;Army;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+ground_forces_focus_desc;Focus our efforts on Army Modernization.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+armor_forces_focus;Armor;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+armor_forces_focus_desc;Focus our efforts on modernizing our armored force.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+air_forces_focus;Air Force;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+air_forces_focus_desc;Focus our efforts on modernizing our air force.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+naval_forces_focus;Naval;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+naval_forces_focus_desc;Focus our efforts on modernizing our navy.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+balanced_military_focus;Balanced;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+balanced_military_focus_desc;Focus on modernizing all of our armed forces equally.;;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+total_exploitation_desc;The gloves are off, and we don’t care if you are a totally corrupt carpetbagger, as long as you know how to exploit a country. These are the kinds of people we are going to unleash on the populace. This will maximise our own benefits, with some of the proceeds being lost to ensure that our ‘administrators’ are properly rewarded. Now of course the people will be upset at this," but hey - we need to keep our occupation troops sharp.;""On ne prend plus de gants", ça nous est égal que vous soyez un opportuniste corrompu jusqu'à la moelle, tant que vous savez comment exploiter un pays. C'est le genre de personne qu'on va lâcher sur la population. Cela va maximiser nos bénéfices mais on devra prendre compte quelques pertes," afin de s'assurer que nos """"administrateurs"""" soient récompensés comme ils le méritent. Cela risque de ne pas plaire aux gens mais bon"," on doit bien veiller à ce que nos troupes d'occupation gardent la forme."";So", jetzt ist Schluss mit lustig! ‘Sie sind völlig korrupt und lügen, dass sich die Balken biegen? Ist uns alles egal, wenn Sie nur wissen, wie man ein Land ausbeutet!’ Diese Art von Leuten werden wir nun auf die Bevölkerung loslassen. Dadurch werden wir unsere Gewinne maximieren, auch wenn unsere sauberen ‘Verwalter’ einen Teil für sich selbst abzweigen. Natürlich wird sich die Bevölkerung gegen sie auflehnen," aber was soll's? Schusstraining unter Realbedingungen für unsere Besatzungstruppen ist nie verkehrt ...;;""Guantes fuera. No nos importa si eres un aventurero corrupto", siempre que sepas como explotar el país. Este es el tipo de personas que esquilman a la población. Así, maximizaremos nuestros beneficios," perdiendo parte de ellos para asegurar que nuestros administradores"""" reciban su recompensa. Pero la gente acabará muy descontenta"," y nuestras tropas de ocupación tendrán que estar alerta. """""";;;;;;;;;x"
+school_of_manoeuvreBK;School of Manoeuvre (Army Focus);Théorie de la manœuvre;Manöverschule;;Escuela de maniobra;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_fire_supportBK;School of Fire Support (Army Focus);Théorie du soutien d'artillerie;Schule der Feuerunterstützung;;Escuela de apoyo de fuego;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_mass_combatBK;School of Mass Combat (Army Focus);Théorie du combat de masse;Schule der Massenkampfes;;Escuela combate masas;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_psychologyBK;School of Psychology (Health & Education Focus);Théorie de la psychologie;Schule der Psychologie;;Escuela psicología;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_defenceBK;School of Defence;Théorie de la défense;Schule der Verteidigung;;Escuela defensa;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+logistics_specialistBK;Logistics Specialist (Economy Focus);Logisticien;Logistikspezialist;;Especialista logística;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_manoeuvreGB;School of Manoeuvre (Army Focus);Théorie de la manœuvre;Manöverschule;;Escuela de maniobra;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_fire_supportGB;School of Fire Support (Army Focus);Théorie du soutien d'artillerie;Schule der Feuerunterstützung;;Escuela de apoyo de fuego;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_mass_combatGB;School of Mass Combat (Army Focus);Théorie du combat de masse;Schule der Massenkampfes;;Escuela combate masas;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_psychologyGB;School of Psychology (Health & Education Focus);Théorie de la psychologie;Schule der Psychologie;;Escuela psicología;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_defenceGB;School of Defence;Théorie de la défense;Schule der Verteidigung;;Escuela defensa;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+logistics_specialistGB;Logistics Specialist (Economy Focus);Logisticien;Logistikspezialist;;Especialista logística;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_manoeuvreDB;School of Manoeuvre (Army Focus);Théorie de la manœuvre;Manöverschule;;Escuela de maniobra;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_fire_supportDB;School of Fire Support (Army Focus);Théorie du soutien d'artillerie;Schule der Feuerunterstützung;;Escuela de apoyo de fuego;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_mass_combatDB;School of Mass Combat (Army Focus);Théorie du combat de masse;Schule der Massenkampfes;;Escuela combate masas;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_psychologyDB;School of Psychology (Health & Education Focus);Théorie de la psychologie;Schule der Psychologie;;Escuela psicología;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_defenceDB;School of Defence;Théorie de la défense;Schule der Verteidigung;;Escuela defensa;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+logistics_specialistDB;Logistics Specialist (Economy Focus);Logisticien;Logistikspezialist;;Especialista logística;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_manoeuvreSF;School of Manoeuvre (Army Focus);Théorie de la manœuvre;Manöverschule;;Escuela de maniobra;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_fire_supportSF;School of Fire Support (Army Focus);Théorie du soutien d'artillerie;Schule der Feuerunterstützung;;Escuela de apoyo de fuego;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_mass_combatSF;School of Mass Combat (Army Focus);Théorie du combat de masse;Schule der Massenkampfes;;Escuela combate masas;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_psychologySF;School of Psychology (Health & Education Focus);Théorie de la psychologie;Schule der Psychologie;;Escuela psicología;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+school_of_defenceSF;School of Defence;Théorie de la défense;Schule der Verteidigung;;Escuela defensa;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+logistics_specialistSF;Logistics Specialist (Economy Focus);Logisticien;Logistikspezialist;;Especialista logística;;;;;;;;;x,,,,,,,,,,,,,,,,,,
+EVTDESC10002;Leon Trotsky, once the top lieutenant and heir presumptive of Vladimir Ilyich Lenin, died today in a Mexico City hospital. He was attacked in his home with an ice axe by a Spanish national in the employ of the NKVD. He succumbed to his wounds one day later.\n\nAfter a failed power struggle with Joseph Stalin and his allies for control of the Communist Party of the Soviet Union, Trotsky spent the thirties in exile, living in Turkey," France and Norway before finally settling in Mexico. He remained a constant critic of Stalin and the ""degenerated workers' state"" of the Soviet Union under his rule.;;Leon Trotski", ehemals ein top Oberleutnant und mutmaßlicher Erbe von Vladimir Ilyich Lenin, starb heute in einem Krankenhaus in Mexico City. Er wurde in seinem Haus von einem spanischen, in den Diensten des NKWD stehenden, Staatsangehörigen angegriffen. E;;;;;;;;;;x;,,,,,,
+"EVTDESC10006;A recent radio adaptation of H.G. Wells' novel ""War of the Worlds"" in the United States has caused mass hysteria among its listeners. Directed and narrated by Orson Welles"," the radio drama was a special Halloween episode of Mercury Theatre on the Air and described a seemingly unstoppable Martian invasion of the Earth.\n\nMany who caught only part of the broadcast believed it told of real events and reacted with panic. Experts attribute this to the tense international situation and the looming spectre of war that hangs over the nation.;;Eine kürzliche Radio-Adaption von H.G. Wells' Roman """"Krieg der Welten"""" sorgte in den Vereinigten Staaten für eine Massenhysterie unter den Zuhörern.  Das Radio-Drama", das von Orson Welles' regiert und erzählt wurde, war eine besondere Halloween-Episode ;;;;;;;;;;x;,,,,,,,,,,,,
+"CGM_TOOLTIP_DEPLOYMENT_STAGE;In this stage you can spend IC*Days points on building units and constructions.\nUnits can be built by pressing the ""Build"" button in the top-bar.\nDisbanding a unit gives the points and manpower back.\nConstructions can be built or destroyed from the province window.;;In diesem Abschnitt kannst Du IC*Tage-Punkte auf das Bauen von Einheiten und Anlagen setzen.\nEinheiten können gebaut werden"," indem du die """"Bauen""""-Schaltfläche in der oberen Leiste drückst.\nDas Auflösen einer Einheit gibt die Punkte und Arbeitskraft zu;;;;;;;;;;x;",,,,,,,,,,,,,,
+tactic_basic_attack;Hasty Attack;;Angreifen;;;;;;;;;;x;,,,,,,,,,,,,,,,
+tactic_basic_defend;Static Defense;;Verteidigen;;;;;;;;;;x;,,,,,,,,,,,,,,,
+tactic_assault;Deliberate Attack;;Angriff;;;;;;;;;;x;,,,,,,,,,,,,,,,
+tactic_breakout;Breakout;;;;;;;;;;x;,,,,,,,,,,,,,,,
+tactic_infiltration;Infiltration;;Durchbruch;;;;;;;;;;x;,,,,,,,,,,,,,,,
+tactic_chaos;Chaos;;;;;;;;;;x;,,,,,,,,,,,,,,,
+tactic_d_chaos;Chaos;;;;;;;;;;x;,,,,,,,,,,,,,,,
+tactic_disrupted_attack;Disrupted Attack;;;;;;;;;;x;,,,,,,,,,,,,,,,
+tactic_disrupted_attackII;Disrupted Attack;;;;;;;;;;x;,,,,,,,,,,,,,,,
+Battle_of_the_Bulge_desc;The Ardennes Offensive (16 December 1944 – 25 January 1945) was a major German offensive, launched through the densely forested Ardennes Mountains region of Belgium," France and Luxembourg. The Wehrmacht's code name for the offensive was ""Unternehmen Wacht am Rhein"" (Operation Watch on the Rhine)"," named after a German patriotic hymn. The German offensive was supported by several subordinate operations known as ""Unternehmen Bodenplatte"""," ""Unternehmen Greif"""," and ""Unternehmen Währung"".\n\nGermany’s planned goal for these operations was to split the British and American Allied line in half", capture Antwerp Belgium, and then proceed to encircle and destroy four Allied armies, forcing the Western Allies to negotiate a peace treaty in the Axis Powers’ favor.;;;;;;;;;;;;;x,,,,,,
+Operation_Dragon_desc;Operation Dragoon was the Allied invasion of southern France on August 15,1944, six weeks after D-Day. The invasion was initiated by an amphibious assault by elements of the U.S. Seventh Army, with a follow-up force made up primarily of the French First Army. Despite being a large and complex military operation with well-executed amphibious and airborne components, Operation Dragoon still remains largely unknown to this day.;;;;;;;;;;;;;x,,,,,,,,,,
+create_mengkukuo_decision_desc;In 1937, open war broke out between the Republic of China and Japan. On December 8,1937, Mongolian Prince De Wang declared the independence of the remaining parts of Inner Mongolia (i.e. the Suiyuan and Chahar provinces) as Mengkiang or Mengkukuo, and signed close agreements with Manchukuo and Japan, thereby turning Inner Mongolia into a puppet state of the Japanese Empire. The capital was established at Zhangbei (now in Hebei province), with the puppet government's control extending as far west as the Hohhot region.;;;;;;;;;;;;;x,,,,,,,,
+nanking_massacre_decision_desc;The Battle of Nanjing began after the fall of Shanghai on October 9,1937, and ended with the fall of the capital city of Nanjing in December 1937 to Japanese troops, a few days after the Republic of China Government had evacuated the city and relocated to Wuhan. The Nanking Massacre followed the fall of the city.;;;;;;;;;;;;;x,,,,,,,,,,,
+operation_torch_decision_FRA_desc;Operation Torch was the British-American invasion of French North Africa in World War II starting the North African Campaign, 8 November 1942. The Soviet Union had pressed the United States and Britain to start operations in Europe and open a second front to reduce the pressure of German forces on the Soviet troops. \nWhile the American commanders favored Operation Sledgehammer (landing in Occupied Europe as soon as possible) British commanders believed that such a course would end in disaster. An attack on French North Africa was proposed instead, which would clear the Axis Powers from North Africa," improve naval control of the Mediterranean Sea and prepare for an invasion of the ""Soft Underbelly"" of Southern Europe in 1943.;;;;;;;;;;;;;x",,,,,,,,,,,
+War_industry1944_desc;It was capable of producing among other things the largest merchant fleet in the world, 78 Capital Ships, 141 Escort Carriers, and almost 850 Destroyers and Destroyer Escorts. It turned out more than 300,000 aircraft,88,410 tanks and 2,382,311 jeeps and trucks. American agriculture increased production to an all time high and coal, steel and lumber production soared.  \nThe USA also had a huge and extremely determined pool of manpower to fuel that incredible industrial machine. Compared to WWI, the USA literally outproduced every nation on Earth combined in virtually every vital resource. In the end, with the manpower, raw materials, and determination to industrialize, the USA created the modern era of technology and economic principles.;;;;;;;;;;;;;x
+War_industry1945_desc;At a macro-economic scale, the war not only decisively ended the Great Depression, but created the conditions for productive postwar collaboration between the federal government, private enterprise, and organized labor, the parties whose tripartite collaboration helped engender continued economic growth after the war. The U.S. emerged from the war not physically unscathed, but economically strengthened by wartime industrial expansion, which placed the United States at absolute and relative advantage over both its allies and its enemies. \nPossessed of an economy which was larger and richer than any other in the world," American leaders determined to make the United States the center of the postwar world economy. American aid to Europe (13 billion via the Economic Recovery Program (ERP) or ""Marshall Plan"" 1947-1951) and Japan (1.8 billion", 1946-1952) furthered this goal by tying the economic reconstruction of West Germany, France, Great Britain, and Japan to American import and export needs, among other factors.;;;;;;;;;;;;;x,
+War_industry1944_ai_desc;It was capable of producing among other things the largest merchant fleet in the world, 78 Capital Ships, 141 Escort Carriers, and almost 850 Destroyers and Destroyer Escorts. It turned out more than 300,000 aircraft,88,410 tanks and 2,382,311 jeeps and trucks. American agriculture increased production to an all time high and coal, steel and lumber production soared.  \nThe USA also had a huge and extremely determined pool of manpower to fuel that incredible industrial machine. Compared to WWI, the USA literally outproduced every nation on Earth combined in virtually every vital resource. In the end, with the manpower, raw materials, and determination to industrialize, the USA created the modern era of technology and economic principles.;;;;;;;;;;;;;x
+War_industry1945_ai_desc;At a macro-economic scale, the war not only decisively ended the Great Depression, but created the conditions for productive postwar collaboration between the federal government, private enterprise, and organized labor, the parties whose tripartite collaboration helped engender continued economic growth after the war. The U.S. emerged from the war not physically unscathed, but economically strengthened by wartime industrial expansion, which placed the United States at absolute and relative advantage over both its allies and its enemies. \nPossessed of an economy which was larger and richer than any other in the world," American leaders determined to make the United States the center of the postwar world economy. American aid to Europe (13 billion via the Economic Recovery Program (ERP) or ""Marshall Plan"" 1947-1951) and Japan (1.8 billion", 1946-1952) furthered this goal by tying the economic reconstruction of West Germany, France, Great Britain, and Japan to American import and export needs, among other factors.;;;;;;;;;;;;;x,
+"Total_war_decision_desc;""I ask you", Do you want total war If necessary, do you want a war more total and radical than anything that we can even imagine today Now, people, rise up," and let the storm break loose!"";;;;;;;;;;;;;x",,,,,,,,,
+"Chinese_Expedionary_Force_Burma_desc;Chinese Expeditionary Force was sent from Yunnan in the spring of 1942 into Burma to participate in the defense of that country. The words ""1st Route"" were attached to this Expeditionary Force", as the Japanese aggressive campaign was then at the height of its fury, and it was planned that additional expeditionary forces, to be designated 2nd and 3rd Routes, would be dispatched by China to the aid of her Allies in Siam and even the South Pacific. The first force was, however, generally known to the world merely as the Chinese Expeditionary Force," the words ""into Burma"" being sometimes designated together. ;;;;;;;;;;;;;x",,,,,,,
+"Black_Shirts_desc;The Organizzazione per la Vigilanza e la Repressione dell'Antifascismo (Italian for ""Organization for Vigilance and Repression of Anti-Fascism"") was the secret police of the Kingdom of Italy", founded in 1927 under the regime of Fascist dictator Benito Mussolini and during the reign of King Victor Emmanuel III. The German Gestapo were the equivalent of the OVRA. Mussolini's secret police were assigned to stop any anti-Fascist activity or sentiment. Approximately 5,000 OVRA agents infiltrated most aspects of domestic life in Italy. The OVRA was headed by Arturo Bocchini ;;;;;;;;;;;;;x,,,,,,,,,,,,
+jap_peace_offer_title;Peace of Vladivostock ;;;;;;;;;;;;;x,,,,,,,,,,,,,,
+jap_peace_offer_desc;Now that we've occupied Manchuria and Korea, we can solidify our gains by offering the Japanese a free hand in China in exchange for our conquests and breaking their alliance with Germany. ;;;;;;;;;;;;;x,,,,,,,,,,,,,
+PROV14202;Kirov Works;;;;;;;;;;;;;;x
+PROV14203;Admiralty;;;;;;;;;;;;;;x
+PROV14204;Smolny Institute;;;;;;;;;;;;;;x
+PROV14205;Stalingrad Suburbs;;;;;;;;;;;;;;x
+PROV14206;Factory District;;;;;;;;;;;;;;x
+PROV14207;Volga Crossing;;;;;;;;;;;;;;x
+PROV14208;Academy of Sciences;;;;;;;;;;;;;;x
+PROV14209;Moskva Outskirts;;;;;;;;;;;;;;x
+PROV14210;Leningradsky Station;;;;;;;;;;;;;;x
+PROV14211;Kursk Outskirts;;;;;;;;;;;;;;x
+PROV14212;Don Crossing;;;;;;;;;;;;;;x
+PROV14213;Smolensk Outskirks;;;;;;;;;;;;;;x
+PROV14214;Rostov Station;;;;;;;;;;;;;;x
+PROV14215;Golden Gate;;;;;;;;;;;;;;x
+PROV14216;Turkhaniv Island;;;;;;;;;;;;;;x
+PROV14217;Sevastopol Port;;;;;;;;;;;;;;x
+PROV14218;Minsk Station;;;;;;;;;;;;;;x
+PROV14219;Peter and Paul Cathedral;;;;;;;;;;;;;;x
+PROV14220;Warszawa Suburbs;;;;;;;;;;;;;;x
+PROV14221;Vistula Crossing;;;;;;;;;;;;;;x
+PROV14222;Lódz Suburbs;;;;;;;;;;;;;;x
+PROV14223;Danzig Bay;;;;;;;;;;;;;;x
+PROV14224;Pest;;;;;;;;;;;;;;x
+PROV14225;Berlin South;;;;;;;;;;;;;;x
+PROV14226;Berlin East;;;;;;;;;;;;;;x
+PROV14227;Berlin West;;;;;;;;;;;;;;x
+PROV14228;Berlin North;;;;;;;;;;;;;;x
+PROV14229;Fort Eight;;;;;;;;;;;;;;x
+PROV14230;Fort Five;;;;;;;;;;;;;;x
+PROV14231;Kolberg Outskirts;;;;;;;;;;;;;;x
+PROV14232;Feldstrasse Bunker;;;;;;;;;;;;;;x
+PROV14233;Hamburg Outskirts;;;;;;;;;;;;;;x
+PROV14234;Wien Suburbs;;;;;;;;;;;;;;x
+PROV14235;Ardennes;;;;;;;;;;;;;;x
+PROV14236;Bridge Crossings;;;;;;;;;;;;;;x
+PROV14237;Anzio Beach;;;;;;;;;;;;;;x
+PROV14238;Kharkov Outskirts;;;;;;;;;;;;;;x
+PROV14239;Le Havre Outskirts;;;;;;;;;;;;;;x
+PROV14240;Brest Outskirts;;;;;;;;;;;;;;x
+PROV14241;London Suburbs;;;;;;;;;;;;;;x
+PROV14242;London Outskirts;;;;;;;;;;;;;;x
+PROV14243;Saint-Denis;;;;;;;;;;;;;;x
+PROV14244;Paris East Suburbs;;;;;;;;;;;;;;x
+PROV14245;Paris West Suburbs;;;;;;;;;;;;;;x
+PROV14246;Landivisiau;;;;;;;;;;;;;;x
+PROV14247;Enfidaville;;;;;;;;;;;;;;x
+PROV14248;Pont du Fahs;;;;;;;;;;;;;;x
+PROV14249;Tebourba;;;;;;;;;;;;;;x
+PROV14250;Calcutta Outskirts;;;;;;;;;;;;;;x
+PROV14251;East Changsha;;;;;;;;;;;;;;x
+PROV14252;Shanghai Suburbs;;;;;;;;;;;;;;x
+PROV14253;Northern Fortifications;;;;;;;;;;;;;;x
+PROV14254;Wuhan Industrial District;;;;;;;;;;;;;;x
+PROV14255;Wanping Fortress;;;;;;;;;;;;;;x
+PROV14256;El Iskandarîya;;;;;;;;;;;;;;x
+PROV14257;Tobruch;;;;;;;;;;;;;;x
+PROV14258;Eastern Fortifications;;;;;;;;;;;;;;x
+PROV14259;Western Fortifications;;;;;;;;;;;;;;x
+PROV14260;Benina Airfield;;;;;;;;;;;;;;x
+PROV14261;Bengasi Outskirts;;;;;;;;;;;;;;x
+PROV14262;Tripoli;;;;;;;;;;;;;;x
+PROV14263;East El 'Alamein;;;;;;;;;;;;;;x
+PROV14264;West El 'Alamein;;;;;;;;;;;;;;x
+PROV14265;El 'Alamein Coast;;;;;;;;;;;;;;x
+PROV1861;Berlin Mitte;;;;;;;;;;;;;;x
+PROV3164;Buda;;;;;;;;;;;;;;x
+PROV5445;Port of Tripoli;;;;;;;;;;;;;;x
+PROV5511;Tobruch Harbour;;;;;;;;;;;;;;x
+PROV5586;Port of El Iskandarîya;;;;;;;;;;;;;;x
+PROV7520;West Changsha;;;;;;;;;;;;;;x
+air_to_ground_proponent;Air-to-Ground Proponent (Air Focus);;;;;;;;;;;;;x
+air_to_sea_proponent;Air-to-Sea Proponent (Air Focus);;;;;;;;;;;;;x

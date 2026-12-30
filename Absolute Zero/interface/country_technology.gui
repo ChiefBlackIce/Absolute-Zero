@@ -1,0 +1,5408 @@
+guiTypes = {
+	windowType = {
+		name = "topcolor_technology"
+		backGround =""
+		position = { x = 0 y = 0 }
+		size = { x = 1120 y = 768 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = "0"
+		verticalBorder = ""
+		fullScreen = no
+		orientation="UPPER_LEFT"
+
+		iconType = {
+			name = "topcolor_icon"
+			spriteType = "GFX_topcolor_technology"
+			position = { x=0 y=-195 }
+			orientation = "LOWER_LEFT"
+		}
+	}
+
+	# Main window
+	windowType = {
+		name = "country_technology"
+		backGround =""
+		position = { x = -555 y = -330 }
+		size = { x = 1120 y = 768 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = "0"
+		verticalBorder = ""
+		fullScreen = no
+		orientation="CENTER"
+
+		iconType = {
+			name ="bg_mainshadow"
+			spriteType = "GFX_bg_mainshadow"
+			position = { x = -130 y= -44 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_countryskin"
+			spriteType = "GFX_country_bg"
+			position = { x = -85 y = -2 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_technology"
+			spriteType = "GFX_bg_technology"
+			position = { x = -85 y = -27 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "close_button"
+			position = { x=40 y=24 }
+			quadTextureSprite = "GFX_close_button"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12_bold_black"
+			orientation = "UPPER_RIGHT"
+			shortcut = "ESCAPE"
+		}
+		iconType = {
+			name ="bg_tech_nation_folder"
+			spriteType = "GFX_bg_tech_nation"
+			position = { x = 172 y = 77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_construction_folder"
+			spriteType = "GFX_bg_tech_construction"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_special_folder"
+			spriteType = "GFX_bg_tech_special"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_industry_folder"
+			spriteType = "GFX_bg_tech_industry"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_industryII_folder"
+			spriteType = "GFX_bg_tech_industryII"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_theory_folder"
+			spriteType = "GFX_bg_tech_theory"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_secretweapon_folder"
+			spriteType = "GFX_bg_tech_secret"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_infantry_folder"
+			spriteType = "GFX_bg_tech_infantry"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_special_forces_folder"
+			spriteType = "GFX_bg_tech_special_forces"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_armour_folder"
+			spriteType = "GFX_bg_tech_armour"
+			position = { x=151 y=76 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_armourII_folder"
+			spriteType = "GFX_bg_tech_armourII"
+			position = { x=151 y=76 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_artillery_folder"
+			spriteType = "GFX_bg_tech_artillery"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_antitank_folder"
+			spriteType = "GFX_bg_tech_antitank"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+
+		iconType = {
+			name ="bg_tech_division_increase_folder"
+			spriteType = "GFX_bg_tech_division_increase"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_division_decrease_folder"
+			spriteType = "GFX_bg_tech_division_decrease"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_command_structure_folder"
+			spriteType = "GFX_bg_tech_cmd_structure"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_submarine_folder"
+			spriteType = "GFX_bg_tech_submarine"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_smallship_folder"
+			spriteType = "GFX_bg_tech_escorts"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_cruiser_folder"
+			spriteType = "GFX_bg_tech_cruiser"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_capitalship_folder"
+			spriteType = "GFX_bg_tech_capital"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_capitalship_II_folder"
+			spriteType = "GFX_bg_tech_capital_II"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_carrier_folder"
+			spriteType = "GFX_bg_tech_carrier"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_transports_folder"
+			spriteType = "GFX_bg_tech_transports"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_aircraft_folder"
+			spriteType = "GFX_bg_tech_aircraft"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_armament_folder"
+			spriteType = "GFX_bg_tech_armament"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_payload_folder"
+			spriteType = "GFX_bg_tech_payload"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_aircraftsystems_folder"
+			spriteType = "GFX_bg_tech_aircraftsystems"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_avionics_folder"
+			spriteType = "GFX_bg_tech_avionics"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_jet_folder"
+			spriteType = "GFX_bg_tech_jet"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_land_doctrine_folder"
+			spriteType = "GFX_bg_tech_land_doctr"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_unit_training_folder"
+			spriteType = "GFX_bg_tech_unit_training"
+			position = { x=166 y=80 }
+			orientation = "UPPER_LEFT"
+		}
+#		iconType = {
+#			name ="bg_tech_special_forces_doctrine_folder"
+#			spriteType = "GFX_bg_tech_unit_training"
+#			position = { x=167 y=77 }
+#			orientation = "UPPER_LEFT"
+#		}
+#		iconType = {
+#			name ="bg_tech_unit_training_folder"
+#			spriteType = "GFX_bg_tech_unit_training"
+#			position = { x=165 y=77 }
+#			orientation = "UPPER_LEFT"
+#		}
+		iconType = {
+			name ="bg_tech_naval_doctrine_folder"
+			spriteType = "GFX_bg_tech_naval_doctr"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_air_doctrine_folder"
+			spriteType = "GFX_bg_tech_air_doctr"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_deep_battle_folder"
+			spriteType = "GFX_bg_tech_deep_battle"
+			position = { x=165 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_superior_firepower_folder"
+			spriteType = "GFX_bg_tech_superior_firepower"
+			position = { x=165 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_blitzkrieg_folder"
+			spriteType = "GFX_bg_tech_blitzkrieg"
+			position = { x=155 y=68 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="bg_tech_grand_battle_plan_folder"
+			spriteType = "GFX_bg_tech_grand_battle_plan"
+			position = { x=167 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "headline_tech"
+			position = { x=850 y=8 }
+			textureFile = ""
+			font = "impact"
+			borderSize = { x=0 y=4 }
+			text = "headline_tech"
+			maxWidth = 300
+			maxHeight = 64
+			format = right
+		}
+		instantTextBoxType = {
+			name = "automation_setting"
+			position = { x=944 y=41}
+			textureFile = ""
+			font = "arial_18"
+			borderSize = { x=0 y=4 }
+			text = "Expert"
+			maxWidth = 300
+			maxHeight = 64
+			format = centre
+		}
+		guiButtonType = {
+			name ="mode_arrow_left"
+			quadTextureSprite = "GFX_mode_arrow_left"
+			position = { x=1036 y=43 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="mode_arrow_right"
+			quadTextureSprite = "GFX_mode_arrow_right"
+			position = { x=1136 y=43 }
+			orientation = "UPPER_LEFT"
+		}
+
+		# ICONS/TEXT leadership window #
+		textBoxType = {
+			name = "leader_ship_label"
+			position = { x=-80 y=20 } #x=-80 y=395
+			textureFile = ""
+			font = "Arial14"
+			borderSize = { x=4 y=0 }
+			text = "DISPOSAL_OF_LEADERSHIP"
+			maxWidth = 175 # 240
+			maxHeight = 64	# 3
+			format = centre
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_research"
+			spriteType = "GFX_icon_research"
+			position = { x=95 y=12 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_espionage"
+			spriteType = "GFX_icon_espionage"
+			position = { x=295 y=12 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_diplomacy"
+			spriteType = "GFX_icon_diplomacy"
+			position = { x=495 y=12 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="icon_leadership"
+			spriteType = "GFX_icon_leadership"
+			position = { x=695 y=12 }
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "current_research_text"
+			position = { x=950 y=76 }
+			textureFile = ""
+			font = "Arial14"
+			borderSize = { x=4 y=0 }
+			text = "tech_current_research"
+			maxWidth = 240
+			maxHeight = 32
+			format = centre
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "current_research_label"
+			position = { x=950 y=94 }
+			textureFile = ""
+			font = "Arial12_bold"
+			borderSize = { x=4 y=0 }
+			text = "current_research"
+			maxWidth = 240
+			maxHeight = 32
+			format = centre
+			orientation = "UPPER_LEFT"
+		}
+
+		# Listbox current research #
+		listboxType = {
+			name = "current_research"
+			position = { x=939 y=114 }
+			backGround=""
+			size = { x=231 y=351 }
+			orientation = "UPPER_LEFT"
+			spacing = 2
+			scrollbartype = "standardlistbox_slider"
+			borderSize = { x=0 y=0 }
+		}
+
+		# Buttons techtree #
+		# Nation #
+		textBoxType = {
+			name = "tech_cat_name" # new
+			position = { x=-87 y=74 }
+			textureFile = ""
+			font = "Arial12_headline"
+			borderSize = { x=4 y=0 }
+			text = "Technology Categories"
+			maxWidth = 240
+			maxHeight = 32
+			format = centre
+			orientation = "UPPER_LEFT"
+		}
+		textBoxType = {
+			name = "nation_tech_text"
+			position = { x=-78 y=88 }
+			textureFile = ""
+			font = "Arial14"
+			borderSize = { x=4 y=0 }
+			text = "NATION_TECH"
+			maxWidth = 240
+			maxHeight = 32
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "techtree_nation_folder"
+			position = { x=-76 y=106 }
+			quadTextureSprite ="GFX_tech_button_nation_slim"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+		}
+		guiButtonType = {
+			name = "techtree_construction_folder"
+			position = { x=-75 y=140 }
+			quadTextureSprite ="GFX_tech_button_construction"
+		}
+		guiButtonType = {
+			name = "techtree_industry_folder"
+			position = { x=-21 y=106 }
+			quadTextureSprite ="GFX_tech_button_industry_slim"
+		}
+		guiButtonType = {
+			name = "techtree_industryII_folder"
+			position = { x=34 y=106 }
+			quadTextureSprite ="GFX_tech_button_industryII"
+		}
+		guiButtonType = {
+			name = "techtree_theory_folder"
+			position = { x=89 y=106 }
+			quadTextureSprite ="GFX_tech_button_theory_slim"
+		}
+		guiButtonType = {
+			name = "techtree_secretweapon_folder"
+			position = { x=0 y=140 }
+			quadTextureSprite ="GFX_tech_button_secret"
+		}
+		guiButtonType = {
+			name = "techtree_special_folder"
+			position = { x=75 y=140 }
+			quadTextureSprite ="GFX_tech_button_special"
+		}
+
+		# Land forces #
+		textBoxType = {
+			name = "land_forces_tech_text"
+			position = { x=-78 y=178 }
+			textureFile = ""
+			font = "Arial14"
+			borderSize = { x=4 y=0 }
+			text = "Land Forces" # changed
+			maxWidth = 240
+			maxHeight = 32
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "techtree_infantry_folder"
+			position = { x=-75 y=192 }
+			quadTextureSprite ="GFX_tech_button_inf"
+		}
+		guiButtonType = {
+			name = "techtree_artillery_folder"
+			position = { x=0 y=192 }
+			quadTextureSprite ="GFX_tech_button_artillery"
+		}
+		guiButtonType = {
+			name = "techtree_armour_folder"
+			position = { x=75 y=192 }
+			quadTextureSprite ="GFX_tech_button_armour"
+		}
+		guiButtonType = {
+			name = "techtree_special_forces_folder"
+			position = { x=-75 y=230 }
+			quadTextureSprite ="GFX_tech_button_sf"
+		}
+		guiButtonType = {
+			name = "techtree_antitank_folder"
+			position = { x=0 y=230 }
+			quadTextureSprite ="GFX_tech_button_antitank"
+		}
+		guiButtonType = {
+			name = "techtree_armourII_folder"
+			position = { x=75 y=230 }
+			quadTextureSprite ="GFX_tech_button_armourII"
+		}
+
+		# Air forces #
+		textBoxType = {
+			name = "air_forces_tech_text"
+			position = { x=-78 y=268 }
+			textureFile = ""
+			font = "Arial14"
+			borderSize = { x=4 y=0 }
+			text = "Air Forces"
+			maxWidth = 240
+			maxHeight = 32
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "techtree_aircraft_folder"
+			position = { x=-75 y=282 }
+			quadTextureSprite ="GFX_tech_btn_airair"
+		}
+		guiButtonType = {
+			name = "techtree_armament_folder"
+			position = { x=0 y=282 }
+			quadTextureSprite ="GFX_tech_btn_airgrnd"
+		}
+		guiButtonType = {
+			name = "techtree_payload_folder"
+			position = { x=75 y=282 }
+			quadTextureSprite ="GFX_tech_btn_navalair"
+		}
+		guiButtonType = {
+			name = "techtree_aircraftsystems_folder"
+			position = { x=-75 y=320 }
+			quadTextureSprite ="GFX_tech_btn_aircraftsystems"
+		}
+		guiButtonType = {
+			name = "techtree_avionics_folder"
+			position = { x=0 y=320 }
+			quadTextureSprite ="GFX_tech_btn_avionics"
+		}
+		guiButtonType = {
+			name = "techtree_jet_folder"
+			position = { x=75 y=320 }
+			quadTextureSprite ="GFX_tech_btn_jet"
+		}
+
+		# Naval forces #
+		textBoxType = {
+			name = "naval_forces_tech_text"
+			position = { x=-78 y=358 }
+			textureFile = ""
+			font = "Arial14"
+			borderSize = { x=4 y=0 }
+			text = "Naval Forces"
+			maxWidth = 240
+			maxHeight = 32
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "techtree_submarine_folder"
+			position = { x=-75 y=372 }
+			quadTextureSprite ="GFX_tech_button_sub"
+		}
+		guiButtonType = {
+			name = "techtree_smallship_folder"
+			position = { x=0 y=372 }
+			quadTextureSprite ="GFX_tech_button_escorts"
+		}
+		guiButtonType = {
+			name = "techtree_transports_folder"
+			position = { x=75 y=372 }
+			quadTextureSprite ="GFX_tech_button_transports"
+		}
+		guiButtonType = {
+			name = "techtree_cruiser_folder"
+			position = { x=-76 y=417 }
+			quadTextureSprite ="GFX_tech_button_cruiser"
+		}
+		guiButtonType = {
+			name = "techtree_capitalship_folder"
+			position = { x=-21 y=417 }
+			quadTextureSprite ="GFX_tech_button_capital"
+		}
+		guiButtonType = {
+			name = "techtree_capitalship_II_folder"
+			position = { x=34 y=417 }
+			quadTextureSprite ="GFX_tech_button_capital_II"
+		}
+		guiButtonType = {
+			name = "techtree_carrier_folder"
+			position = { x=89 y=417 }
+			quadTextureSprite ="GFX_tech_button_carrier"
+		}
+
+		# Doctrines #
+		textBoxType = {
+			name = "doctrines_tech_text"
+			position = { x=-78 y=448 }
+			textureFile = ""
+			font = "Arial14"
+			borderSize = { x=4 y=0 }
+			text = "DOCTRINE"
+			maxWidth = 240
+			maxHeight = 32
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "techtree_blitzkrieg_folder"
+			position = { x=-76 y=462 }
+			quadTextureSprite ="GFX_tech_button_blitzkrieg"
+		}
+		guiButtonType = {
+			name = "techtree_deep_battle_folder"
+			position = { x=-21 y=462 }
+			quadTextureSprite ="GFX_tech_button_deep_battle"
+		}
+		guiButtonType = {
+			name = "techtree_grand_battle_plan_folder"
+			position = { x=34 y=462 }
+			quadTextureSprite ="GFX_tech_button_grand_battle"
+		}
+		guiButtonType = {
+			name = "techtree_superior_firepower_folder"
+			position = { x=89 y=462 }
+			quadTextureSprite ="GFX_tech_button_superior_firepower"
+		}
+		guiButtonType = {
+			name = "techtree_naval_doctrine_folder"
+			position = { x=-76 y=500 }
+			quadTextureSprite ="GFX_tech_button_naval"
+		}
+		guiButtonType = {
+			name = "techtree_air_doctrine_folder"
+			position = { x=-21 y=500 }
+			quadTextureSprite ="GFX_tech_button_air"
+		}
+		guiButtonType = {
+			name = "techtree_land_doctrine_folder"
+			position = { x=34 y=500 }
+			quadTextureSprite ="GFX_tech_button_land"
+		}
+		guiButtonType = {
+			name = "techtree_unit_training_folder"
+			position = { x=89 y=500 }
+			quadTextureSprite ="GFX_tech_button_unit_training"
+		}
+
+		#Chain of Command
+		textBoxType = {
+			name = "coc_tech_text"
+			position = { x=-78 y=531 }
+			textureFile = ""
+			font = "Arial14"
+			borderSize = { x=4 y=0 }
+			text = "CoC"
+			maxWidth = 240
+			maxHeight = 32
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name = "techtree_command_structure_folder"
+			position = { x=-75 y=545 }
+			quadTextureSprite ="GFX_tech_btn_cmd_structure"
+		}
+		guiButtonType = {
+			name = "techtree_division_increase_folder"
+			position = { x=0 y=545 }
+			quadTextureSprite ="GFX_tech_button_div_inc"
+		}
+		guiButtonType = {
+			name = "techtree_division_decrease_folder"
+			position = { x=75 y=545 }
+			quadTextureSprite ="GFX_tech_button_div_decr"
+		}
+
+		# TECHNOLOGY TREE #
+		windowType = {
+			name = "tech_tree"
+			backGround =""
+			position = { x=-130 y=11 }
+			size = { x=1120 y=768 }
+			moveable = 0
+			dontRender = ""
+			horizontalBorder = "0"
+			verticalBorder = ""
+			fullScreen = no
+		}
+
+		# TECHNOLOGY CATEGORIES #
+		windowType = {
+			name = "tech_categories"
+			backGround =""
+			position = { x=-81 y=505 }	# x=-81 y=552
+			size = { x=1120 y=200 }
+			moveable = 0
+			dontRender = ""
+			horizontalBorder = "0"
+			verticalBorder = ""
+			fullScreen = no
+			orientation = "UPPER_LEFT"
+
+			textBoxType = {
+				name = "label_land"
+				position = { x=17 y=85 }
+				textureFile = ""
+				font = "Arial12_headline"
+				borderSize = { x=0 y=4 }
+				text = "Land"
+				maxWidth = 100
+				maxHeight = 64
+				format = left
+			}
+			textBoxType = {
+				name = "label_naval"
+				position = { x=212 y=85 }
+				textureFile = ""
+				font = "Arial12_headline"
+				borderSize = { x=0 y=4 }
+				text = "Naval"
+				maxWidth = 100
+				maxHeight = 64
+				format = left
+			}
+			textBoxType = {
+				name = "label_air"
+				position = { x=337 y=85 }
+				textureFile = ""
+				font = "Arial12_headline"
+				borderSize = { x=0 y=4 }
+				text = "Air"
+				maxWidth = 100
+				maxHeight = 64
+				format = left
+			}
+			textBoxType = {
+				name = "label_doctrines"
+				position = { x=475 y=85 }
+				textureFile = ""
+				font = "Arial12_headline"
+				borderSize = { x=0 y=4 }
+				text = "Doctrines"
+				maxWidth = 100
+				maxHeight = 64
+				format = left
+			}
+			textBoxType = {
+				name = "label_industry"
+				position = { x=825 y=85 }
+				textureFile = ""
+				font = "Arial12_headline"
+				borderSize = { x=0 y=4 }
+				text = "Industry"
+				maxWidth = 100
+				maxHeight = 64
+				format = left
+			}
+			textBoxType = {
+				name = "label_secret"
+				position = { x=950 y=85 }
+				textureFile = ""
+				font = "Arial12_headline"
+				borderSize = { x=0 y=4 }
+				text = "Secret"
+				maxWidth = 100
+				maxHeight = 64
+				format = left
+			}
+		}
+
+		# TECHNOLOGY DETAILS #
+		windowType = {
+			name = "tech_details"
+			backGround =""
+			position = { x=-77 y=590 }
+			size = { x=1120 y=200 }
+			moveable = 0
+			dontRender = ""
+			horizontalBorder = ""
+			verticalBorder = ""
+			fullScreen = no
+
+			iconType = {
+				name = "bg_selected_tech"
+				spriteType = "GFX_bg_selected_tech"
+				position = { x=0 y=0 }
+				orientation = "UPPER_LEFT"
+			}
+			#iconType = {
+			#	name = "bg_tech_effects" # NEW
+			#	spriteType = "GFX_bg_tech_effects"
+			#	position = { x=1020 y=-123 }
+			#	orientation = "UPPER_LEFT"
+			#}
+
+			iconType =	{
+				name ="photo"
+				spriteType = "GFX_no_tech_image"
+				position = { x=5 y=5 }
+				orientation = "UPPER_LEFT"
+				scale = 0.46
+			}
+			iconType =	{
+				name ="tech_photo_overlay"
+				spriteType = "GFX_tech_photo_overlay"
+				position = { x=-2 y=-3 }
+				orientation = "UPPER_LEFT"
+			}
+			instantTextBoxType = {
+				name = "name"
+				position = { x=170 y=3 }
+				textureFile = ""
+				font = "Arial14"	#Arial_17
+				borderSize = { x=0 y=4 }
+				text = "name"
+				maxWidth = 450
+				maxHeight = 16
+				format = left
+			}
+			instantTextBoxType = {
+				name = "name_expl"
+				position = { x=170 y=21 }
+				textureFile = ""
+				font = "Arial12_headline"
+				borderSize = { x=0 y=4 }
+				text = "expl"
+				maxWidth = 350
+				maxHeight = 16
+				format = left
+			}
+			instantTextBoxType = {
+				position = { x=166 y=39 }
+				name = "desc"
+				font = "Arial12_bold"
+				borderSize = { x=4 y=2}
+				text = "1936"
+				maxWidth = 620
+				maxHeight = 128
+				orientation = "UPPER_LEFT"
+			}
+			listboxType = {
+				name = "effects"
+				position = { x=1026 y=-116 }
+				backGround=""
+				size = { x=221 y=240 }
+				orientation = "UPPER_LEFT"
+				spacing = 1
+				scrollbartype = "standardlistbox_slider"
+				borderSize = { x=0 y=0}
+			}
+			OverlappingElementsBoxType = {
+				name = "input_box" # input theo/prac
+				position = { x=780 y=85 }
+				size = { x=110 y=32 }
+				orientation = "UPPER_LEFT"
+				format = left
+				spacing = 7
+			}
+			instantTextBoxType = {
+				position = { x=941 y=105 }
+				name = "difficulty"
+				font = "Arial14"
+				borderSize = { x=4 y=2 }
+				text = "7"
+				maxWidth = 24
+				maxHeight = 10
+				format = centre
+				orientation = "UPPER_LEFT"
+			}
+			instantTextBoxType = {
+				position = { x=954 y=103 }
+				name = "year"
+				font = "Arial_17"
+				borderSize = { x=4 y=2 }
+				text = "1936"
+				maxWidth = 60
+				maxHeight = 10
+				format = centre
+				orientation = "UPPER_LEFT"
+			}
+			iconType = {
+				name ="icon_finish_type"
+				spriteType = "GFX_unit_supplies_icon"
+				position = { x=914 y=101 }
+				orientation = "UPPER_LEFT"
+			}
+			guiButtonType = {
+				name = "start"
+				position = { x=836 y=57 }
+				quadTextureSprite ="GFX_tech_start_button"
+				buttonText = "ITEM_RESEARCH_START"
+				buttonFont = "Arial14"
+				shortcut = "r" # This toggles the research.
+			}
+			instantTextBoxType = {
+				position = { x=851 y=10 }
+				name = "tech_status_not_researched" # NEW
+				font = "Arial_17"
+				borderSize = { x=0 y=2 }
+				text = "Not Researching"
+				maxWidth = 100
+				maxHeight = 10
+				format = centre
+				orientation = "UPPER_LEFT"
+			}
+			iconType =	{
+				name ="tech_status_researching"
+				spriteType = "GFX_tech_status_researching_large"
+				position = { x=838 y=5 }
+				orientation = "UPPER_LEFT"
+			}
+			iconType =	{
+				name ="tech_status_finnished"
+				spriteType = "GFX_tech_status_finnished_large"
+				position = { x=838 y=5 }
+				orientation = "UPPER_LEFT"
+				scale = 1
+			}
+			guiButtonType = {
+				name = "close"
+				position = { x=985 y=0 }
+				quadTextureSprite ="GFX_tech_selected_close"
+				orientation = "UPPER_LEFT"
+				shortcut = "c"
+			}
+		}
+	}
+
+	# effects of research #
+	windowType = {
+		name = "detail_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=221 y=14 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+
+		instantTextBoxType = {
+			position = { x=0 y=0 }
+			name = "text"
+			font = "Arial12"
+			borderSize = { x=0 y=0 }
+			text = ""
+			maxWidth = 228
+			maxHeight = 16
+			format = left
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Current Research #
+	windowType = {
+		name = "current_research_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=360 y=35 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+
+		guiButtonType = {
+			name ="bg_current_green"
+			quadTextureSprite = "GFX_tech_current_green"
+			position = { x=7 y=1 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="bg_current_orange"
+			quadTextureSprite = "GFX_tech_current_orange"
+			position = { x=7 y=1 }
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="bg_current_red"
+			quadTextureSprite = "GFX_tech_current_red"
+			position = { x=7 y=1 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="progress"
+			spriteType = "tech_progress_current"
+			position = { x=10 y=3 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			position = { x=11 y=2 }
+			name = "name"
+			font = "Arial12_bold_black"
+			borderSize = { x=4 y=2 }
+			text = ""
+			maxWidth = 155
+			maxHeight = 10
+			orientation = "UPPER_LEFT"
+			fixedsize = yes
+			allwaystransparent = yes
+		}
+		instantTextBoxType = {
+			position = { x=140 y=2 }
+			name = "level"
+			font = "Arial12_bold_black"
+			borderSize = { x=4 y=2 }
+			text = "4"
+			maxWidth = 80
+			maxHeight = 10
+			format = centre
+			orientation = "UPPER_LEFT"
+			allwaystransparent = yes
+		}
+		instantTextBoxType = {
+			position = { x=9 y=18 }
+			name = "data"
+			font = "Arial12_black"
+			borderSize = { x=4 y=2 }
+			text = ""
+			maxWidth = 170
+			maxHeight = 10
+			orientation = "UPPER_LEFT"
+			allwaystransparent = yes
+		}
+		guiButtonType = {
+			name = "tech_prio_maxup"
+			position = { x=181 y =18 }
+			quadTextureSprite ="GFX_tech_prio_maxup"
+		}
+		guiButtonType = {
+			name = "tech_prio_up"
+			position = { x=164 y =18 }
+			quadTextureSprite ="GFX_tech_prio_up"
+		}
+		guiButtonType = {
+			name = "tech_prio_down"
+			position = { x=147 y =18 }
+			quadTextureSprite ="GFX_tech_prio_down"
+		}
+		guiButtonType = {
+			name = "tech_prio_maxdown"
+			position = { x=130 y =18 }
+			quadTextureSprite ="GFX_tech_prio_maxdown"
+		}
+		guiButtonType = {
+			name = "cancel"
+			position = { x=208 y =18 }
+			quadTextureSprite ="GFX_tech_stop_button"
+			tooltip = ""
+			tooltipText =""
+			delayedTooltipText = ""
+			buttonText = "--"
+			buttonFont = "Arial12"
+		}
+	}
+
+	# Tech category entry #
+	windowType = {
+		name = "tech_category_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=17 y=20 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+
+		iconType = {
+			name ="tech_icon"
+			spriteType = "GFX_unit_supplies_icon"
+			position = { x=18 y=16 }
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Techcategory skill entry #
+	windowType = {
+		name = "tech_category_skill_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=32 y=31 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+
+		iconType = {
+			name ="tech_cat_icon"
+			spriteType = "GFX_unit_supplies_icon"
+			position = { x=23 y=13 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="tech_skill_indicator"
+			spriteType = "GFX_tech_skill_indicator"
+			position = { x=46 y=13 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			position = { x=50 y=17 }
+			name = "skill"
+			font = "Arial12_alpha"
+			borderSize = { x=4 y=2 }
+			text = ""
+			maxWidth = 40
+			maxHeight = 10
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Tech tree entry #
+	windowType = {
+		name = "tech_entry"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=260 y=30 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+
+		guiButtonType = {
+			name ="bg_oneshot"
+			quadTextureSprite = "GFX_tech_oneshot"
+			position = { x=2 y=-4}
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="bg_endless"
+			quadTextureSprite = "GFX_tech_endless"
+			position = { x=2 y=-4}
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="bg_cant"
+			quadTextureSprite = "GFX_tech_cant"
+			position = { x=2 y=-4}
+			orientation = "UPPER_LEFT"
+		}
+		guiButtonType = {
+			name ="bg_finnished"
+			quadTextureSprite = "GFX_tech_finnished"
+			position = { x=2 y=-4}
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name ="progress"
+			spriteType = "tech_progress"
+			position = { x=2 y=-2 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			position = { x=2 y=-2 }
+			name = "name"
+			font = "Arial12_black"
+			borderSize = { x=4 y=2 }
+			text = ""
+			maxWidth = 192
+			maxHeight = 10
+			orientation = "UPPER_LEFT"
+			allwaystransparent = yes
+			fixedsize = yes
+		}
+		OverlappingElementsBoxType = {
+			name = "input_box"
+			position = { x=-8 y=-2 }
+			size = { x=300 y=32 }
+			orientation = "UPPER_LEFT"
+			format = left
+			spacing = 1
+		}
+		instantTextBoxType = {
+			position = { x=124 y=14 }
+			name = "difficulty"
+			font = "Arial12_bold"
+			borderSize = { x=4 y=2 }
+			text = "7"
+			maxWidth = 24
+			maxHeight = 10
+			format = centre
+			orientation = "UPPER_LEFT"
+			allwaystransparent = yes
+		}
+		instantTextBoxType = {
+			position = { x=147 y=13 }
+			name = "year"
+			font = "arial_18"
+			borderSize = { x=4 y=2 }
+			text = "1936"
+			maxWidth = 60
+			maxHeight = 10
+			format = centre
+			orientation = "UPPER_LEFT"
+			allwaystransparent = yes
+		}
+		iconType = {
+			name ="icon_finish_type"
+			spriteType = "GFX_unit_supplies_icon"
+			position = { x=100 y=14 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType =	{
+			name ="tech_status_researching"
+			spriteType = "GFX_tech_status_researching"
+			position = { x=183 y=-2 }
+			orientation = "UPPER_LEFT"
+		}
+	}
+
+	# Leadership sliders #
+	windowType = {
+		name = "country_leadership_sliders"
+		backGround =""
+		position = { x=-555 y=-344 }
+		size = { x=1120 y=768 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = "0"
+		verticalBorder = ""
+		fullScreen = no
+		orientation="CENTER"
+	}
+	# begin position - end position
+	positionType = {
+		name = "blitzkrieg_position"
+		position = { x=565 y=75 }
+	}
+	positionType = {
+		name = "schwerpunkt_position"
+		position = { x=565 y=139 }
+	}
+	positionType = {
+		name = "spearhead_position"
+		position = { x=566 y=240 }
+	}
+	positionType = {
+		name = "kesselschlacht_position"
+		position = { x=832 y=120 }
+	}
+	positionType = {
+		name = "mobile_warfare_position"
+		position = { x=831 y=260 }
+	}
+	positionType = {
+		name = "interservice_coordinationBK_position"
+		position = { x=832 y=160 }
+	}
+	positionType = {
+		name = "assault_concentration_position"
+		position = { x=831 y=220 }
+	}
+	positionType = {
+		name = "stormtrooper_tactics_position"
+		position = { x=300 y=140 }
+	}
+	positionType = {
+		name = "infiltration_position"
+		position = { x=300 y=180 }
+	}
+	positionType = {
+		name = "Auftragstaktik_position"
+		position = { x=300 y=220 }
+	}
+	positionType = {
+		name = "elastic_defense_position"
+		position = { x=300 y=445 }
+	}
+	positionType = {
+		name = "artillery_flexiblity_position"
+		position = { x=566 y=360 }
+	}
+	positionType = {
+		name = "Tactical_Reconnaissance_position"
+		position = { x=300 y=360 }
+	}
+	positionType = {
+		name = "delay_doctrine_position"
+		position = { x=832 y=360 }
+	}
+	positionType = {
+		name = "Local_Counterattacks_position"
+		position = { x=300 y=260 }
+	}
+	positionType = {
+		name = "Mobile_Reserves_position"
+		position = { x=566 y=425 }
+	}
+	positionType = {
+		name = "Combined_Arms_Defense_position"
+		position = { x=566 y=465 }
+	}
+	positionType = {
+		name = "pakfront_position"
+		position = { x=832 y=465 }
+	}
+	positionType = {
+		name = "defense_in_depth_position"
+		position = { x=832 y=425 }
+	}
+	positionType = {
+		name = "air_liason_position"
+		position = { x=300 y=530 }
+	}
+	positionType = {
+		name = "artillery_liason_position"
+		position = { x=566 y=530 }
+	}
+	positionType = {
+		name = "interservice_communicationBK_position"
+		position = { x=832 y=530 }
+	}
+	positionType = {
+		name = "grand_battle_plan_position"
+		position = { x=566 y=75 }
+	}
+	positionType = {
+		name = "mass_assault_position"
+		position = { x=299 y=130 }
+	}
+	positionType = {
+		name = "strongpoint_tactics_position"
+		position = { x=299 y=170 }
+	}
+	positionType = {
+		name = "assault_concentrationGB_position"
+		position = { x=299 y=210 }
+	}
+	positionType = {
+		name = "mg_mortar_support_position"
+		position = { x=299 y=250 }
+	}
+	positionType = {
+		name = "attrition_warfare_position"
+		position = { x=299 y=290 }
+	}
+	positionType = {
+		name = "artillery_flexiblityGB_position"
+		position = { x=299 y=330 }
+	}
+	positionType = {
+		name = "special_ops_position"
+		position = { x=299 y=370 }
+	}
+	positionType = {
+		name = "time_on_target_position"
+		position = { x=299 y=410 }
+	}
+	positionType = {
+		name = "central_planning_position"
+		position = { x=696 y=130 }
+	}
+	positionType = {
+		name = "Trench_Warfare_Doctrine_position"
+		position = { x=596 y=190 }
+	}
+	positionType = {
+		name = "Preplanned_Defense_Doctrine_position"
+		position = { x=796 y=190 }
+	}
+	positionType = {
+		name = "Attritional_Containment_Doctrine_position"
+		position = { x=596 y=230 }
+	}
+	positionType = {
+		name = "Operational_Stages_Doctrine_position"
+		position = { x=796 y=230 }
+	}
+	positionType = {
+		name = "interservice_coordinationGB_position"
+		position = { x=696 y=270 }
+	}
+	positionType = {
+		name = "mobile_warfareGB_position"
+		position = { x=596 y=370 }
+	}
+	positionType = {
+		name = "Combined_Arms_Warfare_position"
+		position = { x=796 y=370 }
+	}
+	positionType = {
+		name = "BefehlstaktikGB_position"
+		position = { x=299 y=490 }
+	}
+	positionType = {
+		name = "ww1_warfareGB_position"
+		position = { x=499 y=490 }
+	}
+	positionType = {
+		name = "artillery_barrage_position"
+		position = { x=699 y=490 }
+	}
+	positionType = {
+		name = "deep_battle_doctrine_position"
+		position = { x=566 y=87 }
+	}
+	positionType = {
+		name = "first_echelon_position"
+		position = { x=299 y=150 }
+	}
+	positionType = {
+		name = "Befehlstaktik_position"
+		position = { x=299 y=190 }
+	}
+	positionType = {
+		name = "human_wave_position"
+		position = { x=299 y=230 }
+	}
+	positionType = {
+		name = "Multiple_emphasis_position"
+		position = { x=299 y=270 }
+	}
+	positionType = {
+		name = "combined_arms_assault_position"
+		position = { x=299 y=310 }
+	}
+	positionType = {
+		name = "tactical_deception_position"
+		position = { x=299 y=350 }
+	}
+	positionType = {
+		name = "second_echelon_position"
+		position = { x=566 y=150 }
+	}
+	positionType = {
+		name = "mechanised_exploitation_position"
+		position = { x=566 y=190 }
+	}
+	positionType = {
+		name = "defense_in_depthDB_position"
+		position = { x=566 y=350 }
+	}
+	positionType = {
+		name = "pakfrontDB_position"
+		position = { x=566 y=390 }
+	}
+	positionType = {
+		name = "tactical_air_support_position"
+		position = { x=566 y=270 }
+	}
+	positionType = {
+		name = "Mechanized_Reserves_position"
+		position = { x=566 y=230 }
+	}
+	positionType = {
+		name = "delay_and_diversion_position"
+		position = { x=566 y=310 }
+	}
+	positionType = {
+		name = "third_echelon_position"
+		position = { x=833 y=150 }
+	}
+	positionType = {
+		name = "paratrooper_support_position"
+		position = { x=833 y=190 }
+	}
+	positionType = {
+		name = "Reserves_Tempo_position"
+		position = { x=833 y=230 }
+	}
+	positionType = {
+		name = "Strategic_Reserves_position"
+		position = { x=833 y=270 }
+	}
+	positionType = {
+		name = "Logistics_Focus_position"
+		position = { x=833 y=310 }
+	}
+	positionType = {
+		name = "ww1_warfare_position"
+		position = { x=463 y=456 }
+	}
+	positionType = {
+		name = "cavalry_pursuit_tactics_position"
+		position = { x=664 y=456 }
+	}
+	positionType = {
+		name = "political_indoctrination_position"
+		position = { x=664 y=493 }
+	}
+	positionType = {
+		name = "political_integration_position"
+		position = { x=463 y=493 }
+	}
+	positionType = {
+		name = "superior_firepower_position"
+		position = { x=566 y=75 }
+	}
+	positionType = {
+		name = "artillery_firepower_focus_position"
+		position = { x=566 y=135 }
+	}
+	positionType = {
+		name = "infantry_firepower_focus_position"
+		position = { x=300 y=135 }
+	}
+	positionType = {
+		name = "delaySF_position"
+		position = { x=300 y=215 }
+	}
+	positionType = {
+		name = "low_echelon_fire_support_position"
+		position = { x=300 y=255 }
+	}
+	positionType = {
+		name = "Combined_Arms_AssaultSF_position"
+		position = { x=833 y=215 }
+	}
+	positionType = {
+		name = "air_liasonSF_position"
+		position = { x=300 y=335 }
+	}
+	positionType = {
+		name = "mobile_firepower_focus_position"
+		position = { x=833 y=135 }
+	}
+	positionType = {
+		name = "mobile_defense_position"
+		position = { x=833 y=255 }
+	}
+	positionType = {
+		name = "stand_off_position"
+		position = { x=300 y=295 }
+	}
+	positionType = {
+		name = "mechanised_offensive_position"
+		position = { x=833 y=295 }
+	}
+	positionType = {
+		name = "combined_arms_defence_position"
+		position = { x=833 y=335 }
+	}
+	positionType = {
+		name = "artillery_preparation_and_training_position"
+		position = { x=566 y=385 }
+	}
+	positionType = {
+		name = "pre_calculating_artillery_position"
+		position = { x=466 y=440 }
+	}
+	positionType = {
+		name = "time_on_target_SF_position"
+		position = { x=666 y=440 }
+	}
+	positionType = {
+		name = "assault_concentrationSF_position"
+		position = { x=566 y=215 }
+	}
+	positionType = {
+		name = "artillery_flexiblitySF_position"
+		position = { x=566 y=255 }
+	}
+	positionType = {
+		name = "rct_position"
+		position = { x=566 y=310 }
+	}
+	positionType = {
+		name = "BefehlstaktikSF_position"
+		position = { x=466 y=510 }
+	}
+	positionType = {
+		name = "strongpoint_tacticsSF_position"
+		position = { x=666 y=510 }
+	}
+	positionType = {
+		name = "leadership_slider_start"
+		position = { x=100 y=-15 } #x=-30 y=395
+	}
+	positionType = {
+		name = "leadership_slider_offset"
+		position = { x=200 y=0 } #x=0 y=50
+	}
+	# sliders
+	windowType = {
+		name = "tech_slider"
+		backGround=""
+		position = { x=0 y=0 }
+		size = { x=1024 y=100 }#x=1024 y=100
+		moveable = 0
+		dontRender = ""
+		horizontalBorder= ""
+		verticalBorder= ""
+		fullScreen = no
+
+		instantTextBoxType = {
+			name = "title"
+			position = { x=40 y=28 }
+			textureFile = ""
+			font = "Arial12_headline"
+			borderSize = { x=4 y=0 }
+			text = ""
+			maxWidth = 116
+			maxHeight = 32
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		guiButtonType = {
+			name ="ic_need_button"
+			quadTextureSprite = "GFX_ic_need_button"
+			position = { x=27 y=39 }
+			orientation = "UPPER_LEFT"
+		}
+		instantTextBoxType = {
+			name = "need"
+			position = { x=28 y=41 }
+			textureFile = ""
+			font = "Arial12_alpha"
+			borderSize = { x=4 y=0 }
+			text = "need"
+			maxWidth = 116
+			maxHeight = 32
+			orientation = "UPPER_LEFT"
+			format = left
+		}
+		instantTextBoxType = {
+			name = "value"
+			position = { x=55 y=40 }
+			format = right
+			textureFile = ""
+			font = "Arial14"
+			borderSize = { x=4 y=0 }
+			text = ""
+			maxWidth = 118
+			maxHeight = 32
+			orientation = "UPPER_LEFT"
+		}
+		scrollbarType = {
+			name = "actual_slider"
+			slider = "ds_SliderButton"
+			track= "ds_TrackButton"
+			leftbutton = "ds_upButton"
+			rightbutton = "ds_downButton"
+			size = { x=180 y=16 } #x=180 y=16
+			position = { x=2 y=58 }
+			priority = 100
+			borderSize = { x=16 y=16 }
+			maxValue = 100
+			minValue = 0
+			stepSize =0.001
+			startValue = 0
+			horizontal = 1
+			lockable = yes
+
+			guiButtonType = {
+				name = "ds_SliderButton"
+				quadTextureSprite = "yearslider_slider"
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+				position = { x=0 y =0 }
+			}
+			guiButtonType = {
+				name = "ds_TrackButton"
+				quadTextureSprite = "techslider_background"
+				position = { x=0 y=20 }
+				tooltip = ""
+				tooltipText =""
+				delayedTooltipText = ""
+			}
+			guiButtonType = {
+				parent = "ds_SliderButton"
+				name = "ds_upButton"
+				quadTextureSprite = "techslider_leftbutton"
+				position = { x=0 y=0 }
+			}
+			guiButtonType = {
+				parent = "ds_SliderButton"
+				name = "ds_downButton"
+				quadTextureSprite = "techslider_rightbutton"
+				position = { x=0 y=120 }
+			}
+		}
+	}
+
+# Nation Tech Tree
+	# Eductional technologies
+	positionType = {
+		name = "basic_education_position"
+		position = { x=324 y=99 } # 15 10
+	}
+	positionType = {
+		name = "university_position"
+		position = { x=324 y=134 }
+	}
+	# Architectical techniques
+	positionType = {
+		name = "monumental_architecture_position"
+		position = { x=324 y=198 }
+	}
+	positionType = {
+		name = "gigant_infrastructure_projects_position"
+		position = { x=324 y=233 }
+	}
+	# Popaganda techniques
+	positionType = {
+		name = "secretary_of_public_information_and_education_position"
+		position = { x=324 y=297 }
+	}
+	positionType = {
+		name = "mass_events_position"
+		position = { x=324 y=332 }
+	}
+	positionType = {
+		name = "broadcasting_position"
+		position = { x=324 y=367 }
+	}
+	# Supply / Repair technlogies
+	positionType = {
+		name = "supply_transportation_position"
+		position = { x=575 y=99 }
+	}
+	positionType = {
+		name = "supply_organisation_position"
+		position = { x=575 y=134 }
+	}
+	positionType = {
+		name = "civil_defence_position"
+		position = { x=575 y=169 }
+	}
+	positionType = {
+		name = "logistical_warfare_focus_position"
+		position = { x=575 y=209 }
+	}
+	positionType = {
+		name = "home_front_focus_position"
+		position = { x=575 y=244 }
+	}
+	# Medical science technologies
+	positionType = {
+		name = "civil_medicine_position"
+		position = { x=823 y=99 }
+	}
+	positionType = {
+		name = "first_aid_position"
+		position = { x=834 y=149 }
+	}
+	positionType = {
+		name = "combat_medicine_position"
+		position = { x=834 y=184 }
+	}
+	positionType = {
+		name = "medical_evacuation_position"
+		position = { x=834 y=219 }
+	}
+	positionType = {
+		name = "pilot_rescue_position"
+		position = { x=834 y=254 }
+	}
+
+# Construction Tech Tree
+	# Production technologies
+	positionType = {
+		name = "construction_engineering_position"
+		position = { x=327 y=108 }
+	}
+	positionType = {
+		name = "industry_tech_position"
+		position = { x=337 y=151 }
+	}
+		positionType = {
+			name = "scientific_management_position"
+			position = { x=340 y=90 }
+		}
+		positionType = {
+			name = "high_speed_steel_position"
+			position = { x=366 y=136 }
+		}
+		positionType = {
+			name = "facilities_design_position"
+			position = { x=366 y=171 }
+		}
+		positionType = {
+			name = "manufacturing_support_systems_position"
+			position = { x=366 y=206 }
+		}
+		positionType = {
+			name = "process_engineering_position"
+			position = { x=366 y=241 }
+		}
+		positionType = {
+			name = "product_standardization_position"
+			position = { x=366 y=276 }
+		}
+		positionType = {
+			name = "assembly_line_experimentation_position"
+			position = { x=366 y=342 }
+		}
+		positionType = {
+			name = "mass_production_position"
+			position = { x=660 y=322 }
+		}
+		positionType = {
+			name = "production_scheduling_position"
+			position = { x=686 y=368 }
+		}
+		positionType = {
+			name = "distributed_control_system_position"
+			position = { x=686 y=403 }
+		}
+		positionType = {
+			name = "mass_customization_position"
+			position = { x=686 y=438 }
+		}
+		positionType = {
+			name = "advanced_planning_and_scheduling_position"
+			position = { x=686 y=473 }
+		}
+		positionType = {
+			name = "computer_integrated_manufacturing_position"
+			position = { x=686 y=508 }
+		}
+		positionType = {
+			name = "plastics_position"
+			position = { x=366 y=412 }
+		}
+		positionType = {
+			name = "advanced_material_science_position"
+			position = { x=366 y=482 }
+		}
+		positionType = {
+			name = "interchangeable_parts_position"
+			position = { x=660 y=90 }
+		}
+		positionType = {
+			name = "basic_machine_tools_position"
+			position = { x=686 y=136 }
+		}
+		positionType = {
+			name = "line_shaft_steam_position"
+			position = { x=686 y=171 }
+		}
+		positionType = {
+			name = "specialized_machine_tools_position"
+			position = { x=686 y=206 }
+		}
+		positionType = {
+			name = "factory_electrification_position"
+			position = { x=686 y=241 }
+		}
+		positionType = {
+			name = "individiual_electric_drives_position"
+			position = { x=686 y=276 }
+		}
+	positionType = {
+		name = "heavy_industry_tech_position"
+		position = { x=337 y=186 }
+	}
+	positionType = {
+		name = "agriculture_position"
+		position = { x=337 y=221 }
+	}
+	# Infrastructure
+	positionType = {
+		name = "road_highway_position"
+		position = { x=337 y=283 }
+	}
+	positionType = {
+		name = "railway_position"
+		position = { x=337 y=318 }
+	}
+	positionType = {
+		name = "seaport_position"
+		position = { x=337 y=353 }
+	}
+	positionType = {
+		name = "airport_position"
+		position = { x=337 y=388 }
+	}
+	#Building security
+	positionType = {
+		name = "installation_security_position"
+		position = { x=337 y=450 } # 27 21
+	}
+	# Contruction engineering
+	positionType = {
+		name = "advanced_construction_engineering_position"
+		position = { x=577 y=108 }
+	}
+	positionType = {
+		name = "land_defence_engineering_position"
+		position = { x=592 y=152 }
+	}
+	positionType = {
+		name = "adv_land_defence_engineering_position"
+		position = { x=827 y=152 }
+	}
+	positionType = {
+		name = "airfield_construction_position"
+		position = { x=592 y=196 }
+	}
+	positionType = {
+		name = "expand_airbases_position"
+		position = { x=604 y=241 }
+	}
+	positionType = {
+		name = "Hangar_Maintenance_position"
+		position = { x=604 y=276 }
+	}
+	positionType = {
+		name = "hardended_airstrip_position"
+		position = { x=604 y=311 }
+	}
+	positionType = {
+		name = "control_tower_position"
+		position = { x=604 y=346 }
+	}
+	positionType = {
+		name = "port_construction_position"
+		position = { x=592 y=389 }
+	}
+	positionType = {
+		name = "coastal_defence_engineering_position"
+		position = { x=607 y=433 }
+	}
+	positionType = {
+		name = "adv_coastal_defence_engineering_position"
+		position = { x=827 y=433 }
+	}
+	positionType = {
+		name = "drydock_construction_position"
+		position = { x=607 y=468 }
+	}
+	positionType = {
+		name = "basing_position"
+		position = { x=607 y=503 }
+	}
+
+# Industry Tech Tree
+	# Industrial technologies
+	positionType = {
+		name = "industral_production_position"
+		position = { x=310 y=87 }
+	}
+	positionType = {
+		name = "industral_efficiency_position"
+		position = { x=310 y=122 }
+	}
+	# Resource optimazation technologies
+	positionType = {
+		name = "oil_refining_position"
+		position = { x=310 y=180 }
+	}
+	positionType = {
+		name = "steel_production_position"
+		position = { x=310 y=215 }
+	}
+	positionType = {
+		name = "raremetal_refinning_techniques_position"
+		position = { x=310 y=250 }
+	}
+	positionType = {
+		name = "coal_processing_technologies_position"
+		position = { x=310 y=285 }
+	}
+	positionType = {
+		name = "oil_to_coal_conversion_position"
+		position = { x=310 y=320 }
+	}
+	positionType = {
+		name = "supply_production_position"
+		position = { x=310 y=355 }
+	}
+	positionType = {
+		name = "ammo_production_position"
+		position = { x=310 y=390 }
+	}
+	positionType = {
+		name = "food_rations_production_position"
+		position = { x=310 y=425 }
+	}
+	# Advanced steel-production tecnologies
+	positionType = {
+		name = "steel_casting_capability_position"
+		position = { x=560 y=317 }
+	}
+	positionType = {
+		name = "steel_electro_welding_technology_position"
+		position = { x=560 y=352 }
+	}
+	positionType = {
+		name = "heavy_armor_forging_position"
+		position = { x=560 y=387 }
+	}
+	# Adv resource optimasation
+	positionType = {
+		name = "advanced_resource_substitution_position"
+		position = { x=310 y=500 }
+	}
+	# Manufacturing technologies
+	# Land
+	positionType = {
+		name = "small_arms_manufacturing_info_position"
+		position = { x=810 y=99 }
+	}
+	positionType = {
+		name = "automotive_construction_industry_info_position"
+		position = { x=810 y=134 }
+	}
+	positionType = {
+		name = "artillery_production_industry_info_position"
+		position = { x=810 y=169 }
+	}
+	positionType = {
+		name = "tank_production_industry_info_position"
+		position = { x=810 y=204 }
+	}
+	# Naval
+	positionType = {
+		name = "Small_Ship_Building_Technologies_info_position"
+		position = { x=810 y=251 }
+	}
+	positionType = {
+		name = "Medium_Ship_Building_Technologies_info_position"
+		position = { x=810 y=286 }
+	}
+	positionType = {
+		name = "Capital_Ship_Building_Technologies_info_position"
+		position = { x=810 y=321 }
+	}
+	positionType = {
+		name = "submarine_construction_technolgies_info_position"
+		position = { x=810 y=356 }
+	}
+	# Air
+	positionType = {
+		name = "large_aircraft_production_info_position"
+		position = { x=810 y=508 }
+	}
+	positionType = {
+		name = "medium_aircraft_production_info_position"
+		position = { x=810 y=473 }
+	}
+	positionType = {
+		name = "small_aircraft_production_info_position"
+		position = { x=810 y=438 }
+	}
+	# Fuel conservation technologies
+	positionType = {
+		name = "octane_conservation_position"
+		position = { x=560 y=457 }
+	}
+	positionType = {
+		name = "fuel_conservation_position"
+		position = { x=560 y=497 }
+	}
+	# Nuclear science technologies
+	positionType = {
+		name = "atomic_research_position"
+		position = { x=560 y=91 }
+	}
+	positionType = {
+		name = "nuclear_research_position"
+		position = { x=560 y=136 }
+	}
+	positionType = {
+		name = "civil_nuclear_research_position"
+		position = { x=560 y=226 }
+	}
+
+# Theories => Electronics
+	positionType = {
+		name = "electronic_mechanical_egineering_position"
+		position = { x=303 y=87 }
+	}
+	positionType = {
+		name = "census_tabulation_machine_position"
+		position = { x=560 y=87 }
+	}
+	positionType = {
+		name = "mechnical_computing_machine_position"
+		position = { x=810 y=87 }
+	}
+	positionType = {
+		name = "electronic_computing_machine_position"
+		position = { x=820 y=137 }
+	}
+	positionType = {
+		name = "decryption_machine_position"
+		position = { x=840 y=193 }
+	}
+	positionType = {
+		name = "encryption_machine_position"
+		position = { x=840 y=228 }
+	}
+	positionType = {
+		name = "radio_technology_position"
+		position = { x=303 y=143 }
+	}
+	positionType = {
+		name = "radio_detection_equipment_position"
+		position = { x=314 y=193 }
+	}
+	positionType = {
+		name = "radio_position"
+		position = { x=314 y=228 }
+	}
+	positionType = {
+		name = "infantry_radios_position"
+		position = { x=334 y=284 }
+	}
+	positionType = {
+		name = "tank_radios_position"
+		position = { x=334 y=319 }
+	}
+	positionType = {
+		name = "air_radios_position"
+		position = { x=334 y=354 }
+	}
+	positionType = {
+		name = "radar_position"
+		position = { x=560 y=228 }
+	}
+	positionType = {
+		name = "land_based_radar_position"
+		position = { x=574 y=284 }
+	}
+	positionType = {
+		name = "plane_airsearch_radar_position"
+		position = { x=574 y=319 }
+	}
+	positionType = {
+		name = "plane_navigation_radar_position"
+		position = { x=574 y=354 }
+	}
+	positionType = {
+		name = "small_ship_radar_position"
+		position = { x=810 y=284 }
+	}
+	positionType = {
+		name = "medium_ship_radar_position"
+		position = { x=810 y=319 }
+	}
+	positionType = {
+		name = "big_ship_radar_position"
+		position = { x=810 y=354 }
+	}
+	positionType = {
+		name = "active_sonar_position"
+		position = { x=560 y=413 }
+	}
+	positionType = {
+		name = "active_sonar_ship_position"
+		position = { x=303 y=413 }
+	}
+	positionType = {
+		name = "active_sonar_sub_position"
+		position = { x=810 y=413 }
+	}
+
+# Secret Weapons
+	# Rocket science technologies
+	positionType = {
+		name = "rocket_tests_position"
+		position = { x=304 y=90 }
+	}
+	positionType = {
+		name = "rocket_engine_position"
+		position = { x=304 y=140 }
+	}
+	positionType = {
+		name = "strategic_rocket_development_position"
+		position = { x=304 y=190 }
+	}
+	positionType = {
+		name = "flyingbomb_development_position"
+		position = { x=304 y=240 }
+	}
+	positionType = {
+		name = "flyingrocket_development_position"
+		position = { x=304 y=290 }
+	}
+	positionType = {
+		name = "strategicrocket_engine_position"
+		position = { x=304 y=350 }
+	}
+	positionType = {
+		name = "strategicrocket_warhead_position"
+		position = { x=304 y=390 }
+	}
+	positionType = {
+		name = "strategicrocket_structure_position"
+		position = { x=304 y=430 }
+	}
+	# Rocket plane development
+	positionType = {
+		name = "rocket_interceptor_tech_position"
+		position = { x=310 y=460 }
+	}
+	# Jet engine technologies
+	positionType = {
+		name = "theorical_jet_engine_position"
+		position = { x=560 y=460 }
+	}
+	positionType = {
+		name = "jetengine_research_position"
+		position = { x=820 y=460 }
+	}
+	# Nuclear bomb development
+	positionType = {
+		name = "da_bomb_position"
+		position = { x=320 y=490 }
+	}
+	# Advanced AAA technologies
+	positionType = {
+		name = "sam_position"
+		position = { x=590 y=347 }
+	}
+	positionType = {
+		name = "aam_position"
+		position = { x=590 y=383 }
+	}
+	# Radar guided technologies
+	positionType = {
+		name = "radar_guided_missile_position"
+		position = { x=590 y=441 }
+	}
+	positionType = {
+		name = "radar_guided_bomb_position"
+		position = { x=820 y=350 }
+	}
+	# nuke technologies
+	positionType = {
+		name = "nuclear_fission_theory_position"
+		position = { x=700 y=80 }
+	}
+	positionType = {
+		name = "atom_bomb_proposal_position"
+		position = { x=600 y=115 }
+	}
+	positionType = {
+		name = "plutonium_discovery_position"
+		position = { x=800 y=115 }
+	}
+	positionType = {
+		name = "isotope_seperation_position"
+		position = { x=700 y=165 }
+	}
+	positionType = {
+		name = "thermal_diffusion_position"
+		position = { x=600 y=200 }
+	}
+	positionType = {
+		name = "gaseous_diffusion_position"
+		position = { x=800 y=200 }
+	}
+	positionType = {
+		name = "calutron_position"
+		position = { x=700 y=235 }
+	}
+	positionType = {
+		name = "experimental_nuclear_reactor_position"
+		position = { x=600 y=335 }
+	}
+	positionType = {
+		name = "heavy_water_production_position"
+		position = { x=800 y=335 }
+	}
+	positionType = {
+		name = "graphite_reactor_position"
+		position = { x=600 y=370 }
+	}
+	positionType = {
+		name = "heavy_water_reactor_position"
+		position = { x=800 y=370 }
+	}
+	positionType = {
+		name = "gun_type_fission_weapon_design_plutonium_position"
+		position = { x=600 y=420 }
+	}
+	positionType = {
+		name = "gun_type_fission_weapon_design_uranium_position"
+		position = { x=800 y=420 }
+	}
+	positionType = {
+		name = "Implosion_type_weapon_design_position"
+		position = { x=600 y=455 }
+	}
+	positionType = {
+		name = "fuses_development_position"
+		position = { x=800 y=455 }
+	}
+	positionType = {
+		name = "a_bomb_gun_type_position"
+		position = { x=600 y=500 }
+	}
+	positionType = {
+		name = "a_bomb_implosion_type_position"
+		position = { x=800 y=500 }
+	}
+
+# LAND FORCES
+# Infantry Tech Tree
+	# Infantry weapons technologies
+	positionType = {
+		name = "smallarms_technology_position"
+		position = { x=305 y=90 }
+	}
+	positionType = {
+		name = "infantry_support_position"
+		position = { x=520 y=90 }
+	}
+	positionType = {
+		name = "infantry_guns_position"
+		position = { x=305 y=129 }
+	}
+	positionType = {
+		name = "infantry_at_position"
+		position = { x=520 y=129 }
+	}
+	positionType = {
+		name = "Panzerfaust_Bazooka_AT_Tech_position"
+		position = { x=520 y=169 }
+	}
+	# Division types
+	positionType= {
+		name = "light_infantry_brigade_activation_position"
+		position = { x=520 y=232 }
+	}
+	positionType = {
+		name = "infantry_activation_position"
+		position = { x=305 y=232 }
+		#position = { x=305 y=272 }
+	}
+	positionType = {
+		name = "semi_motorization_position"
+		position = { x=305 y=272 }
+	}
+	positionType = {
+		name = "motorized_infantry_position"
+		position = { x=305 y=312 }
+	}
+	positionType = {
+		name = "mechanised_infantry_position"
+		position = { x=305 y=352 }
+	}
+	positionType = {
+		name = "mountain_infantry_position"
+		position = { x=520 y=272 }
+	}
+	positionType = {
+		name = "motorcycle_recon_brigade_activation_position"
+		position = { x=520 y=312 }
+	}
+	positionType = {
+		name = "cavalry_motorization_position"
+		position = { x=520 y=352 }
+	}
+	positionType = {
+		name = "Luftwaffe_Infantry_position"
+		position = { x=305 y=392 }
+	}
+	#positionType = {
+	#	name = "indian_infantry_activation_position"
+	#	position = { x=520 y=392 }
+	#}
+	#positionType = {
+	#	name = "african_militia_activation_position"
+	#	position = { x=735 y=392 }
+	#}
+	# Engineer technologies
+	positionType = {
+		name = "engineer_bridging_equipment_position"
+		position = { x=810 y=96 }
+	}
+	positionType = {
+		name = "engineer_assault_equipment_position"
+		position = { x=810 y=135 }
+	}
+	positionType = {
+		name = "engineer_brigade_activation_position"
+		position = { x=810 y=194 }
+	}
+	positionType = {
+		name = "armored_engineer_brigade_activation_position"
+		position = { x=810 y=253 }
+	}
+	# Deployment capability
+	positionType = {
+		name = "garrison_deployment_position"
+		position = { x=810 y=324 }
+	}
+	# Additional Infantry Technologies
+	positionType = {
+		name = "Vehicle_reliability_position"
+		position = { x=320 y=455 }
+	}
+	positionType = {
+		name = "Support_battalions_motorization_position"
+		position = { x=320 y=495 }
+	}
+	positionType = {
+		name = "intergrated_AFV_battalions_position"
+		position = { x=320 y=535 }
+	}
+	positionType = {
+		name = "body_armour_position"
+		position = { x=530 y=455 }
+	}
+	positionType = {
+		name = "camo_designs_position"
+		position = { x=530 y=495 }
+	}
+	positionType = {
+		name = "improved_police_brigade_position"
+		position = { x=530 y=535 }
+	}
+	positionType = {
+		name = "defense_work_designs_position"
+		position = { x=740 y=455 }
+	}
+	positionType = {
+		name = "officer_recruitment_program_position"
+		position = { x=740 y=495 }
+	}
+	positionType = {
+		name = "emergency_recruitment_legislation_position"
+		position = { x=740 y=535 }
+	}
+
+# Artillery Tech Tree
+	# Artillery technologies
+	positionType = {
+		name = "range_finding_position"
+		position = { x=310 y=90 }
+	}
+	positionType = {
+		name = "art_barrel_ammo_position"
+		position = { x=520 y=90 }
+	}
+	positionType = {
+		name = "gun_carriage_position"
+		position = { x=520 y=130 }
+	}
+	positionType = {
+		name = "Heavy_artillery_emplacement_position"
+		position = { x=310 y=130 }
+	}
+	positionType = {
+		name = "light_artillery_transport_position"
+		position = { x=310 y=170 }
+	}
+	positionType = {
+		name = "heavy_artillery_transport_position"
+		position = { x=520 y=170 }
+	}
+	# Rocket artillery technologies
+	positionType = {
+		name = "rocket_art_position"
+		position = { x=810 y=89 }
+	}
+	positionType = {
+		name = "rocket_art_ammo_position"
+		position = { x=820 y=139 }
+	}
+	# Advanced artillery technologies
+	positionType = {
+		name = "Artillery_fire_control_technics_dev_position"
+		position = { x=310 y=239 }
+	}
+	positionType = {
+		name = "tremendous_firepower_dev_position"
+		position = { x=520 y=239 }
+	}
+	# AA / AT technologies
+	positionType = {
+		name = "aa_ammo_position"
+		position = { x=310 y=300 }
+	}
+	positionType = {
+		name = "AFV_AA_defense_position"
+		position = { x=310 y=340 }
+	}
+	positionType = {
+		name = "proximity_fuze_position"
+		position = { x=520 y=300 }
+	}
+	positionType = {
+		name = "heavy_aa_guns_position"
+		position = { x=520 y=340 }
+	}
+	positionType = {
+		name = "air_defense_network_position"
+		position = { x=415 y=379 }
+	}
+	# Spec. Artillery units
+	positionType = {
+		name = "artillery_activation_position"
+		position = { x=810 y=210 }
+	}
+	positionType = {
+		name = "heavy_artillery_activation_position"
+		position = { x=810 y=250 }
+	}
+	positionType = {
+		name = "Artillery_motorization_position"
+		position = { x=810 y=290 }
+	}
+	positionType = {
+		name = "sp_artillery_brigade_design_position"
+		position = { x=810 y=330 }
+	}
+	positionType = {
+		name = "sp_rct_art_brigade_design_position"
+		position = { x=810 y=370 }
+	}
+	positionType = {
+		name = "sp_anti_air_design_position"
+		position = { x=810 y=410 }
+	}
+	positionType = {
+		name = "airborne_artillery_brigade_activation_position"
+		position = { x=810 y=450 }
+	}
+	positionType = {
+		name = "pack_artillery_brigade_activation_position"
+		position = { x=810 y=490 }
+	}
+
+# Armour Tech Tree
+	# Chassis
+	positionType = {
+		name = "tank_chassis_design_position"
+		position = { x=302 y=124 }
+	}
+	positionType = {
+		name = "advanced_tank_chassis_design_position"
+		position = { x=323 y=167 }
+	}
+	# Engine technologies
+	positionType = {
+		name = "gasoline_engine_design_position"
+		position = { x=457 y=263 }
+	}
+	positionType = {
+		name = "diesel_engine_design_position"
+		position = { x=707 y=263 }
+	}
+
+	positionType = {
+		name = "light_armor_recon_activation_position"
+		position = { x=781 y=124 }
+	}
+
+	# Infantry support (I COL)
+	positionType = {
+		name = "infantry_tank_design_position"
+		position = { x=332 y=335 }
+	}
+	positionType = {
+		name = "assault_gun_brigade_activation_position"
+		position = { x=332 y=395 }
+	}
+	positionType = {
+		name = "heavy_assault_gun_brigade_activation_position"
+		position = { x=332 y=455 }
+	}
+	positionType = {
+		name = "amph_armour_brigade_activation_position"
+		position = { x=332 y=515 }
+	}
+	# Armour design technologies (II COL)
+	positionType = {
+		name = "light_armor_brigade_design_position"
+		position = { x=582 y=335 }
+	}
+	positionType = {
+		name = "armor_brigade_design_position"
+		position = { x=582 y=395 }
+	}
+	positionType = {
+		name = "heavy_armor_brigade_design_position"
+		position = { x=582 y=455 }
+	}
+	positionType = {
+		name = "super_heavy_tank_design_position"
+		position = { x=582 y=515 }
+	}
+	# Tank Destroyer technologies (III COL)
+	positionType = {
+		name = "tank_destroyer_brigade_activation_position"
+		position = { x=832 y=335 }
+	}
+	positionType = {
+		name = "medium_tank_destroyer_brigade_activation_position"
+		position = { x=832 y=395 }
+	}
+	positionType = {
+		name = "heavy_tank_destroyer_brigade_activation_position"
+		position = { x=832 y=455 }
+	}
+	positionType = {
+		name = "armored_car_design_position"
+		position = { x=832 y=515 }
+	}
+
+# Armour II Tech Tree
+	# Armour-plating technologies
+	positionType = {
+		name = "riveted_armour_position"
+		position = { x=650 y=89 }
+	}
+	positionType = {
+		name = "armor_thickness_position"
+		position = { x=857 y=89 }
+	}
+	positionType = {
+		name = "armor_alloy_position"
+		position = { x=857 y=126 }
+	}
+	positionType = {
+		name = "welded_armour_position"
+		position = { x=650 y=126 }
+	}
+	positionType = {
+		name = "cast_armour_position"
+		position = { x=650 y=163 }
+	}
+	positionType = {
+		name = "spaced_armour_position"
+		position = { x=857 y=163 }
+	}
+	positionType = {
+		name = "armor_sloped_design_position"
+		position = { x=857 y=200 }
+	}
+	positionType = {
+		name = "interlocked_armour_position"
+		position = { x=650 y=200 }
+	}
+		positionType = {
+		name = "armor_plate_design_position"
+		position = { x=650 y=237 }
+	}
+	positionType = {
+		name = "improvised_armour_position"
+		position = { x=857 y=237 }
+	}
+	#Additional armor technologies
+	positionType = {
+		name = "tank_optics_position"
+		position = { x=300 y=89 }
+	}
+	positionType = {
+		name = "turrent_size_position"
+		position = { x=300 y=126 }
+	}
+	positionType = {
+		name = "wet_ammo_stowage_position"
+		position = { x=300 y=163 }
+	}
+	positionType = {
+		name = "anti_personel_position"
+		position = { x=300 y=200 }
+	}
+	positionType = {
+		name = "casemate_vehicles_position"
+		position = { x=300 y=270 }
+	}
+	positionType = {
+		name = "turreted_vehicles_position"
+		position = { x=300 y=307 }
+	}
+	positionType = {
+		name = "main_battle_tank_doctrinal_concept_position"
+		position = { x=322 y=420 }
+	}
+	positionType = {
+		name = "main_battle_tank_technical_concept_position"
+		position = { x=322 y=457 }
+	}
+	positionType = {
+		name = "main_battle_tank_prototype_position"
+		position = { x=572 y=437 }
+	}
+	positionType = {
+		name = "main_battle_tank_position"
+		position = { x=822 y=437 }
+	}
+
+# Anti Tank
+	positionType = {
+		name = "small_calibre_gun_design_position"
+		position = { x=305 y=145 }
+	}
+	positionType = {
+		name = "medium_velocity_gun_position"
+		position = { x=305 y=200}
+	}
+	positionType = {
+		name = "high_velocity_gun_position"
+		position = { x=305 y=255}
+	}
+		positionType = {
+		name = "APC_ammo_position"
+		position = { x=525 y=200 }
+	}
+	positionType = {
+		name = "basic_at_ammo_position"
+		position = { x=525 y=145 }
+	}
+	positionType = {
+		name = "heat_ammo_position"
+		position = { x=745 y=200 }
+	}
+	positionType = {
+		name = "APCBC_ammo_position"
+		position = { x=525 y=255 }
+	}
+	positionType = {
+		name = "apds_ammo_position"
+		position = { x=525 y=310 }
+	}
+	positionType = {
+		name = "artillery_support_gun_design_position"
+		position = { x=305 y=90 }
+	}
+	positionType = {
+		name = "high_density_alloys_position"
+		position = { x=305 y=480 }
+	}
+	positionType = {
+		name = "munroes_effect_position"
+		position = { x=305 y=440 }
+	}
+	positionType = {
+		name = "AA_AT_Rotation_position"
+		position = { x=305 y=520 }
+	}
+
+# Special Forces Tech Tree
+	# Spec. land units
+	positionType = {
+		name = "special_forces_upgrade_position"
+		position = { x=320 y=95 }
+	}
+	positionType = {
+		name = "marine_infantry_position"
+		position = { x=320 y=175 }
+	}
+	positionType = {
+		name = "paratrooper_infantry_position"
+		position = { x=320 y=215 }
+	}
+	positionType = {
+		name = "airlanding_infantry_brigade_activation_position"
+		position = { x=320 y=255 }
+	}
+	positionType = {
+		name = "ski_brigade_activation_position"
+		position = { x=320 y=295 }
+	}
+	#Elite units
+	positionType = {
+		name = "commando_brigade_activation_position"
+		position = { x=560 y=95 }
+	}
+	positionType = {
+		name = "air_commando_brigade_activation_position"
+		position = { x=560 y=135 }
+	}
+	# Equipment research
+	# land
+	positionType = {
+		name = "desert_warfare_equipment_position"
+		position = { x=320 y=380 }
+	}
+	positionType = {
+		name = "jungle_warfare_equipment_position"
+		position = { x=320 y=420 }
+	}
+	positionType = {
+		name = "mountain_warfare_equipment_position"
+		position = { x=320 y=460 }
+	}
+	positionType = {
+		name = "artic_warfare_equipment_position"
+		position = { x=320 y=500 }
+	}
+	# Naval
+	positionType = {
+		name = "amphibious_warfare_equipment_position"
+		position = { x=530 y=380 }
+	}
+	positionType = {
+		name = "midget_submarine_activation_position"
+		position = { x=530 y=420 }
+	}
+	# Air
+	positionType = {
+		name = "airborne_warfare_equipment_position"
+		position = { x=530 y=500 }
+	}
+	# Tactics
+	positionType = {
+		name = "Tenacious_defense_position"
+		position = { x=800 y=95 }
+	}
+	positionType = {
+		name = "machine_gun_doctrine_position"
+		position = { x=800 y=130 }
+	}
+	positionType = {
+		name = "urban_Fighting_Equipment_and_Training_position"
+		position = { x=800 y=165 }
+	}
+	positionType = {
+		name = "asymmetric_warfare_dev_position"
+		position = { x=800 y=200 }
+	}
+	positionType = {
+		name = "amphibious_invasion_focus_position"
+		position = { x=800 y=235 }
+	}
+	positionType = {
+		name = "extreme_terrain_combat_tactics_position"
+		position = { x=800 y=270 }
+	}
+	positionType = {
+		name = "airbourne_warfare_research_position"
+		position = { x=800 y=305 }
+	}
+
+# Division Strength increase
+	# Regular Army
+	positionType = {
+		name = "infantry_increase_position"
+		position = { x=316 y=108 }
+	}
+	positionType = {
+		name = "airborne_increase_position"
+		position = { x=316 y=148 }
+	}
+	positionType = {
+		name = "marine_increase_position"
+		position = { x=316 y=188 }
+	}
+	positionType = {
+		name = "mountain_increase_position"
+		position = { x=316 y=228 }
+	}
+	positionType = {
+		name = "mobile_increase_position"
+		position = { x=316 y=268 }
+	}
+	positionType = {
+		name = "armor_increase_position"
+		position = { x=316 y=308 }
+	}
+	positionType = {
+		name = "recon_increase_position"
+		position = { x=316 y=348 }
+	}
+	positionType = {
+		name = "artillery_increase_position"
+		position = { x=316 y=388 }
+	}
+	positionType = {
+		name = "armorsupport_increase_position"
+		position = { x=316 y=428 }
+	}
+	positionType = {
+		name = "aa_at_increase_position"
+		position = { x=316 y=468 }
+	}
+	positionType = {
+		name = "engineers_increase_position"
+		position = { x=316 y=508 }
+	}
+	# SS
+	positionType = {
+		name = "SS_guards_infantry_increase_position"
+		position = { x=550 y=108 }
+	}
+	positionType = {
+		name = "SS_guards_airborne_increase_position"
+		position = { x=550 y=148 }
+	}
+	positionType = {
+		name = "SS_guards_mountain_increase_position"
+		position = { x=550 y=188 }
+	}
+	positionType = {
+		name = "SS_guards_mobile_increase_position"
+		position = { x=550 y=228 }
+	}
+	positionType = {
+		name = "SS_guards_armor_increase_position"
+		position = { x=550 y=268 }
+	}
+	positionType = {
+		name = "SS_guards_recon_increase_position"
+		position = { x=550 y=308 }
+	}
+	positionType = {
+		name = "SS_guards_artillery_increase_position"
+		position = { x=550 y=348 }
+	}
+	positionType = {
+		name = "SS_guards_armorsupport_increase_position"
+		position = { x=550 y=388 }
+	}
+	positionType = {
+		name = "SS_guards_aa_at_increase_position"
+		position = { x=550 y=428 }
+	}
+	positionType = {
+		name = "SS_guards_engineers_increase_position"
+		position = { x=550 y=468 }
+	}
+# Division Strength decrease
+	# Regular Army
+	positionType = {
+		name = "infantry_decrease_position"
+		position = { x=316 y=108 }
+	}
+	positionType = {
+		name = "airborne_decrease_position"
+		position = { x=316 y=148 }
+	}
+	positionType = {
+		name = "marine_decrease_position"
+		position = { x=316 y=188 }
+	}
+	positionType = {
+		name = "mountain_decrease_position"
+		position = { x=316 y=228 }
+	}
+	positionType = {
+		name = "mobile_decrease_position"
+		position = { x=316 y=268 }
+	}
+	positionType = {
+		name = "armor_decrease_position"
+		position = { x=316 y=308 }
+	}
+	positionType = {
+		name = "recon_decrease_position"
+		position = { x=316 y=348 }
+	}
+	positionType = {
+		name = "artillery_decrease_position"
+		position = { x=316 y=388 }
+	}
+	positionType = {
+		name = "armorsupport_decrease_position"
+		position = { x=316 y=428 }
+	}
+	positionType = {
+		name = "aa_at_decrease_position"
+		position = { x=316 y=468 }
+	}
+	positionType = {
+		name = "engineers_decrease_position"
+		position = { x=316 y=508 }
+	}
+	# SS
+	positionType = {
+		name = "SS_guards_infantry_decrease_position"
+		position = { x=550 y=108 }
+	}
+	positionType = {
+		name = "SS_guards_airborne_decrease_position"
+		position = { x=550 y=148 }
+	}
+	positionType = {
+		name = "SS_guards_mountain_decrease_position"
+		position = { x=550 y=188 }
+	}
+	positionType = {
+		name = "SS_guards_mobile_decrease_position"
+		position = { x=550 y=228 }
+	}
+	positionType = {
+		name = "SS_guards_armor_decrease_position"
+		position = { x=550 y=268 }
+	}
+	positionType = {
+		name = "SS_guards_recon_decrease_position"
+		position = { x=550 y=308 }
+	}
+	positionType = {
+		name = "SS_guards_artillery_decrease_position"
+		position = { x=550 y=348 }
+	}
+	positionType = {
+		name = "SS_guards_armorsupport_decrease_position"
+		position = { x=550 y=388 }
+	}
+	positionType = {
+		name = "SS_guards_aa_at_decrease_position"
+		position = { x=550 y=428 }
+	}
+	positionType = {
+		name = "SS_guards_engineers_decrease_position"
+		position = { x=550 y=468 }
+	}
+
+# AIRFORCES
+# Prototypes Tech Tree
+	positionType = {
+		name = "basic_aircraft_design_position"
+		position = { x=310 y=80 }
+	}
+	positionType = {
+		name = "glider_activation_position"
+		position = { x=830 y=80 }
+	}
+	# Single engine aircraft
+	positionType = {
+		name = "single_engine_airframe_position"
+		position = { x=320 y=140 }
+	}
+	positionType = {
+		name = "small_fueltank_position"
+		position = { x=320 y=180 }
+	}
+	positionType = {
+		name = "single_engine_aircraft_armament_position"
+		position = { x=320 y=220 }
+	}
+	# Prototypes
+	positionType = {
+		name = "recon_aircraft_design_position"
+		position = { x=320 y=330 }
+	}
+	positionType = {
+		name = "single_engine_fighter_design_position"
+		position = { x=320 y=370 }
+	}
+	positionType = {
+		name = "cas_design_position"
+		position = { x=320 y=410 }
+	}
+	positionType = {
+		name = "multirole_fighter_design_position"
+		position = { x=320 y=450 }
+	}
+	positionType = {
+		name = "helicopters_position"
+		position = { x=320 y=490 }
+	}
+	positionType = {
+		name = "cag_design_position"
+		position = { x=320 y=530 }
+	}
+	# Twin engine aircraft
+	positionType = {
+		name = "twin_engine_airframe_position"
+		position = { x=575 y=140 }
+	}
+	positionType = {
+		name = "medium_fueltank_position"
+		position = { x=575 y=180 }
+	}
+	positionType = {
+		name = "twin_engine_aircraft_armament_position"
+		position = { x=575 y=220 }
+	}
+	# Engine
+	positionType = {
+		name = "aeroengine_position"
+		position = { x=575 y=267 }
+	}
+	# Prototypes
+	positionType = {
+		name = "light_bomber_design_position"
+		position = { x=575 y=330 }
+	}
+	positionType = {
+		name = "twin_engine_bomber_design_position"
+		position = { x=575 y=370 }
+	}
+	positionType = {
+		name = "twin_engine_transport_plane_design_position"
+		position = { x=575 y=410 }
+	}
+	positionType = {
+		name = "twin_engine_fighter_design_position"
+		position = { x=575 y=450 }
+	}
+	positionType = {
+		name = "naval_bomber_design_position"
+		position = { x=575 y=490 }
+	}
+	positionType = {
+		name = "Flying_boat_activation_position"
+		position = { x=575 y=530 }
+	}
+	# Four engine aircraft
+	positionType = {
+		name = "four_engine_airframe_position"
+		position = { x=830 y=140 }
+	}
+	positionType = {
+		name = "large_fueltank_position"
+		position = { x=830 y=180 }
+	}
+	positionType = {
+		name = "strategic_bomber_armament_position"
+		position = { x=830 y=220 }
+	}
+	# Prototypes
+	positionType = {
+		name = "four_engine_bomber_design_position"
+		position = { x=830 y=330 }
+	}
+	positionType = {
+		name = "four_engine_transport_plane_design_position"
+		position = { x=830 y=370 }
+	}
+	positionType = {
+		name = "air_refueling_plane_design_position"
+		position = { x=830 y=410 }
+	}
+
+# Armament Tech Tree
+	# Machinegun / Cannon
+	positionType = {
+		name = "basic_aircraft_machinegun_position"
+		position = { x=310 y=85 }
+	}
+	positionType = {
+		name = "sync_machinegun_position"
+		position = { x=340 y=144 }
+	}
+	positionType = {
+		name = "mg_focus_position"
+		position = { x=340 y=179 }
+	}
+	positionType = {
+		name = "wing_guns_position"
+		position = { x=340 y=214 }
+	}
+	positionType = {
+		name = "auto_cannons_position"
+		position = { x=340 y=249 }
+	}
+	positionType = {
+		name = "mg_cannon_combo_position"
+		position = { x=340 y=284 }
+	}
+	# Bomber crew layout, gunner positioning and gun strenght
+	positionType = {
+		name = "twin_engine_bomber_crew_layout_position"
+		position = { x=830 y=144 }
+	}
+	positionType = {
+		name = "twin_engine_gunner_pos_position"
+		position = { x=830 y=179 }
+	}
+	positionType = {
+		name = "twin_engine_gun_strength_position"
+		position = { x=830 y=214 }
+	}
+	positionType = {
+		name = "four_engine_bomber_crew_layout_position"
+		position = { x=830 y=275 }
+	}
+	positionType = {
+		name = "four_engine_gunner_pos_position"
+		position = { x=830 y=310 }
+	}
+	positionType = {
+		name = "four_engine_gunner_strength_position"
+		position = { x=830 y=345 }
+	}
+	# Gunturrets / ammocapacity
+	positionType = {
+		name = "gun_turrets_position"
+		position = { x=575 y=144 }
+	}
+	positionType = {
+		name = "ammo_capacity_position"
+		position = { x=575 y=194 }
+	}
+	# Advanced Aircraft development
+	positionType = {
+		name = "advanced_aircraft_development_position"
+		position = { x=310 y=347 }
+	}
+	positionType = {
+		name = "climb_rate_focus_position"
+		position = { x=310 y=410 }
+	}
+	positionType = {
+		name = "single_engine_man_focus_position"
+		position = { x=310 y=445 }
+	}
+
+# Payload Tech Tree
+	# Conventional bombs
+	positionType = {
+		name = "basic_bomb_position"
+		position = { x=310 y=90 }
+	}
+	positionType = {
+		name = "small_bomb_position" # 250kg
+		position = { x=310 y=130 }
+	}
+	positionType = {
+		name = "medium_bomb_position" # 500kg
+		position = { x=510 y=90 }
+	}
+	positionType = {
+		name = "large_bomb_position" # 1000kg
+		position = { x=510 y=130 }
+	}
+	# Special bombs
+	positionType = {
+		name = "incendiary_bomb_position"
+		position = { x=310 y=190 }
+	}
+	positionType = {
+		name = "aerial_mines_position"
+		position = { x=310 y=230 }
+	}
+	positionType = {
+		name = "cluster_bomb_position"
+		position = { x=310 y=270 }
+	}
+	positionType = {
+		name = "dam_bust_bomb_position"
+		position = { x=510 y=190 }
+	}
+	positionType = {
+		name = "tallboy_bomb_position"
+		position = { x=510 y=230 }
+	}
+	positionType = {
+		name = "grandslam_bomb_position"
+		position = { x=510 y=270 }
+	}
+	positionType = {
+		name = "bunker_bomb_position"
+		position = { x=410 y=310 }
+	}
+	# Air to ground ordnance
+	positionType = {
+		name = "at_ordnance_position"
+		position = { x=820 y=212 }
+	}
+	positionType = {
+		name = "AA_ordnance_position"
+		position = { x=820 y=252 }
+	}
+	positionType = {
+		name = "Rocket_ordnance_position"
+		position = { x=820 y=292 }
+	}
+	# Bombbay technologies
+	positionType = {
+		name = "two_engine_bombbay_position"
+		position = { x=820 y=90 }
+	}
+	positionType = {
+		name = "four_engine_bombbay_position"
+		position = { x=820 y=151 }
+	}
+	# Torpedo development
+	positionType = {
+		name = "air_launched_torpedoes_position"
+		position = { x=310 y=372 }
+	}
+	positionType = {
+		name = "cargo_hold_position"
+		position = { x=523 y=372 }
+	}
+
+# Naval Air Tech Tree
+	positionType = {
+		name = "naval_combat_development_position"
+		position = { x=580 y=215 }
+	}
+	positionType = {
+		name = "naval_patrol_development_position"
+		position = { x=580 y=276 }
+	}
+
+# Aircraft Systems Tech Tree
+	# Basic aircraft technologies
+	positionType = {
+		name = "basic_single_engine_airframe_position"
+		position = { x=310 y=90 }
+	}
+	positionType = {
+		name = "basic_twin_engine_airframe_position"
+		position = { x=310 y=130 }
+	}
+	positionType = {
+		name = "basic_four_engine_airframe_position"
+		position = { x=310 y=170 }
+	}
+	positionType = {
+		name = "basic_small_fueltank_position"
+		position = { x=530 y=90 }
+	}
+	positionType = {
+		name = "basic_medium_fueltank_position"
+		position = { x=530 y=130 }
+	}
+	positionType = {
+		name = "basic_aeroengine_position"
+		position = { x=530 y=170 }
+	}
+	# Aerodynamics
+	positionType = {
+		name = "aerodynamics_position"
+		position = { x=420 y=230 }
+	}
+	positionType = {
+		name = "aerodyn_fuselage_position"
+		position = { x=310 y=270 }
+	}
+	positionType = {
+		name = "aerodyn_wings_position"
+		position = { x=530 y=270 }
+	}
+	# Adv Airframe technologies
+	positionType = {
+		name = "retractable_undercarriage_position"
+		position = { x=820 y=90 }
+	}
+	positionType = {
+		name = "cockpit_armour_position"
+		position = { x=820 y=130 }
+	}
+	positionType = {
+		name = "drop_shaped_cockpit_position"
+		position = { x=820 y=170 }
+	}
+	# Adv fueltank technologies
+	positionType = {
+		name = "self_sealing_fueltanks_position"
+		position = { x=820 y=230 }
+	}
+	positionType = {
+		name = "drop_tanks_position"
+		position = { x=820 y=270 }
+	}
+	positionType = {
+		name = "in_air_refueling_position"
+		position = { x=820 y=310 }
+	}
+	# Adv Engine technologies
+	positionType = {
+		name = "contr_pitch_prop_position"
+		position = { x=820 y=370 }
+	}
+	positionType = {
+		name = "engine_boost_position"
+		position = { x=820 y=410 }
+	}
+	positionType = {
+		name = "air_cooling_sys_position"
+		position = { x=820 y=450 }
+	}
+	positionType = {
+		name = "tailhook_position"
+		position = { x=310 y=340 }
+	}
+	positionType = {
+		name = "folding_wings_position"
+		position = { x=530 y=340 }
+	}
+	positionType = {
+		name = "light_weight_construction_position"
+		position = { x=310 y=403 }
+	}
+	positionType = {
+		name = "heavy_planes_construction_position"
+		position = { x=310 y=443 }
+	}
+
+# Avionics Tech Tree
+	positionType = {
+		name = "small_airsearch_radar_position"
+		position = { x=310 y=90 }
+	}
+	positionType = {
+		name = "medium_airsearch_radar_position"
+		position = { x=560 y=90 }
+	}
+	positionType = {
+		name = "large_airsearch_radar_position"
+		position = { x=820 y=90 }
+	}
+	positionType = {
+		name = "small_navagation_radar_position"
+		position = { x=310 y=140 }
+	}
+	positionType = {
+		name = "medium_navagation_radar_position"
+		position = { x=560 y=140 }
+	}
+	positionType = {
+		name = "large_navagation_radar_position"
+		position = { x=820 y=140 }
+	}
+	positionType = {
+		name = "iff_transponder_position"
+		position = { x=310 y=200 }
+	}
+	positionType = {
+		name = "night_equipment_position"
+		position = { x=310 y=260 }
+	}
+	# Gunsights
+	positionType = {
+		name = "reflector_sight_position"
+		position = { x=560 y=200 }
+	}
+	positionType = {
+		name = "gyro_sight_position"
+		position = { x=560 y=235 }
+	}
+	positionType = {
+		name = "adv_gyroscopic_sight_position"
+		position = { x=560 y=270 }
+	}
+	positionType = {
+		name = "headsup_display_position"
+		position = { x=560 y=305 }
+	}
+	# Bomber sight
+	positionType = {
+		name = "bombing_sight_position"
+		position = { x=820 y=200 }
+	}
+
+# Jet Tech Tree
+	positionType = {
+		name = "jet_fighters_activation_position"
+		position = { x=310 y=90 }
+	}
+	positionType = {
+		name = "jet_bombers_activation_position"
+		position = { x=310 y=150 }
+	}
+	positionType = {
+		name = "jet_engine_position"
+		position = { x=560 y=90 }
+	}
+	positionType = {
+		name = "jet_engine_large_position"
+		position = { x=560 y=130 }
+	}
+	positionType = {
+		name = "engine_afterburner_position"
+		position = { x=820 y=90 }
+	}
+	positionType = {
+		name = "jet_aerodynamics_position"
+		position = { x=310 y=230 }
+	}
+	positionType = {
+		name = "jet_airframe_speed_position"
+		position = { x=560 y=210 }
+	}
+	positionType = {
+		name = "jet_airframe_lift_position"
+		position = { x=560 y=250 }
+	}
+	positionType = {
+		name = "avionics_position"
+		position = { x=820 y=210 }
+	}
+	positionType = {
+		name = "pressurized_cockpit_position"
+		position = { x=310 y=310 }
+	}
+	positionType = {
+		name = "ejection_seat_position"
+		position = { x=310 y=345 }
+	}
+	positionType = {
+		name = "pressure_suits_position"
+		position = { x=310 y=380 }
+	}
+	positionType = {
+		name = "subsonic_dev_position"
+		position = { x=560 y=310 }
+	}
+	positionType = {
+		name = "transonic_dev_position"
+		position = { x=560 y=350 }
+	}
+	positionType = {
+		name = "supersonic_dev_position"
+		position = { x=820 y=310 }
+	}
+	positionType = {
+		name = "hypersonic_dev_position"
+		position = { x=820 y=350 }
+	}
+
+# Submarine Tech Tree
+	# Submarine technologies
+	positionType = {
+		name = "submarine_technology_position"
+		position = { x=310 y=89 }
+	}
+	positionType = {
+		name = "coastal_submarine_class_position"
+		position = { x=310 y=149 }
+	}
+	positionType = {
+		name = "submarine_class_position"
+		position = { x=310 y=189 }
+	}
+	positionType = {
+		name = "long_range_submarine_class_position"
+		position = { x=310 y=229 }
+	}
+	positionType = {
+		name = "electro_submarine_class_position"
+		position = { x=310 y=269 }
+	}
+	positionType = {
+		name = "nuclear_submarine_design_position"
+		position = { x=310 y=309 }
+	}
+	positionType = {
+		name = "submarine_engine_position"
+		position = { x=320 y=415 }
+	}
+	positionType = {
+		name = "submarine_hull_position"
+		position = { x=320 y=450 }
+	}
+	positionType = {
+		name = "submarine_crew_berthing_position"
+		position = { x=320 y=485 }
+	}
+	positionType = {
+		name = "submarine_battery_position"
+		position = { x=320 y=520 }
+	}
+	positionType = {
+		name = "submarine_periscope_position"
+		position = { x=560 y=415 }
+	}
+	positionType = {
+		name = "submarine_torpedo_tubes_position"
+		position = { x=560 y=450 }
+	}
+	positionType = {
+		name = "submarine_sonar_position"
+		position = { x=560 y=485 }
+	}
+	positionType = {
+		name = "submarine_antiaircraft_position"
+		position = { x=560 y=520 }
+	}
+	# Advanced submarine technologies
+	positionType = {
+		name = "submarine_large_battery_capacity_position"
+		position = { x=560 y=89 }
+	}
+	positionType = {
+		name = "submarine_torpedo_auto_loading_system_position"
+		position = { x=560 y=124 }
+	}
+	positionType = {
+		name = "submarine_thick_pressure_hull_position"
+		position = { x=560 y=159 }
+	}
+	positionType = {
+		name = "submarine_snorkel_position"
+		position = { x=560 y=194 }
+	}
+	positionType = {
+		name = "submarine_silent_running_drive_position"
+		position = { x=560 y=229 }
+	}
+	positionType = {
+		name = "submarine_air_conditioning_position"
+		position = { x=560 y=264 }
+	}
+	positionType = {
+		name = "submarine_electroboat_position"
+		position = { x=560 y=299 }
+	}
+	positionType = {
+		name = "streamlined_hull_position"
+		position = { x=560 y=334 }
+	}
+	positionType = {
+		name = "air_independent_propulsion_position"
+		position = { x=560 y=369 }
+	}
+
+	# Torpedo technologies
+	positionType = {
+		name = "torpedo_upgrade_position"
+		position = { x=820 y=89 }
+	}
+	positionType = {
+		name = "submarine_torpedo_position"
+		position = { x=830 y=134 }
+	}
+	positionType = {
+		name = "torpedo_warhead_position"
+		position = { x=840 y=180 }
+	}
+	positionType = {
+		name = "torpedo_targeting_position"
+		position = { x=840 y=215 }
+	}
+	positionType = {
+		name = "torpedo_propulsion_position"
+		position = { x=840 y=250 }
+	}
+	positionType = {
+		name = "electric_powered_torpedo_position"
+		position = { x=840 y=295 }
+	}
+	# Sonar technology
+	positionType = {
+		name = "submarine_radar_position"
+		position = { x=820 y=356 }
+	}
+	# Support submarine
+	positionType = {
+		name = "milch_submarine_position"
+		position = { x=820 y=418 }
+	}
+	#Fire/Damage control
+	positionType = {
+		name = "submarine_fire_control_position"
+		position = { x=820 y=480 }
+	}
+	positionType = {
+		name = "submarine_damage_control_position"
+		position = { x=820 y=515 }
+	}
+
+# Escorts Tech Tree
+	# Destroyer technologies
+	positionType = {
+		name = "destroyer_technology_position"
+		position = { x=310 y=87 }
+	}
+	positionType = {
+		name = "destroyer_class_position"
+		position = { x=310 y=145 }
+	}
+	positionType = {
+		name = "frigate_class_position"
+		position = { x=310 y=185 }
+	}
+	positionType = {
+		name = "torpedo_boat_class_position"
+		position = { x=310 y=225 }
+	}
+	positionType = {
+		name = "motor_torpedo_boat_class_position"
+		position = { x=310 y=265 }
+	}
+	positionType = {
+		name = "light_naval_guns_position"
+		position = { x=320 y=400 }
+	}
+	positionType = {
+		name = "heavy_antiaircraft_light_ships_position"
+		position = { x=520 y=435 }
+	}
+	positionType = {
+		name = "light_antiaircraft_light_ships_position"
+		position = { x=320 y=435 }
+	}
+	positionType = {
+		name = "light_warship_engine_position"
+		position = { x=320 y=470 }
+	}
+	positionType = {
+		name = "light_warship_screws_rudder_optimisation_position"
+		position = { x=320 y=505 }
+	}
+	# Frigate technologies
+	positionType = {
+		name = "frigate_technology_position"
+		position = { x=410 y=550 }
+	}
+	# ASW technologies
+	positionType = {
+		name = "hdfd_radio_dev_position"
+		position = { x=560 y=89 }
+	}
+	positionType = {
+		name = "depth_charge_position"
+		position = { x=810 y=89 }
+	}
+	positionType = {
+		name = "small_warship_surface_radar_position"
+		position = { x=560 y=129 }
+	}
+	positionType = {
+		name = "small_warship_airsearch_radar_position"
+		position = { x=560 y=169 }
+	}
+	positionType = {
+		name = "smallwarship_asw_position"
+		position = { x=810 y=129 }
+	}
+	positionType = {
+		name = "hydrophone_dev_position"
+		position = { x=810 y=169 }
+	}
+	positionType = {
+		name = "asw_counter_measures_position"
+		position = { x=685 y=209 }
+	}
+	# FCC/Damage control
+	positionType = {
+		name = "smallwarship_fire_control_computer_position"
+		position = { x=810 y=277 }
+	}
+	positionType = {
+		name = "smallwarship_AAA_control_computer_position"
+		position = { x=810 y=317 }
+	}
+	positionType = {
+		name = "smallwarship_damage_control_position"
+		position = { x=810 y=357 }
+	}
+
+# Transports Tech Tree
+	# Transport Ship technologies
+	positionType = {
+		name = "transport_ship_activation_position"
+		position = { x=570 y=89 }
+	}
+	positionType = {
+		name = "transport_ship_hull_position"
+		position = { x=320 y=130 }
+	}
+	positionType = {
+		name = "transport_ship_engine_position"
+		position = { x=320 y=171 }
+	}
+
+	# Landing Craft/Assault Ship technologies
+	positionType = {
+		name = "amphibious_invasion_craft_position"
+		position = { x=570 y=230 }
+	}
+	positionType = {
+		name = "LSI_position"
+		position = { x=320 y=270 }
+	}
+	positionType = {
+		name = "LCT_position"
+		position = { x=570 y=270 }
+	}
+	positionType = {
+		name = "LST_position"
+		position = { x=820 y=270 }
+	}
+	positionType = {
+		name = "LCTR_position"
+		position = { x=570 y=310 }
+	}
+	positionType = {
+		name = "amphibious_invasion_tactics_position"
+		position = { x=320 y=375 }
+	}
+	positionType = {
+		name = "davit_cargo_net_deployment_position"
+		position = { x=320 y=415 }
+	}
+	positionType = {
+		name = "direct_beaching_position"
+		position = { x=320 y=455 }
+	}
+	positionType = {
+		name = "piggyback_method_position"
+		position = { x=320 y=495 }
+	}
+	positionType = {
+		name = "amphibious_bow_ramps_position"
+		position = { x=570 y=375 }
+	}
+	positionType = {
+		name = "amphibious_twin_engines_position"
+		position = { x=570 y=415 }
+	}
+	positionType = {
+		name = "amphibious_structural_improvements_position"
+		position = { x=775 y=375 }
+	}
+	positionType = {
+		name = "amphibious_auxiliary_fuel_tanks_position"
+		position = { x=775 y=415 }
+	}
+	positionType = {
+		name = "amphibious_armor_plating_position"
+		position = { x=570 y=455 }
+	}
+	positionType = {
+		name = "amphibious_ship_defenses_position"
+		position = { x=775 y=455 }
+	}
+
+# Cruiser Tech Tree
+	# Light cruiser technologies
+	positionType = {
+		name = "lightcruiser_technology_position"
+		position = { x=310 y =87 }
+	}
+	positionType = {
+		name = "lightcruiser_class_position"
+		position = { x=550 y =87 }
+	}
+	# AA cuiser technologies
+	positionType = {
+		name = "lightcruiser_engine_position"
+		position = { x=334 y=247 }
+	}
+	positionType = {
+		name = "lightcruiser_armour_position"
+		position = { x=334 y=287 }
+	}
+	# Heavy cruiser technologies
+	positionType = {
+		name = "heavycruiser_technology_position"
+		position = { x=310 y=130 }
+	}
+	positionType = {
+		name = "heavycruiser_class_position"
+		position = { x=550 y=130 }
+	}
+	positionType = {
+		name = "light_cruiser_naval_guns_position"
+		position = { x=310 y=225 }
+	}
+	positionType = {
+		name = "heavy_cruiser_naval_guns_position"
+		position = { x=310 y=260 }
+	}
+	positionType = {
+		name = "cruiser_naval_guns_AP_ammo_position"
+		position = { x=550 y=260 }
+	}
+	positionType = {
+		name = "cruiser_naval_guns_HE_ammo_position"
+		position = { x=550 y=225 }
+	}
+	positionType = {
+		name = "cruiser_naval_guns_autoloader_position"
+		position = { x=790 y=260 }
+	}
+	positionType = {
+		name = "cruiser_light_anti_air_artillery_position"
+		position = { x=310 y=190 }
+	}
+	positionType = {
+		name = "cruiser_medium_anti_air_artillery_position"
+		position = { x=550 y=190 }
+	}
+	positionType = {
+		name = "cruiser_anti_air_artillery_focus_position"
+		position = { x=790 y=225 }
+	}
+	positionType = {
+		name = "cruiser_heavy_anti_air_artillery_position"
+		position = { x=790 y=190 }
+	}
+	positionType = {
+		name = "cruiser_engine_and_boilers_position"
+		position = { x=310 y=325 }
+	}
+	positionType = {
+		name = "cruiser_screws_and_rudder_optimisation_position"
+		position = { x=550 y=325 }
+	}
+	positionType = {
+		name = "cruiser_hull_shape_optimisation_position"
+		position = { x=790 y=325 }
+	}
+	positionType = {
+		name = "lightcruiser_armour_thickness_position"
+		position = { x=310 y=390 }
+	}
+	positionType = {
+		name = "heavy_cruiser_armour_thickness_position"
+		position = { x=310 y=425 }
+	}
+	positionType = {
+		name = "cruiser_bulkheads_thickness_position"
+		position = { x=790 y=390 }
+	}
+	positionType = {
+		name = "cruiser_horizontal_protection_layout_position"
+		position = { x=550 y=390 }
+	}
+	positionType = {
+		name = "cruiser_vertical_protection_layout_position"
+		position = { x=550 y=425 }
+	}
+	positionType = {
+		name = "cruiser_damage_control_position"
+		position = { x=790 y=425 }
+	}
+	# AA cuiser technologies
+	positionType = {
+		name = "anti_air_cruiser_activation_position"
+		position = { x=790 y=87 }
+	}
+	# FCC/Damage Control Systems
+	positionType = {
+		name = "cruiser_fire_control_computer_position"
+		position = { x=310 y=489 }
+	}
+	positionType = {
+		name = "cruiser_AAA_control_computer_position"
+		position = { x=550 y=489 }
+	}
+	# AAA technologies
+	positionType = {
+		name = "mediumwarship_surface_radar_position"
+		position = { x=310 y=524 }
+	}
+	positionType = {
+		name = "mediumwarship_airsearch_radar_position"
+		position = { x=550 y=524 }
+	}
+
+# Capital Tech Tree
+	# Pocket battleship technology
+	positionType = {
+		name = "pocket_battleship_activation_position"
+		position = { x=828 y=90 }
+	}
+	# Battlecruiser technologies
+	positionType = {
+		name = "battlecruiser_technology_position"
+		position = { x=320 y=90 }
+	}
+	positionType = {
+		name = "battlecruiser_engine_position"
+		position = { x= 330 y=254 }
+	}
+	positionType = {
+		name = "battlecruiser_armour_position"
+		position = { x=330 y =290 }
+	}
+	# Battleship technologies
+	positionType = {
+		name = "battleship_technology_position"
+		position = { x=320 y=152 }
+	}
+	positionType = {
+		name = "battleship_engine_position"
+		position = { x=589 y=226 }
+	}
+	positionType = {
+		name = "battleship_armour_position"
+		position = { x=589 y=262 }
+	}
+	positionType = {
+		name = "fast_battleship_position"
+		position = { x=830 y =151 }
+	}
+	# Capital Ship Propulsion
+	positionType = {
+		name = "capital_ship_engine_position"
+		position = { x=320 y =90 }
+	}
+	positionType = {
+		name = "capital_ship_boilers_position"
+		position = { x=520 y =90 }
+	}
+	positionType = {
+		name = "capital_ship_turbines_position"
+		position = { x=720 y =90 }
+	}
+	positionType = {
+		name = "capital_ship_screws_optimisation_position"
+		position = { x=320 y =510 }
+	}
+	positionType = {
+		name = "capital_ship_hull_shape_optimisation_position"
+		position = { x=570 y =510 }
+	}
+	positionType = {
+		name = "capital_ship_rudder_optimisation_position"
+		position = { x=820 y =510 }
+	}
+	# Capital armament technologies
+	positionType = {
+		name = "battleship_class_position"
+		position = { x=579 y=152 }
+	}
+	positionType = {
+		name = "battlecruiser_class_position"
+		position = { x=579 y=90 }
+	}
+	positionType = {
+		name = "capitalship_armament_position"
+		position = { x=320 y=235 }
+	}
+	positionType = {
+		name = "capitalship_secondary_position"
+		position = { x=320 y=270 }
+	}
+	positionType = {
+		name = "capitalship_armament_AP_ammo_position"
+		position = { x=570 y=235 }
+	}
+	positionType = {
+		name = "capitalship_armament_HE_ammo_position"
+		position = { x=570 y=270 }
+	}
+	positionType = {
+		name = "capital_ship_light_anti_air_artillery_position"
+		position = { x=320 y=305 }
+	}
+	positionType = {
+		name = "capital_ship_medium_anti_air_artillery_position"
+		position = { x=570 y=305 }
+	}
+	positionType = {
+		name = "capital_ship_heavy_anti_air_artillery_position"
+		position = { x=820 y=305 }
+	}
+	positionType = {
+		name = "battlecruiser_armour_thickness_position"
+		position = { x=320 y=375 }
+	}
+	positionType = {
+		name = "battleship_armour_thickness_position"
+		position = { x=570 y=375 }
+	}
+	positionType = {
+		name = "super_heavy_battleship_armour_thickness_position"
+		position = { x=820 y=375 }
+	}
+	positionType = {
+		name = "capital_ship_vertical_protection_position"
+		position = { x=320 y=410 }
+	}
+	positionType = {
+		name = "capital_ship_horizontal_protection_position"
+		position = { x=570 y=410 }
+	}
+	positionType = {
+		name = "capital_ship_torpedo_protection_position"
+		position = { x=820 y=410 }
+	}
+	positionType = {
+		name = "capital_ship_bulkheads_thickness_position"
+		position = { x=320 y=445 }
+	}
+	# SH battleship technology
+	positionType = {
+		name = "super_heavy_battleship_technology_position"
+		position = { x=830 y=212 }
+	}
+	# Capitalship recon-plane technology
+	positionType = {
+		name = "floatplane_dev_scout_position"
+		position = { x=320 y=500 }
+	}
+	positionType = {
+		name = "floatplane_dev_torpedo_position"
+		position = { x=520 y=500 }
+	}
+	positionType = {
+		name = "floatplane_dev_fighter_position"
+		position = { x=720 y=500 }
+	}
+	positionType = {
+		name = "dual_purpose_guns_position"
+		position = { x=828 y=145 }
+	}
+	positionType = {
+		name = "proximity_fuze_ships_position"
+		position = { x=828 y=180 }
+	}
+	# Capitalship control system technologies
+	positionType = {
+		name = "largewarship_surface_radar_position"
+		position = { x=828 y=230 }
+	}
+	positionType = {
+		name = "largewarship_air_detection_radar_position"
+		position = { x=828 y=265 }
+	}
+	positionType = {
+		name = "fire_control_computer_position"
+		position = { x=828 y=300 }
+	}
+	positionType = {
+		name = "AAA_control_computer_position"
+		position = { x=828 y=335 }
+	}
+	positionType = {
+		name = "capitalship_damage_control_position"
+		position = { x=828 y=370 }
+	}
+	positionType = {
+		name = "Cemented_armor_position"
+		position = { x=320 y=155 }
+	}
+	positionType = {
+		name = "Special_treatment_steel_position"
+		position = { x=320 y= 195}
+	}
+	positionType = {
+		name = "Vickers_steel_position"
+		position = { x=520 y=155}
+	}
+
+# Turrets Layout #
+	positionType = {
+		name = "three_three_position"
+		position = { x=320 y=270}
+	}
+	positionType = {
+		name = "three_three_reverse_position"
+		position = { x=520 y=270}
+	}
+	positionType = {
+		name = "four_two_position"
+		position = { x=320 y=310}
+	}
+	positionType = {
+		name = "four_two_reverse_position"
+		position = { x=520 y=310}
+	}
+	positionType = {
+		name = "four_three_position"
+		position = { x=320 y=350}
+	}
+	positionType = {
+		name = "four_three_reverse_position"
+		position = { x=520 y=350}
+	}
+	positionType = {
+		name = "three_four_position"
+		position = { x=320 y=390}
+	}
+	positionType = {
+		name = "three_four_reverse_position"
+		position = { x=520 y=390}
+	}
+	positionType = {
+		name = "five_two_position"
+		position = { x=320 y=430}
+	}
+	positionType = {
+		name = "five_two_reverse_position"
+		position = { x=520 y=430}
+	}
+
+# Carrier Tech Tree
+	# Carrier technologies
+	positionType = {
+		name = "light_carrier_technology_position"
+		position = { x=570 y=90 }
+	}
+	positionType = {
+		name = "carrier_technology_position"
+		position = { x=320 y=90 }
+	}
+	positionType = {
+		name = "carrier_class_position"
+		position = { x=320 y=125 }
+	}
+	positionType = {
+		name = "carrier_light_anti_air_artillery_position"
+		position = { x=320 y=180 }
+	}
+	positionType = {
+		name = "carrier_medium_anti_air_artillery_position"
+		position = { x=570 y=180 }
+	}
+	positionType = {
+		name = "carrier_heavy_anti_air_artillery_position"
+		position = { x=820 y=180 }
+	}
+	positionType = {
+		name = "carrier_engine_position"
+		position = { x=320 y=316 }
+	}
+	positionType = {
+		name = "carrier_armour_thickness_position"
+		position = { x=320 y=235 }
+	}
+	positionType = {
+		name = "light_carrier_armour_thickness_position"
+		position = { x=570 y=235 }
+	}
+	positionType = {
+		name = "carrier_vertical_protection_position"
+		position = { x=320 y=270 }
+	}
+	positionType = {
+		name = "carrier_horizontal_protection_position"
+		position = { x=320 y=305 }
+	}
+	positionType = {
+		name = "carrier_torpedo_protection_position"
+		position = { x=570 y=270 }
+	}
+	positionType = {
+		name = "carrier_bulkheads_thickness_position"
+		position = { x=570 y=305 }
+	}
+	positionType = {
+		name = "carrier_hanger_position"
+		position = { x=320 y=415 }
+	}
+	positionType = {
+		name = "open_hangar_position"
+		position = { x=320 y=450 }
+	}
+	positionType = {
+		name = "closed_hangar_position"
+		position = { x=320 y=485 }
+	}
+	positionType = {
+		name = "double_hangar_position"
+		position = { x=570 y=485 }
+	}
+	positionType = {
+		name = "carrier_safety_procedures_position"
+		position = { x=570 y=450 }
+	}
+	positionType = {
+		name = "off_center_elevators_position"
+		position = { x=570 y=415 }
+	}
+	positionType = {
+		name = "carrier_catapults_position"
+		position = { x=820 y=450 }
+	}
+	positionType = {
+		name = "deck_park_position"
+		position = { x=820 y=485 }
+	}
+	positionType = {
+		name = "carrier_screws_optimisation_position"
+		position = { x=320 y=360 }
+	}
+	positionType = {
+		name = "carrier_rudder_optimisation_position"
+		position = { x=570 y=360 }
+	}
+	positionType = {
+		name = "carrier_hull_shape_optimisation_position"
+		position = { x=820 y=360 }
+	}
+	# ASW carrier technolgy
+	positionType = {
+		name = "escort_carrier_technology_position"
+		position = { x=820 y=90 }
+	}
+	# Seaplane Tender technology
+	positionType = {
+		name = "seaplane_tender_technology_position"
+		position = { x=820 y=125 }
+	}
+	# Carrier optimization technologies
+	positionType = {
+		name = "carrier_deck_armour_optimisation_position"
+		position = { x=820 y=270 }
+	}
+	positionType = {
+		name = "carrier_flight_deck_optimisation_position"
+		position = { x=820 y=415 }
+	}
+	# Carrier control systems technologies
+	positionType = {
+		name = "carrier_AAA_control_computer_position"
+		position = { x=828 y=405 }
+	}
+	positionType = {
+		name = "carrier_damage_control_position"
+		position = { x=828 y=405 }
+	}
+	#Focus technologies
+	positionType = {
+		name = "cag_fighter_position"
+		position = { x=320 y=520 }
+	}
+	positionType = {
+		name = "cag_bomber_position"
+		position = { x=570 y=520 }
+	}
+	positionType = {
+		name = "cag_torpedo_position"
+		position = { x=820 y=520 }
+	}
+
+# Universal Warship Tech Tree
+	positionType = {
+		name = "fuel_optimisation_position"
+		position = { x=820 y=425 }
+	}
+
+# Operational Doctrines
+	# Infantry doctrines
+	positionType = {
+		name = "infantry_integration_position"
+		position = { x=316 y=87 }
+	}
+	positionType = {
+		name = "infantry_training_position"
+		position = { x=316 y=122 }
+	}
+	positionType = {
+		name = "infantry_command_and_control_position"
+		position = { x=316 y=157 }
+	}
+	# Mobile doctrines
+	positionType = {
+		name = "mobile_integration_position"
+		position = { x=566 y=87 }
+	}
+	positionType = {
+		name = "mobile_training_position"
+		position = { x=566 y=122 }
+	}
+	positionType = {
+		name = "mobile_command_and_control_position"
+		position = { x=566 y=157 }
+	}
+	# Armor doctrines
+	positionType = {
+		name = "armor_integration_position"
+		position = { x=816 y=87 }
+	}
+	positionType = {
+		name = "armor_training_position"
+		position = { x=816 y=122 }
+	}
+	positionType = {
+		name = "armor_command_and_control_position"
+		position = { x=816 y=157 }
+	}
+	# Artillery doctrines
+	positionType = {
+		name = "artillery_integration_position"
+		position = { x=335 y=212 }
+	}
+	positionType = {
+		name = "artillery_training_position"
+		position = { x=335 y=247 }
+	}
+	positionType = {
+		name = "artillery_command_and_control_position"
+		position = { x=335 y=282 }
+	}
+	# Direct-fire doctrines
+	positionType = {
+		name = "direct_fire_integration_position"
+		position = { x=585 y=212 }
+	}
+	positionType = {
+		name = "direct_fire_training_position"
+		position = { x=585 y=247 }
+	}
+	positionType = {
+		name = "direct_fire_command_and_control_position"
+		position = { x=585 y=282 }
+	}
+	# Reconnnaissance doctrines
+	positionType = {
+		name = "recon_units_integration_position"
+		position = { x=835 y=212 }
+	}
+	positionType = {
+		name = "recon_coordination_position"
+		position = { x=835 y=247 }
+	}
+	positionType = {
+		name = "recon_communication_position"
+		position = { x=835 y=282 }
+	}
+	# Combined arms doctrines
+	positionType = {
+		name = "combined_arms_integration_position"
+		position = { x=786 y=338 }
+	}
+	positionType = {
+		name = "interservice_coordination_position"
+		position = { x=786 y=378 }
+	}
+	positionType = {
+		name = "interservice_communication_position"
+		position = { x=786 y=413 }
+	}
+	# Underground doctrines
+	positionType = {
+		name = "partisan_suppression_position"
+		position = { x=316 y=343 }
+	}
+	positionType = {
+		name = "resistance_support_position"
+		position = { x=536 y=343 }
+	}
+	# National security doctrines
+	positionType = {
+		name = "homefront_coordination_position"
+		position = { x=316 y=403 }
+	}
+	positionType = {
+		name = "military_police_position"
+		position = { x=536 y=403 }
+	}
+
+# Special forces doctrines
+	positionType = {
+		name = "special_forces_integration_position"
+		position = { x=315 y=465 }
+	}
+	positionType = {
+		name = "amphibious_training_position"
+		position = { x=315 y=500 }
+	}
+	positionType = {
+		name = "amphibious_command_and_control_position"
+		position = { x=525 y=125 }
+	}
+	positionType = {
+		name = "mountain_training_position"
+		position = { x=315 y=535 }
+	}
+	positionType = {
+		name = "mountain_command_and_control_position"
+		position = { x=525 y=162 }
+	}
+	positionType = {
+		name = "airborne_training_position"
+		position = { x=540 y=500 }
+	}
+	positionType = {
+		name = "airborne_command_and_control_position"
+		position = { x=525 y=199 }
+	}
+	positionType = {
+		name = "jungle_training_position"
+		position = { x=540 y=535 }
+	}
+	positionType = {
+		name = "jungle_command_and_control_position"
+		position = { x=525 y=236 }
+	}
+	positionType = {
+		name = "desert_training_position"
+		position = { x=765 y=500 }
+	}
+	positionType = {
+		name = "desert_command_and_control_position"
+		position = { x=525 y=273 }
+	}
+	positionType = {
+		name = "commando_training_position"
+		position = { x=765 y=535 }
+	}
+	positionType = {
+		name = "commando_command_and_control_position"
+		position = { x=525 y=310 }
+	}
+
+# Unique Doctrines
+# Deep Battle #
+
+# Grand Battle Plan #
+
+# Superior Firepower #
+	positionType = {
+		name = "superior_strength_position"
+		position = { x=466 y=510 }
+	}
+	positionType = {
+		name = "firepower_focus_position"
+		position = { x=666 y=510 }
+	}
+
+	# Blitzkrieg #
+
+# Strategic Doctrines
+	# WW1 warfare doctrines
+	# grand battleplan doctrines
+	# Mission style doctrines
+	# WW2 warfare doctrines
+	# Political warfare doctrines
+	# do not remove
+	positionType = {
+		name = "tactic_reckless_assault_position"
+		position = { x=2000 y=155 }
+	}
+
+# Naval Doctrines
+	positionType = {
+		name = "fleet_auxiliary_carrier_doctrine_position"
+		position = { x = 320 y =100 }
+	}
+	positionType = {
+		name = "light_cruiser_escort_role_position"
+		position = { x = 330 y =160 }
+	}
+	positionType = {
+		name = "carrier_group_doctrine_position"
+		position = { x = 330 y =200 }
+	}
+	positionType = {
+		name = "light_cruiser_crew_training_position"
+		position = { x = 330 y =240 }
+	}
+	positionType = {
+		name = "carrier_crew_training_position"
+		position = { x = 330 y =280 }
+	}
+	positionType = {
+		name = "naval_underway_replenishment_position"
+		position = { x = 820 y =149 }
+	}
+	positionType = {
+		name = "fleet_oilers_position"
+		position = { x = 570 y =149 }
+	}
+	positionType = {
+		name = "radar_training_position"
+		position = { x = 330 y =430 }
+	}
+	positionType = {
+		name = "carrier_task_force_position"
+		position = { x = 330 y =344 }
+	}
+	positionType = {
+		name = "carrier_size_technology_position"
+		position = { x = 330 y =470 }
+	}
+	positionType = {
+		name = "sea_lane_defence_position"
+		position = { x = 570 y =100 }
+	}
+	positionType = {
+		name = "destroyer_escort_role_position"
+		position = { x = 580 y =160 }
+	}
+	positionType = {
+		name = "battlefleet_concentration_doctrine_position"
+		position = { x = 580 y =200 }
+	}
+	positionType = {
+		name = "destroyer_crew_training_position"
+		position = { x = 580 y =240 }
+	}
+	positionType = {
+		name = "battleship_crew_training_position"
+		position = { x = 580 y =280 }
+	}
+	positionType = {
+		name = "fire_control_system_training_position"
+		position = { x = 580 y =470 }
+	}
+	positionType = {
+		name = "commander_decision_making_position"
+		position = { x = 580 y =430 }
+	}
+	positionType = {
+		name = "commerce_defence_position"
+		position = { x = 580 y =344 }
+	}
+	positionType = {
+		name = "destroyer_escort_specialisation_position"
+		position = { x = 580 y =510 }
+	}
+	positionType = {
+		name = "fleet_auxiliary_submarine_doctrine_position"
+		position = { x = 820 y =100 }
+	}
+	positionType = {
+		name = "trade_interdiction_submarine_doctrine_position"
+		position = { x = 830 y =160 }
+	}
+	positionType = {
+		name = "cruiser_warfare_position"
+		position = { x = 830 y =200 }
+	}
+	positionType = {
+		name = "submarine_crew_training_position"
+		position = { x = 830 y =240 }
+	}
+	positionType = {
+		name = "cruiser_crew_training_position"
+		position = { x = 830 y =280 }
+	}
+	positionType = {
+		name = "spotting_position"
+		position = { x = 330 y =470 }
+	}
+	positionType = {
+		name = "capital_raiders_position"
+		position = { x = 830 y =430 }
+	}
+	positionType = {
+		name = "unrestricted_submarine_warfare_doctrine_position"
+		position = { x = 830 y =344 }
+	}
+	positionType = {
+		name = "night_combat_training_position"
+		position = { x = 830 y = 470 }
+	}
+
+# Air Doctrines
+# Pilot training
+	positionType = {
+		name = "fighter_pilot_training_position"
+		position = { x=310 y=89 }
+	}
+	positionType = {
+		name = "cas_pilot_training_position"
+		position = { x=310 y=124 }
+	}
+	positionType = {
+		name = "tac_pilot_training_position"
+		position = { x=310 y=159 }
+	}
+	positionType = {
+		name = "heavy_bomber_pilot_training_position"
+		position = { x=310 y=194 }
+	}
+	positionType = {
+		name = "nav_pilot_training_position"
+		position = { x=310 y=229 }
+	}
+	positionType = {
+		name = "jet_pilot_training_position"
+		position = { x=310 y=264 }
+	}
+	#Groundcrew training
+	positionType = {
+		name = "fighter_groundcrew_training_position"
+		position = { x=550 y=89 }
+	}
+	positionType = {
+		name = "cas_groundcrew_training_position"
+		position = { x=550 y=124 }
+	}
+	positionType = {
+		name = "tac_groundcrew_training_position"
+		position = { x=550 y=159 }
+	}
+	positionType = {
+		name = "heavy_bomber_groundcrew_training_position"
+		position = { x=550 y=194 }
+	}
+	positionType = {
+		name = "nav_groundcrew_training_position"
+		position = { x=550 y=229 }
+	}
+	positionType = {
+		name = "jet_groundcrew_training_position"
+		position = { x=550 y=264 }
+	}
+	#Ground Conrol
+	positionType = {
+		name = "fighter_ground_control_position"
+		position = { x=790 y=89 }
+	}
+	positionType = {
+		name = "forward_air_control_position"
+		position = { x=790 y=124 }
+	}
+	positionType = {
+		name = "tactical_air_command_position"
+		position = { x=790 y=159 }
+	}
+	positionType = {
+		name = "strategic_air_command_position"
+		position = { x=790 y=194 }
+	}
+	#Focus
+	positionType = {
+		name = "bomber_targerting_focus_position"
+		position = { x=790 y=253 }
+	}
+	positionType = {
+		name = "fighter_targerting_focus_position"
+		position = { x=790 y=288 }
+	}
+	#Tactics
+	#Intercept / ground attack
+	positionType = {
+		name = "WWI_dogfights_position"
+		position = { x=310 y=348 }
+	}
+	positionType = {
+		name = "interception_tactics_position"
+		position = { x=310 y=383 }
+	}
+	positionType = {
+		name = "ground_attack_tactics_position"
+		position = { x=310 y=418 }
+	}
+	positionType = {
+		name = "airborne_assault_tactics_position"
+		position = { x=310 y=472 }
+	}
+	positionType = {
+		name = "Fighter_interceptor_role_position"
+		position = { x=310 y=523 }
+	}
+	#Bomber
+	positionType = {
+		name = "battlefield_interdiction_position"
+		position = { x=550 y=348 }
+	}
+	positionType = {
+		name = "interdiction_tactics_position"
+		position = { x=550 y=383 }
+	}
+	positionType = {
+		name = "logistical_strike_tactics_position"
+		position = { x=550 y=418 }
+	}
+	positionType = {
+		name = "installation_strike_tactics_position"
+		position = { x=550 y=453 }
+	}
+	positionType = {
+		name = "airbase_strike_tactics_position"
+		position = { x=550 y=488 }
+	}
+	positionType = {
+		name = "strategic_bombardment_tactics_position"
+		position = { x=550 y=523 }
+	}
+	#naval
+	positionType = {
+		name = "portstrike_tactics_position"
+		position = { x=790 y=348 }
+	}
+	positionType = {
+		name = "navalstrike_tactics_position"
+		position = { x=790 y=383 }
+	}
+	positionType = {
+		name = "naval_air_targeting_position"
+		position = { x=790 y=418 }
+	}
+	positionType = {
+		name = "naval_tactics_position"
+		position = { x=790 y=453 }
+	}
+
+# Chain of Command Tech Tree
+	positionType = {
+		name = "mot_HQ_tech_position"
+		position = { x=316 y=108 }
+	}
+	positionType = {
+		name = "mech_HQ_tech_position"
+		position = { x=316 y=143 }
+	}
+	positionType = {
+		name = "armor_HQ_tech_position"
+		position = { x=316 y=178 }
+	}
+	positionType = {
+		name = "mtn_HQ_tech_position"
+		position = { x=316 y=213 }
+	}
+	positionType = {
+		name = "marine_HQ_tech_position"
+		position = { x=316 y=248 }
+	}
+	positionType = {
+		name = "para_HQ_tech_position"
+		position = { x=316 y=283 }
+	}
+	positionType = {
+		name = "ss_HQ_tech_position"
+		position = { x=527 y=108 }
+	}
+	positionType = {
+		name = "ss_mot_HQ_tech_position"
+		position = { x=527 y=143 }
+	}
+	positionType = {
+		name = "ss_mech_HQ_tech_position"
+		position = { x=527 y=178 }
+	}
+	positionType = {
+		name = "ss_pz_HQ_tech_position"
+		position = { x=527 y=213 }
+	}
+	positionType = {
+		name = "guard_HQ_tech_position"
+		position = { x=738 y=108 }
+	}
+	positionType = {
+		name = "guard_mot_HQ_tech_position"
+		position = { x=738 y=143 }
+	}
+	positionType = {
+		name = "guard_mech_HQ_tech_position"
+		position = { x=738 y=178 }
+	}
+	positionType = {
+		name = "guard_armor_HQ_tech_position"
+		position = { x=738 y=213 }
+	}
+	positionType = {
+		name = "guard_para_HQ_tech_position"
+		position = { x=738 y=248 }
+	}
+	positionType = {
+		name = "guard_shock_HQ_tech_position"
+		position = { x=738 y=283 }
+	}
+	# Command structures
+	positionType = {
+		name = "interservice_HQ_structure_position"
+		position = { x=441 y=348 }
+	}
+	positionType = {
+		name = "brigade_command_structure_position"
+		position = { x=316 y=383 }
+	}
+	positionType = {
+		name = "divisonal_command_structure_position"
+		position = { x=316 y=418 }
+	}
+	positionType = {
+		name = "Corps_command_structure_position"
+		position = { x=316 y=453 }
+	}
+	positionType = {
+		name = "army_command_structure_position"
+		position = { x=566 y=383 }
+	}
+	positionType = {
+		name = "armygroup_command_structure_position"
+		position = { x=566 y=418 }
+	}
+	positionType = {
+		name = "supreme_command_coordination_position"
+		position = { x=566 y=453 }
+	}
+	positionType = {
+		name = "air_HQ_tech_position"
+		position = { x=820 y=352 }
+	}
+	positionType = {
+		name = "naval_HQ_tech_position"
+		position = { x=820 y=422 }
+	}
+	positionType = {
+		name = "battlecommander_chance_position"
+		position = { x=820 y=492 }
+	}
+
+# Special techs
+	# Mixed Upgrade Column
+	positionType = {
+		name = "mixed_support_artillery_upgrade_position"
+		position = { x=280 y=90 }
+	}
+	positionType = {
+		name = "mixed_support_rocket_artillery_upgrade_position"
+		position = { x=280 y=125 }
+	}
+	positionType = {
+		name = "mixed_support_pack_artillery_upgrade_position"
+		position = { x=280 y=160 }
+	}
+	positionType = {
+		name = "mixed_support_anti_tank_upgrade_I_position"
+		position = { x=280 y=195 }
+	}
+	positionType = {
+		name = "mixed_support_anti_tank_upgrade_II_position"
+		position = { x=280 y=230 }
+	}
+	positionType = {
+		name = "mixed_support_anti_air_upgrade_I_position"
+		position = { x=280 y=265 }
+	}
+	positionType = {
+		name = "mixed_support_anti_air_upgrade_II_position"
+		position = { x=280 y=300 }
+	}
+	positionType = {
+		name = "mixed_support_engineers_upgrade_position"
+		position = { x=280 y=335 }
+	}
+	positionType = {
+		name = "mixed_support_recon_cavalry_upgrade_position"
+		position = { x=280 y=370 }
+	}
+	positionType = {
+		name = "mixed_support_assault_gun_upgrade_position"
+		position = { x=280 y=405 }
+	}
+	positionType = {
+		name = "mixed_support_infantry_tank_upgrade_position"
+		position = { x=280 y=440 }
+	}
+	positionType = {
+		name = "mixed_support_amph_armour_upgrade_position"
+		position = { x=280 y=475 }
+	}
+	positionType = {
+		name = "motorized_support_artillery_upgrade_I_position"
+		position = { x=280 y=510 }
+	}
+
+	# Mixed Upgrade Column
+	positionType = {
+		name = "motorized_support_artillery_upgrade_II_position"
+		position = { x=480 y=90 }
+	}
+	positionType = {
+		name = "motorized_support_rocket_artillery_upgrade_I_position"
+		position = { x=480 y=125 }
+	}
+	positionType = {
+		name = "motorized_support_rocket_artillery_upgrade_II_position"
+		position = { x=480 y=160 }
+	}
+	positionType = {
+		name = "motorized_support_anti_tank_upgrade_I_position"
+		position = { x=480 y=195 }
+	}
+	positionType = {
+		name = "motorized_support_anti_tank_upgrade_II_position"
+		position = { x=480 y=230 }
+	}
+	positionType = {
+		name = "motorized_support_anti_tank_upgrade_III_position"
+		position = { x=480 y=265 }
+	}
+	positionType = {
+		name = "motorized_support_anti_air_upgrade_I_position"
+		position = { x=480 y=300 }
+	}
+	positionType = {
+		name = "motorized_support_anti_air_upgrade_II_position"
+		position = { x=480 y=335 }
+	}
+	positionType = {
+		name = "motorized_support_anti_air_upgrade_III_position"
+		position = { x=480 y=370 }
+	}
+	positionType = {
+		name = "motorized_support_motorized_engineers_upgrade_I_position"
+		position = { x=480 y=405 }
+	}
+	positionType = {
+		name = "motorized_support_motorized_engineers_upgrade_II_position"
+		position = { x=480 y=440 }
+	}
+	positionType = {
+		name = "motorized_support_motorcycle_recon_upgrade_position"
+		position = { x=480 y=475 }
+	}
+	positionType = {
+		name = "motorized_support_ARM_upgrade_I_position"
+		position = { x=480 y=510 }
+	}
+
+	# Mixed Upgrade Column
+	positionType = {
+		name = "motorized_support_ARM_upgrade_II_position"
+		position = { x=680 y=90 }
+	}
+	positionType = {
+		name = "motorized_support_assaultgun_upgrade_position"
+		position = { x=680 y=125 }
+	}
+	positionType = {
+		name = "armored_support_artillery_upgrade_I_position"
+		position = { x=680 y=160 }
+	}
+	positionType = {
+		name = "armored_support_artillery_upgrade_II_position"
+		position = { x=680 y=195 }
+	}
+	positionType = {
+		name = "armored_support_rocket_artillery_upgrade_I_position"
+		position = { x=680 y=230 }
+	}
+	positionType = {
+		name = "armored_support_rocket_artillery_upgrade_II_position"
+		position = { x=680 y=265 }
+	}
+	positionType = {
+		name = "armored_support_tank_destroyer_upgrade_I_position"
+		position = { x=680 y=300 }
+	}
+	positionType = {
+		name = "armored_support_tank_destroyer_upgrade_II_position"
+		position = { x=680 y=335 }
+	}
+	positionType = {
+		name = "armored_support_tank_destroyer_upgrade_III_position"
+		position = { x=680 y=370 }
+	}
+	positionType = {
+		name = "armored_support_assault_gun_upgrade_position"
+		position = { x=680 y=405 }
+	}
+	positionType = {
+		name = "armored_support_armored_engineer_upgrade_I_position"
+		position = { x=680 y=440 }
+	}
+	positionType = {
+		name = "armored_support_armored_engineer_upgrade_II_position"
+		position = { x=680 y=475 }
+	}
+	positionType = {
+		name = "armored_support_armored_car_upgrade_position"
+		position = { x=680 y=510 }
+	}
+
+	# Mixed Upgrade Column
+	positionType = {
+		name = "armored_mixed_support_armor_upgrade_I_position"
+		position = { x=880 y=90 }
+	}
+	positionType = {
+		name = "armored_mixed_support_armor_upgrade_II_position"
+		position = { x=880 y=125 }
+	}
+	positionType = {
+		name = "armored_mixed_support_armor_upgrade_III_position"
+		position = { x=880 y=160 }
+	}
+	positionType = {
+		name = "armored_support_anti_air_upgrade_I_position"
+		position = { x=880 y=195 }
+	}
+	positionType = {
+		name = "armored_support_anti_air_upgrade_II_position"
+		position = { x=880 y=230 }
+	}
+	positionType = {
+		name = "airborne_support_artillery_upgrade_position"
+		position = { x=880 y=265 }
+	}
+	positionType = {
+		name = "airborne_support_engineers_upgrade_position"
+		position = { x=880 y=300 }
+	}
+	positionType = {
+		name = "motorized_airborne_support_motorcycle_recon_upgrade_position"
+		position = { x=880 y=335 }
+	}
+	positionType = {
+		name = "airborne_support_amph_armour_upgrade_position"
+		position = { x=880 y=370 }
+	}
+	positionType = {
+		name = "Mixed_Support_Artillery_Tremendous_Firepower_Upgrade_position"
+		position = { x=880 y=405 }
+	}
+	positionType = {
+		name = "Mixed_Support_Artillery_Deep_Battle_Upgrade_position"
+		position = { x=880 y=440 }
+	}
+	positionType = {
+		name = "Mixed_Support_Artillery_GBP_Upgrade_position"
+		position = { x=880 y=475 }
+	}
+	positionType = {
+		name = "Mixed_Support_Artillery_SFP_Upgrade_position"
+		position = { x=880 y=510 }
+	}
+
+# Categories at bottom
+	positionType = {
+		name = "infantry_theory_position"
+		position = { x=-10 y=98 }
+	}
+	positionType = {
+		name = "infantry_practical_position"
+		position = { x=50 y=98 }
+	}
+	positionType = {
+		name = "militia_theory_position"
+		position = { x=-10 y=122 }
+	}
+	positionType = {
+		name = "militia_practical_position"
+		position = { x=50 y=122 }
+	}
+	positionType = {
+		name = "mobile_theory_position"
+		position = { x=-10 y=146 }
+	}
+	positionType = {
+		name = "mobile_practical_position"
+		position = { x=50 y=146 }
+	}
+	positionType = {
+		name = "artillery_theory_position"
+		position = { x=-10 y=170 }
+	}
+	positionType = {
+		name = "artillery_practical_position"
+		position = { x=50 y=170 }
+	}
+	positionType = {
+		name = "automotive_theory_position"
+		position = { x=110 y=116 }
+	}
+	positionType = {
+		name = "armour_practical_position"
+		position = { x=110 y=140 }
+	}
+	positionType = {
+		name = "heavy_armour_practical_position"
+		position = { x=110 y=164 }
+	}
+	positionType = {
+		name = "naval_engineering_position"
+		position = { x=184 y=98 }
+	}
+	positionType = {
+		name = "destroyer_practical_position"
+		position = { x=184 y=122 }
+	}
+	positionType = {
+		name = "cruiser_practical_position"
+		position = { x=184 y=146 }
+	}
+	positionType = {
+		name = "capitalship_practical_position"
+		position = { x=184 y=170 }
+	}
+	positionType = {
+		name = "carrier_practical_position"
+		position = { x = 242 y =98 }
+	}
+	positionType = {
+		name = "transport_practical_position"
+		position = { x=242 y=122 }
+	}
+	positionType = {
+		name = "submarine_engineering_position"
+		position = { x=242 y=146 }
+	}
+	positionType = {
+		name = "submarine_practical_position"
+		position = { x=242 y=170 }
+	}
+	positionType = {
+		name = "aeronautic_engineering_position"
+		position = { x=308 y=98 }
+	}
+	positionType = {
+		name = "single_engine_aircraft_practical_position"
+		position = { x=308 y=122 }
+	}
+	positionType = {
+		name = "twin_engine_aircraft_practical_position"
+		position = { x=308 y=146 }
+	}
+	positionType = {
+		name = "four_engine_aircraft_practical_position"
+		position = { x=308 y=170 }
+	}
+	positionType = {
+		name = "jetengine_theory_position"
+		position = { x=368 y=116 }
+	}
+	positionType = {
+		name = "jetengine_practical_position"
+		position = { x=368 y=140 }
+	}
+	positionType = {
+		name = "land_doctrine_practical_position"
+		position = { x = 449 y =97 }
+	}
+	positionType = {
+		name = "spearhead_theory_position"
+		position = { x = 504 y =97 }
+	}
+	positionType = {
+		name = "superior_firepower_theory_position"
+		position = { x = 559 y =97 }
+	}
+	positionType = {
+		name = "grand_battleplan_theory_position"
+		position = { x = 614 y =97 }
+	}
+	positionType = {
+		name = "human_wave_theory_position"
+		position = { x = 669 y =97 }
+	}
+	positionType = {
+		name = "naval_doctrine_practical_position"
+		position = { x = 449 y =134 }
+	}
+	positionType = {
+		name = "base_strike_doctrine_position"
+		position = { x = 504 y =134 }
+	}
+	positionType = {
+		name = "fleet_in_being_doctrine_position"
+		position = { x = 559 y =134 }
+	}
+	positionType = {
+		name = "sealane_interdiction_doctrine_position"
+		position = { x = 614 y =134 }
+	}
+	positionType = {
+		name = "air_doctrine_practical_position"
+		position = { x = 449 y =171 }
+	}
+	positionType = {
+		name = "fighter_focus_position"
+		position = { x = 504 y =171 }
+	}
+	positionType = {
+		name = "cas_focus_position"
+		position = { x = 559 y =171 }
+	}
+	positionType = {
+		name = "tac_focus_position"
+		position = { x = 614 y =171 }
+	}
+	positionType = {
+		name = "nav_focus_position"
+		position = { x = 669 y =171 }
+	}
+	positionType = {
+		name = "strategic_air_focus_position"
+		position = { x = 724 y =171 }
+	}
+	positionType = {
+		name = "mechanicalengineering_theory_position"
+		position = { x = 797 y =97 }
+	}
+	positionType = {
+		name = "chemical_engineering_position"
+		position = { x = 797 y =134 }
+	}
+	positionType = {
+		name = "construction_practical_position"
+		position = { x = 797 y =171 }
+	}
+	positionType = {
+		name = "industry_practical_position"
+		position = { x=855 y=171 }
+	}
+	positionType = {
+		name = "electronic_engineering_theory_position"
+		position = { x = 855 y =116 }
+	}
+	positionType = {
+		name = "electronic_engineering_practical_position"
+		position = { x = 855 y =140 }
+	}
+	positionType = {
+		name = "rocket_science_position"
+		position = { x = 923 y =95 }
+	}
+	positionType = {
+		name = "rocket_practical_position"
+		position = { x = 923 y =119 }
+	}
+	positionType = {
+		name = "nuclear_physics_position"
+		position = { x = 923 y =147 }
+	}
+	positionType = {
+		name = "nuclear_bomb_position"
+		position = { x = 923 y =171 }
+	}
+	positionType = {
+		name = "assault_rifles_position"
+		position = { x=540 y=90 }
+	}
+	positionType = {
+		name = "tiger_tech_position"
+		position = { x=540 y=125 }
+	}
+	positionType = {
+		name = "long_lance_tech_position"
+		position = { x=540 y=160 }
+	}
+	positionType = {
+		name = "alpini_tech_position"
+		position = { x=540 y=195 }
+	}
+	positionType = {
+		name = "nimrod_tech_position"
+		position = { x=540 y=230 }
+	}
+	positionType = {
+		name = "T_34_tech_position"
+		position = { x=780 y=90 }
+	}
+	positionType = {
+		name = "ppsh_pps_tech_position"
+		position = { x=780 y=125 }
+	}
+	positionType = {
+		name = "katyusha_tech_position"
+		position = { x=780 y=160 }
+	}
+	positionType = {
+		name = "CHC_light_units_tech_position"
+		position = { x=780 y=265 }
+	}
+	positionType = {
+		name = "mosquito_tech_position"
+		position = { x=300 y=90 }
+	}
+	positionType = {
+		name = "RP_3_tech_position"
+		position = { x=300 y=125 }
+	}
+	positionType = {
+		name = "crocodile_tech_position"
+		position = { x=300 y=160 }
+	}
+	positionType = {
+		name = "SAS_tech_position"
+		position = { x=300 y=440 }
+	}
+	positionType = {
+		name = "sherman_tech_position"
+		position = { x=300 y=475 }
+	}
+	positionType = {
+		name = "QF17pdr_tech_position"
+		position = { x=300 y=230 }
+	}
+	positionType = {
+		name = "hedgehog_dev_position"
+		position = { x=300 y=265 }
+	}
+	positionType = {
+		name = "mustang_tech_position"
+		position = { x=300 y=300 }
+	}
+	positionType = {
+		name = "Garand_tech_position"
+		position = { x=300 y=335 }
+	}
+	positionType = {
+		name = "Fletcher_class_tech_position"
+		position = { x=300 y=370 }
+	}
+	positionType = {
+		name = "Independence_class_tech_position"
+		position = { x=300 y=405 }
+	}
+	positionType = {
+		name = "charb1_tech_position"
+		position = { x=300 y=195 }
+	}
+	positionType = {
+		name = "motobomba_tech_position"
+		position = { x=540 y=265 }
+	}
+	positionType = {
+		name = "sp_heavy_anti_air_tech_position"
+		position = { x=540 y=300 }
+	}
+	positionType = {
+		name = "kradschutzen_tech_position"
+		position = { x=540 y=335 }
+	}
+	positionType = {
+		name = "steel_not_flesh_tech_position"
+		position = { x=300 y=510 }
+	}
+	positionType = {
+		name = "sturmovik_tech_position"
+		position = { x=780 y=195 }
+	}
+	positionType = {
+		name = "serie_5_fighter_tech_position"
+		position = { x=540 y=370 }
+	}
+	positionType = {
+		name = "whampoa_tech_position"
+		position = { x=780 y=300 }
+	}
+}

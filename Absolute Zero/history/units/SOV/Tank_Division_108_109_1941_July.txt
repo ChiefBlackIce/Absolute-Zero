@@ -1,0 +1,26 @@
+division = {
+	name = "§Y108-ya Tankovaya Diviziya§W"
+	location = 1409 #Moscow
+	leader = 10734 #Ivanov, Sergei A.
+	regiment = { type = division_hq_standard name = "Shtab-K. 108-y Tankovoy Divizii" historical_model = 0}
+	regiment = { type = armor_brigade name = "216-y Tankovyy Polk" historical_model = 2 strength = 90}
+	regiment = { type = armor_brigade name = "217-y Tankovyy Polk" historical_model = 2 strength = 90}
+	regiment = { type = motorized_infantry_bat name = "108-y Motostrelkovyy Polk" historical_model = 2 strength = 90}
+	regiment = { type = motorized_medium_artillery_brigade name = "108-y Mot.-Artilleriyskiy Polk" historical_model = 2 strength = 90}
+	regiment = { type = motorized_engineer_brigade name = "108-y Mot.-Sap'ornyy B-n" historical_model = 2 strength = 90}
+	regiment = { type = motorized_support_brigade name = "108-y PT/Zen.Art./Raz. Bataliony" historical_model = 1 strength = 90}
+	regiment = { type = truck_transport name = "108-y Avtotransportnyy B-n" historical_model = 2 strength = 90}
+}
+division = {
+	name = "§Y109-ya Tankovaya Diviziya§W"
+	location = 1409 #Moscow
+	leader = 10186 #Chernobai, Semion P.
+	regiment = { type = division_hq_standard name = "Shtab-K. 109-y Tankovoy Divizii" historical_model = 0}
+	regiment = { type = armor_brigade name = "218-y Tankovyy Polk" historical_model = 2 strength = 90}
+	regiment = { type = armor_brigade name = "219-y Tankovyy Polk" historical_model = 2 strength = 90}
+	regiment = { type = motorized_infantry_bat name = "109-y Motostrelkovyy Polk" historical_model = 2 strength = 90}
+	regiment = { type = motorized_medium_artillery_brigade name = "109-y Mot.-Artilleriyskiy Polk" historical_model = 2 strength = 90}
+	regiment = { type = motorized_engineer_brigade name = "109-y Mot.-Sap'ornyy B-n" historical_model = 2 strength = 90}
+	regiment = { type = motorized_support_brigade name = "109-y PT/Zen.Art./Raz. Bataliony" historical_model = 1 strength = 90}
+	regiment = { type = truck_transport name = "109-y Avtotransportnyy B-n" historical_model = 2 strength = 90}
+}

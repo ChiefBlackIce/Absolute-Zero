@@ -1,0 +1,70 @@
+corps = {
+	name = "Niruye Zamini-e Shahanshahi"
+	location = 9158
+	regiment = { type = hq_brigade name = "Lashgar Parsi HQ" historical_model = 0 }
+	division= {
+		name = "1. Dastebandi Sarbaze Piyade"
+		location = 9158
+		is_reserve = yes
+		regiment = { type = division_hq_standard historical_model = 0 }
+		regiment = { type = infantry_brigade historical_model = 0 }
+		regiment = { type = artillery_brigade historical_model = 0 }
+		regiment = { type = camel_transport name = "" historical_model = 0 }
+	}
+	division= {
+		name = "2. Dastebandi Sarbaze Piyade"
+		location = 9158
+		is_reserve = yes
+		regiment = { type = garrison_brigade historical_model = 0 }
+	}
+	division= {
+		name = "3. Dastebandi Sarbaze Piyade"
+		location = 9158
+		is_reserve = yes
+		regiment = { type = garrison_brigade historical_model = 0 }
+	}
+	division= {
+		name = "4. Dastebandi Sarbaze Piyade"
+		location = 9429
+		is_reserve = yes
+		regiment = { type = garrison_brigade historical_model = 0 }
+	}
+	division= {
+		name = "5. Dastebandi Sarbaze Piyade"
+		location = 9429
+		is_reserve = yes
+		regiment = { type = garrison_brigade historical_model = 0 }
+	}
+	division= {
+		name = "1. Dastebandi Savareh"
+		location = 9158
+		is_reserve = yes
+		regiment = { type = division_hq_standard historical_model = 0 }
+		regiment = { type = cavalry_brigade historical_model = 0 }
+		regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+	}
+}
+air = {
+	name = "Niruye Havayi-e Shahanshahi"
+	base = 9429
+	location = 9429
+	wing = { type = interceptor historical_model = 0 }
+	wing = { type = multi_role historical_model = 0 }
+}
+navy = {
+	name = "Niruye Daryayi-e Shahanshahi"
+	base = 9336
+	location = 9336
+	ship = { type = torpedo_boat name = "Babr" historical_model = 1 strength = 164}
+	ship = { type = torpedo_boat name = "Palang" historical_model = 1 strength = 164}
+	ship = { type = motor_torpedo_boat name = "Shahbaz" historical_model = 1 strength = 114 }
+	ship = { type = motor_torpedo_boat name = "Shahrokh" historical_model = 1 strength = 114 }
+	ship = { type = motor_torpedo_boat name = "Karkass" historical_model = 1 strength = 114 }
+	ship = { type = motor_torpedo_boat name = "Simorgh" historical_model = 1 strength = 114 }
+}
+navy = {
+	name = "Goruh-e Qayeq-ha-ye Gashti"
+	base = 9429
+	location = 9429
+	ship = { type = motor_torpedo_boat name = "Shahin" historical_model = 1 strength = 114 }
+}

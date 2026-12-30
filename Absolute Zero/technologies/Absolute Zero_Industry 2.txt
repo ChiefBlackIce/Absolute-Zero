@@ -1,0 +1,532 @@
+scientific_management = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.02
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1910
+	folder = industryII_folder
+	stealable = no
+}
+high_speed_steel = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.02
+	metal_production = 0.10
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1915
+	folder = industryII_folder
+	stealable = no
+}
+facilities_design = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.02
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1920
+	folder = industryII_folder
+	stealable = no
+}
+manufacturing_support_systems = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.02
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1925
+	folder = industryII_folder
+	stealable = no
+}
+process_engineering = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.02
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1930
+	folder = industryII_folder
+	stealable = no
+}
+product_standardization = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.02
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1935
+	folder = industryII_folder
+	stealable = no
+}
+assembly_line_experimentation = {
+
+	allow = {  has_global_flag = BICE_36
+		product_standardization = 1
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.05
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1913
+	folder = industryII_folder
+	stealable = no
+}
+mass_production = {
+
+	allow = {  has_global_flag = BICE_36
+		assembly_line_experimentation = 1
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_modifier = 0.15
+	#ic_efficiency = 0.15
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1945
+	folder = industryII_folder
+	stealable = no
+}
+production_scheduling = {
+
+	allow = {  has_global_flag = BICE_36
+		mass_production = 1 
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	ic_modifier = 0.05
+	#ic_efficiency = 0.01
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		electronic_engineering_theory  = 0.2
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1945
+	folder = industryII_folder
+	stealable = no
+}
+distributed_control_system = {
+
+	allow = {  has_global_flag = BICE_36
+		mass_production = 1 
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	ic_modifier = 0.05
+	#ic_efficiency = 0.01
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		electronic_engineering_theory  = 0.2
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1950
+	folder = industryII_folder
+	stealable = no
+}
+mass_customization = {
+
+	allow = {  has_global_flag = BICE_36
+		mass_production = 1 
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	ic_modifier = 0.04
+	ic_efficiency = 0.01
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		electronic_engineering_theory  = 0.2
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1955
+	folder = industryII_folder
+	stealable = no
+}
+advanced_planning_and_scheduling = {
+
+	allow = {  has_global_flag = BICE_36
+		mass_production = 1 
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	ic_modifier = 0.04
+	ic_efficiency = 0.01
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		electronic_engineering_theory  = 0.2
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1960
+	folder = industryII_folder
+	stealable = no
+}
+computer_integrated_manufacturing = {
+
+	allow = {  has_global_flag = BICE_36
+		mass_production = 1 
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	ic_modifier = 0.04
+	ic_efficiency = 0.01
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		electronic_engineering_theory  = 0.2
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1964
+	folder = industryII_folder
+	stealable = no
+}
+plastics = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.05
+	ic_efficiency = 0.05
+	
+	research_bonus_from = {
+		chemical_engineering = 0.6
+	}
+
+	on_completion = chemical_engineering
+
+	difficulty = 24
+
+	start_year = 1945
+	folder = industryII_folder
+	stealable = no
+}
+advanced_material_science = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.05
+	ic_efficiency = 0.05
+	
+	research_bonus_from = {
+		chemical_engineering = 0.6
+	}
+
+	on_completion = chemical_engineering
+
+	difficulty = 24
+
+	start_year = 1951
+	folder = industryII_folder
+	stealable = no
+}
+interchangeable_parts = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.01
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1850
+	folder = industryII_folder
+	stealable = no
+}
+basic_machine_tools = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.01
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1840
+	folder = industryII_folder
+	stealable = no
+}
+line_shaft_steam = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.01
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1870
+	folder = industryII_folder
+	stealable = no
+}
+specialized_machine_tools = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.01
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1910
+	folder = industryII_folder
+	stealable = no
+}
+factory_electrification = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.02
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1914
+	folder = industryII_folder
+	stealable = no
+}
+individiual_electric_drives = {
+
+	allow = {  has_global_flag = BICE_36
+		#or = {
+		#	industry_tech = 6
+		#	war = yes
+		#}
+	}
+	
+	#ic_modifier = 0.04
+	ic_efficiency = 0.02
+	
+	research_bonus_from = {
+		mechanicalengineering_theory = 0.6
+		#construction_practical  = 0.1
+	}
+
+	on_completion = mechanicalengineering_theory
+
+	difficulty = 24
+
+	start_year = 1920
+	folder = industryII_folder
+	stealable = no
+}

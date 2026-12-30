@@ -1,0 +1,46 @@
+division = {
+	name = "即21-ya Mot.-Strelkovaya Div. V.V. NKVD劬"
+	location = 782 #Leningrad
+	leader = 13279 # Papchenko, Mikhail D.
+	regiment = { type = division_hq_NKVD name = "Shtab-K. 21-y Mot.-Strelk. Div. V.V. NKVD" historical_model = 0 }
+	regiment = { type = motorized_brigade name = "13-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = motorized_brigade name = "14-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = motorized_brigade name = "15-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = motorized_brigade name = "35-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = artillery_brigade name = "21-y Artilleriyskiy Polk V.V. NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = NKVD_brigade name = "21-ya MSD NKVD Polk" historical_model = 4 experience = 15 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 21-y MSD NKVD" historical_model = 9 experience = 15 }
+}
+division = {
+	name = "即22-ya Mot.-Strelkovaya Div. V.V. NKVD劬"
+	location = 1178 #Riga
+	leader = 12965 #Golovko, Andrei S.
+	regiment = { type = division_hq_NKVD name = "Shtab-K. 22-y Mot.-Strelk. Div. V.V. NKVD" historical_model = 0 }
+	regiment = { type = motorized_brigade name = "1-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = motorized_brigade name = "3-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = motorized_brigade name = "5-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = motorized_support_brigade name = "Elementiy 22-y Mot.-Strelk. Div. V.V. NKVD" historical_model = 0 experience = 15 }
+	regiment = { type = NKVD_brigade name = "22-ya MSD NKVD Polk" historical_model = 4 experience = 15 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 22-y MSD V.V. NKVD" historical_model = 9 experience = 15 }
+}
+division = {
+	name = "即23-ya Mot.-Strelkovaya Div. V.V. NKVD劬"
+	location = 2223 #Kiev
+	leader = 13009 #Iangel, Aleksandr K.
+	regiment = { type = division_hq_NKVD name = "Shtab-K. 23-y Mot.-Strelk. Div. V.V. NKVD" historical_model = 0 }
+	regiment = { type = motorized_brigade name = "4-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = motorized_brigade name = "6-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = motorized_brigade name = "16-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = cavalry_brigade name = "21-y Cavalry Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = NKVD_brigade name = "23-ya MSD NKVD Polk" historical_model = 4 experience = 15 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 23-y MSD V.V. NKVD" historical_model = 9 experience = 15 }
+}
+division = {
+	name = "即76-ya Mot.-Strelkovaya Brigada V.V. NKVD劬"
+	location = 3254 #Tbilisi
+	leader = 13449 #Skorodumov, Piotr A.
+	regiment = { type = division_hq_NKVD name = "Shtab-K. 76-y Mot.-Strelk. Brigada V.V. NKVD" historical_model = 0 }
+	regiment = { type = motorized_brigade name = "30-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = motorized_brigade name = "8-y Mot.-Strelkovyy Polk NKVD" historical_model = 3 experience = 15 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 76-y MSB V.V. NKVD" historical_model = 9 experience = 15 }
+}

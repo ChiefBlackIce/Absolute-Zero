@@ -1,0 +1,6511 @@
+# scriptable and usable for event-system below.
+
+# PLAYER DIFFICULTY SETTINGS #
+DEFINITELY_NOT_GROFAZ = {
+	global_ic = 0.15
+	industrial_efficiency = 0.1
+	global_manpower_modifier = 0.45
+	officer_recruitment = 0.3
+	global_supplies = 0.2
+	naval_base_efficiency = 0.3
+	supply_throughput = 0.4
+	global_resources = 0.5
+	global_revolt_risk = -8
+	global_money = 1.5
+}
+VERY_EASY_PLAYER ={
+	global_ic = 0.1
+	industrial_efficiency = 0.075
+	global_manpower_modifier = 0.35
+	officer_recruitment = 0.2
+	global_supplies = 0.15
+	naval_base_efficiency = 0.2
+	supply_throughput = 0.3
+	global_resources = 0.35
+	global_revolt_risk = -5
+	global_money = 1
+}
+EASY_PLAYER = {
+	global_ic = 0.05
+	industrial_efficiency = 0.05
+	global_manpower_modifier = 0.25
+	officer_recruitment = 0.1
+	global_leadership_modifier = 0.05
+	global_supplies = 0.1
+	naval_base_efficiency = 0.1
+	supply_throughput = 0.2
+	global_resources = 0.2
+	global_revolt_risk = -3
+	global_money = 0.5
+}
+NORMAL_PLAYER = {
+	global_revolt_risk = 8
+}
+NORMAL_PLAYER_GER = {
+	global_revolt_risk = 12
+}
+HARD_PLAYER = {
+	org_regain = -0.1
+	global_ic = -0.1
+	global_manpower_modifier = -0.1
+	global_leadership_modifier = -0.2
+	research_efficiency = -0.2
+	global_supplies = -0.1
+	global_resources = -0.15
+	naval_base_efficiency = -0.1
+	global_money = -0.1
+	global_revolt_risk = 16
+	supply_throughput = -0.2
+	officer_recruitment = -0.25
+	industrial_efficiency = -0.03
+}
+HARD_PLAYER_GER = {
+	org_regain = -0.1
+	global_ic = -0.1
+	global_manpower_modifier = -0.1
+	global_leadership_modifier = -0.2
+	research_efficiency = -0.2
+	global_supplies = -0.1
+	global_resources = -0.25
+	naval_base_efficiency = -0.1
+	global_money = -0.1
+	global_revolt_risk = 18
+	supply_throughput = -0.2
+	officer_recruitment = -0.25
+	industrial_efficiency = -0.03
+}
+HARD_PLAYER_MINOR = {
+	org_regain = -0.1
+	global_ic = -0.1
+	global_manpower_modifier = -0.1
+	global_leadership_modifier = -0.2
+	research_efficiency = -0.2
+	global_supplies = -0.1
+	global_resources = -0.15
+	naval_base_efficiency = -0.1
+	global_money = -0.1
+	global_revolt_risk = 8
+	supply_throughput = -0.2
+	officer_recruitment = -0.25
+	industrial_efficiency = -0.03
+}
+HARD_PLAYER_SOV = {
+	org_regain = -0.1
+	global_ic = -0.1
+	global_manpower_modifier = -0.1
+	global_leadership_modifier = -0.2
+	research_efficiency = -0.2
+	global_supplies = -0.1
+	global_resources = -0.15
+	naval_base_efficiency = -0.1
+	global_money = -0.4
+	global_revolt_risk = 8
+	supply_throughput = -0.2
+	officer_recruitment = -0.25
+	industrial_efficiency = -0.03
+}
+VERY_HARD_PLAYER = {
+	org_regain = -0.15
+	global_ic = -0.15
+	global_manpower_modifier = -0.2
+	global_leadership_modifier = -0.3
+	research_efficiency = -0.3
+	global_supplies = -0.2
+	global_resources = -0.3
+	naval_base_efficiency = -0.15
+	global_money = -0.2
+	global_revolt_risk = 20
+	supply_throughput = -0.25
+	officer_recruitment = -0.45
+	industrial_efficiency = -0.06
+}
+VERY_HARD_PLAYER_GER = {
+	org_regain = -0.15
+	global_ic = -0.15
+	global_manpower_modifier = -0.2
+	global_leadership_modifier = -0.3
+	research_efficiency = -0.3
+	global_supplies = -0.2
+	global_resources = -0.375
+	naval_base_efficiency = -0.15
+	global_money = -0.2
+	global_revolt_risk = 22
+	supply_throughput = -0.25
+	officer_recruitment = -0.45
+	industrial_efficiency = -0.06
+}
+VERY_HARD_PLAYER_MINOR = {
+	org_regain = -0.15
+	global_ic = -0.15
+	global_manpower_modifier = -0.2
+	global_leadership_modifier = -0.3
+	research_efficiency = -0.3
+	global_supplies = -0.2
+	global_resources = -0.3
+	naval_base_efficiency = -0.15
+	global_money = -0.2
+	global_revolt_risk = 10
+	supply_throughput = -0.25
+	officer_recruitment = -0.45
+	industrial_efficiency = -0.06
+}
+VERY_HARD_PLAYER_SOV = {
+	org_regain = -0.15
+	global_ic = -0.15
+	global_manpower_modifier = -0.2
+	global_leadership_modifier = -0.3
+	research_efficiency = -0.3
+	global_supplies = -0.2
+	global_resources = -0.3
+	naval_base_efficiency = -0.15
+	global_money = -0.55
+	global_revolt_risk = 10
+	supply_throughput = -0.25
+	officer_recruitment = -0.45
+	industrial_efficiency = -0.06
+}
+GROFAZ_PLAYER = {
+	org_regain = -0.2
+	global_ic = -0.2
+	global_manpower_modifier = -0.3
+	global_leadership_modifier = -0.4
+	research_efficiency = -0.4
+	naval_base_efficiency = -0.2
+	global_resources = -0.45
+	global_money = -0.3
+	global_supplies = -0.3
+	global_revolt_risk = 24
+	supply_throughput = -0.35
+	officer_recruitment = -0.6
+	industrial_efficiency = -0.1
+}
+GROFAZ_PLAYER_MINOR = {
+	org_regain = -0.2
+	global_ic = -0.2
+	global_manpower_modifier = -0.3
+	global_leadership_modifier = -0.4
+	research_efficiency = -0.4
+	naval_base_efficiency = -0.2
+	global_resources = -0.45
+	global_money = -0.3
+	global_supplies = -0.3
+	global_revolt_risk = 12
+	supply_throughput = -0.35
+	officer_recruitment = -0.6
+	industrial_efficiency = -0.1
+}
+GROFAZ_PLAYER_SOV = {
+	org_regain = -0.2
+	global_ic = -0.2
+	global_manpower_modifier = -0.3
+	global_leadership_modifier = -0.4
+	research_efficiency = -0.4
+	naval_base_efficiency = -0.2
+	global_resources = -0.45
+	global_money = -0.65
+	global_supplies = -0.3
+	global_revolt_risk = 12
+	supply_throughput = -0.35
+	officer_recruitment = -0.6
+	industrial_efficiency = -0.1
+}
+
+# AI DIFFICULTY SETTINGS #
+VERY_EASY_AI = {
+	supply_throughput = 1.5
+	global_resources = 0.85
+	global_fuel = 1.25
+	global_money = 4
+}
+EASY_AI = {
+	global_manpower_modifier = 0.2
+	naval_base_efficiency = 0.05
+	industrial_efficiency = 0.05
+	global_ic = 0.05
+	research_efficiency = 0.05
+	supply_throughput = 1.5
+	global_resources = 0.65
+	global_fuel = 1.25
+	officer_recruitment = 0.2
+	global_money = 4
+	global_leadership_modifier = 0.1
+	national_unity = 0.05
+	territorial_pride = 0.025
+}
+NORMAL_AI = {
+	global_manpower_modifier = 0.3
+	naval_base_efficiency = 0.1
+	industrial_efficiency = 0.225
+	global_ic = 0.125
+	research_efficiency = 0.1
+	supply_throughput = 1.5
+	global_resources = 0.45
+	global_fuel = 1.25
+	officer_recruitment = 0.4
+	global_revolt_risk = -3
+	global_money = 4
+	global_leadership_modifier = 0.2
+	national_unity = 0.1
+	territorial_pride = 0.05
+}
+HARD_AI = {
+	global_manpower_modifier = 0.65
+	naval_base_efficiency = 0.25
+	industrial_efficiency = 0.25
+	global_ic = 0.15
+	research_efficiency = 0.25
+	supply_throughput = 1.5
+	global_resources = 0.35
+	global_fuel = 1.25
+	officer_recruitment = 1
+	global_revolt_risk = -6
+	global_money = 4
+	global_leadership_modifier = 0.25
+	national_unity = 0.14
+	territorial_pride = 0.1
+}
+VERY_HARD_AI = {
+	global_manpower_modifier = 1
+	naval_base_efficiency = 0.4
+	industrial_efficiency = 0.275
+	global_ic = 0.175
+	research_efficiency = 0.4
+	supply_throughput = 1.5
+	global_resources = 0.25
+	global_fuel = 1.25
+	officer_recruitment = 1.5
+	global_revolt_risk = -9
+	global_money = 5
+	global_leadership_modifier = 0.5
+	national_unity = 0.18
+	territorial_pride = 0.15
+}
+GROFAZ_AI = {
+	global_manpower_modifier = 1.35
+	naval_base_efficiency = 0.6
+	industrial_efficiency = 0.3
+	global_ic = 0.2
+	research_efficiency = 0.55
+	supply_throughput = 1.5
+	global_resources = 0.15
+	global_fuel = 1.25
+	officer_recruitment = 2
+	global_revolt_risk = -12
+	global_money = 6
+	global_leadership_modifier = 0.65
+	national_unity = 0.225
+	territorial_pride = 0.2
+}
+
+# GER AI DIFFICULTY SETTINGS #
+NORMAL_AI_GER = {
+	global_manpower_modifier = 0.3
+	industrial_efficiency = 0.275
+	#global_ic = 0.125
+	research_efficiency = 0.1
+	supply_throughput = 1.5
+	#global_resources = 0.45
+	global_fuel = 1.25
+	officer_recruitment = 0.4
+	global_revolt_risk = -3
+	global_money = 4
+	global_leadership_modifier = 0.2
+	national_unity = 0.1
+	territorial_pride = 0.05
+	naval_build_speed = -0.35
+	unit_start_experience = 6
+}
+HARD_AI_GER = {
+	global_manpower_modifier = 0.65
+	industrial_efficiency = 0.3
+	global_ic = 0.1
+	research_efficiency = 0.15
+	supply_throughput = 1.5
+	#global_resources = 0.35
+	global_fuel = 1.25
+	officer_recruitment = 1
+	global_revolt_risk = -6
+	global_money = 4
+	global_leadership_modifier = 0.25
+	national_unity = 0.14
+	territorial_pride = 0.1
+	naval_build_speed = -0.4
+	unit_start_experience = 8
+}
+VERY_HARD_AI_GER = {
+	global_manpower_modifier = 1
+	industrial_efficiency = 0.325
+	#global_ic = 0.15
+	research_efficiency = 0.2
+	supply_throughput = 1.5
+	#global_resources = 0.25
+	global_fuel = 1.25
+	officer_recruitment = 1.5
+	global_revolt_risk = -9
+	global_money = 5
+	global_leadership_modifier = 0.5
+	national_unity = 0.18
+	territorial_pride = 0.15
+	naval_build_speed = -0.45
+	unit_start_experience = 10
+}
+GROFAZ_AI_GER = {
+	global_manpower_modifier = 1.35
+	industrial_efficiency = 0.35
+	#global_ic = 0.2
+	research_efficiency = 0.25
+	supply_throughput = 1.5
+	#global_resources = 0.15
+	global_fuel = 1.25
+	officer_recruitment = 2
+	global_revolt_risk = -12
+	global_money = 6
+	global_leadership_modifier = 0.65
+	national_unity = 0.225
+	territorial_pride = 0.2
+	naval_build_speed = -0.5
+	unit_start_experience = 12
+}
+
+# SOV AI DIFFICULTY SETTINGS #
+NORMAL_AI_SOV = {
+	global_manpower_modifier = 0.3
+	industrial_efficiency = 0.25
+	global_ic = 0.2
+	research_efficiency = 0.1
+	supply_throughput = 1.5
+	global_resources = 0.45
+	global_fuel = 1.25
+	officer_recruitment = 0.4
+	global_revolt_risk = -3
+	global_money = 4
+	global_leadership_modifier = 0.1
+	national_unity = 0.1
+	territorial_pride = 0.05
+}
+HARD_AI_SOV = {
+	global_manpower_modifier = 0.65
+	industrial_efficiency = 0.27
+	global_ic = 0.2
+	research_efficiency = 0.125
+	supply_throughput = 1.5
+	global_resources = 0.35
+	global_fuel = 1.25
+	officer_recruitment = 1
+	global_revolt_risk = -6
+	global_money = 4
+	global_leadership_modifier = 0.15
+	national_unity = 0.14
+	territorial_pride = 0.1
+}
+VERY_HARD_AI_SOV = {
+	global_manpower_modifier = 1
+	industrial_efficiency = 0.275
+	global_ic = 0.2
+	research_efficiency = 0.15
+	supply_throughput = 1.5
+	global_resources = 0.25
+	global_fuel = 1.25
+	officer_recruitment = 1.5
+	global_revolt_risk = -9
+	global_money = 5
+	global_leadership_modifier = 0.25
+	national_unity = 0.18
+	territorial_pride = 0.15
+}
+GROFAZ_AI_SOV = {
+	global_manpower_modifier = 1.35
+	industrial_efficiency = 0.3
+	global_ic = 0.2
+	research_efficiency = 0.2
+	supply_throughput = 1.5
+	global_resources = 0.15
+	global_fuel = 1.25
+	officer_recruitment = 2
+	global_revolt_risk = -12
+	global_money = 6
+	global_leadership_modifier = 0.35
+	national_unity = 0.225
+	territorial_pride = 0.2
+}
+VERY_EASY_AI_MINOR = {
+	supply_throughput = 1.5
+	global_resources = 0.85
+	global_fuel = 1.25
+	global_money = 4
+}
+EASY_AI_MINOR = {
+	global_manpower_modifier = 0.2
+	naval_base_efficiency = 0.05
+	global_ic = 0.05
+	research_efficiency = 0.05
+	supply_throughput = 1.5
+	global_resources = 0.65
+	global_fuel = 1.25
+	officer_recruitment = 0.2
+	global_money = 4
+	global_leadership_modifier = 0.1
+	national_unity = 0.05
+	territorial_pride = 0.025
+}
+NORMAL_AI_MINOR = {
+	global_manpower_modifier = 0.3
+	naval_base_efficiency = 0.1
+	global_ic = 0.1
+	research_efficiency = 0.1
+	supply_throughput = 1.5
+	global_resources = 0.45
+	global_fuel = 1.25
+	officer_recruitment = 0.4
+	global_revolt_risk = -3
+	global_money = 4
+	global_leadership_modifier = 0.2
+	national_unity = 0.1
+	territorial_pride = 0.05
+}
+HARD_AI_MINOR = {
+	global_manpower_modifier = 0.65
+	naval_base_efficiency = 0.25
+	global_ic = 0.15
+	research_efficiency = 0.25
+	supply_throughput = 1.5
+	global_resources = 0.35
+	global_fuel = 1.25
+	officer_recruitment = 1
+	global_revolt_risk = -6
+	global_money = 4
+	global_leadership_modifier = 0.25
+	national_unity = 0.14
+	territorial_pride = 0.1
+}
+VERY_HARD_AI_MINOR = {
+	global_manpower_modifier = 1
+	naval_base_efficiency = 0.4
+	global_ic = 0.2
+	research_efficiency = 0.4
+	supply_throughput = 1.5
+	global_resources = 0.25
+	global_fuel = 1.25
+	officer_recruitment = 1.5
+	global_revolt_risk = -9
+	global_money = 5
+	global_leadership_modifier = 0.5
+	national_unity = 0.18
+	territorial_pride = 0.15
+}
+GROFAZ_AI_MINOR = {
+	global_manpower_modifier = 1.35
+	naval_base_efficiency = 0.6
+	global_ic = 0.25
+	research_efficiency = 0.55
+	supply_throughput = 1.5
+	global_resources = 0.15
+	global_fuel = 1.25
+	officer_recruitment = 2
+	global_revolt_risk = -12
+	global_money = 6
+	global_leadership_modifier = 0.65
+	national_unity = 0.225
+	territorial_pride = 0.2
+}
+political_crisis_in_austria = {
+	ruling_party_support = -0.01
+}
+us_neutrality = {
+	neutrality_change = 0.125
+	threat_resistance = 1
+	industrial_efficiency = 0.075
+	peace_consumer_goods_demand = -0.2
+	ruling_party_support = 0.1
+}
+1937_recession = {
+	peace_consumer_goods_demand = 0.125
+	global_supplies = -0.15
+	global_money = -0.2
+}
+SCaDAA = {
+	global_supplies = 0.1
+	global_money = 0.1
+	global_manpower_modifier = 0.05
+}
+SCaDAA_NO = {
+	global_supplies = -0.075
+	global_ic = 0.05
+}
+housing_authority = {
+	peace_consumer_goods_demand = -0.05
+	war_consumer_goods_demand = -0.05
+	global_manpower_modifier = 0.1
+}
+housing_authority_no = {
+	global_manpower_modifier = -0.075
+	global_ic = 0.05
+}
+agricultural_adjustment_act = {
+	global_supplies = 0.175
+	global_money = -0.1
+}
+agricultural_adjustment_act_no = {
+	global_supplies = -0.15
+	global_manpower_modifier = 0.1
+}
+wages_and_hours_act = {
+	global_money = -0.1
+	industrial_efficiency = 0.05
+	dissent = -0.05
+}
+wages_and_hours_act_no = {
+	global_money = 0.25
+	global_ic = 0.075
+	global_resources = 0.075
+	dissent = 0.035
+}
+naval_act_1938 = {
+	global_money = -0.05
+	naval_build_speed = -0.025
+	land_build_speed = 0.025
+}
+naval_act_1938_no = {
+	land_build_speed = -0.025
+	air_build_speed = -0.025
+}
+two_ocean_navy_act = {
+	global_money = -0.075
+	naval_build_speed = -0.05
+	land_build_speed = 0.025
+}
+two_ocean_navy_act_no = {
+	land_build_speed = -0.025
+	air_build_speed = -0.025
+}
+us_neutrality_cooldown = {}
+puppet_focus_set = {}
+us_war_bonuses = {
+	industrial_efficiency = 0.05
+	global_ic = 0.15
+}
+us_leadership = {
+	global_leadership_modifier = 0.2
+}
+us_leadership_ai = {
+	global_leadership_modifier = 0.4
+	research_efficiency = 0.1
+}
+us_consumer_goods = {
+	global_supplies = 0.1
+}
+great_patriotic_war = {
+	global_leadership_modifier = 0.5
+	officer_recruitment = 0.8
+}
+# Decisions #
+French_Workers_I = {
+	global_leadership_modifier = 0.01
+	global_manpower_modifier = 0.01
+}
+French_Workers_II = {
+	global_leadership_modifier = 0.015
+	global_manpower_modifier = 0.01
+}
+French_Workers_III = {
+	global_leadership_modifier = 0.02
+	global_manpower_modifier = 0.01
+}
+impassable_terrain = {
+	local_ic = -10
+	local_manpower_modifier = -10
+	local_resources = -10
+	local_revolt_risk = -100
+}
+# Political Events #
+great_war_manifestation = {
+	ruling_party_support = 0.02
+	global_revolt_risk = -2
+	neutrality_change = 0.02
+}
+great_peace_manifestation = {
+	ruling_party_support = 0.02
+	global_revolt_risk = -2
+	neutrality_change = -0.02
+}
+critique_against_the_war = {
+	global_leadership_modifier = -0.1
+	dissent = 0.01
+	global_revolt_risk = 2
+	neutrality_change = -0.05
+}
+major_worker_strike = {
+	dissent = 0.01
+	global_revolt_risk = 8
+}
+rogue_politician = {
+	global_leadership_modifier = -0.05
+}
+secret_police_force = {
+	dissent = -0.01
+	global_money = -0.1
+	global_revolt_risk = -2
+}
+paramilitary_forces = {
+	dissent = 0.01
+	global_money = -0.1
+	global_manpower_modifier = 0.025
+	neutrality_change = -0.04
+	global_revolt_risk = -2
+}
+#Our secretary's business#
+# Military
+reorganization_of_war_ministry = {
+	land_organisation = -0.03
+	air_organisation = -0.03
+	naval_organisation = -0.03
+	officer_recruitment = -0.015
+	unit_recruitment_time = 0.015
+}
+organized_war_ministry = {
+	unit_recruitment_time = -0.03
+}
+# Media
+illegal_printing = {
+	global_revolt_risk = 2
+	global_money = -0.075
+}
+controll_the_press = {
+	territorial_pride = 0.05
+}
+# Financial
+nationalization_of_private_sector = {
+	global_supplies = -0.025
+	global_money = -0.05
+}
+compensation_accepted = {
+	global_money = 0.15
+}
+# Political
+parliamentary_scandal = {
+	global_revolt_risk = -0.015
+	ruling_party_support = -0.025
+	dissent = 0.02
+}
+accustation_denyed = {
+	global_revolt_risk = -3
+}
+new_parliamentary_scandal = {
+	global_leadership_modifier = 0.05
+	dissent = 0.05
+	global_revolt_risk = 2
+}
+secretary_cooldown = {
+	dissent = 0.025
+}
+secretary_cooldown_never = {
+	global_revolt_risk = 2
+	dissent = 0.01
+}
+forced_conscription_policy = {
+	unit_recruitment_time = -0.1
+	dissent = 0.05
+	neutrality_change = -0.08
+	officer_recruitment = -0.5
+}
+control_of_extremist_movements = {
+	dissent = 0.01
+}
+War_Measures = {
+	global_revolt_risk = -3
+	global_energy = 0.15
+	war_consumer_goods_demand = -0.01
+	global_money = -0.15
+}
+No_War_Measures = {
+}
+emergency_legislations = {
+	war_consumer_goods_demand = -0.05
+	peace_consumer_goods_demand = 0.05
+	dissent = 0.01
+	global_money = 1
+}
+prohibit_new_parties = {
+	global_leadership_modifier = 0.05
+}
+political_feuds = {
+	global_leadership_modifier = -0.1
+}
+assassination_attempt = {
+	dissent = 0.04
+}
+intelligence_network = {
+	espionage_bonus = -0.05
+	global_money = -0.5
+}
+revolutionary_movements = {
+	drift_speed = -0.08
+	global_revolt_risk = 12
+}
+resistance_movement = {
+	global_ic = -0.05
+	global_leadership_modifier = -0.05
+	global_revolt_risk = 4
+}
+resistance_movement_laid_open = {
+	espionage_bonus = -0.05
+	dissent = 0.01
+	global_revolt_risk = -4
+}
+resistance_movement_infiltrated = {
+	espionage_bonus = -0.05
+	dissent = 0.05
+	global_money = -0.1
+	global_revolt_risk = -2
+}
+restructuring_the_foreign_ministry = {
+	dissent = 0.01
+}
+troublesome_ministry = {
+	drift_speed = -0.08
+}
+resistance_leader_caught = {
+	dissent = 0.01
+	global_revolt_risk = -2
+}
+assassination_attempt_of_opposition_leader = {
+	drift_speed = -0.08
+	global_money = -0.3
+}
+riots_in_the_street = {
+	dissent = 0.05
+	global_revolt_risk = 2
+}
+weapons_transport = {
+	dissent = 0.01
+}
+political_mistake = {
+	ruling_party_support = -0.04
+}
+investigation_of_opposition_party = {
+	global_money = -0.2
+	espionage_bonus = -0.05
+}
+opposition_gains_support = {
+	ruling_party_support = -0.05
+	drift_speed = -0.05
+}
+retaliation = {
+	global_money = -0.2
+}
+corruption_within_the_police_force = {
+	global_money = -0.3
+}
+restructuring_of_the_police_force = {
+	dissent = 0.02
+	global_revolt_risk = 2
+}
+reinforcements = {
+	dissent = 0.02
+	global_money = -0.1
+}
+riots = {
+	dissent = 0.05
+	global_revolt_risk = 3
+}
+economic_boost = {
+	global_ic = 0.1
+	global_money = -0.1
+}
+business_boost = {
+	global_ic = -0.05
+	global_money = 0.2
+}
+volunteer_surge = {
+	global_manpower_modifier = 0.055
+	officer_recruitment = 0.6
+	neutrality_change = -0.05
+}
+us_volunteer_surge ={
+	global_manpower_modifier = 0.075
+	officer_recruitment = 0.25
+	supply_throughput = -0.25
+}
+Sergeant_Tork = {
+	global_manpower_modifier = 0.1
+	officer_recruitment = 0.8
+}
+# SPECIALS #
+AASF = {
+	global_ic = -0.05
+}
+the_finest_hour = {
+	air_intercept = 0.2
+	sw_national_unity_effect = -0.5
+	officer_recruitment = 0.5
+	territorial_pride = 0.15
+}
+end_of_the_begining = {
+	combat_movement_speed = 0.1
+	global_ic = 0.15
+}
+revenge = {
+	combat_movement_speed = 0.1
+	soft_attack = 0.1
+	global_crude_oil = -0.1
+	global_manpower_modifier = 0.1
+	global_leadership_modifier = -0.05
+	global_ic = -0.05
+	air_intercept = 0.15
+	territorial_pride = 0.15
+}
+german_destiny = {
+	global_crude_oil = -0.1
+	global_manpower_modifier = 0.1
+	global_ic = -0.05
+	air_intercept = 0.15
+	soft_attack = 0.05
+	hard_attack = 0.05
+	global_leadership_modifier = -0.05
+}
+Noob_destiny = {
+	combat_movement_speed = 0.05
+	soft_attack = 0.05
+	hard_attack = 0.05
+	supply_throughput = 0.25
+}
+Average_destiny = {
+	supply_throughput = 0.1
+}
+Hell_destiny = {
+	org_regain = -0.15
+	convoy_raid = -0.1
+	supply_throughput = -0.15
+	global_ic = -0.05
+	global_leadership_modifier = -0.1
+}
+Grofaz_destiny = {
+	combat_movement_speed = -0.05
+	org_regain = -0.3
+	convoy_raid = -0.2
+	soft_attack = -0.1
+	hard_attack = -0.1
+	supply_throughput = -0.25
+	global_ic = -0.1
+	global_leadership_modifier = -0.2
+}
+german_defence = {
+	global_manpower_modifier = 0.1
+	combat_movement_speed = 0.05
+	leader_defence = 0.25
+	officer_recruitment = 0.5
+	global_crude_oil = -0.25
+	global_ic = -0.1
+	air_intercept = 0.1
+	global_leadership_modifier = -0.05
+}
+revengeAI = {
+	combat_movement_speed = 1
+	org_regain = 0.45
+	soft_attack = 0.2
+	hard_attack = 0.15
+	global_crude_oil = 1
+	global_ic = 0.15
+	officer_recruitment = 0.5
+	global_manpower_modifier = 2
+	territorial_pride = 0.15
+	unit_repair = 0.05
+	air_intercept = 0.15
+	casualty_trickleback = 0.1
+}
+german_destinyAI = {
+	combat_movement_speed = 1
+	org_regain = 0.4
+	land_organisation = 0.4
+	convoy_raid = 0.15
+	soft_attack = 0.3
+	hard_attack = 0.3
+	supply_throughput = 1
+	global_crude_oil = 1
+	global_manpower_modifier = 1
+	global_ic = 0.2
+	air_intercept = 0.15
+	global_leadership_modifier = 0.05
+	unit_repair = 0.05
+}
+typhon_bonus = {
+	combat_movement_speed = 0.5
+	org_regain = 0.4
+	soft_attack = 0.3
+	hard_attack = 0.3
+	supply_throughput = 0.5
+	unit_repair = 0.05
+}
+german_defenceAI = {
+	global_manpower_modifier = 1.3
+	soft_attack = 0.2
+	hard_attack = 0.2
+	officer_recruitment = 0.5
+	global_ic = 0.4
+	territorial_pride = 0.5
+	global_leadership_modifier = 0.05
+	unit_repair = 0.15
+	unit_start_experience = -5
+}
+Fall_Blau_ai = {
+	global_manpower_modifier = 1
+	combat_movement_speed = 0.75
+	org_regain = 0.4
+	officer_recruitment = 1.5
+	global_crude_oil = 0.5
+	supply_throughput = 1.5
+	defend_reinforce_chance = 0.25
+	reinforcement_bonus = 0.1
+	soft_attack = 0.3
+	hard_attack = 0.2
+	land_organisation = 0.4
+	global_ic = 0.2
+	global_rare_materials = 0.25
+	global_metal = 0.15
+	global_leadership_modifier = 0.05
+	unit_repair = 0.25
+	casualty_trickleback = 0.1
+}
+Fall_Blau = {
+	combat_movement_speed = 0.1
+	leader_defence = 0.2
+	org_regain = 0.05
+	supply_throughput = 0.05
+	defend_reinforce_chance = 0.25
+	reinforcement_bonus = 0.1
+	global_crude_oil = -0.1
+	soft_attack = 0.05
+	hard_attack = 0.05
+	global_leadership_modifier = -0.05
+}
+Zitadelle_ai = {
+	global_manpower_modifier = 1.5
+	combat_movement_speed = 0.1
+	leader_defence = 0.5
+	org_regain = 0.3
+	officer_recruitment = 0.5
+	global_crude_oil = 2.5
+	supply_throughput = 0.8
+	soft_attack = 0.2
+	hard_attack = 0.2
+	land_organisation = 0.15
+	unit_repair = 0.2
+}
+Zitadelle = {
+	combat_movement_speed = 0.1
+	leader_defence = 0.5
+	org_regain = 0.05
+	supply_throughput = 0.05
+	defend_reinforce_chance = 0.25
+	reinforcement_bonus = 0.1
+	global_crude_oil = -0.1
+	soft_attack = 0.05
+	hard_attack = 0.05
+	global_ic = -0.1
+	global_rare_materials = -0.15
+	global_metal = -0.2
+	global_leadership_modifier = -0.05
+}
+steadfast_ai = {
+	global_manpower_modifier = 1.5
+	combat_movement_speed = 0.05
+	org_regain = 0.1
+	officer_recruitment = 0.15
+	supply_throughput = 0.8
+	defend_reinforce_chance = 0.25
+	reinforcement_bonus = 0.1
+	soft_attack = 0.1
+	hard_attack = 0.1
+	land_organisation = 0.15
+	unit_repair = 0.05
+}
+Spring_Awakening = {
+	combat_movement_speed = 0.1
+	leader_defence = 0.5
+	supply_throughput = 0.05
+	defend_reinforce_chance = 0.25
+	reinforcement_bonus = 0.1
+	global_crude_oil = -0.1
+	land_organisation = 0.05
+	soft_attack = 0.05
+	hard_attack = 0.05
+	global_ic = -0.1
+	global_rare_materials = -0.15
+	global_metal = -0.2
+	global_leadership_modifier = -0.05
+}
+
+# Soviet Barbarossa effects - at least some
+german_op_early_shock_AI = {
+	land_organisation = -0.1
+}
+barbarossa_shock_AI = {
+	land_organisation = -0.75
+	soft_attack = -0.6
+	hard_attack = -0.6
+	org_regain = -0.4
+	combat_movement_speed = -0.15
+	territorial_pride = -0.75
+}
+barbarossa_shock = {
+	land_organisation = -0.5
+	soft_attack = -0.2
+	hard_attack = -0.2
+	org_regain = -0.2
+	combat_movement_speed = -0.15
+	territorial_pride = -0.6
+}
+typhoon_shock = {
+	land_organisation = -0.25
+	soft_attack = -0.25
+	hard_attack = -0.25
+	org_regain = -0.2
+	combat_movement_speed = -0.15
+}
+FTM_bonus = {
+	land_organisation = 0.1
+	soft_attack = 0.15
+	hard_attack = 0.15
+	org_regain = 0.1
+	combat_movement_speed = 0.05
+	territorial_pride = 0.2
+}
+GPW_bonus = {
+	land_organisation = 0.1
+	soft_attack = 0.15
+	hard_attack = 0.15
+	org_regain = 0.1
+	combat_movement_speed = 0.05
+	territorial_pride = 0.3
+}
+love_of_freedom = {
+	global_ic = 0.1
+	global_leadership_modifier = 0.1
+}
+the_nation_expects = {
+	global_ic = 0.1
+	global_manpower_modifier = 0.05
+}
+infamous_day = {
+	global_manpower_modifier = 0.1
+	officer_recruitment = 0.5
+}
+shamed = {
+	global_leadership_modifier = 0.1
+}
+liberation_soon = {
+	global_ic = 0.2
+}
+our_time = {
+	global_manpower_modifier = 0.2
+	global_ic = 0.1
+}
+millions_of_bayonets={
+	global_manpower_modifier = 0.1
+	global_ic = 0.05
+	global_leadership_modifier = -0.05
+}
+the_trains = {
+	supply_throughput = 0.25
+	global_ic = 0.05
+	global_supplies = 0.15
+}
+ETR_200 = {
+	global_supplies = -0.05
+	global_ic = -0.05
+}
+German_help = {
+	org_regain = 0.25
+	land_organisation = 0.15
+	global_ic = 0.05
+}
+tora = {
+	port_strike = 0.75
+	soft_attack = 0.2
+	hard_attack = 0.2
+	combat_movement_speed = 0.25
+	org_regain = 0.25
+	land_organisation = 0.125
+}
+japan_ai_supplies_tora = {
+	global_supplies = 10
+	supply_throughput = 0.5
+}
+divine_wind = {
+	naval_strike = 0.55
+	port_strike = 0.45
+}
+prepare_for_war = {
+	officer_recruitment = 0.3
+	global_leadership_modifier = 0.5
+	global_manpower_modifier = 0.5
+}
+Finnish_combat = {
+	org_regain = 0.05
+	combat_movement_speed = 0.1
+	leader_defence = 0.1
+	officer_recruitment = 1.5
+	land_organisation = 0.05
+	territorial_pride = 0.3
+	supply_consumption = -0.75
+	global_supplies = 0.2
+}
+Finnish_continuation = {
+	org_regain = 0.1
+	combat_movement_speed = 0.1
+	leader_defence = 0.15
+	officer_recruitment = 0.25
+	territorial_pride = 0.25
+	supply_consumption = -0.25
+}
+white_death = {
+	territorial_pride = 0.05
+	leader_defence = 0.1
+}
+SPA_postwar_timer_I = { }
+SPA_postwar_timer_II = { }
+FIN_ENDWAR_TIMER = {
+}
+china_incident = {
+	reinforcement_bonus = 0.25
+	supply_throughput = 0.8
+	land_organisation = 0.075
+	global_manpower_modifier = 1
+	combat_movement_speed = 0.25
+	org_regain = 0.075
+	soft_attack = 0.5
+	territorial_pride = 0.3
+}
+German_desperationAI = {
+	territorial_pride = 0.8
+	reinforcement_bonus = 0.15
+	leader_defence = 0.3
+}
+Desperate_Reinforcements_I = {
+	global_ic = 20
+	global_rare_materials = 15
+	global_energy = 15
+	global_metal = 15
+	global_supplies = 15
+}
+Desperate_Reinforcements_II = {
+	global_ic = 20
+	global_rare_materials = 15
+	global_energy = 15
+	global_metal = 15
+	global_supplies = 15
+}
+Desperate_Reinforcements_III = {
+	global_ic = 20
+	global_rare_materials = 15
+	global_energy = 15
+	global_metal = 15
+	global_supplies = 15
+}
+Desperate_Reinforcements_IV = {
+	global_ic = 20
+	global_rare_materials = 15
+	global_energy = 15
+	global_metal = 15
+	global_supplies = 15
+}
+Desp_Rein = {
+	global_ic = 20
+	global_rare_materials = 15
+	global_energy = 15
+	global_metal = 15
+	global_supplies = 15
+}
+Desp_Rein_cooldown = {}
+Desp_Rein_cooldown_Jap = {}
+# ICE #
+# TECH MODIFIERS
+morale_bonus_10 = {
+	org_regain = 0.175
+	reinforcement_bonus = 0.2
+	leader_defence = 0.2
+}
+medium_resistance = {
+	local_revolt_risk = 10
+}
+heavy_resistance = {
+	local_revolt_risk = 20
+}
+SOV_utterly_defeated = {
+	industrial_efficiency = -0.5
+	global_ic = -0.35
+	research_efficiency = -0.5
+	global_leadership_modifier = -0.33
+	war_consumer_goods_demand = 0.75
+	peace_consumer_goods_demand = 0.33
+}
+wait = {
+}
+SPAwait = {
+	local_revolt_risk = 15
+}
+Crowait = {
+	local_revolt_risk = 15
+}
+Serwait = {
+	local_revolt_risk = 20
+}
+Yugwait = {
+}
+FRAwait = {
+	local_revolt_risk = 5
+}
+FRAwaitII = {
+	local_revolt_risk = 5
+}
+FRAwaitaxis= {
+	local_revolt_risk = 5
+}
+NORwait = {
+	local_revolt_risk = 5
+}
+Spy_Breakthough = {
+	espionage_bonus = -0.25
+}
+Spy_Information = {
+	espionage_bonus = -0.15
+}
+BIS = {
+	global_ic = 0.025
+	global_leadership_modifier = 0.025
+}
+BIS_MONEY = {
+	global_money = 0.35
+	global_supplies = -0.15
+}
+BIS_IC = {
+	global_ic = 0.05
+	global_supplies = -0.15
+}
+BIS_LS = {
+	global_leadership_modifier = 0.075
+	global_supplies = -0.15
+}
+BIS_NO = {
+}
+# LEND LEASE MODIFIERS
+benefit_from_lend_lease = {
+	unit_recruitment_time = -0.1
+}
+lend_lease_receiver = {
+	national_unity_effect = 0.01
+	global_rare_materials = 0.05
+	naval_base_efficiency = 0.1
+}
+# BUILD MODIFIERS
+money_payment = {
+	global_money = -0.5
+}
+IC_payment = {
+	global_ic = 0.01
+}
+research = {
+	global_leadership_modifier = -0.05
+}
+build_special_unit = {
+	global_ic = -0.05
+}
+build_aircraft = {
+	global_ic = -0.015
+}
+industry_works = {
+	global_ic = -0.025
+}
+# Activated brigade events modifiers
+activated_light_brigade_event = {
+	global_ic = -0.01
+}
+activated_medium_brigade_event = {
+	global_ic = -0.03
+}
+activated_heavy_brigade_event = {
+	global_ic = -0.05
+}
+activated_heavy_brigade_event_II = {
+	global_ic = -0.05
+}
+activated_heavy_brigade_event_III = {
+	global_ic = -0.05
+}
+activated_super_heavy_brigade_event = {
+	global_ic = -0.1
+}
+# Build forts
+build_little_forts = {
+	global_ic = -0.02
+}
+build_medium_forts = {
+	global_ic = -0.03
+}
+build_heavy_forts = {
+	global_ic = -0.05
+}
+gustavline_defence = {
+	global_ic = -0.05
+}
+gothicline_defence = {
+	global_ic = -0.03
+}
+GHQ_forts = {
+	global_ic = -0.05
+}
+#Build Peenemunde research facility
+build_peenemuende = {
+}
+# Building new airfields
+build_airbases = {			# keep this as other countries use it !
+	global_ic = -0.05
+}
+build_eprussia_airbases = {
+	global_ic = -0.05
+}
+build_wprussia_airbases = {
+	global_ic = -0.05
+}
+build_wgerm_airbases = {
+	global_ic = -0.05
+}
+build_ngerm_airbases = {
+	global_ic = -0.05
+}
+build_sgerm_airbases = {
+	global_ic = -0.05
+}
+build_ostmark_airbases = {
+	global_ic = -0.05
+}
+build_polish_airbases = {
+	global_ic = -0.05
+}
+# Building AAA for airbases
+build_aaa_airbases_ep = {
+	global_ic = -0.025
+}
+# unique units
+unique_wehrmacht_units = {
+	officer_recruitment = -0.1
+	org_regain = 0.025
+}
+no_wehrmacht_units = {
+	global_manpower_modifier = 0.035
+	org_regain = -0.05
+}
+ME_Army = {
+	global_ic = -0.05
+}
+
+# CHAIN OF EVENTS MODIFIERS
+# Sorge Chain of Events
+Richard_Sorge_spy_network = {
+	espionage_bonus = -0.02
+}
+Ozaki_spy_network = {
+	espionage_bonus = -0.02
+}
+Richard_Sorge_spy_network_1938 = {
+	espionage_bonus = -0.06
+}
+body_armour_36 = {
+	global_metal = -0.02
+}
+body_armour_war = {
+	global_metal = -0.08
+}
+
+# COMMON MODIFIERS
+officers_gain = {
+	officer_recruitment = 1
+}
+propaganda = {
+	national_unity = 0.05
+	dissent = -0.01
+	ruling_party_support = 0.01
+	global_money = -0.15
+	global_revolt_risk = -4
+}
+foreign_officers = {
+	officer_recruitment = 0.25
+}
+# SCRIPTED INVASIONS
+African_reinforcements = {
+	global_ic = -0.05
+	global_manpower_modifier = -0.05
+}
+African_reinforcementsI = {
+	global_ic = -0.1
+	global_manpower_modifier = -0.05
+}
+African_reinforcementsII = {
+	global_ic = -0.1
+	global_manpower_modifier = -0.05
+}
+African_reinforcementsIII = {
+	global_ic = -0.01
+	global_manpower_modifier = -0.05
+}
+African_reinforcementsIV = {
+	global_ic = -0.01
+	global_manpower_modifier = -0.05
+}
+African_reinforcementsV = {
+	global_ic = -0.02
+	global_manpower_modifier = -0.05
+}
+
+# SPANISH CIVIL WAR MODIFIERS
+civil_war_destruction_SPA = {
+	global_ic = -0.05
+	global_leadership_modifier = -0.05
+	global_revolt_risk = 6
+	combat_movement_speed = -0.65
+	supply_consumption = -0.15
+	leader_defence = 0.1
+}
+civil_war_destruction_SPR = {
+	global_ic = -0.05
+	global_leadership_modifier = -0.05
+	global_revolt_risk = 6
+	combat_movement_speed = -0.65
+	supply_consumption = -0.15
+	leader_defence = 0.25
+}
+morale_boost_help = {
+	org_regain = 0.5
+}
+SCW_international_help_SPA = {
+	global_leadership_modifier = 0.05
+	global_ic = 0.05
+	global_manpower_modifier = 0.2
+}
+SCW_international_help_SPR = {
+	global_ic = 0.1
+	global_manpower_modifier = 0.05
+}
+propaganda_failure = {
+	ruling_party_support = -0.03
+	dissent = 0.025
+	org_regain = -0.05
+}
+patriotic_fervour = {
+	dissent = -0.025
+	global_manpower_modifier = 0.05
+	ruling_party_support = 0.02
+	org_regain = 0.1
+}
+scw_defeat = {
+	industrial_efficiency = -0.5
+	global_ic = -0.35
+	global_manpower_modifier = -0.75
+	research_efficiency = -0.5
+	global_leadership_modifier = -0.5
+	war_consumer_goods_demand = 0.75
+	leader_defence = -0.33
+	casualty_trickleback = -0.5
+}
+# REPUBLICAN SPAIN
+oro_de_moscu = {
+	global_money = -0.1
+}
+disorganized_mess = {
+	naval_organisation = -0.3
+	global_leadership_modifier = -0.15
+	officer_recruitment = -0.2
+	ruling_party_support = -0.05
+	soft_attack = -0.05
+	hard_attack = -0.05
+}
+francos_march_offensive_shock = {
+	land_organisation = -0.05
+	org_regain = -0.05
+	leader_defence = -0.1
+}
+# NATIONALIST SPAIN
+for_spain = {
+	land_organisation = 0.05
+	territorial_pride = 0.05
+	global_ic = 0.1
+	ruling_party_support = 0.2
+}
+francos_march_offensive = {
+	org_regain = 0.1
+	territorial_pride = 0.15
+	soft_attack = 0.15
+	hard_attack = 0.1
+}
+SCW_BOOST_BIG = {
+	land_organisation = 0.2
+	org_regain = 0.2
+	territorial_pride = 0.15
+	soft_attack = 0.15
+	hard_attack = 0.15
+}
+SCW_BOOST_SMALL = {
+	land_organisation = 0.1
+	org_regain = 0.1
+	territorial_pride = 0.1
+	soft_attack = 0.05
+	hard_attack = 0.05
+}
+
+# COMMERCE MODIFIERS
+# German-Soviet Agreements
+german_agreement_39 = {
+	global_ic = -0.02
+	global_supplies = -0.05
+	global_money = -0.1
+	global_rare_materials = 0.1
+	global_crude_oil = 0.1
+}
+soviet_agreement_39 = {
+	global_ic = 0.02
+	global_supplies = 0.05
+	global_money = 0.1
+	global_rare_materials = -0.1
+	global_crude_oil = -0.1
+}
+german_agreement_40 = {
+	global_ic = -0.05
+	global_supplies = -0.1
+	global_money = -0.1
+	global_rare_materials = 0.1
+	global_crude_oil = 0.1
+}
+soviet_agreement_40 = {
+	global_ic = 0.05
+	global_supplies = 0.1
+	global_money = 0.1
+	global_rare_materials = -0.1
+	global_crude_oil = -0.1
+}
+german_agreement_41 = {
+	global_ic = -0.05
+	global_supplies = -0.1
+	global_rare_materials = 0.1
+	global_crude_oil = 0.1
+}
+soviet_agreement_41 = {
+	global_ic = 0.05
+	global_supplies = 0.1
+	global_leadership_modifier = 0.1
+	global_rare_materials = -0.1
+	global_crude_oil = -0.1
+}
+
+# GERMAN MODIFIERS
+foreign_SS_units = {
+	global_supplies = -0.05
+	global_manpower_modifier = 0.025
+	global_ic = -0.025
+	land_organisation = -0.012
+	global_leadership_modifier = -0.025
+}
+foreign_wehrmacht_units = {
+	global_supplies = -0.05
+	global_manpower_modifier = 0.025
+	land_organisation = -0.012
+	global_leadership_modifier = -0.025
+}
+russian_winter = {
+	supply_throughput = -0.45
+	combat_movement_speed = -0.5
+	org_regain = -0.3
+	land_organisation = -0.3
+	attack_reinforce_chance = -0.3
+	soft_attack = -0.1
+	hard_attack = -0.1
+	winter_effects = -0.8
+}
+winter_clothes = {
+	supply_throughput = -0.1
+	combat_movement_speed = -0.2
+	land_organisation = -0.3
+	war_consumer_goods_demand = 0.2
+	org_regain = -0.2
+	winter_effects = 0.25
+}
+russian_winter_noob = {
+	supply_throughput = -0.05
+	combat_movement_speed = -0.1
+	org_regain = -0.2
+	land_organisation = -0.25
+	attack_reinforce_chance = -0.15
+	soft_attack = -0.05
+	hard_attack = -0.05
+	winter_effects = -0.5
+}
+winter_clothes_noob = {
+	supply_throughput = -0.03
+	combat_movement_speed = -0.1
+	land_organisation = -0.1
+	war_consumer_goods_demand = 0.1
+	org_regain = -0.1
+	winter_effects = 0.5
+}
+russian_infra = {
+	supply_throughput = -0.05
+	combat_movement_speed = -0.15
+}
+russian_infra_build = {
+	combat_movement_speed = -0.15
+	global_ic = -0.1
+}
+quick_war = {
+	org_regain = 0.1
+	land_organisation = 0.1
+	combat_movement_speed = 0.05
+}
+quick_war_noob = {
+	org_regain = 0.15
+	land_organisation = 0.15
+	combat_movement_speed = 0.1
+}
+Deutsche_Afrika_Korps = {
+	global_ic = -0.025
+	global_supplies = -0.05
+}
+Blitzkrieg = {
+	combat_movement_speed = 0.05
+}
+Sealion_Invasion = {
+	org_regain = 0.1
+	soft_attack = 0.05
+	hard_attack = 0.05
+}
+Sealion_Invasion_Timer = {
+}
+Sofort_Programe = {
+	global_metal = -0.02
+	global_ic = -0.02
+	global_leadership_modifier = -0.02
+}
+First_Happy_Time_High = {
+	convoy_raid = 0.15
+}
+First_Happy_Time_Low = {
+	convoy_raid = 0.05
+}
+Second_Happy_Time = {
+	convoy_raid = 0.2
+}
+Hitlers_Jig = {
+	global_manpower_modifier = 0.1
+	industrial_efficiency = 0.02
+	global_revolt_risk = -2
+	ruling_party_support = 0.02
+}
+
+# SOVIET MODIFIERS
+Dual_command = {
+	org_regain = -0.075
+	casualty_trickleback = -0.2
+}
+rescind_Dual_command = {
+	org_regain = 0.075
+	casualty_trickleback = 0.1
+}
+STAVKA = {
+	officer_recruitment = 0.5
+}
+# FIVE YEAR PLAN
+five_year_plan_industry = {
+	global_ic = 0.1
+	global_rare_materials = 0.05
+	global_energy = 0.05
+	global_metal = 0.05
+	global_manpower_modifier = -0.1
+	global_revolt_risk = 5
+}
+five_year_plan_supply = {
+	global_supplies = 0.3
+	global_rare_materials = -0.1
+	global_energy = -0.1
+	global_metal = -0.1
+	supply_throughput = 0.2
+	global_revolt_risk = 5
+}
+five_year_plan_manpower = {
+	global_manpower_modifier = 0.15
+	global_revolt_risk = 5
+}
+five_year_plan_war = {
+	supply_throughput = 0.1
+	global_manpower_modifier = 0.05
+	global_ic = 0.04
+	global_supplies = 0.1
+	global_revolt_risk = 5
+}
+officer_purge = {
+	global_leadership_modifier = -0.3
+}
+# BARBAROSSA EFFECTS
+barbarossa_preparations = {
+	land_organisation = -0.05
+	air_organisation = -0.05
+	global_rare_materials = -0.05
+	global_crude_oil = -0.05
+	global_ic = -0.05
+}
+barbarossa_org = {
+	land_organisation = -0.05
+	air_organisation = -0.1
+}
+revolt_partisan = {
+	local_revolt_risk = 6
+}
+soviet_workers_factory = {
+	global_ic = 0.1
+}
+soviet_partisan_cost = {
+	global_supplies = -0.25
+}
+barbarossa_ground_defense_one = {
+	supply_throughput = 0.05
+	territorial_pride = 0.01
+}
+barbarossa_ground_defense_two = {
+	supply_throughput = 0.06
+	territorial_pride = 0.02
+}
+barbarossa_ground_defense_three = {
+	supply_throughput = 0.1
+	territorial_pride = 0.03
+}
+barbarossa_ground_defense_four = {
+	supply_throughput = 0.15
+	territorial_pride = 0.03
+}
+barbarossa_ground_defense_five = {
+	supply_throughput = 0.2
+	territorial_pride = 0.04
+}
+barb_fail = {
+	supply_throughput = -0.1
+	land_organisation = -0.1
+	org_regain = -0.05
+}
+proletariat = {
+	global_ic = -0.25
+}
+general_winter_41 = {
+	territorial_pride = 0.05
+	reinforcement_bonus = 0.1
+	land_organisation = 0.15
+	soft_attack = 0.2
+	supply_throughput = 0.25
+}
+Standfast_order = {
+	casualty_trickleback = -0.3
+	soft_attack = 0.1
+	reinforcement_bonus = 0.1
+	org_regain = 0.1
+	leader_defence = 0.15
+	defend_reinforce_chance = 0.15
+}
+Standfast_order_ai = {
+	casualty_trickleback = 0.1
+	reinforcement_bonus = 0.1
+	org_regain = 0.6
+	leader_defence = 0.75
+	defend_reinforce_chance = 0.5
+}
+soviet_japanese_neutrality = {
+}
+# SOV SURRENDER
+soviet_guards = {
+	global_ic = -0.2
+	global_leadership_modifier = -0.1
+}
+The_NKVD_42 = {
+	global_manpower_modifier = 0.1
+	global_leadership_modifier = 0.1
+	officer_recruitment = 1.5
+	global_crude_oil = 0.5
+	soft_attack = 0.15
+	hard_attack = 0.15
+	land_organisation = -0.075
+	research_efficiency = 0.05
+	industrial_efficiency = 0.025
+	air_organisation = -0.05
+	leader_defence = 0.1
+	reinforcement_bonus = 0.15
+}
+The_NKVD_43 = {
+	global_manpower_modifier = 0.15
+	global_leadership_modifier = 0.25
+	officer_recruitment = 1.5
+	global_crude_oil = 0.5
+	leader_defence = 0.3
+	soft_attack = 0.15
+	hard_attack = 0.15
+	global_energy = 0.5
+	land_organisation = -0.05
+	research_efficiency = 0.1
+	industrial_efficiency = 0.05
+}
+The_NKVD_44 = {
+	global_manpower_modifier = 0.2
+	global_leadership_modifier = 0.25
+	officer_recruitment = 2
+	global_crude_oil = 0.5
+	soft_attack = 0.2
+	global_energy = 0.8
+	hard_attack = 0.2
+	research_efficiency = 0.15
+	industrial_efficiency = 0.07
+}
+The_NKVD_45 = {
+	global_manpower_modifier = 0.25
+	global_leadership_modifier = 0.25
+	officer_recruitment = 2.5
+	global_crude_oil = 0.5
+	global_energy = 1
+	soft_attack = 0.2
+	hard_attack = 0.2
+	research_efficiency = 0.15
+	industrial_efficiency = 0.07
+}
+T34_advancecost = {
+}
+T34_advanceTechs = {
+	global_leadership_modifier = -0.2
+	research_efficiency = -0.05
+}
+Stalin_Dacha = {
+	land_organisation = -0.1
+	air_organisation = -0.1
+	org_regain = -0.075
+}
+Stalin_fights = {
+	land_organisation = 0.025
+	air_organisation = 0.025
+	org_regain = 0.025
+	territorial_pride = 0.05
+}
+Winter_offensive_AI = {
+	land_organisation = 0.2
+	soft_attack = 0.3
+	hard_attack = 0.3
+	org_regain = 0.55
+	territorial_pride = 1
+	global_fuel = 1.5
+	global_manpower_modifier = 0.5
+}
+Winter_offensive = {
+	soft_attack = 0.15
+	hard_attack = 0.15
+	org_regain = 0.2
+	territorial_pride = 0.2
+	global_fuel = 0.25
+	reinforcement_bonus = 0.1
+	global_manpower_modifier = 0.3
+}
+Winter_offensive_shock = {
+	land_organisation = -0.65
+	soft_attack = -0.15
+	hard_attack = -0.15
+}
+Uranus_AI = {
+	soft_attack = 0.2
+	hard_attack = 0.2
+	land_organisation = 0.1
+	org_regain = 0.15
+	territorial_pride = 1.25
+	unit_repair = 0.2
+}
+Uranus = {
+	soft_attack = 0.2
+	hard_attack = 0.2
+	land_organisation = 0.05
+	org_regain = 0.2
+	territorial_pride = 0.2
+	global_fuel = 0.25
+	reinforcement_bonus = 0.1
+	casualty_trickleback = 0.15
+	global_manpower_modifier = 0.35
+}
+Kutuzov_AI = {
+	soft_attack = 0.2
+	hard_attack = 0.2
+	land_organisation = 0.1
+	org_regain = 0.1
+	unit_repair = 0.1
+	territorial_pride = 0.75
+	global_crude_oil = 1.5
+	reinforcement_bonus = 0.2
+	global_manpower_modifier = 0.8
+}
+Kutuzov = {
+	soft_attack = 0.2
+	hard_attack = 0.2
+	land_organisation = 0.075
+	org_regain = 0.25
+	territorial_pride = 0.25
+	global_fuel = 0.35
+	reinforcement_bonus = 0.1
+	casualty_trickleback = 0.15
+	global_manpower_modifier = 0.5
+}
+Bagration_AI = {
+	soft_attack = 0.45
+	hard_attack = 0.45
+	land_organisation = 0.15
+	org_regain = 0.45
+	territorial_pride = 0.75
+	global_crude_oil = 1.5
+	reinforcement_bonus = 0.3
+	casualty_trickleback = 0.2
+	global_manpower_modifier = 1.5
+}
+Bagration = {
+	soft_attack = 0.15
+	hard_attack = 0.15
+	land_organisation = 0.15
+	org_regain = 0.15
+	territorial_pride = 0.2
+	global_fuel = 0.35
+	reinforcement_bonus = 0.15
+	casualty_trickleback = 0.2
+	global_manpower_modifier = 0.5
+}
+Suvorov = {
+	soft_attack = 0.4
+	hard_attack = 0.4
+	org_regain = 0.25
+	territorial_pride = 0.5
+	global_crude_oil = 0.5
+	global_manpower_modifier = 0.5
+}
+Reserves_I = {
+	global_ic = -0.05
+	industrial_efficiency = -0.05
+}
+Reserves_II = {
+	global_ic = -0.05
+	industrial_efficiency = -0.05
+}
+Reserves_III = {
+	global_ic = -0.05
+	industrial_efficiency = -0.05
+}
+Reserves_IV = {
+	global_ic = -0.05
+	industrial_efficiency = -0.05
+}
+
+# FRANCE MODIFIERS
+# Peace effects
+nationalisation = {
+	global_ic = 0.025
+	global_supplies = 0.05
+}
+# Grand demenagement
+grand_demenagement = {
+	global_ic = -0.5
+	global_rare_materials = -0.2
+}
+french_leadership = {
+	local_leadership = 2.5
+	local_manpower = 10
+}
+
+# USA MODIFIERS
+# Pearl Harbor
+pearl_harbor_effect = {
+	global_supplies = -0.2
+	org_regain = -0.025
+	naval_organisation = -0.05
+	air_organisation = -0.05
+	offmap_naval_intel = -0.1
+	global_manpower_modifier = 1
+}
+# PEACE MILITARY SERVICE
+peace_military_service = {
+	global_ic = -0.1
+	global_manpower_modifier = 0.15
+}
+
+# UK MODIFIERS
+# Faction joining
+diplomacy_efforts = {
+	global_leadership_modifier = -0.025
+}
+raid_success = {
+	air_organisation = 0.05
+}
+home_guard_cost = {
+	global_ic = -0.15
+}
+home_guard_defense = {
+	territorial_pride = 0.2
+	reinforcement_bonus = 0.25
+	land_organisation = 0.075
+	soft_attack = 0.1
+	leader_defence = 0.2
+}
+Japanese_defense = {
+	territorial_pride = 0.5
+	reinforcement_bonus = 0.25
+	land_organisation = 0.075
+	soft_attack = 0.1
+	leader_defence = 0.2
+}
+
+# CHINA MODIFIERS
+war_disorganization = {
+	land_organisation = -0.075
+	global_leadership_modifier = -0.25
+	global_revolt_risk = 20
+}
+peace_disorganization = {
+	land_organisation = -0.05
+	peace_consumer_goods_demand = 0.15
+	global_leadership_modifier = -0.15
+	global_revolt_risk = 10
+}
+japanese_china_effects = {
+	land_organisation = 0.075
+	global_manpower_modifier = 0.7
+	war_consumer_goods_demand = -0.25
+	supply_throughput = 0.1 #0.25
+	combat_movement_speed = 0.1 #0.25
+}
+
+# IRAQ MODIFIERS
+german_advisors = {
+	officer_recruitment = 0.25
+}
+anglo_iraq_war_short = {
+	officer_recruitment = 0.01	# just a countdown timer
+}
+anglo_iraq_war_long = {
+	officer_recruitment = 0.01	# ditto
+}
+almost_puppet = {
+	neutrality_change = 1
+}
+
+# ROMANIA MODIFIERS
+# ANTONESCU EMERGENCY MEASURES
+Antonescu_industry = {
+	global_ic = 0.1
+	global_rare_materials = 0.05
+	unit_recruitment_time = -0.05
+	global_money = -0.1
+}
+Antonescu_supply = {
+	global_supplies = 0.1
+	supply_throughput = 0.05
+	peace_consumer_goods_demand = -0.05
+	global_rare_materials = -0.1
+}
+Antonescu_manpower = {
+	global_manpower_modifier = 0.05
+	officer_recruitment = 0.1
+	global_revolt_risk = -2
+	global_ic = -0.1
+}
+Antonescu_military = {
+	land_organisation = 0.05
+	reinforcement_bonus = 0.05
+	org_regain = 0.025
+	global_supplies = -0.1
+}
+I.A.R._facilities = {
+	air_organisation = 0.025
+}
+Prime_Minister_assasinated = {
+	ruling_party_support = 0.1
+	global_leadership_modifier = -0.1
+	dissent = 0.1
+}
+Superior_School_of_War = {
+	land_organisation = 0.02
+	air_organisation = 0.02
+	naval_organisation = 0.02
+	officer_recruitment = 0.1
+}
+Axis_trade_revenues = {
+	global_money = 0.05
+	drift_speed = 0.02
+}
+Full_national_support = {
+	ruling_party_support = 0.01
+	land_organisation = 0.05
+	global_leadership_modifier = 0.25
+	national_unity = 0.1
+	war_consumer_goods_demand = -0.25
+}
+SSI_efficiency = {
+	offmap_land_intel = 0.1
+	espionage_bonus = -0.05
+}
+Deutsche_Heeresmission = {
+	land_organisation = 0.025
+	air_organisation = 0.02
+	naval_organisation = 0.02
+	global_supplies = -0.025
+}
+Natural_disaster = {
+	global_rare_materials = -0.05
+	global_supplies = -0.1
+	dissent = 0.1
+}
+Oil_production_increase = {
+	global_crude_oil = 0.25
+}
+Rom_barbarossa = {
+	combat_movement_speed = 0.2
+	global_ic = 0.2
+	org_regain = 0.125
+	soft_attack = 0.3
+	hard_attack = 0.3
+	supply_throughput = 0.25
+	land_organisation = 0.125
+	global_manpower_modifier = 0.3
+	air_intercept = 0.15
+}
+Hun_barbarossa = {
+	combat_movement_speed = 0.15
+	global_ic = 0.2
+	org_regain = 0.125
+	soft_attack = 0.3
+	hard_attack = 0.3
+	supply_throughput = 0.25
+	global_manpower_modifier = 0.3
+	land_organisation = 0.125
+	air_intercept = 0.15
+}
+Jamician_Rum = {
+	combat_movement_speed = 0.5
+	org_regain = 0.5
+	soft_attack = 0.5
+	hard_attack = 0.5
+	supply_throughput = 0.5
+	global_manpower_modifier = 1.5
+	land_organisation = 0.6
+	air_intercept = 0.6
+}
+
+# LoK-y-Yo #
+german_agreement_spa = {
+	global_ic = -0.02
+	global_supplies = -0.02
+	global_money = -0.01
+	global_rare_materials = 0.02
+}
+german_spa_ic = {
+	global_ic = 0.15
+	global_manpower_modifier = 0.05
+}
+
+# Third Reich MODIFIERS
+Luftwaffe_reorg = {
+	air_organisation = 0.01
+}
+GER_landing_norway = {
+	global_ic = -0.05
+	global_supplies = -0.025
+}
+sealow_invasion = {
+	global_ic = -0.1
+	global_supplies = -0.15
+}
+hindenburg_crash = {
+	air_build_speed = -0.01
+}
+ai_preparations = {
+	officer_recruitment = 0.8
+	global_manpower_modifier = 0.7
+	industrial_efficiency = 0.1
+	land_build_speed = -0.2
+	tank_build_speed = -0.2
+	naval_build_speed = -0.2
+	air_build_speed = -0.2
+	global_rare_materials = 0.8
+	global_crude_oil = 1.5
+}
+women_at_work = {
+	war_consumer_goods_demand = -0.1
+}
+SS_junkerschulen = {
+	officer_recruitment = 0.125
+	peace_consumer_goods_demand = 0.05
+	war_consumer_goods_demand = 0.025
+	global_money = -0.15
+	global_leadership_modifier = 0.05
+}
+U_boats_sunk	= {
+	convoy_raid = -0.1
+}
+seelow_invasion	= {
+	global_ic = -0.15
+	global_supplies = -0.25
+}
+Government_oppression = {
+	global_revolt_risk = 3
+	global_money = -0.35
+	peace_consumer_goods_demand = -0.1
+}
+Appease_them = {
+	global_revolt_risk = -5
+	global_money = 0.2
+	peace_consumer_goods_demand = 0.1
+}
+demo_Appease_them = {
+	global_revolt_risk = -5
+	global_money = 0.2
+	peace_consumer_goods_demand = 0.1
+}
+demo_Government_oppression = {
+	global_revolt_risk = 3
+	global_money = -0.35
+	peace_consumer_goods_demand = -0.1
+}
+
+fascist_Appease_them = {
+	global_revolt_risk = -5
+	global_money = -0.3
+}
+fascist_Government_oppression = {
+	global_money = 0.15
+}
+comm_Appease_them = {
+	global_revolt_risk = -5
+	global_money = -0.2
+}
+comm_Government_oppression = {
+	global_money = -0.2
+}
+
+The_drones = {
+	global_revolt_risk = -50
+	global_money = -0.5
+}
+French_unrest = {
+	global_revolt_risk = 20
+}
+
+# UK MODIFIERS
+Code_change = {
+	espionage_bonus = 0.15
+}
+Army_of_india = {
+	global_ic = -0.05
+	global_revolt_risk = 12
+}
+Garrison_india = {
+	global_ic = -0.02
+	global_revolt_risk = 8
+}
+BEF	= {
+	org_regain = 0.05
+	leader_defence = 0.15
+	soft_attack = 0.05
+	hard_attack = 0.05
+	land_organisation = 0.05
+}
+Dunkirk_fleet	= {
+	global_ic = -0.025
+	naval_organisation = 0.075
+}
+war_in_peace	= {
+	war_consumer_goods_demand = 0.1
+	global_money = -0.25
+}
+war_in_egypt	= {
+	war_consumer_goods_demand = 0.1
+	global_money = -0.25
+}
+lord_beaverbrook = {
+	air_organisation = 0.05
+}
+WAAF = {
+	industrial_efficiency = -0.02
+	air_organisation = 0.025
+	global_ic = -0.01
+}
+WLA = {
+	global_supplies = 0.15
+	industrial_efficiency = -0.02
+	global_ic = -0.01
+}
+rationing_fuel = {
+	global_fuel = 0.05
+	dissent = 0.02
+}
+rationing_food = {
+	global_supplies = 0.05
+	war_consumer_goods_demand = -0.02
+	dissent = 0.02
+}
+rationing_energy = {
+	global_energy = 0.05
+	dissent = 0.02
+}
+scrap_metal_drive = {
+	global_metal = 0.05
+	global_rare_materials = 0.025
+	dissent = 0.02
+}
+rationing_fuel_cooldown = {
+}
+rationing_food_cooldown = {
+}
+rationing_energy_cooldown = {
+}
+scrap_metal_drive_cooldown = {
+}
+EPA	= {
+	industrial_efficiency = 0.01
+	global_leadership_modifier = 0.1
+	global_manpower_modifier = 0.03
+}
+NSA	= {
+	industrial_efficiency = 0.03
+	global_leadership_modifier = 0.2
+	global_manpower_modifier = 0.15
+}
+ATC	= {
+	air_organisation = 0.025
+}
+U110 = {
+	sw_national_unity_effect = -0.05
+	espionage_bonus = -0.05
+}
+WTC	= {
+	global_rare_materials = 0.05
+	global_supplies = 0.05
+	global_ic = -0.01
+}
+coal_bevins	= {
+	global_energy = 1.5
+}
+armed_bevins	= {
+	global_manpower_modifier = 0.1
+}
+Fighting_chance	= {
+	territorial_pride = 0.075
+	org_regain = 0.075
+	leader_defence = 0.15
+	soft_attack = 0.1
+	hard_attack = 0.05
+	officer_recruitment = 0.25
+	land_organisation = 0.075
+}
+The_Alliance = {
+	industrial_efficiency = 0.02
+	officer_recruitment = 0.25
+	global_ic = 0.05
+	global_manpower_modifier = 0.05
+	global_leadership_modifier = 0.075
+}
+
+# USA MODIFIERS
+USMC_creation = {
+	global_ic = -0.15
+}
+Doolittle = {
+	naval_organisation = 0.075
+	air_organisation = 0.05
+}
+
+# D-DAY
+OverlordBuildup = {
+	naval_base_efficiency = 0.2
+	global_leadership_modifier = -0.05
+	global_ic = -0.15
+}
+OverlordBuildupNaval = {
+	naval_build_speed = -0.1
+}
+
+Reinforcements_timer = { }
+DDAY_ONE = {
+	air_organisation = 0.05
+	land_organisation = 0.15
+	org_regain = 0.075
+	soft_attack = 0.3
+	hard_attack = 0.3
+	supply_throughput = 0.2
+	air_intercept = 0.1
+}
+DDAY_TWO = {
+	air_organisation = 0.05
+	land_organisation = 0.1
+	org_regain = 0.075
+	soft_attack = 0.2
+	hard_attack = 0.2
+	supply_throughput = 0.2
+}
+DDAY_THREE = {
+	air_organisation = 0.05
+	land_organisation = 0.1
+	org_regain = 0.075
+	soft_attack = 0.2
+	hard_attack = 0.2
+	supply_throughput = 0.15
+}
+DDAY_FOUR = {
+	air_organisation = 0.05
+	land_organisation = 0.1
+	org_regain = 0.075
+	soft_attack = 0.2
+	hard_attack = 0.2
+	supply_throughput = 0.2
+}
+DDAY_shock = {
+	land_organisation = -0.08
+	org_regain = -0.1
+	supply_throughput = -0.2
+	combat_movement_speed = -0.15
+}
+
+# Operation Dragoon
+DragoonBuildup = {
+	officer_recruitment = 0.5
+	naval_base_efficiency = 0.45
+	global_supplies = 0.5
+	global_leadership_modifier = 0.25
+	global_manpower_modifier = 0.35
+	global_ic = -0.05
+}
+DRAGOON_ONE = {
+	air_organisation = 0.05
+	land_organisation = 0.125
+	org_regain = 0.075
+	soft_attack = 0.3
+	hard_attack = 0.3
+	supply_throughput = 0.2
+	air_intercept = 0.1
+}
+DRAGOON_shock = {
+	land_organisation = -0.08
+	org_regain = -0.1
+	supply_throughput = -0.25
+	combat_movement_speed = -0.15
+}
+
+# Japan MODIFIERS
+coup_crushed = {
+	neutrality_change = -0.01
+	national_unity = 0.1
+	ruling_party_support = 0.1
+	global_revolt_risk = -5
+}
+naval_construction = {
+	naval_build_speed = -0.025
+	global_ic = -0.02
+	naval_base_efficiency = 0.1
+}
+Toshiba_founded = {
+	peace_consumer_goods_demand = -0.02
+	global_money = 0.05
+	research_efficiency = 0.01
+}
+National_Mobilization = {
+	industrial_efficiency = 0.015
+	global_rare_materials = 0.02
+	global_energy = 0.03
+	global_metal = 0.01
+	global_leadership_modifier = 0.05
+}
+NewOrder_EastAsia = {
+	global_rare_materials = 0.02
+	global_ic = 0.02
+	global_energy = 0.02
+	global_supplies = 0.02
+	global_revolt_risk = 5
+}
+Chinese_desperation_one = {
+	territorial_pride = 0.1
+}
+Chinese_desperation_two = {
+	territorial_pride = 0.2
+}
+
+# Leader MODIFIERS
+The_Tojo_effect = {
+	global_ic = 0.05
+	industrial_efficiency = 0.02
+	research_efficiency = 0.02
+	naval_build_speed = -0.02
+	land_build_speed = -0.02
+	ruling_party_support = 0.1
+	territorial_pride = 0.05
+	national_unity = 0.05
+}
+The_Churchill_effect = {
+	global_ic = 0.04
+	industrial_efficiency = 0.02
+	research_efficiency = 0.05
+	global_leadership_modifier = 0.05
+	national_unity = 0.05
+	ruling_party_support = 0.1
+}
+
+# Soviet Purges
+Moscow_trial_36 = {
+	national_unity = 0.15
+	global_leadership_modifier = -0.025
+	global_revolt_risk = -3
+	global_ic = 0.15
+	ruling_party_support = 0.15
+}
+no_Moscow_trial_36 = {
+	global_revolt_risk = 4
+	dissent = 0.15
+	ruling_party_support = -0.05
+}
+Moscow_trial_37 = {
+	national_unity = 0.1
+	global_leadership_modifier = -0.025
+	global_revolt_risk = -3
+	global_ic = 0.15
+	ruling_party_support = 0.15
+}
+no_Moscow_trial_37 = {
+	global_revolt_risk = 4
+	dissent = 0.15
+	ruling_party_support = -0.1
+}
+Moscow_trial_38 = {
+	national_unity = 0.05
+	global_leadership_modifier = -0.025
+	global_revolt_risk = -3
+	global_ic = 0.1
+	ruling_party_support = 0.15
+}
+no_Moscow_trial_38 = {
+	global_revolt_risk = 6
+	dissent = 0.2
+	ruling_party_support = -0.15
+}
+army_purge = {
+	global_leadership_modifier = -0.1
+	global_revolt_risk = -3
+	land_organisation = -0.125
+	unit_start_experience = -10
+}
+army_purge_AI = {
+	global_leadership_modifier = -0.1
+	global_revolt_risk = -3
+	land_organisation = -0.125
+	unit_start_experience = -10
+}
+no_army_purge = {
+	global_revolt_risk = 6
+	dissent = 0.15
+	ruling_party_support = -0.05
+}
+fleet_purge = {
+	global_leadership_modifier = -0.025
+	global_revolt_risk = -3
+	naval_organisation = -0.15
+	unit_start_experience = -2
+}
+fleet_purge_AI = {
+	global_leadership_modifier = -0.025
+	global_revolt_risk = -3
+	naval_organisation = -0.15
+	naval_build_speed = 0.65
+	unit_start_experience = -2
+}
+no_fleet_purge = {
+	global_revolt_risk = 6
+	dissent = 0.15
+	ruling_party_support = -0.05
+}
+airforce_purge = {
+	global_leadership_modifier = -0.05
+	global_revolt_risk = -3
+	air_organisation = -0.075
+	unit_start_experience = -3
+}
+airforce_purge_AI = {
+	global_leadership_modifier = -0.05
+	global_revolt_risk = -3
+	air_organisation = -0.075
+	unit_start_experience = -3
+}
+no_airforce_purge = {
+	global_revolt_risk = 6
+	dissent = 0.15
+	ruling_party_support = -0.05
+}
+NKVD_purge = {
+	global_leadership_modifier = -0.05
+	global_revolt_risk = -3
+	land_organisation = -0.075
+	unit_start_experience = -3
+}
+NKVD_purge_AI = {
+	global_leadership_modifier = -0.05
+	global_revolt_risk = -3
+	land_organisation = -0.075
+	unit_start_experience = -3
+}
+no_NKVD_purge = {
+	global_revolt_risk = 6
+	dissent = 0.15
+	ruling_party_support = -0.05
+}
+Beria = {
+	global_revolt_risk = 4
+	ruling_party_support = 0.1
+}
+kill_trotsky = {
+	ruling_party_support = 0.05
+	global_revolt_risk = 2
+}
+leave_trotsky = {
+	ruling_party_support = -0.01
+	dissent = 0.05
+	global_revolt_risk = 1
+}
+allow_trotsky = {
+	neutrality_change = 0.05
+	global_revolt_risk = -1
+	dissent = 0.1
+	ruling_party_support = -0.05
+}
+SMERSH = {
+	espionage_bonus = -0.05
+	global_revolt_risk = -10
+}
+regrouping_North = {
+	supply_throughput = -0.35
+	combat_movement_speed = -0.2
+	org_regain = 0.075
+	global_revolt_risk = 1
+}
+regrouping_South = {
+	supply_throughput = -0.35
+	combat_movement_speed = -0.2
+	org_regain = 0.075
+	global_revolt_risk = 1
+}
+The_Revolution_nationale = {
+	leader_defence = -0.25
+	org_regain = -0.125
+	land_organisation = -0.125
+	ruling_party_support = -0.15
+}
+
+# Italian MODIFIERS
+MAS = {
+	global_ic = -0.01
+}
+Balbo = {
+	air_organisation = -0.03
+}
+France_DOW = {
+	land_organisation = -0.05
+	air_organisation = -0.04
+}
+Greek_DOW = {
+	land_organisation = -0.04
+	naval_organisation = -0.02
+}
+Fermi_leaves = {
+	global_leadership_modifier = -0.01
+}
+Fermi_arrives = {
+	global_leadership_modifier = 0.01
+}
+Op_c3 = {
+	global_ic = -0.02
+}
+Op_c3ai = {
+	global_ic = -0.02
+}
+Marshes = {
+	global_ic = -0.04
+	global_supplies = 0.2
+}
+Save_Duce = {
+	global_leadership_modifier = -0.1
+}
+Mercenary_Militia = {
+	global_money = -0.025
+}
+Mercenary_Infantry = {
+	global_money = -0.05
+}
+Mercenary_no = {
+}
+
+Total_war = {
+	officer_recruitment = 0.3
+	org_regain = -0.05
+	global_leadership_modifier = -0.15
+	global_manpower_modifier = 0.25
+	global_supplies = -0.2
+	global_revolt_risk = 8
+	territorial_pride = 0.25
+}
+emergency_legislation = {
+	global_revolt_risk = 12
+	global_leadership_modifier = -0.2
+	reinforcement_bonus = 0.05
+	org_regain = 0.125
+	land_organisation = 0.05
+	territorial_pride = 0.45
+	leader_defence = 0.3
+	soft_attack = 0.3
+	hard_attack = 0.3
+}
+extreme_legislation = {
+	global_revolt_risk = 15
+	global_leadership_modifier = -0.4
+	reinforcement_bonus = 0.75
+	org_regain = 0.25
+	land_organisation = 0.125
+	territorial_pride = 0.55
+	leader_defence = 0.5
+	soft_attack = 0.5
+	hard_attack = 0.5
+}
+
+Heavy_committment = {
+	nuke_research = 0.1
+}
+light_committment = {
+}
+no_committment = {
+}
+
+#National Focus
+nothing = {}
+None = {
+}
+building_ballbearings_plant = {
+}
+ballbearings_plant_cost = {
+	global_rare_materials = -0.02
+	global_energy = -0.05
+	global_metal = -0.05
+	global_ic = -0.05
+	global_money = -0.05
+	global_supplies = -0.05
+}
+building_Tank_factory = {
+}
+Tank_factory_cost = {
+	global_rare_materials = -0.02
+	global_energy = -0.05
+	global_metal = -0.05
+	global_ic = -0.05
+	global_money = -0.05
+	global_supplies = -0.05
+}
+building_oilrefinery = {
+}
+oilrefinery_cost = {
+	global_rare_materials = -0.02
+	global_energy = -0.05
+	global_metal = -0.05
+	global_ic = -0.05
+	global_money = -0.05
+	global_supplies = -0.05
+}
+building_prefab_ship = {
+}
+prefab_ship_cost = {
+	global_rare_materials = -0.02
+	global_energy = -0.05
+	global_metal = -0.05
+	global_ic = -0.05
+	global_money = -0.05
+	global_supplies = -0.05
+}
+building_dockyard = {
+}
+dockyard_cost = {
+	global_rare_materials = -0.02
+	global_energy = -0.05
+	global_metal = -0.05
+	global_ic = -0.05
+	global_money = -0.05
+	global_supplies = -0.05
+}
+building_academy = {
+}
+academy_cost = {
+	global_rare_materials = -0.02
+	global_energy = -0.05
+	global_metal = -0.05
+	global_ic = -0.05
+	global_money = -0.05
+	global_supplies = -0.05
+}
+IC_Resources = {
+}
+rares_IC = {
+	global_rare_materials = 0.05
+	industrial_efficiency = -0.015
+	global_ic = -0.015
+}
+steel_IC = {
+	global_metal = 0.05
+	industrial_efficiency = -0.015
+	global_ic = -0.015
+}
+energy_IC = {
+	global_energy = 0.05
+	industrial_efficiency = -0.015
+	global_ic = -0.015
+}
+oil_IC = {
+	global_crude_oil = 0.05
+	industrial_efficiency = -0.015
+	global_ic = -0.015
+}
+IC_Resources_low = {
+}
+low_rares_IC = {
+	global_rare_materials = 0.05
+	industrial_efficiency = -0.015
+	global_ic = -0.015
+}
+low_steel_IC = {
+	global_metal = 0.05
+	industrial_efficiency = -0.015
+	global_ic = -0.015
+}
+low_energy_IC = {
+	global_energy = 0.05
+	industrial_efficiency = -0.015
+	global_ic = -0.015
+}
+low_oil_IC = {
+	global_crude_oil = 0.05
+	industrial_efficiency = -0.015
+	global_ic = -0.015
+}
+no_IC = {
+}
+never_IC = {
+}
+expand_synthetic_industry = {
+	industrial_efficiency = -0.06
+}
+building_synthetic_industry ={
+}
+building_expand_synthetic_industry = {
+}
+building_expand_synthetic_adv = {
+}
+Controls_Madrid = {
+	reinforcement_bonus = 0.05
+	land_organisation = 0.1
+}
+building_national_monument = {
+}
+warbonds_cooldown = {
+}
+warbonds_propaganda = {
+}
+highway_cooldown = {
+}
+mining_cooldown = {
+}
+railroad_tycoon_cooldown = {
+}
+agricultural_industry_cooldown = {
+}
+collectivated_agricultural_industry_cooldown = {
+}
+moviestudio_cooldown = {
+}
+seat_of_government_cooldown = {
+}
+intelligence_headquarter_cooldown = {
+}
+palace_of_the_party_cooldown = {
+}
+palace_of_justice_cooldown = {
+}
+foreign_ministry_cooldown = {
+}
+finance_ministry_cooldown = {
+}
+war_ministry_cooldown = {
+}
+university_cooldown = {
+}
+MP_Officers = {
+	officer_recruitment = 0.4
+	global_manpower_modifier = -0.05
+}
+MP_Factory = {
+	industrial_efficiency = 0.07
+	global_manpower_modifier = -0.05
+}
+MP_Research = {
+	research_efficiency = 0.15
+	global_manpower_modifier = -0.05
+}
+no_MP = {
+}
+never_MP = {
+}
+low_MP_Officers = {
+	officer_recruitment = 0.4
+	global_manpower_modifier = -0.05
+}
+low_MP_Factory = {
+	industrial_efficiency = 0.07
+	global_manpower_modifier = -0.05
+}
+low_MP_Research = {
+	research_efficiency = 0.15
+	global_manpower_modifier = -0.05
+}
+low_no_MP = {
+}
+low_never_MP = {
+}
+Call_to_arms_I = {
+	industrial_efficiency = -0.15
+	global_ic = -0.15
+}
+Call_to_arms_II = {
+	industrial_efficiency = -0.3
+	global_ic = -0.3
+}
+Call_to_arms_III = {
+	industrial_efficiency = -0.6
+	global_ic = -0.6
+}
+Call_to_arms_IV = {
+}
+Training = {
+	unit_start_experience = 2
+}
+land_hero = {
+	land_organisation = 0.02
+}
+naval_hero = {
+	naval_organisation = 0.02
+}
+air_hero = {
+	air_organisation = 0.02
+}
+marching_formation = {
+	land_organisation = 0.02
+}
+proud_navy = {
+	naval_organisation = 0.02
+}
+fancy_planes = {
+	air_organisation = 0.02
+}
+Military_Chaos = {
+	land_organisation = -0.35
+	org_regain = -0.45
+	combat_movement_speed = -0.5
+	attack_reinforce_chance = -0.8
+	defend_reinforce_chance = -0.8
+}
+Chinese_Military_Chaos = {
+	air_organisation = -0.5
+	naval_organisation = -0.5
+	land_organisation = -0.5
+	org_regain = -0.25
+}
+Political_Chaos = {
+	ruling_party_support = -0.5
+	global_revolt_risk = 15
+}
+Naval_Chaos = {
+	naval_organisation = -0.5
+}
+Airforce_Chaos = {
+	air_organisation = -0.5
+}
+Army_Chaos = {
+	land_organisation = -0.5
+}
+British_Chaos_I = {
+	land_organisation = -0.3
+}
+British_Chaos_II = {
+	land_organisation = -0.2
+}
+Ice_Road = {
+}
+War_booty = {
+}
+general_staff_is_happy = {
+	officer_recruitment = 0.05
+	ruling_party_support = 0.05
+	global_supplies = -0.05
+}
+stupid_generals = {
+	officer_recruitment = -0.05
+	ruling_party_support = -0.05
+}
+scorched_earth = {
+}
+tabula_rasa = {
+}
+destruction_cooldown ={
+}
+infra_destruction_I = {
+	attrition = 1
+}
+evacuation_home_LS = {
+}
+evacuation_enemy_LS = {
+}
+evacuation_home_IC = {
+	local_ic = -0.5
+	local_resources = -0.5
+}
+evacuation_enemy_IC = {
+	local_ic = -0.5
+	local_resources = -0.5
+}
+battlecommanderpenalty = {
+	officer_recruitment = -0.5
+}
+farm_cooldown = {
+	global_manpower_modifier = 0.1
+}
+no_farm_cooldown = {
+}
+nuclear_labs = {
+	nuke_research = 0.4
+}
+research_cooldown = {
+	research_efficiency = 0.05
+}
+police_headquarter_cooldown = { #maybe that is still missing
+}
+CHI_CPC_Clashes = {
+	land_organisation = -0.05
+}
+New_Fourth_Army_Incident = {
+	land_organisation = -0.1
+}
+jap_annex_coast = {
+}
+Monsoon_break = {
+}
+chinese_collaborators = {}
+# MarneMod #
+USO_Show_Army = {
+	land_organisation = 0.05
+}
+USO_Show_Navy = {
+	naval_organisation = 0.05
+}
+USO_Show_USAAF = {
+	air_organisation = 0.05
+}
+USO_Show_Combined = {
+	land_organisation = 0.025
+	air_organisation = 0.025
+	naval_organisation = 0.025
+	org_regain = 0.025
+}
+USO_Show_No = {
+}
+USO_Show_Never = {
+}
+economic_choice = {
+	industrial_efficiency = -0.04
+	research_efficiency = -0.025
+	global_manpower_modifier = -0.025
+}
+espionage_choice = {
+	espionage_bonus = 0.05
+	counter_espionage = -0.05
+}
+no_enemy_land_destruction = {
+}
+enemy_land_destruction = {
+}
+Pentagon = {
+	espionage_bonus = 0.2
+	counter_espionage = 0.2
+}
+Earhart = {
+	air_organisation = -0.012
+}
+Mongolian_Megjiang = {
+}
+Hitler_HQ = {
+	global_ic = -0.05
+}
+no_Hitler_HQ = {
+	org_regain = -0.015
+	land_organisation = -0.015
+	air_organisation = -0.015
+	naval_organisation = -0.015
+}
+domestic_spies = {
+	espionage_bonus = -0.2
+}
+economic_spies = {
+	offmap_industry_intel = 0.3
+	industrial_efficiency = 0.01
+}
+political_spies = {
+	offmap_political_intel = 0.2
+	ruling_party_support = 0.15
+	drift_speed = 0.05
+}
+naval_spies = {
+	offmap_naval_intel = 0.2
+	naval_organisation = 0.01
+	convoy_raid = 0.1
+}
+army_spies = {
+	offmap_land_intel = 0.2
+	land_organisation = 0.01
+	combat_movement_speed = 0.075
+}
+airforce_spies = {
+	#offmap_air_intel = 0.2
+	air_organisation = 0.05
+}
+reduce_spies = {
+	counter_espionage = 0.2
+	counter_intelligence = 0.2
+}
+reduce_threat = {
+	threat_impact = -0.05
+}
+reduce_neutrality = {
+	neutrality_change = -0.025
+}
+nat_unity = {
+	national_unity = 0.25
+}
+colony_cooldown = {
+}
+athina_supply = {
+}
+crete_supply = {
+}
+evil_inflamation = {
+}
+ukrainian_uprising = {
+}
+baltic_uprising = {
+}
+belarussia_uprising = {
+}
+caucasian_uprising = {
+}
+ukrainian_uprising_done = {
+}
+baltic_uprising_done = {
+}
+belarussia_uprising_done = {
+}
+caucasian_uprising_done = {
+}
+term_cooldown = {
+}
+building_nylon = {
+}
+no_home_land_cooldown = {
+}
+anti_IC_spam_cooldown = {} #OMG PENALTIES#
+anti_IC_spam_resource_penalty = {
+	global_resources = -1000
+}
+reichsbahn_central = {
+	global_ic = -0.01
+	global_supplies = -0.025
+}
+reichsbahn_north = {
+	global_ic = -0.01
+	global_supplies = -0.025
+}
+reichsbahn_south = {
+	global_ic = -0.01
+	global_supplies = -0.025
+}
+no_reichsbahn_central = {
+}
+no_reichsbahn_north = {
+}
+no_reichsbahn_south = {
+}
+Tough_Japan = {
+}
+german_SPAtrade = {
+}
+italy_SPAtrade = {
+}
+Hitler_unsure = {
+}
+Hitler_demands = {
+}
+Hitler_dog = {
+}
+Hitler_goring = {
+}
+Hitler_himmler = {
+}
+Hitler_guderian = {
+}
+Hitler_generals = {
+}
+Hitler_donitz = {
+}
+Hitler_meinkampf = {
+}
+Hitler_rage = {
+}
+Hitler_choice = {
+}
+Mars_rising = {
+	industrial_efficiency = 0.025
+	ruling_party_support = 0.2
+}
+venus_returns = {
+	research_efficiency = 0.05
+	global_ic = -0.15
+}
+splutter_scream = {
+	unit_start_experience = 5
+	officer_recruitment = -0.25
+}
+rant_n_rage = {
+	global_ic = 0.2
+	global_manpower_modifier = -0.2
+}
+blood_soil = {
+	global_manpower_modifier = 0.15
+	war_consumer_goods_demand = -0.1
+	peace_consumer_goods_demand = 0.2
+}
+duetschland = {
+	global_ic = 0.15
+	territorial_pride = 0.25
+	war_consumer_goods_demand = 0.2
+	peace_consumer_goods_demand = -0.1
+}
+uncertain = {
+	dissent = -0.15
+	casualty_trickleback = -0.1
+}
+cannot_decide = {
+	global_ic = -0.15
+	supply_consumption = -0.15
+}
+schnell = {
+	hard_attack = 0.15
+	soft_attack = -0.15
+}
+achtung = {
+	hard_attack = -0.15
+	soft_attack = 0.15
+}
+barks_once = {
+	global_money = 0.5
+	global_supplies = -0.25
+}
+barks_twice = {
+	global_money = -0.25
+	supply_throughput = 0.15
+}
+More_planes = {
+	air_intercept = 0.05
+	air_build_speed = -0.15
+}
+ignore_Goring = {
+	air_build_speed = 0.15
+	air_organisation = 0.1
+}
+More_ss = {
+	global_revolt_risk = -4
+	industrial_efficiency = -0.15
+}
+diminish_ss = {
+	global_revolt_risk = 4
+	global_ic = 0.15
+}
+guderian_shunned = {
+	tank_build_speed = 0.15
+	officer_recruitment = 0.25
+}
+guderians_blitz = {
+	combat_movement_speed = 0.2
+	hard_attack = 0.2
+}
+agree = {
+	land_organisation = 0.075
+	supply_throughput = 0.05
+	global_manpower_modifier = 0.15
+}
+disagree = {
+	land_build_speed = 0.1
+	global_ic = 0.2
+	industrial_efficiency = 0.05
+}
+more_subs = {
+	convoy_raid = 0.25
+}
+less_subs = {
+	naval_base_efficiency = 0.2
+}
+fear_loathing = {
+	global_revolt_risk = -4
+	global_manpower_modifier = -0.055
+}
+what_have_u_done = {
+	global_revolt_risk = 4
+}
+Not_good = {
+	unit_recruitment_time = 0.15
+}
+success = {
+	casualty_trickleback = -0.2
+	global_manpower_modifier = 0.15
+}
+Financial_boost = {
+}
+tre_UK_Revolt = {
+	local_revolt_risk = 15
+}
+aux_cooldown = {
+}
+
+aux_high = {
+	global_money = -0.15
+	global_ic = -0.05
+	global_supplies = -0.1
+}
+aux_medium = {
+	global_money = -0.1
+	global_ic = -0.025
+	global_supplies = -0.05
+}
+aux_small = {
+	global_money = -0.05
+	global_ic = -0.01
+	global_supplies = -0.025
+}
+road_builder_I = {
+	global_money = -0.025
+	global_ic = -0.01
+	global_supplies = -0.025
+}
+road_builder_II = {
+	global_money = -0.025
+	global_ic = -0.015
+	global_supplies = -0.025
+}
+road_builder_III = {
+	global_money = -0.025
+	global_ic = -0.02
+	global_supplies = -0.025
+}
+rail_builder_I = {
+	global_money = -0.025
+	global_ic = -0.01
+	global_supplies = -0.025
+}
+rail_builder_II = {
+	global_money = -0.025
+	global_ic = -0.015
+	global_supplies = -0.025
+}
+rail_builder_III = {
+	global_money = -0.025
+	global_ic = -0.02
+	global_supplies = -0.025
+}
+sea_builder_I = {
+	global_money = -0.025
+	global_ic = -0.01
+	global_supplies = -0.025
+}
+sea_builder_II = {
+	global_money = -0.025
+	global_ic = -0.015
+	global_supplies = -0.025
+}
+sea_builder_III = {
+	global_money = -0.025
+	global_ic = -0.02
+	global_supplies = -0.025
+}
+air_builder_I = {
+	global_money = -0.025
+	global_ic = -0.01
+	global_supplies = -0.025
+}
+air_builder_II = {
+	global_money = -0.025
+	global_ic = -0.015
+	global_supplies = -0.025
+}
+air_builder_III = {
+	global_money = -0.025
+	global_ic = -0.02
+	global_supplies = -0.025
+}
+AI_multirole_research = { }
+Disband_Timer = { }
+fall_blau_shock = {
+	org_regain = -0.1
+	land_organisation = -0.55
+	air_organisation = -0.15
+	soft_attack = -0.25
+	hard_attack = -0.25
+	territorial_pride = -0.6
+}
+fall_blau_shock_ai = {
+	org_regain = -0.2
+	land_organisation = -0.75
+	soft_attack = -0.5
+	hard_attack = -0.5
+	territorial_pride = -0.9
+}
+zitadelle_shock = {
+	org_regain = -0.1
+	land_organisation = -0.55
+	soft_attack = -0.25
+	hard_attack = -0.25
+	territorial_pride = -0.5
+}
+zitadelle_shock_ai = {
+	org_regain = -0.2
+	land_organisation = -0.2
+	soft_attack = -0.5
+	hard_attack = -0.5
+	territorial_pride = -0.9
+}
+Delay_The_Plan = {
+}
+Delay_The_Plan_again = {
+}
+Naval_Bomber = {
+}
+Patrol_Bomber = {
+}
+
+# Marneman's Blitz Effects
+The_Blitz_Low = {
+}
+The_Blitz_Medium = {
+}
+The_Blitz_High = {
+}
+Paying_for_the_Blitz = {
+}
+88mms = {
+	global_ic = -0.01
+	global_money = -0.05
+	global_supplies = -0.05
+}
+SNLF = {
+	global_ic = -0.05
+	global_money = -0.05
+	global_supplies = -0.05
+}
+ProvinceBlockaded = {
+	local_resources = -0
+}
+BlockadeCapturedSupplies = {
+	global_supplies = 0.05
+}
+UnrestStudentProtests = {
+	global_leadership_modifier = -0.025
+}
+UnrestIndustrialStrikes = {
+	global_ic = -0.025
+}
+UnrestDraftDodgers = {
+	global_manpower_modifier = -0.025
+}
+UnrestRunOnTheBanks = {
+	global_money = -0.025
+}
+
+# Canadian Events
+cmp_trucks_design = {
+	global_money = -0.05
+}
+ram_tank_design = {
+	global_money = -0.05
+}
+cmp_trucks = {
+	land_build_speed = -0.05
+}
+
+# National Wartime Fiscal Policy Modifiers
+WarBondsSeriesA = {
+	dissent = 0.01
+	national_unity = 0.04
+}
+WarBondsSeriesB = {
+	dissent = 0.02
+	national_unity = 0.02
+}
+WarBondsSeriesC = {
+	dissent = 0.04
+	national_unity = 0.01
+}
+WarBondsCoolDown = {
+}
+TaxIncreaseMinor = {
+	dissent = 0.05
+	national_unity = -0.05
+}
+TaxIncreaseModerate = {
+	dissent = 0.1
+	national_unity = -0.1
+}
+TaxIncreaseMajor = {
+	dissent = 0.25
+	national_unity = -0.25
+}
+FiscalPolicyCooldown = {
+}
+usa_steel_pennies_yes = {
+	global_rare_materials = 0.05
+	global_metal = -0.05
+}
+usa_steel_pennies_no = {
+	global_rare_materials = -0.05
+	global_metal = 0.05
+}
+TokyoRoseBroadcasts = {
+	land_organisation = -0.015
+	org_regain = -0.015
+}
+AxisSallyBroadcasts = {
+	land_organisation = -0.015
+	org_regain = -0.015
+}
+HawHawBroadcasts = {
+	land_organisation = -0.015
+	org_regain = -0.015
+}
+TokyoRoseCaptured = {
+	land_organisation = 0.015
+	org_regain = 0.015
+}
+AxisSallyCaptured = {
+	land_organisation = 0.015
+	org_regain = 0.015
+}
+HawHawCaptured = {
+	land_organisation = 0.015
+	org_regain = 0.015
+}
+soviet_rail = {
+}
+balt_build_rail = {
+	global_ic = -0.05
+}
+bel_build_rail = {
+	global_ic = -0.1
+}
+ukr_build_rail = {
+	global_ic = -0.15
+}
+mosc_build_rail = {
+	global_ic = -0.1
+}
+lenin_build_rail = {
+	global_ic = -0.05
+}
+cauc_build_rail = {
+	global_ic = -0.2
+}
+crim_build_rail = {
+	global_ic = -0.02
+}
+balt_delay_rail = {
+}
+bel_delay_rail = {
+}
+ukr_delay_rail = {
+}
+mosc_delay_rail = {
+}
+lenin_delay_rail = {
+}
+cauc_delay_rail = {
+}
+crim_delay_rail = {
+}
+mud_effects = {
+}
+repair_soviet_rail = {
+	global_ic = -0.1
+}
+build_special_warfare_center_cooldown = {
+}
+CommandoResearchDisruption = {
+	research_efficiency = -0.25
+}
+CommandoOfficerAssassination = {
+	org_regain = -0.05
+}
+
+# modifiers for Chinese Theatre
+Chinese_Industrilization = {
+	local_energy = 0.6
+	local_metal = 0.4
+	local_rare_materials = 0.3
+	local_crude_oil = 0.2
+}
+light_gasoline_weld = {
+	supply_throughput = 0.025
+	air_build_speed = -0.04
+	air_intercept = 0.015
+	hard_attack = 0.05
+	tank_build_speed = 0.025
+}
+light_gasoline_cast = {
+	supply_throughput = 0.025
+	air_build_speed = -0.04
+	air_intercept = 0.015
+	tank_build_speed = -0.025
+	hard_attack = -0.05
+}
+heavy_gasoline_weld = {
+	supply_throughput = 0.025
+	air_intercept = 0.035
+	air_organisation = 0.025
+	hard_attack = 0.05
+	tank_build_speed = 0.025
+}
+heavy_gasoline_cast = {
+	supply_throughput = 0.025
+	air_intercept = 0.035
+	air_organisation = 0.025
+	tank_build_speed = -0.025
+	hard_attack = -0.05
+}
+light_diesel_weld = {
+	combat_movement_speed = 0.04
+	air_build_speed = -0.04
+	air_intercept = 0.015
+	hard_attack = 0.05
+	tank_build_speed = 0.025
+}
+light_diesel_cast = {
+	combat_movement_speed = 0.04
+	air_build_speed = -0.04
+	air_intercept = 0.015
+	tank_build_speed = -0.025
+	hard_attack = -0.05
+}
+heavy_diesel_weld = {
+	combat_movement_speed = 0.04
+	air_intercept = 0.035
+	air_organisation = 0.025
+	hard_attack = 0.05
+	tank_build_speed = 0.025
+}
+heavy_diesel_cast = {
+	combat_movement_speed = 0.04
+	air_intercept = 0.035
+	air_organisation = 0.025
+	tank_build_speed = -0.025
+	hard_attack = -0.05
+}
+heavy_planes_conversion = {
+	air_intercept = 0.02
+	air_organisation = 0.025
+	air_build_speed = 0.04
+}
+VGD_Cost = {
+	air_organisation = -0.05
+	naval_organisation = -0.05
+	research_efficiency = -0.1
+}
+IndInfantry_1 = {
+	global_ic = -0.05
+}
+IndInfantry_3 = {
+	global_ic = -0.1
+}
+Chinese_help_cooldown = {
+}
+Elite_paras = {
+	global_ic = -0.05
+}
+Operation_Husky = {
+	combat_movement_speed = 0.1
+	air_intercept = 0.15
+	org_regain = 0.05
+	leader_defence = 0.05
+	defend_reinforce_chance = 0.05
+	hard_attack = 0.1
+	soft_attack = 0.1
+}
+Italian_Campaign = {
+	combat_movement_speed = 0.05
+	air_intercept = 0.1
+	org_regain = 0.05
+	leader_defence = 0.05
+	defend_reinforce_chance = 0.05
+	hard_attack = 0.05
+	soft_attack = 0.05
+}
+Panzer_5th_Army_Tunis_Defense_German = { global_ic = -0.05 }
+Panzer_5th_Army_Tunis_Defense_Italian= { global_ic = -0.05 }
+5th_Panzer_Army_German_Reinf = { supply_throughput = 0.05 }
+5th_Panzer_Army_German_EXP = { supply_throughput = 0.05 }
+#Ship loss penalties#
+# GERMAN #
+Bismarck_sunk 			= { naval_organisation = -0.04 }
+Bismarck_build 			= { naval_organisation = -0.02 }
+Tirpitz_sunk 			= { naval_organisation = -0.04 }
+Tirpitz_build 			= { naval_organisation = -0.02 }
+Scharnhorst_sunk		= { naval_organisation = -0.06 }
+Scharnhorst_build 		= { naval_organisation = -0.015 }
+Gneisensau_sunk			= { naval_organisation = -0.03 }
+Gneisenau_build 		= { naval_organisation = -0.015 }
+Graf_Spee_sunk			= { naval_organisation = -0.02 }
+Graf_Spee_build			= { naval_organisation = -0.01 }
+Deutschland_sunk		= { naval_organisation = -0.02 }
+Deutschland_build 		= { naval_organisation = -0.01 }
+Admiral_Scheer_sunk		= { naval_organisation = -0.02 }
+Admiral_Scheer_build	= { naval_organisation = -0.01 }
+# UK #
+Hood_sunk			= { naval_organisation = -0.025 }
+Repulse_sunk			= { naval_organisation = -0.01 }
+Renown_sunk			= { naval_organisation = -0.01 }
+Ark_Royal_sunk			= { naval_organisation = -0.025 }
+Furious_sunk			= { naval_organisation = -0.01 }
+Glorious_sunk			= { naval_organisation = -0.01 }
+Courageous_sunk			= { naval_organisation = -0.01 }
+Barham_sunk			= { naval_organisation = -0.01 }
+Malaya_sunk			= { naval_organisation = -0.01 }
+Revenge_sunk			= { naval_organisation = -0.01 }
+Ramillies_sunk			= { naval_organisation = -0.01 }
+Resolution_sunk			= { naval_organisation = -0.01 }
+Royal_Oak_sunk			= { naval_organisation = -0.01 }
+Royal_Sovereign_sunk		= { naval_organisation = -0.01 }
+Valiant_sunk			= { naval_organisation = -0.01 }
+Warspite_sunk			= { naval_organisation = -0.01 }
+Queen_Elizabeth_sunk		= { naval_organisation = -0.01 }
+Nelson_sunk			= { naval_organisation = -0.025 }
+Rodney_sunk			= { naval_organisation = -0.025 }
+Anson_sunk			= { naval_organisation = -0.01 }
+Howe_sunk			= { naval_organisation = -0.01 }
+KGV_sunk			= { naval_organisation = -0.025 }
+POW_sunk			= { naval_organisation = -0.01 }
+DOY_sunk			= { naval_organisation = -0.01 }
+# JAP #
+Hiryu_sunk		= { naval_organisation = -0.01 }
+Soryu_sunk		= { naval_organisation = -0.01 }
+Akagi_sunk		= { naval_organisation = -0.01 }
+Kaga_sunk		= { naval_organisation = -0.01 }
+Mutsu_sunk		= { naval_organisation = -0.025 }
+Nagato_sunk		= { naval_organisation = -0.01 }
+Hyuga_sunk		= { naval_organisation = -0.01 }
+Ise_sunk		= { naval_organisation = -0.01 }
+Yamashiro_sunk		= { naval_organisation = -0.01 }
+Fuso_sunk		= { naval_organisation = -0.01 }
+Kirishima_sunk		= { naval_organisation = -0.01 }
+Haruna_sunk		= { naval_organisation = -0.01 }
+Hiei_sunk		= { naval_organisation = -0.01 }
+Kongo_sunk		= { naval_organisation = -0.01 }
+Yamato_sunk		= { naval_organisation = -0.025 }
+Musashi_sunk		= { naval_organisation = -0.025 }
+# USA #
+Hornet_sunk		= { naval_organisation = -0.01 }
+Yorktown_sunk		= { naval_organisation = -0.01 }
+Enterprise_sunk		= { naval_organisation = -0.025 }
+Saratoga_sunk		= { naval_organisation = -0.01 }
+Lexington_sunk		= { naval_organisation = -0.01 }
+Ranger_sunk		= { naval_organisation = -0.01 }
+Idaho_sunk		= { naval_organisation = -0.01 }
+West_Virginia_sunk	= { naval_organisation = -0.01 }
+Texas_sunk		= { naval_organisation = -0.01 }
+Tennessee_sunk		= { naval_organisation = -0.01 }
+Pennsylvania_sunk	= { naval_organisation = -0.01 }
+Oklahoma_sunk		= { naval_organisation = -0.01 }
+New_York_sunk		= { naval_organisation = -0.01 }
+New_Mexico_sunk		= { naval_organisation = -0.01 }
+Nevada_sunk		= { naval_organisation = -0.01 }
+Mississippi_sunk	= { naval_organisation = -0.01 }
+Maryland_sunk		= { naval_organisation = -0.025 }
+Colorado_sunk		= { naval_organisation = -0.01 }
+California_sunk		= { naval_organisation = -0.01 }
+Arkansas_sunk		= { naval_organisation = -0.01 }
+Arizona_sunk		= { naval_organisation = -0.01 }
+# ITA #
+Andrea_Doria_sunk	= { naval_organisation = -0.01 }
+Caio_Duilio_sunk	= { naval_organisation = -0.01 }
+Conte_di_Cavour_sunk	= { naval_organisation = -0.01 }
+Giulio_Cesare_sunk	= { naval_organisation = -0.01 }
+Vittorio_Veneto_sunk	= { naval_organisation = -0.01 }
+Littorio_sunk	= { naval_organisation = -0.01 }
+Aquila_sunk		= { naval_organisation = -0.025 }
+Roma_sunk	= { naval_organisation = -0.01 }
+Impero_sunk	= { naval_organisation = -0.01 }
+Ship_launch = { naval_organisation = 0.01 }
+
+# UK
+Disarmament_Plan = {
+	naval_build_speed = 0.3
+	tank_build_speed = 0.3
+	land_build_speed = 0.3
+	air_build_speed = 0.3
+	global_money = 0.25
+	global_supplies = 0.25
+}
+Dixmude_Crash = {
+	air_organisation = -0.025
+}
+revolutionary_Ghandi = {
+	global_revolt_risk = 5
+}
+# FRANCE
+The_Hollow_Classes = {
+	industrial_efficiency = -0.1
+}
+Maginot_cost = {
+	global_money = -0.25
+	global_supplies = -0.25
+	global_ic = -0.25
+}
+French_Officers = {
+	global_leadership_modifier = 0.02
+	global_manpower_modifier = 0.02
+	land_organisation = 0.01
+	naval_organisation = 0.01
+	air_organisation = 0.01
+}
+Industry_Restructure = {
+	industrial_efficiency = 0.025
+	global_money = -0.15
+	global_supplies = -0.15
+}
+Broglie_Physics = {
+	global_leadership_modifier = 0.02
+	research_efficiency = 0.02
+}
+# ITALY
+The_IRI = {
+	industrial_efficiency = 0.025
+	global_money = -0.15
+	peace_consumer_goods_demand = 0.05
+}
+fourty_eight = {
+	global_ic = -0.05
+	dissent = -0.015
+}
+colonial_empire = {
+	global_manpower_modifier = 0.1
+	global_revolt_risk = 10
+}
+Confindustria_union = {
+	global_money = -0.15
+	global_supplies = -0.15
+	global_ic = 0.15
+}
+East_Africa_army = {
+	global_supplies = -0.15
+	global_ic = -0.1
+}
+Italy_tele = {
+	global_ic = 0.02
+}
+# SPAIN
+spanish_general_strike = {
+	industrial_efficiency = -0.1
+	ruling_party_support = -0.05
+}
+ceda_privatisation = {
+	industrial_efficiency = 0.05
+	global_supplies = 0.1
+	research_efficiency = 0.1
+	global_manpower_modifier = -0.15
+	ruling_party_support = -0.05
+}
+no_privatisation = {
+	global_supplies = -0.1
+	ruling_party_support = 0.1
+	peace_consumer_goods_demand = 0.05
+}
+the_corrupt_alejandro = {
+	dissent = 0.05
+	global_revolt_risk = 3
+}
+political_turmoil_spain = {
+	drift_speed = 0.08
+	global_revolt_risk = 3
+}
+# USSR
+collectivization_upheaval = {
+	ruling_party_support = -0.05
+	global_revolt_risk = 10
+	peace_consumer_goods_demand = -0.1
+	dissent = 0.1
+	global_supplies = 0.15
+}
+harsh_winter = {
+	industrial_efficiency = -0.15
+	global_supplies = -0.15
+	dissent = 0.1
+	supply_throughput = -0.05
+}
+Komsomol = {
+	industrial_efficiency = 0.05
+	global_manpower_modifier = 0.1
+	ruling_party_support = 0.05
+}
+GOSPLAN = {
+	industrial_efficiency = 0.05
+	peace_consumer_goods_demand = -0.05
+}
+#JAPAN
+Hirohito = {
+	dissent = -0.1
+	global_money = -0.05
+	territorial_pride = 0.05
+}
+political_instability = {
+	ruling_party_support = -0.05
+	dissent = 0.05
+	global_revolt_risk = 4
+	drift_speed = 0.05
+}
+army_instability = {
+	land_organisation = -0.05
+}
+Bushido_Code = {
+	land_organisation = 0.025
+	naval_organisation = 0.025
+	air_organisation = 0.025
+	territorial_pride = 0.05
+}
+RICE = {
+	peace_consumer_goods_demand = 0.05
+	global_money = -0.05
+	global_manpower_modifier = 0.05
+}
+Rural_Program = {
+	industrial_efficiency = 0.05
+	global_money = -0.15
+	global_supplies = -0.15
+}
+Social_Legislation = {
+	peace_consumer_goods_demand = 0.05
+	global_money = -0.05
+	dissent = -0.05
+	global_revolt_risk = -4
+}
+
+# MarneMan's Sabotage Modifiers #
+Nazi_Sabotage_Niagara_Falls = {
+	local_energy = -0.5
+}
+Nazi_Sabotage_ALCOA_Factories = {
+	local_metal = -0.25
+}
+Nazi_Sabotage_River_Locks = {
+	global_supplies = -0.1
+	supply_throughput = -0.025
+	dissent = 0.025
+}
+Nazi_Sabotage_Horseshoe_Curve = {
+	global_supplies = -0.1
+	global_energy = -0.1
+	global_metal = -0.1
+	supply_throughput = -0.075
+	dissent = 0.025
+}
+Nazi_Sabotage_Repair_Shops = {
+	supply_throughput = -0.05
+	global_supplies = -0.05
+	dissent = 0.025
+}
+Nazi_Sabotage_Cryolite_Plant = {
+	local_metal = -0.25
+}
+Nazi_Sabotage_Hellgate_Bridge = {
+	supply_throughput = -0.05
+	global_supplies = -0.025
+	dissent = 0.025
+}
+Nazi_Sabotage_Penn_Station = {
+	supply_throughput = -0.05
+	dissent = 0.05
+}
+# Training Divisions HQs #
+Div_HQ_training_Lt = {
+	global_ic = -0.025 # < 5 divisions
+	officer_recruitment = -0.05
+}
+Div_HQ_training_Med = {
+	global_ic = -0.05 #5 > 10 divisions
+	officer_recruitment = -0.1
+}
+Div_HQ_training_Hv = {
+	global_ic = -0.075 # 10+ divisions
+	officer_recruitment = -0.15
+}
+Div_HQ_training_NG = {
+	global_ic = -0.05
+	officer_recruitment = -0.1
+}
+deepsnow_1_timer = {}
+deepsnow_2_timer = {}
+deepsnow_3_timer = {}
+deepsnow_start = {}
+heavymud_aut1_timer = {}
+heavymud_aut2_timer = {}
+heavymud_spr1_timer = {}
+heavymud_spr2_timer = {}
+Summer_conditions_light = {}
+Summer_conditions_heavy = {}
+heavymud_aut1_year = {}
+heavymud_aut2_year = {}
+heavymud_spr1_year = {}
+heavymud_spr2_year = {}
+deepsnow_timer 	= {}
+monsoon	= {}
+monsoon_timer_1 = {}
+monsoon_timer_2 = {}
+monsoon_timer_3 = {}
+monsoon_year_1 = {}
+monsoon_year_2 = {}
+monsoon_year_3 = {}
+
+# Maluses for choosing historical U.S. unit OOBs -Marneman
+BuildingShipsForEngland = { global_ic = -0.05 }
+hidden_tech_check_cooldown = {}
+game_balance_tech_stage_1a_cooldown = {}
+game_balance_tech_stage_1b_cooldown = {}
+game_balance_tech_stage_2_cooldown = {}
+game_balance_tech_stage_3_cooldown = {}
+game_balance_tech_stage_4_cooldown = {}
+Knittel_Action = {}
+Graf_Action = {}
+Nacht_Action = {}
+Peiper_Action = {}
+Meyer_Action = {}
+Witt_Action = {}
+Mohnke_Action = {}
+Nahring_Action = {}
+Von_Tettau_Action = {}
+Von_Luck_Action = {}
+Bock_Action = {}
+Kempf_Action = {}
+Kummersdorf_Action = {}
+SSPolizei_Action = {}
+KG88_Action = {}
+Schule_Action = {}
+german_invasion_usa_cooldown = {}
+Tank_Disruption = { tank_build_speed = 0.1 }
+Industry_Disruption = { industrial_efficiency = -0.1 }
+
+Build_WeaponsFactory = {
+	global_rare_materials = -0.01
+	global_energy = -0.01
+	global_metal = -0.02
+	global_ic = -0.05
+	global_money = -0.1
+	global_supplies = -0.1
+}
+Boost_WeaponsFactory = {
+	land_build_speed = -0.05
+}
+Build_TankFactory = {
+	global_rare_materials = -0.05
+	global_energy = -0.01
+	global_metal = -0.05
+	global_ic = -0.025
+	global_money = -0.1
+	global_supplies = -0.1
+}
+Boost_TankFactory = {
+	tank_build_speed = -0.05
+}
+Build_AircraftFactory = {
+	global_rare_materials = -0.05
+	global_energy = -0.01
+	global_metal = -0.02
+	global_ic = -0.05
+	global_money = -0.05
+	global_supplies = -0.05
+}
+Boost_AircraftFactory = {
+	air_build_speed = -0.05
+}
+Build_Shipyard = {
+	global_rare_materials = -0.05
+	global_energy = -0.02
+	global_metal = -0.1
+	global_ic = -0.025
+	global_money = -0.1
+	global_supplies = -0.1
+}
+Boost_Shipyard = {
+	naval_build_speed = -0.05
+}
+Build_MilitaryBalanced = {
+	global_rare_materials = -0.02
+	global_energy = -0.01
+	global_metal = -0.02
+	global_ic = -0.03
+	global_money = -0.1
+	global_supplies = -0.1
+}
+Boost_MilitaryBalanced = {
+	land_build_speed = -0.04
+	tank_build_speed = -0.03
+	air_build_speed = -0.02
+	naval_build_speed = -0.01
+}
+Build_Manuplant = {
+	global_rare_materials = -0.01
+	global_energy = -0.01
+	global_metal = -0.02
+	global_ic = -0.05
+	global_money = -0.1
+	global_supplies = -0.1
+}
+Boost_Manuplant = {
+	global_supplies = 0.05
+}
+Build_Rescentre = {
+	global_rare_materials = -0.05
+	global_energy = -0.02
+	global_metal = -0.02
+	global_ic = -0.05
+	global_money = -0.2
+	global_supplies = -0.05
+}
+Boost_Rescentre = {
+	research_efficiency = 0.05
+}
+Build_hos_college = {
+	global_rare_materials = -0.01
+	global_energy = -0.01
+	global_metal = -0.02
+	global_ic = -0.05
+	global_money = -0.1
+	global_supplies = -0.1
+}
+Boost_training = {
+	officer_recruitment = 0.025
+	unit_start_experience = 0.01
+}
+Boost_urban = {
+	global_manpower_modifier = 0.025
+}
+Boost_hosp = {
+	casualty_trickleback = 0.01
+}
+Boost_rail_term = {
+	supply_throughput = 0.005
+}
+weakdesperate_defence_I = {}
+leningraddesperate_defence_I = {}
+stalingraddesperate_defence_I = {}
+moscowdesperate_defence_I = {}
+uralsdesperate_defence_I = {}
+ETHdesperate_defence_I = {}
+soviet_DD_buildings = {}
+leningrad_DD_buildings = {}
+stalingrad_DD_buildings = {}
+moscow_DD_buildings = {}
+urals_DD_buildings = {}
+chinadesperate_defence_I = {}
+centennial_exhibition = {
+	land_organisation = 0.025
+	naval_build_speed = 0.025
+	air_organisation = 0.025
+	land_build_speed = 0.025
+	global_leadership_modifier = 0.05
+	territorial_pride = 0.05
+	global_supplies = -0.1
+	global_money = -0.25
+}
+
+# News Events
+Wilhelm_is_dead = {
+	dissent = 0.015
+	national_unity = -0.02
+	land_organisation = -0.01
+}
+War_Of_The_Worlds = {
+	dissent = 0.025
+	land_organisation = -0.05
+}
+Vesuvius = {
+	dissent = 0.035
+	supply_throughput = -0.05
+	land_organisation = -0.01
+	naval_organisation = -0.01
+	air_organisation = -0.05
+	national_unity = -0.02
+	global_revolt_risk = 1
+}
+Chaplin = {
+	dissent = -0.15
+	national_unity = 0.1
+	peace_consumer_goods_demand = -0.15
+}
+Hoover_Done = {
+	dissent = -0.025
+	national_unity = 0.02
+	global_revolt_risk = -1
+	global_ic = 0.02
+}
+1936_Heat_Wave = {
+	dissent = 0.005
+	industrial_efficiency = -0.015
+	global_leadership_modifier = -0.015
+	land_organisation = -0.02
+	global_ic = -0.015
+	peace_consumer_goods_demand = 0.025
+	org_regain = -0.025
+}
+Atlantic_Hurricane_Disturbance = {
+	supply_throughput = -0.05
+	supply_consumption = 0.01
+}
+Atlantic_Hurricane_Damage = {
+	supply_throughput = -0.1
+	supply_consumption = 0.02
+}
+New_England_Hurricane_Disturbance = {
+	supply_throughput = -0.025
+	supply_consumption = 0.01
+}
+Bombings_succumb = {
+	dissent = 0.05
+	air_organisation = -0.125
+	national_unity = -0.1
+	global_revolt_risk = 1
+}
+Bombing_resilience = {
+	dissent = -0.1
+	air_organisation = 0.15
+	national_unity = 0.15
+	global_revolt_risk = -2
+	air_intercept = 0.5
+}
+France_Rallies = {
+	global_ic = 0.3
+	industrial_efficiency = 0.05
+	supply_throughput = -0.15
+	combat_movement_speed = 0.25
+	org_regain = 0.1
+	land_organisation = 0.15
+	attack_reinforce_chance = 0.25
+	soft_attack = 0.1
+	hard_attack = 0.1
+	air_organisation = 0.05
+	naval_organisation = 0.05
+	territorial_pride = 0.3
+	global_manpower_modifier = 0.8
+	global_crude_oil = 0.25
+}
+
+#Australian Events
+Conscripting_Unmarried_Men_CMF = {
+	dissent = 0.04
+	national_unity = -0.0025
+	land_organisation = -0.0025
+	global_manpower_modifier = 0.002
+}
+Conscripting_Married_Men_CMF = {
+	dissent = 0.08
+	national_unity = -0.05
+	land_organisation = -0.005
+	industrial_efficiency = -0.01
+	global_manpower_modifier = 0.02
+}
+Australian_Full_Conscription = {
+	global_ic = -0.1
+	industrial_efficiency = -0.075
+	officer_recruitment = 0.15
+	local_manpower_modifier = 0.25
+}
+Australian_Ridiculous_Conscription = {
+	global_ic = -0.4
+	industrial_efficiency = -0.1
+	dissent = 0.12
+	national_unity = -0.15
+	global_revolt_risk = 8
+	ruling_party_support = -0.35
+	war_consumer_goods_demand = 0.5
+	global_leadership_modifier = -0.25
+	unit_start_experience = -15
+	officer_recruitment = 0.5
+	global_manpower_modifier = 0.75
+	org_regain = -0.05
+	land_organisation = -0.05
+}
+Industry_Is_More_Important = {
+	global_ic = 0.05
+	industrial_efficiency = 0.01
+	global_manpower_modifier = -0.025
+	global_supplies = 0.05
+	global_energy = 0.05
+	global_rare_materials = 0.05
+	global_metal = 0.05
+}
+Industry_Is_More_Important2 = {
+	global_ic = 0.15
+	industrial_efficiency = 0.05
+	global_manpower_modifier = -0.05
+	global_supplies = 0.1
+	global_energy = 0.1
+	global_rare_materials = 0.1
+	global_metal = 0.1
+}
+Women_in_the_industry = {
+	global_ic = 0.05
+	dissent = 0.05
+	global_money = -0.1
+	global_supplies = 0.2
+}
+Women_support_frontline = {
+	supply_throughput = 0.1
+}
+WAAAF = {
+	org_regain = 0.025
+	air_intercept = 0.15
+	air_organisation = 0.05
+}
+WRANS = {
+	org_regain = 0.025
+	naval_organisation = 0.05
+	convoy_raid = 0.05
+	naval_base_efficiency = 0.25
+}
+AWAS = {
+	org_regain = 0.05
+	soft_attack = 0.05
+	land_organisation = 0.05
+	combat_movement_speed = 0.15
+}
+CCC = {
+	supply_throughput = 0.1
+	org_regain = 0.025
+}
+AUS_National_Security_Act = {
+	war_consumer_goods_demand = -0.05
+	national_unity = 0.065
+	global_ic = 0.025
+	dissent = 0.025
+	ruling_party_support = 0.15
+	espionage_bonus = 0.15
+	territorial_pride = 0.045
+}
+AUS_Fall_of_France = { #A short and strong modifier to simulate a rapid recruitment
+	war_consumer_goods_demand = -0.5
+	national_unity = 0.3
+	dissent = -0.255
+	ruling_party_support = 0.5
+	territorial_pride = 0.3
+}
+AUS_War_has_reached_us = { #Similar to Fall of France, but longer and less potent.
+	war_consumer_goods_demand = -0.1
+	national_unity = 0.05
+	dissent = -0.05
+	ruling_party_support = 0.05
+	territorial_pride = 0.075
+	global_manpower_modifier = 0.125
+}
+Aboriginals_in_army = {
+	national_unity = -0.05
+	dissent = 0.05
+	ruling_party_support = -0.05
+	global_manpower_modifier = 0.085
+}
+Aboriginals_excluded = {
+	national_unity = 0.1
+	ruling_party_support = 0.05
+	global_manpower_modifier = -0.1
+}
+AUS_No_bias = {
+	national_unity = 0.015
+	ruling_party_support = 0.005
+	global_manpower_modifier = 0.05
+	territorial_pride = 0.025
+}
+AUS_Defence = {
+	territorial_pride = 0.3
+}
+AUS_Subjucation_of_Aboriginals = {
+	global_revolt_risk = 1
+	territorial_pride = -0.005
+	supply_throughput = -0.005
+	global_manpower_modifier = -0.03
+}
+AUS_Aboriginal_Rights = {
+	global_revolt_risk = -1
+	territorial_pride = -0.01
+	global_manpower_modifier = 0.03
+	national_unity = -0.1
+	ruling_party_support = -0.1
+	dissent = 0.01
+}
+AUS_Aboriginal_Protection_Board_Shame = {
+	national_unity = -0.05
+	ruling_party_support = -0.25
+	dissent = 0.015
+}
+ethiopia_war = {
+}
+Great_Victory = {
+	national_unity = 0.1
+	dissent = -0.05
+	ruling_party_support = 0.25
+	global_revolt_risk = -4
+}
+Great_Failiure = {
+	national_unity = -0.2
+	dissent = 0.1
+	ruling_party_support = -0.25
+}
+Terrain_check = {
+}
+no_industrialzone = {
+}
+industrialzone_cost = {
+}
+Barbarossa_Timer = {
+}
+Stalin_Death_Fight_I = {
+}
+Stalin_Death_Fight_II = {
+}
+
+# Marneman's Leadership Traits - Player Backstory #
+backstory_mother_A = {
+	territorial_pride = 0.05
+	dissent = 0.01
+}
+backstory_mother_B = {
+	dissent = -0.05
+	territorial_pride = -0.05
+}
+backstory_mother_C = {
+	research_efficiency = 0.05
+	unit_recruitment_time = 0.02
+}
+backstory_mother_D = {
+	unit_recruitment_time = -0.04
+	research_efficiency = -0.06
+}
+backstory_mother_E = {
+	national_unity = 0.1
+	espionage_bonus = 0.01
+}
+backstory_mother_F = {
+	espionage_bonus = -0.1
+	national_unity = -0.01
+}
+backstory_father_A = {
+	global_leadership_modifier = 0.08
+	org_regain = -0.01
+	air_organisation = -0.04
+	naval_organisation = -0.04
+	land_organisation = -0.04
+}
+backstory_father_B = {
+	org_regain = 0.05
+	naval_organisation = 0.075
+	naval_base_efficiency = 0.05
+	air_organisation = -0.03
+	land_organisation = -0.03
+}
+backstory_father_C = {
+	org_regain = 0.05
+	air_organisation = 0.075
+	air_intercept = 0.05
+	naval_organisation = -0.03
+	land_organisation = -0.03
+}
+backstory_father_D = {
+	org_regain = 0.05
+	land_organisation = 0.05
+	global_manpower_modifier = 0.035
+	air_organisation = -0.03
+	naval_organisation = -0.03
+}
+backstory_father_E = {
+	global_money = 0.3
+	industrial_efficiency = -0.01
+}
+backstory_father_F = {
+	industrial_efficiency = 0.015
+	global_money = -0.3
+}
+backstory_childhood_A = {
+}
+backstory_childhood_B = {
+	global_manpower_modifier = 0.05
+	war_consumer_goods_demand = 0.02
+}
+backstory_childhood_C = {
+	war_consumer_goods_demand = -0.05
+	supply_consumption = -0.01
+	global_manpower_modifier = -0.035
+}
+backstory_childhood_D = {
+	global_leadership_modifier = 0.04
+	global_ic = -0.02
+}
+backstory_childhood_E = {
+	global_ic = 0.065
+	global_leadership_modifier = -0.04
+}
+backstory_childhood_F = {
+	soft_attack = 0.05
+	hard_attack = 0.03
+	global_metal = -0.01
+	global_crude_oil = -0.02
+	global_energy = -0.01
+	global_rare_materials = -0.03
+}
+backstory_childhood_G = {
+	global_metal = 0.035
+	global_crude_oil = 0.02
+	global_energy = 0.035
+	global_rare_materials = 0.035
+	soft_attack = -0.02
+	hard_attack = -0.02
+}
+backstory_childhood_hero_A = {
+	org_regain = 0.05
+	ruling_party_support = -0.015
+}
+backstory_childhood_hero_B = {
+	ruling_party_support = 0.05
+	org_regain = -0.03
+}
+backstory_childhood_hero_C = {
+	global_manpower_modifier = 0.05
+	global_ic = -0.02
+}
+backstory_childhood_hero_D = {
+	global_ic = 0.05
+	global_manpower_modifier = -0.03
+}
+backstory_childhood_hero_E = {
+	industrial_efficiency = 0.015
+	global_money = -0.3
+}
+backstory_childhood_hero_F = {
+	global_money = 0.25
+	industrial_efficiency = -0.01
+}
+backstory_young_adult_A = {
+	officer_recruitment = 0.025
+	naval_build_speed = -0.035
+	land_build_speed = 0.01
+	air_build_speed = 0.01
+}
+backstory_young_adult_B = {
+	officer_recruitment = 0.025
+	air_build_speed = -0.035
+	naval_build_speed = 0.01
+	land_build_speed = 0.01
+}
+backstory_young_adult_C = {
+	officer_recruitment = 0.025
+	land_build_speed = -0.035
+	air_build_speed = 0.01
+	naval_build_speed = 0.01
+}
+backstory_young_adult_D = {
+	global_manpower_modifier = 0.04
+	global_revolt_risk = 2
+}
+backstory_young_adult_E = {
+	global_revolt_risk = -2
+	global_manpower_modifier = -0.02
+}
+backstory_young_adult_F = {
+	casualty_trickleback = 0.03
+	unit_repair = -0.01
+}
+backstory_young_adult_G = {
+	unit_repair = 0.03
+	casualty_trickleback = -0.01
+}
+backstory_fallout_inopportune_vacation = {
+	dissent = 0.01
+	global_money = -0.025
+	global_revolt_risk = 2
+}
+backstory_fallout_militant_followers_manpower = {
+	global_manpower_modifier = -0.01
+}
+backstory_fallout_militant_followers_dissent = {
+	dissent = 0.01
+}
+backstory_fallout_edc_land = {
+	land_organisation = 0.025
+	defend_reinforce_chance = 0.025
+}
+backstory_fallout_edc_naval = {
+	naval_organisation = 0.025
+	naval_base_efficiency = 0.025
+}
+backstory_fallout_edc_air = {
+	air_organisation = 0.025
+}
+backstory_fallout_feed_the_poor = {
+	global_revolt_risk = -1
+	dissent = -0.1
+}
+backstory_fallout_research_center = {
+	global_leadership_modifier = 0.05
+}
+
+# Marneman's Major Victories and Defeats #
+battle_streamer_I = {
+	org_regain = 0.01
+	land_organisation = 0.01
+}
+battle_streamer_II = {
+	org_regain = 0.02
+	land_organisation = 0.02
+}
+battle_streamer_III = {
+	org_regain = 0.03
+	land_organisation = 0.03
+}
+battle_streamer_IV = {
+	org_regain = 0.04
+	land_organisation = 0.04
+}
+battle_streamer_V = {
+	org_regain = 0.05
+	land_organisation = 0.05
+}
+battle_streamer_VI = {
+	org_regain = 0.06
+	land_organisation = 0.06
+}
+major_defeat_I = {
+	org_regain = -0.025
+	land_organisation = -0.025
+	global_revolt_risk = 1
+}
+major_defeat_II = {
+	org_regain = -0.05
+	land_organisation = -0.05
+	global_revolt_risk = 2
+}
+major_defeat_III = {
+	org_regain = -0.075
+	land_organisation = -0.075
+	global_revolt_risk = 3
+}
+major_defeat_IV = {
+	org_regain = -0.1
+	land_organisation = -0.1
+	global_revolt_risk = 4
+}
+major_defeat_V = {
+	org_regain = -0.125
+	land_organisation = -0.125
+	global_revolt_risk = 4
+}
+major_defeat_VI = {
+	org_regain = -0.15
+	land_organisation = -0.15
+	global_revolt_risk = 4
+}
+
+# Marneman's Office of War Information Effects for USA #
+owi_unity = {
+	national_unity = 0.01
+}
+owi_manpower = {
+	global_manpower_modifier = 0.01
+}
+owi_officer = {
+	officer_recruitment = 0.01
+}
+owi_leadership = {
+	global_leadership_modifier = 0.01
+}
+owi_industry = {
+	global_supplies = 0.01
+}
+owi_medical = {
+	casualty_trickleback = 0.01
+}
+owi_dissent = {
+	dissent = -0.01
+}
+
+# Marneman's Various Political/Social Events #
+eng_national_registration_act = {
+	dissent = 0.01
+	global_manpower_modifier = 0.01
+}
+eng_political_warfare_executive = {
+	counter_intelligence = 0.1
+}
+usa_voice_of_america_europe = {
+	counter_intelligence = 0.05
+}
+usa_voice_of_america_pacific = {
+	counter_intelligence = 0.05
+}
+PentagonConstruction = {
+	global_supplies = -0.01
+	global_money = -0.01
+}
+commend_patton = {
+	org_regain = 0.05
+	reinforcement_bonus = 0.025
+	global_manpower_modifier = -0.05
+}
+reprimand_patton = {
+	org_regain = -0.05
+	reinforcement_bonus = -0.025
+	global_manpower_modifier = 0.05
+}
+usa_coal_strike_1943 = {
+	global_energy = -0.25
+}
+usa_coal_strike_1943_high = {
+	global_energy = -0.5
+}
+can_plebiscite_1942 = {
+	global_manpower_modifier = 0.1
+}
+duquesne_spy_ring_active = {
+	espionage_bonus = -0.1
+}
+duquesne_spy_ring_disrupted = {
+	counter_espionage = 0.2
+	counter_intelligence = 0.2
+}
+duquesne_spy_ring_disrupted_ger = {
+	espionage_bonus = 0.3
+}
+
+# Marneman's AGF, AAF, and ASF effects for USA #
+AGF_effect = {
+	land_organisation = 0.005
+}
+AAF_effect = {
+	air_organisation = 0.005
+}
+ASF_effect = {
+	supply_throughput = 0.01
+}
+
+# Marneman's Replacement Modifiers for the Officer Recruitment Tech #
+officer_recruitment_bonus_I = {
+	officer_recruitment = 0.2
+}
+officer_recruitment_bonus_II = {
+	officer_recruitment = 0.35
+}
+officer_recruitment_bonus_III = {
+	officer_recruitment = 0.5
+}
+# French Factories #
+Factories_online_I = {
+}
+Factories_online_II = {
+}
+Factories_online_III = {
+}
+NRP_inplace = {
+}
+
+# Law change decisions
+Stakhanovite = {}
+No_Stakhanovite_I = {}
+No_Stakhanovite_II = {}
+No_Stakhanovite_III = {}
+No_Stakhanovite_IV= {}
+No_Stakhanovite_V = {}
+No_Stakhanovite_VI = {}
+No_Stakhanovite_VII = {}
+LL_Fleet = {}
+No_LL_Fleet_I = {}
+No_LL_Fleet_II = {}
+No_LL_Fleet_III = {}
+
+Resource_Timer = {
+	industrial_efficiency = 0.02
+	global_revolt_risk = 3
+}
+Resource_Timer_No = {
+}
+Oil_Emergency_Timer = {}
+oil_expropriation = {
+	global_crude_oil = -0.2
+	global_money = 0.2
+	research_efficiency = -0.025
+}
+ita_supplies_ethiopia_ai_cooldown = {}
+ita_supplies_ethiopia_cooldown = {}
+jap_Historical_buildup = {
+	tank_build_speed = 0.06
+	land_build_speed = 0.04
+	air_build_speed = -0.04
+	naval_build_speed = -0.06
+}
+jap_Historical_buildup_no = {}
+aoji_synthetic_oil = {
+	fuel_conversion = 0.035
+}
+
+#Ship Armour Modifiers#
+special_treatment_steel = {
+	global_money = -0.1
+	global_rare_materials = -0.1
+}
+vickers_steel = {
+	naval_build_speed = -0.015
+	global_metal = -0.05
+}
+cemented_armor = {
+	global_rare_materials = -0.05
+	global_metal = -0.05
+}
+
+#N.Africa Operations#
+operation_compass_ITA = {
+	org_regain = -0.1
+	land_organisation = -0.05
+	air_organisation = -0.05
+	defend_reinforce_chance = -0.2
+}
+operation_compass = {
+	org_regain = 0.15
+	soft_attack = 0.15
+	hard_attack = 0.15
+	combat_movement_speed = 0.15
+}
+#JAP AI vs AI death#
+japan_death_1943 = {
+	industrial_efficiency = -3
+	global_leadership_modifier = -2
+	research_efficiency = -2
+	soft_attack = -0.5
+	officer_recruitment = -0.95
+	global_ic = -0.85
+}
+japan_death_1944 = {
+	officer_recruitment = -0.95
+	soft_attack = -0.25
+}
+
+# PACIFIC FORTS FOR USA #
+midway_control = {}
+pacific_forts_midway_timer = {}
+guam_control = {}
+pacific_forts_guam_timer = {}
+iwojima_control = {}
+pacific_forts_iwojima_timer = {}
+okinawa_control = {}
+pacific_forts_okinawa_timer = {}
+wake_control = {}
+pacific_forts_wake_timer = {}
+eniwetok_control = {}
+pacific_forts_eniwetok_timer = {}
+tinian_control = {}
+pacific_forts_tinian_timer = {}
+saipan_control = {}
+pacific_forts_saipan_timer = {}
+marcus_control = {}
+pacific_forts_marcus_timer = {}
+
+# CHINA WAR "TWEAK"#
+Disarray = {
+	territorial_pride = -0.1
+	land_organisation = -0.35
+	air_organisation = -0.15
+	naval_organisation = -0.15
+	org_regain = -0.4
+}
+
+SJW_org_penalty = {
+	org_regain = -0.65
+	land_organisation = -0.65
+}
+SJW_org_penalty_timer ={}
+# GER IC SPAM PENALTIES #
+German_economical_crisis_I_low = {
+	dissent = 0.05
+	ruling_party_support = -0.1
+}
+German_economical_crisis_I_medium = {
+	dissent = 0.075
+	ruling_party_support = -0.15
+}
+German_economical_crisis_I_high = {
+	dissent = 0.1
+	ruling_party_support = -0.25
+}
+German_economical_crisis_II_low = {
+	global_revolt_risk = 14
+	dissent = 0.05
+}
+German_economical_crisis_II_medium = {
+	global_revolt_risk = 18
+	dissent = 0.075
+}
+German_economical_crisis_II_high = {
+	global_revolt_risk = 22
+	dissent = 0.1
+}
+German_economical_crisis_III_low = {
+	industrial_efficiency = -0.1
+}
+German_economical_crisis_III_medium = {
+	industrial_efficiency = -0.15
+}
+German_economical_crisis_III_high = {
+	industrial_efficiency = -0.2
+}
+# GER SUPPLIES TEST EVENT #
+AI_GER_supplies = {
+	supply_throughput = 2
+}
+GBP_experience_I = {}
+GBP_experience_II = {}
+GBP_experience_III = {}
+GBP_experience_CD = {}
+
+SF_experience_I = {}
+SF_experience_II = {}
+SF_experience_III = {}
+SF_experience_CD = {}
+
+DBD_experience_I = {}
+DBD_experience_II = {}
+DBD_experience_III = {}
+DBD_experience_CD = {}
+
+BK_experience_I = {}
+BK_experience_II = {}
+BK_experience_III = {}
+BK_experience_CD = {}
+
+fall_weiss_shock = {
+	land_organisation = -0.35
+	org_regain = -0.35
+}
+fall_gelb_shock = {
+	land_organisation = -0.5
+	air_organisation = -0.4
+	org_regain = -0.35
+	leader_defence = -0.4
+	soft_attack = -0.75
+	hard_attack = -0.75
+	territorial_pride = -0.3
+}
+fall_gelb_shock_fra = {
+	land_organisation = -0.3
+	air_organisation = -0.4
+	org_regain = -0.25
+	leader_defence = -0.25
+	territorial_pride = -0.1
+}
+fall_gelb_shock_fra_II = {
+	land_organisation = -0.5
+	air_organisation = -0.4
+	org_regain = -0.3
+	leader_defence = -0.35
+	territorial_pride = -0.3
+}
+fall_gelb_shock_fra_III = {
+	land_organisation = -0.5
+	air_organisation = -0.4
+	org_regain = -0.3
+	leader_defence = -0.35
+}
+Weserubung_shock = {
+	land_organisation = -0.45
+	org_regain = -0.45
+	leader_defence = -0.25
+	soft_attack = -0.3
+	hard_attack = -0.3
+}
+Weserubung_shock_den = {
+	land_organisation = -0.9
+	org_regain = -0.9
+	leader_defence = -0.25
+	soft_attack = -0.3
+	hard_attack = -0.3
+}
+
+hiroshima_nuked = {}
+pay_soldiers_cooldown = {}
+pay_soldiers_I_NO = {
+	land_organisation = -0.05
+	dissent = 0.02
+}
+pay_soldiers_II_NO = {
+	land_organisation = -0.065
+	dissent = 0.035
+}
+pay_soldiers_III_NO = {
+	land_organisation = -0.08
+	dissent = 0.05
+}
+pay_soldiers_IV_NO = {
+	land_organisation = -0.095
+	dissent = 0.065
+}
+pay_soldiers_V_NO = {
+	land_organisation = -0.11
+	dissent = 0.08
+}
+pay_soldiers_VI_NO = {
+	land_organisation = -0.125
+	dissent = 0.095
+}
+pay_soldiers_VII_NO = {
+	land_organisation = -0.14
+	dissent = 0.11
+}
+pay_soldiers_VIII_NO = {
+	land_organisation = -0.155
+	dissent = 0.125
+}
+pay_soldiers_IX_NO = {
+	land_organisation = -0.17
+	dissent = 0.14
+}
+pay_soldiers_X_NO = {
+	land_organisation = -0.185
+	dissent = 0.155
+}
+pay_soldiers_XI_NO = {
+	land_organisation = -0.2
+	dissent = 0.17
+}
+pay_soldiers_XII_NO = {
+	land_organisation = -0.215
+	dissent = 0.185
+}
+pay_soldiers_XIII_NO = {
+	land_organisation = -0.23
+	dissent = 0.2
+}
+pay_soldiers_XIV_NO = {
+	land_organisation = -0.245
+	dissent = 0.215
+}
+pay_soldiers_XV_NO = {
+	land_organisation = -0.26
+	dissent = 0.23
+}
+pay_soldiers_XVI_NO = {
+	land_organisation = -0.275
+	dissent = 0.245
+}
+pay_soldiers_XVII_NO = {
+	land_organisation = -0.29
+	dissent = 0.26
+}
+pay_soldiers_XVIII_NO = {
+	land_organisation = -0.305
+	dissent = 0.275
+}
+pay_soldiers_XIX_NO = {
+	land_organisation = -0.32
+	dissent = 0.29
+}
+pay_soldiers_XX_NO = {
+	land_organisation = -0.335
+	dissent = 0.305
+}
+pay_airmen_cooldown = {}
+pay_airmen_I_NO = {
+	air_organisation = -0.05
+	dissent = 0.02
+}
+pay_airmen_II_NO = {
+	air_organisation = -0.065
+	dissent = 0.035
+}
+pay_airmen_III_NO = {
+	air_organisation = -0.08
+	dissent = 0.05
+}
+pay_airmen_IV_NO = {
+	air_organisation = -0.095
+	dissent = 0.065
+}
+pay_airmen_V_NO = {
+	air_organisation = -0.11
+	dissent = 0.08
+}
+pay_airmen_VI_NO = {
+	air_organisation = -0.125
+	dissent = 0.095
+}
+pay_airmen_VII_NO = {
+	air_organisation = -0.14
+	dissent = 0.11
+}
+pay_airmen_VIII_NO = {
+	air_organisation = -0.155
+	dissent = 0.125
+}
+pay_airmen_IX_NO = {
+	air_organisation = -0.17
+	dissent = 0.14
+}
+pay_airmen_X_NO = {
+	air_organisation = -0.185
+	dissent = 0.155
+}
+pay_airmen_XI_NO = {
+	air_organisation = -0.2
+	dissent = 0.17
+}
+pay_airmen_XII_NO = {
+	air_organisation = -0.215
+	dissent = 0.185
+}
+pay_airmen_XIII_NO = {
+	air_organisation = -0.23
+	dissent = 0.2
+}
+pay_airmen_XIV_NO = {
+	air_organisation = -0.245
+	dissent = 0.215
+}
+pay_airmen_XV_NO = {
+	air_organisation = -0.26
+	dissent = 0.23
+}
+pay_airmen_XVI_NO = {
+	air_organisation = -0.275
+	dissent = 0.245
+}
+pay_airmen_XVII_NO = {
+	air_organisation = -0.29
+	dissent = 0.26
+}
+pay_airmen_XVIII_NO = {
+	air_organisation = -0.305
+	dissent = 0.275
+}
+pay_airmen_XIX_NO = {
+	air_organisation = -0.32
+	dissent = 0.29
+}
+pay_airmen_XX_NO = {
+	air_organisation = -0.335
+	dissent = 0.305
+}
+pay_seamen_cooldown = {}
+pay_seamen_I_NO = {
+	naval_organisation = -0.05
+	dissent = 0.02
+}
+pay_seamen_II_NO = {
+	naval_organisation = -0.065
+	dissent = 0.035
+}
+pay_seamen_III_NO = {
+	naval_organisation = -0.08
+	dissent = 0.05
+}
+pay_seamen_IV_NO = {
+	naval_organisation = -0.095
+	dissent = 0.065
+}
+pay_seamen_V_NO = {
+	naval_organisation = -0.11
+	dissent = 0.08
+}
+pay_seamen_VI_NO = {
+	naval_organisation = -0.125
+	dissent = 0.095
+}
+pay_seamen_VII_NO = {
+	naval_organisation = -0.14
+	dissent = 0.11
+}
+pay_seamen_VIII_NO = {
+	naval_organisation = -0.155
+	dissent = 0.125
+}
+pay_seamen_IX_NO = {
+	naval_organisation = -0.17
+	dissent = 0.14
+}
+pay_seamen_X_NO = {
+	naval_organisation = -0.185
+	dissent = 0.155
+}
+pay_seamen_XI_NO = {
+	naval_organisation = -0.2
+	dissent = 0.17
+}
+pay_seamen_XII_NO = {
+	naval_organisation = -0.215
+	dissent = 0.185
+}
+pay_seamen_XIII_NO = {
+	naval_organisation = -0.23
+	dissent = 0.2
+}
+pay_seamen_XIV_NO = {
+	naval_organisation = -0.245
+	dissent = 0.215
+}
+pay_seamen_XV_NO = {
+	naval_organisation = -0.26
+	dissent = 0.23
+}
+pay_seamen_XVI_NO = {
+	naval_organisation = -0.275
+	dissent = 0.245
+}
+pay_seamen_XVII_NO = {
+	naval_organisation = -0.29
+	dissent = 0.26
+}
+pay_seamen_XVIII_NO = {
+	naval_organisation = -0.305
+	dissent = 0.275
+}
+pay_seamen_XIX_NO = {
+	naval_organisation = -0.32
+	dissent = 0.29
+}
+pay_seamen_XX_NO = {
+	naval_organisation = -0.335
+	dissent = 0.305
+}
+pay_workers_cooldown = {}
+pay_workers_I_NO = {
+	industrial_efficiency = -0.05
+	dissent = 0.02
+	global_revolt_risk = 2
+}
+pay_workers_II_NO = {
+	industrial_efficiency = -0.065
+	dissent = 0.035
+	global_revolt_risk = 4
+}
+pay_workers_III_NO = {
+	industrial_efficiency = -0.08
+	dissent = 0.05
+	global_revolt_risk = 6
+}
+pay_workers_IV_NO = {
+	industrial_efficiency = -0.095
+	dissent = 0.065
+	global_revolt_risk = 8
+}
+pay_workers_V_NO = {
+	industrial_efficiency = -0.11
+	dissent = 0.08
+	global_revolt_risk = 10
+}
+pay_workers_VI_NO = {
+	industrial_efficiency = -0.125
+	dissent = 0.095
+	global_revolt_risk = 12
+}
+pay_workers_VII_NO = {
+	industrial_efficiency = -0.14
+	dissent = 0.11
+	global_revolt_risk = 14
+}
+pay_workers_VIII_NO = {
+	industrial_efficiency = -0.155
+	dissent = 0.125
+	global_revolt_risk = 16
+}
+pay_workers_IX_NO = {
+	industrial_efficiency = -0.17
+	dissent = 0.14
+	global_revolt_risk = 18
+}
+pay_workers_X_NO = {
+	industrial_efficiency = -0.185
+	dissent = 0.155
+	global_revolt_risk = 20
+}
+pay_workers_XI_NO = {
+	industrial_efficiency = -0.2
+	dissent = 0.17
+	global_revolt_risk = 22
+}
+pay_workers_XII_NO = {
+	industrial_efficiency = -0.215
+	dissent = 0.185
+	global_revolt_risk = 24
+}
+pay_workers_XIII_NO = {
+	industrial_efficiency = -0.23
+	dissent = 0.2
+	global_revolt_risk = 26
+}
+pay_workers_XIV_NO = {
+	industrial_efficiency = -0.245
+	dissent = 0.215
+	global_revolt_risk = 28
+}
+pay_workers_XV_NO = {
+	industrial_efficiency = -0.26
+	dissent = 0.23
+	global_revolt_risk = 30
+}
+pay_workers_XVI_NO = {
+	industrial_efficiency = -0.275
+	dissent = 0.245
+	global_revolt_risk = 32
+}
+pay_workers_XVII_NO = {
+	industrial_efficiency = -0.29
+	dissent = 0.26
+	global_revolt_risk = 34
+}
+pay_workers_XVIII_NO = {
+	industrial_efficiency = -0.305
+	dissent = 0.275
+	global_revolt_risk = 36
+}
+pay_workers_XIX_NO = {
+	industrial_efficiency = -0.32
+	dissent = 0.29
+	global_revolt_risk = 38
+}
+pay_workers_XX_NO = {
+	industrial_efficiency = -0.335
+	dissent = 0.305
+	global_revolt_risk = 40
+}
+War_industry_IC_eff = {
+	industrial_efficiency = 1000
+}
+naval_game_balance_tech_NO_cooldown = {}
+naval_game_balance_tech_YES_cooldown = {}
+
+# ITA new modifiers #
+# unique units
+unique_ITA_units = {
+	officer_recruitment = -0.1
+	global_ic = -0.01
+	org_regain = 0.025
+}
+no_ITA_units = {
+	global_manpower_modifier = 0.035
+	global_ic = 0.01
+	global_supplies = 0.02
+	org_regain = -0.05
+}
+Chemical_Weapons = {
+	soft_attack = 0.1
+	land_organisation = 0.05
+	air_organisation = 0.05
+}
+Prepare_Malta_Invasion = {
+	industrial_efficiency = -0.05
+	war_consumer_goods_demand = 0.05
+	global_money = -0.05
+	global_ic = -0.05
+}
+C3_Postpone = {
+	dissent = 0.01
+	naval_organisation = -0.05
+}
+VIC_threat = {}
+province_building_count_timer = {}
+
+# NEW MUD/SNOW/MONSOON MODIFIERS #
+province_mud_low_modifier = {
+	local_unit_speed = -0.55
+}
+province_mud_medium_modifier = {
+	local_unit_speed = -0.55
+}
+province_mud_high_modifier = {
+	local_unit_speed = -0.75
+}
+province_snow_low_modifier = {
+	local_unit_speed = -0.25
+}
+province_snow_medium_modifier = {
+	local_unit_speed = -0.35
+}
+province_snow_high_modifier = {
+	local_unit_speed = -0.5
+}
+province_monsoon_low_modifier = {
+	local_unit_speed = -0.55
+}
+province_monsoon_medium_modifier = {
+	local_unit_speed = -0.7
+}
+province_monsoon_high_modifier = {
+	local_unit_speed = -0.7
+}
+
+# FRA new modifiers	#
+# FRA choose to rely on heavy fortifications
+Maginot_line = {
+	global_ic = -0.01
+	national_unity = 0.01
+	org_regain = 0.02
+	defend_reinforce_chance = 0.05
+	supply_throughput = 0.05
+	combat_movement_speed = -0.02
+}
+# FRA prepares to stop German advance in Belgium and Holland
+Dyle_Breda_plan = {
+	supply_throughput = 0.1
+	combat_movement_speed = 0.05
+	soft_attack = 0.1
+	hard_attack = 0.1
+	org_regain = -0.01
+}
+# FRA choose to rely on powerfull tank divisions
+Armee_de_metier = {
+	global_ic = -0.01
+	supply_throughput = 0.05
+	supply_consumption = 0.01
+	combat_movement_speed = 0.05
+	soft_attack = 0.1
+	hard_attack = 0.15
+	org_regain = 0.01
+	unit_start_experience = 5
+	land_organisation = 0.1
+}
+
+# JAP new modifiers	#
+# unique units
+unique_JAP_units = {
+	officer_recruitment = -0.1
+	global_ic = -0.01
+	org_regain = 0.025
+}
+no_JAP_units = {
+	global_manpower_modifier = 0.035
+	global_ic = 0.01
+	global_supplies = 0.02
+	org_regain = -0.05
+}
+yellow_river_flood = {
+	local_infrastructure = -0.5
+	local_resources = -0.8
+}
+yellow_river_flood_cooldown = {
+}
+JAP_Southern_Seas_Expansion_Preparation = {
+	global_ic = -0.05
+	supply_consumption = -0.05
+	naval_organisation = -0.02
+	air_organisation = -0.02
+}
+Yamamoto_inspection = {
+	air_organisation = 0.1
+	naval_organisation = 0.1
+	land_organisation = 0.1
+	org_regain = 0.05
+	naval_base_efficiency = 0.025
+	soft_attack = 0.05
+	defend_reinforce_chance = 0.1
+	air_intercept = 0.15
+}
+Yamamoto_death = {
+	dissent = 0.02
+	air_organisation = -0.05
+	naval_organisation = -0.05
+	land_organisation = -0.05
+	org_regain = -0.05
+	national_unity = -0.05
+}
+#Effects of Yamamoto's death for USA
+Yamamoto_killed = {
+	dissent = -0.01
+	air_organisation = 0.05
+	naval_organisation = 0.05
+	land_organisation = 0.05
+	org_regain = 0.02
+	national_unity = 0.02
+}
+
+wellington_dock_strike = {
+	supply_throughput = -0.05
+	naval_base_efficiency = -0.15
+}
+
+# RESEARCH TIMERS #
+tank_specialist_timer = {}
+artillery_specialist_timer = {}
+rocket_specialist_timer = {}
+destroyer_specialist_timer = {}
+cruiser_specialist_timer = {}
+capitalship_specialist_timer = {}
+carrier_specialist_timer = {}
+submarine_specialist_timer = {}
+electronics_specialist_timer = {}
+smallplane_specialist_timer = {}
+mediumplane_specialist_timer = {}
+largeplane_specialist_timer = {}
+jet_specialist_timer = {}
+nuclear_specialist_timer = {}
+research_minister_timer = {}
+
+# RESEARCH BUDGET #
+tank_research_high_budget = { global_money = -0.25 }
+tank_research_low_budget = { global_money = -0.15 }
+tank_research_no_budget = {}
+tank_research_timer = {}
+artillery_research_high_budget = { global_money = -0.25 }
+artillery_research_low_budget = { global_money = -0.15 }
+artillery_research_no_budget = {}
+artillery_research_timer = {}
+rocket_research_high_budget = { global_money = -0.35 }
+rocket_research_low_budget = { global_money = -0.2 }
+rocket_research_no_budget = {}
+rocket_research_timer = {}
+destroyer_research_high_budget = { global_money = -0.25 }
+destroyer_research_low_budget = { global_money = -0.15 }
+destroyer_research_no_budget = {}
+destroyer_research_timer = {}
+capital_research_high_budget = { global_money = -0.3 }
+capital_research_low_budget = { global_money = -0.2 }
+capital_research_no_budget = {}
+capital_research_timer = {}
+carrier_research_high_budget = { global_money = -0.3 }
+carrier_research_low_budget = { global_money = -0.2 }
+carrier_research_no_budget = {}
+submarine_research_timer = {}
+submarine_research_high_budget = { global_money = -0.25 }
+submarine_research_low_budget = { global_money = -0.15 }
+submarine_research_no_budget = {}
+electronics_research_high_budget = { global_money = -0.3 }
+electronics_research_low_budget = { global_money = -0.2 }
+electronics_research_no_budget = {}
+electronics_research_timer = {}
+decryption_research_high_budget = { global_money = -0.25 }
+decryption_research_low_budget = { global_money = -0.15 }
+decryption_research_no_budget = {}
+decryption_research_timer = {}
+smallplane_research_high_budget = { global_money = -0.25 }
+smallplane_research_low_budget = { global_money = -0.15 }
+smallplane_research_no_budget = {}
+smallplane_research_timer = {}
+mediumplane_research_high_budget = { global_money = -0.25 }
+mediumplane_research_low_budget = { global_money = -0.15 }
+mediumplane_research_no_budget = {}
+mediumplane_research_timer = {}
+largeplane_research_high_budget = { global_money = -0.25 }
+largeplane_research_low_budget = { global_money = -0.15 }
+largeplane_research_no_budget = {}
+largeplane_research_timer = {}
+jet_research_high_budget = { global_money = -0.35 }
+jet_research_low_budget = { global_money = -0.2 }
+jet_research_no_budget = {}
+jet_research_timer = {}
+nuclear_research_high_budget = { global_money = -0.45 }
+nuclear_research_low_budget = { global_money = -0.3 }
+nuclear_research_no_budget = {}
+nuclear_research_timer = {}
+willy_research_high_budget = { global_money = -0.25 }
+willy_research_low_budget = { global_money = -0.15 }
+willy_research_no_budget = { global_money = -0.25 }
+willy_messerchmitt_timer = {}
+Hiruga_Yamato_timer = {}
+yuzuru_hiraga_timer = {}
+yuzuru_hiraga_no_budget = { global_money = -0.25 }
+minister_building_check_timer = {}
+factories_variable_to_tech_convertion_timer = {}
+laws_check_for_strat_eff_timer = {}
+laws_check_for_strat_eff_lose_timer = {}
+laws_check_for_strat_eff_REMOVAL_timer = {}
+
+# JAPAN ZAIBATSUS #
+# IC for money
+support_zaibatsus = {
+	global_ic = 0.05
+	global_money = -0.1
+}
+# IC for political support
+challenge_zaibatsus = {
+	global_ic = 0.05
+	ruling_party_support = -0.1
+}
+# IC for much money and some resources
+nationalize_zaibatsus = {
+	global_ic = 0.1
+	global_money = -0.2
+	global_resources = -0.1
+}
+# IC for peace time penalty
+militarize_zaibatsus = {
+	global_ic = 0.1
+	peace_consumer_goods_demand = 0.1
+	war_consumer_goods_demand = -0.025
+	global_money = -0.1
+}
+
+# JAPAN INTERSERVICE RIVALRY #
+favor_IJA = {
+	tank_build_speed = -0.05
+	land_build_speed = -0.025
+	naval_build_speed = 0.05
+}
+favor_IJN = {
+	naval_build_speed = -0.05
+	air_build_speed = -0.025
+	tank_build_speed = 0.05
+	land_build_speed = 0.025
+}
+favor_JAP_air = {
+	air_build_speed = -0.05
+	naval_build_speed = 0.025
+	land_build_speed = 0.025
+	tank_build_speed = 0.05
+}
+favor_none = {}
+
+# JAPAN MANCHURIA PROJECT #
+manchuria_insurgency_incentive = {
+	global_revolt_risk = -2
+	officer_recruitment = -0.05
+}
+manchuria_insurgency_attache = {
+	global_revolt_risk = -1
+}
+building_manshu = {
+	global_ic = -0.05
+}
+invest_money_mangyo = {
+	global_money = -0.25
+}
+invest_industry_mangyo = {
+	global_ic = -0.1
+}
+invest_all_mangyo = {
+	global_money = -0.25
+	global_ic = -0.1
+}
+mangyo = {
+	global_resources = 0.15
+}
+mangyo_extra = {
+	global_resources = 0.25
+}
+krupp_equipment = {
+	local_metal = 0.25
+}
+expand_manchuria_railway = {
+	global_ic = -0.1
+}
+building_east_manchuria_railway = {
+	global_ic = -0.025
+}
+
+# JAPAN NJG INVESTMENTS #
+building_NanpingMinesFuzhouRailway = {
+	global_ic = -0.075
+}
+nagoya_expo = {
+	global_ic = 0.05
+	peace_consumer_goods_demand = 0.05
+}
+introducing_yagi_uda = {
+	global_ic = -0.025
+	air_organisation = -0.2
+}
+destroying_east_indies_oil = {}
+damaged_oil_facilities = {
+	local_crude_oil = -0.5
+}
+viet_minh = {
+	local_revolt_risk = 2
+	local_infrastructure = -0.1
+}
+AST_deploying_coastal_guns = {
+	global_ic = -0.05
+	global_supplies = -0.05
+}
+ETH_death_modifier = {
+	soft_attack = -0.9
+	hard_attack = -0.9
+	land_organisation = -0.9
+}
+strategic_resources_sell_track_timer = {}
+trade_cooldown = {}
+strategic_resources_break = {}
+mines_postpone = {}
+zinc_building_construction = {}
+aluminium_building_construction = {}
+rubber_building_construction = {}
+synthetic_rubber_building_construction = {}
+tungsten_building_construction = {}
+chromite_building_construction = {}
+nickel_building_construction = {}
+copper_building_construction = {}
+manganese_building_construction = {}
+molybdenum_building_construction = {}
+mass_livestock_building_construction = {}
+gold_building_construction = {}
+gold_finance_cooldown = {}
+building_synthetic_rubber = {}
+nuked = {}
+nuked_timer = {}
+province_nuked_I = {
+	local_manpower_modifier = -0.75
+	local_resources = -0.75
+	local_unit_speed = -0.4
+	local_ic = -0.75
+	local_leadership_modifier = -0.75
+}
+province_nuked_II = {
+	local_manpower_modifier = -0.75
+	local_resources = -0.75
+	local_unit_speed = -0.4
+	local_ic = -0.75
+	local_leadership_modifier = -0.75
+}
+nuclear_program_cost = {}
+deutsche_physik = {
+	nuke_research = -0.3
+}
+deutsche_physik_removal = {
+	global_rare_materials = -0.15
+	global_supplies = -0.15
+	global_money = -0.2
+	ruling_party_support = -0.2
+	national_unity_effect = -0.015
+	nuke_research = 0.15
+}
+ai_trade_timer = {}
+invasion_port_timer = {}
+invasion_port_cooldown = {}
+invasion_port_province_30_days = {}
+Invasion_Port_decision_OMG_timer = {}
+captured_provinces_timer = {}
+war_exhaustion_timer = {}
+omg_air_base_timer = {}
+nat_focus_cooldown = {}
+minister_building_check_timer_cAir = {}
+minister_building_check_timer_con = {}
+minister_building_check_timer_coa = {}
+minister_building_check_timer_cos = {}
+minister_building_check_timer_mos = {}
+minister_building_check_timer_Msec = {}
+minister_building_check_timer_am = {}
+minister_building_check_timer_fm = {}
+minister_building_check_timer_hog = {}
+minister_building_check_timer_hoi = {}
+
+Winter_offensive_cooldown = {}
+Uranus_timer = {}
+industry_evac_timer = {}
+us_resources_timer = {}
+happy_population = {
+	peace_consumer_goods_demand = -0.1
+}
+determine_soviet_agression_cooldown = {}
+decision_timer = {}
+decision_timer_I = {}
+national_wartime_fiscal_policy_cooldown = {}
+request_buildings_check_timer = {}
+province_request_timer = {}
+prox_fuze_timer = {}
+BWC_timer = {}
+education_investment_law_flags_timer = {}
+training_laws_check_timer = {}
+
+minimal_training_count_timer = {}
+basic_training_count_timer = {}
+advanced_training_count_timer = {}
+specialist_training_count_timer = {}
+
+Operation_Husky_shock_AI = {
+	territorial_pride = -0.65
+}
+Operation_Husky_shock = {
+	territorial_pride = -0.35
+}
+supply_throughput_bonus = {
+	supply_throughput = 10
+}
+omg_adjacent_police_station_effect_timer = {}
+omg_extra_infra_timer = {}
+adjacent_police_station_I = {
+	local_revolt_risk = -0.5
+}
+adjacent_police_station_II = {
+	local_revolt_risk = -1
+}
+adjacent_police_station_III = {
+	local_revolt_risk = -1.5
+}
+adjacent_police_station_IV = {
+	local_revolt_risk = -2
+}
+adjacent_police_station_V = {
+	local_revolt_risk = -2.5
+}
+adjacent_police_station_VI = {
+	local_revolt_risk = -3
+}
+adjacent_police_station_VII = {
+	local_revolt_risk = -3.5
+}
+adjacent_police_station_IIX = {
+	local_revolt_risk = -4
+}
+adjacent_police_station_IX = {
+	local_revolt_risk = -4.5
+}
+adjacent_police_station_X = {
+	local_revolt_risk = -5
+}
+jet_aces_wait = {}
+jet_aces_wait_I = {}
+jet_aces_wait_II = {}
+jet_aces_wait_III = {}
+jet_aces_wait_IV = {}
+jet_aces_wait_V = {}
+jet_aces_wait_VI = {}
+JAP_CHI_truce_timer = {}
+Spain_Bribes_Timer = {}
+port_strike_mission_variable_increase_cooldown = {}
+port_strike_mission_launched = {
+	port_strike = 2
+}
+port_strike_mission_cooldown = {}
+port_strike_mission_ready = {}
+port_strike_mission_preparation = {}
+marita_shock = {
+	land_organisation = -0.5
+}
+money_printing_timer = {}
+bicelib_multiplayer_check_timer = {}
+leader_death_check_decision_timer = {}
+SOV_border_war_check_timer = {}
+turkish_supplies = {
+	global_supplies = 0.025
+}
+allied_exports = {
+	global_money = 0.05
+}
+turkish_resources = {
+	global_rare_materials = 0.1
+}
+german_industry = {
+	global_ic = 0.75
+}
+ENG_JAP_threat_fix_modifier = {
+	threat_resistance = 0.5
+}
+money_deficit_duration_timer = {}
+barbarossa_early_shock_AI = {
+	land_organisation = -0.2
+}
+istanbul_manpower_fix = {
+	local_manpower_modifier = 0.65
+}
+istanbul_check_timer = {}
+Invasion_shock = {
+	land_organisation = -0.25
+	org_regain = -0.1
+	territorial_pride = -0.15
+}
+1936_flood = {
+	global_money = -0.05
+	global_manpower_modifier = -0.05
+}
+manpower_reduction = {
+	local_manpower_modifier = -0.35
+}
+MAORT_HUN = {
+	global_crude_oil = -0.5
+}
+MAORT_USA = {
+	global_fuel = 0.5
+}
+MP_reduction_timer = {}
+covertopsmod_partisan_resupply = {}
+ire_turf_campaign = {
+	global_energy = 0.25
+}
+# Province resource effects in events take whole numbers only: these trim a province's resource
+# base to the fraction its events intend (events/resource_development_events.txt).
+res_trim_energy_m01 = {
+	local_energy = -0.01
+}
+res_trim_energy_m02 = {
+	local_energy = -0.02
+}
+res_trim_energy_m03 = {
+	local_energy = -0.03
+}
+res_trim_energy_m05 = {
+	local_energy = -0.05
+}
+res_trim_energy_m06 = {
+	local_energy = -0.06
+}
+res_trim_energy_m08 = {
+	local_energy = -0.08
+}
+res_trim_energy_m09 = {
+	local_energy = -0.09
+}
+res_trim_energy_m10 = {
+	local_energy = -0.1
+}
+res_trim_energy_m11 = {
+	local_energy = -0.11
+}
+res_trim_energy_m12 = {
+	local_energy = -0.12
+}
+res_trim_energy_m15 = {
+	local_energy = -0.15
+}
+res_trim_energy_m21 = {
+	local_energy = -0.21
+}
+res_trim_energy_m22 = {
+	local_energy = -0.22
+}
+res_trim_energy_m29 = {
+	local_energy = -0.29
+}
+res_trim_energy_m41 = {
+	local_energy = -0.41
+}
+res_trim_energy_m42 = {
+	local_energy = -0.42
+}
+res_trim_energy_m45 = {
+	local_energy = -0.45
+}
+res_trim_energy_m52 = {
+	local_energy = -0.52
+}
+res_trim_energy_m58 = {
+	local_energy = -0.58
+}
+res_trim_energy_m61 = {
+	local_energy = -0.61
+}
+res_trim_energy_m63 = {
+	local_energy = -0.63
+}
+res_trim_energy_m65 = {
+	local_energy = -0.65
+}
+res_trim_energy_m71 = {
+	local_energy = -0.71
+}
+res_trim_energy_m72 = {
+	local_energy = -0.72
+}
+res_trim_energy_m73 = {
+	local_energy = -0.73
+}
+res_trim_energy_m74 = {
+	local_energy = -0.74
+}
+res_trim_energy_m77 = {
+	local_energy = -0.77
+}
+res_trim_energy_m82 = {
+	local_energy = -0.82
+}
+res_trim_energy_m85 = {
+	local_energy = -0.85
+}
+res_trim_energy_m87 = {
+	local_energy = -0.87
+}
+res_trim_energy_m89 = {
+	local_energy = -0.89
+}
+res_trim_energy_m91 = {
+	local_energy = -0.91
+}
+res_trim_energy_m96 = {
+	local_energy = -0.96
+}
+res_trim_energy_m98 = {
+	local_energy = -0.98
+}
+res_trim_energy_p02 = {
+	local_energy = 0.02
+}
+res_trim_energy_p03 = {
+	local_energy = 0.03
+}
+res_trim_energy_p04 = {
+	local_energy = 0.04
+}
+res_trim_energy_p05 = {
+	local_energy = 0.05
+}
+res_trim_energy_p06 = {
+	local_energy = 0.06
+}
+res_trim_energy_p07 = {
+	local_energy = 0.07
+}
+res_trim_energy_p08 = {
+	local_energy = 0.08
+}
+res_trim_energy_p10 = {
+	local_energy = 0.1
+}
+res_trim_energy_p12 = {
+	local_energy = 0.12
+}
+res_trim_energy_p13 = {
+	local_energy = 0.13
+}
+res_trim_energy_p16 = {
+	local_energy = 0.16
+}
+res_trim_energy_p17 = {
+	local_energy = 0.17
+}
+res_trim_energy_p18 = {
+	local_energy = 0.18
+}
+res_trim_energy_p20 = {
+	local_energy = 0.2
+}
+res_trim_energy_p24 = {
+	local_energy = 0.24
+}
+res_trim_energy_p44 = {
+	local_energy = 0.44
+}
+res_trim_energy_p50 = {
+	local_energy = 0.5
+}
+res_trim_metal_m01 = {
+	local_metal = -0.01
+}
+res_trim_metal_m02 = {
+	local_metal = -0.02
+}
+res_trim_metal_m04 = {
+	local_metal = -0.04
+}
+res_trim_metal_m06 = {
+	local_metal = -0.06
+}
+res_trim_metal_m08 = {
+	local_metal = -0.08
+}
+res_trim_metal_m09 = {
+	local_metal = -0.09
+}
+res_trim_metal_m10 = {
+	local_metal = -0.1
+}
+res_trim_metal_m11 = {
+	local_metal = -0.11
+}
+res_trim_metal_m18 = {
+	local_metal = -0.18
+}
+res_trim_metal_m19 = {
+	local_metal = -0.19
+}
+res_trim_metal_m21 = {
+	local_metal = -0.21
+}
+res_trim_metal_m31 = {
+	local_metal = -0.31
+}
+res_trim_metal_m35 = {
+	local_metal = -0.35
+}
+res_trim_metal_m36 = {
+	local_metal = -0.36
+}
+res_trim_metal_m37 = {
+	local_metal = -0.37
+}
+res_trim_metal_m42 = {
+	local_metal = -0.42
+}
+res_trim_metal_m43 = {
+	local_metal = -0.43
+}
+res_trim_metal_m45 = {
+	local_metal = -0.45
+}
+res_trim_metal_m46 = {
+	local_metal = -0.46
+}
+res_trim_metal_m56 = {
+	local_metal = -0.56
+}
+res_trim_metal_m60 = {
+	local_metal = -0.6
+}
+res_trim_metal_m74 = {
+	local_metal = -0.74
+}
+res_trim_metal_m75 = {
+	local_metal = -0.75
+}
+res_trim_metal_m78 = {
+	local_metal = -0.78
+}
+res_trim_metal_m84 = {
+	local_metal = -0.84
+}
+res_trim_metal_m96 = {
+	local_metal = -0.96
+}
+res_trim_metal_p01 = {
+	local_metal = 0.01
+}
+res_trim_metal_p02 = {
+	local_metal = 0.02
+}
+res_trim_metal_p03 = {
+	local_metal = 0.03
+}
+res_trim_metal_p04 = {
+	local_metal = 0.04
+}
+res_trim_metal_p05 = {
+	local_metal = 0.05
+}
+res_trim_metal_p06 = {
+	local_metal = 0.06
+}
+res_trim_metal_p07 = {
+	local_metal = 0.07
+}
+res_trim_metal_p08 = {
+	local_metal = 0.08
+}
+res_trim_metal_p09 = {
+	local_metal = 0.09
+}
+res_trim_metal_p10 = {
+	local_metal = 0.1
+}
+res_trim_metal_p11 = {
+	local_metal = 0.11
+}
+res_trim_metal_p12 = {
+	local_metal = 0.12
+}
+res_trim_metal_p13 = {
+	local_metal = 0.13
+}
+res_trim_metal_p19 = {
+	local_metal = 0.19
+}
+res_trim_metal_p20 = {
+	local_metal = 0.2
+}
+res_trim_metal_p32 = {
+	local_metal = 0.32
+}
+res_trim_oil_m03 = {
+	local_crude_oil = -0.03
+}
+res_trim_oil_m06 = {
+	local_crude_oil = -0.06
+}
+res_trim_oil_m07 = {
+	local_crude_oil = -0.07
+}
+res_trim_oil_m14 = {
+	local_crude_oil = -0.14
+}
+res_trim_oil_m29 = {
+	local_crude_oil = -0.29
+}
+res_trim_oil_m31 = {
+	local_crude_oil = -0.31
+}
+res_trim_oil_m33 = {
+	local_crude_oil = -0.33
+}
+res_trim_oil_m35 = {
+	local_crude_oil = -0.35
+}
+res_trim_oil_m46 = {
+	local_crude_oil = -0.46
+}
+res_trim_oil_m49 = {
+	local_crude_oil = -0.49
+}
+res_trim_oil_m56 = {
+	local_crude_oil = -0.56
+}
+res_trim_oil_m64 = {
+	local_crude_oil = -0.64
+}
+res_trim_oil_m70 = {
+	local_crude_oil = -0.7
+}
+res_trim_oil_m75 = {
+	local_crude_oil = -0.75
+}
+res_trim_oil_m77 = {
+	local_crude_oil = -0.77
+}
+res_trim_oil_m85 = {
+	local_crude_oil = -0.85
+}
+res_trim_oil_m88 = {
+	local_crude_oil = -0.88
+}
+res_trim_oil_m90 = {
+	local_crude_oil = -0.9
+}
+res_trim_oil_m95 = {
+	local_crude_oil = -0.95
+}
+res_trim_oil_m97 = {
+	local_crude_oil = -0.97
+}
+res_trim_oil_m99 = {
+	local_crude_oil = -0.99
+}
+res_trim_oil_p37 = {
+	local_crude_oil = 0.37
+}
+res_trim_rares_m01 = {
+	local_rare_materials = -0.01
+}
+res_trim_rares_m02 = {
+	local_rare_materials = -0.02
+}
+res_trim_rares_m03 = {
+	local_rare_materials = -0.03
+}
+res_trim_rares_m04 = {
+	local_rare_materials = -0.04
+}
+res_trim_rares_m05 = {
+	local_rare_materials = -0.05
+}
+res_trim_rares_m06 = {
+	local_rare_materials = -0.06
+}
+res_trim_rares_m08 = {
+	local_rare_materials = -0.08
+}
+res_trim_rares_m11 = {
+	local_rare_materials = -0.11
+}
+res_trim_rares_m12 = {
+	local_rare_materials = -0.12
+}
+res_trim_rares_m15 = {
+	local_rare_materials = -0.15
+}
+res_trim_rares_m22 = {
+	local_rare_materials = -0.22
+}
+res_trim_rares_m28 = {
+	local_rare_materials = -0.28
+}
+res_trim_rares_m30 = {
+	local_rare_materials = -0.3
+}
+res_trim_rares_m39 = {
+	local_rare_materials = -0.39
+}
+res_trim_rares_m40 = {
+	local_rare_materials = -0.4
+}
+res_trim_rares_m43 = {
+	local_rare_materials = -0.43
+}
+res_trim_rares_m47 = {
+	local_rare_materials = -0.47
+}
+res_trim_rares_m50 = {
+	local_rare_materials = -0.5
+}
+res_trim_rares_m51 = {
+	local_rare_materials = -0.51
+}
+res_trim_rares_m53 = {
+	local_rare_materials = -0.53
+}
+res_trim_rares_m54 = {
+	local_rare_materials = -0.54
+}
+res_trim_rares_m58 = {
+	local_rare_materials = -0.58
+}
+res_trim_rares_m61 = {
+	local_rare_materials = -0.61
+}
+res_trim_rares_m63 = {
+	local_rare_materials = -0.63
+}
+res_trim_rares_m67 = {
+	local_rare_materials = -0.67
+}
+res_trim_rares_m70 = {
+	local_rare_materials = -0.7
+}
+res_trim_rares_m72 = {
+	local_rare_materials = -0.72
+}
+res_trim_rares_m74 = {
+	local_rare_materials = -0.74
+}
+res_trim_rares_m75 = {
+	local_rare_materials = -0.75
+}
+res_trim_rares_m77 = {
+	local_rare_materials = -0.77
+}
+res_trim_rares_m79 = {
+	local_rare_materials = -0.79
+}
+res_trim_rares_m81 = {
+	local_rare_materials = -0.81
+}
+res_trim_rares_m82 = {
+	local_rare_materials = -0.82
+}
+res_trim_rares_m83 = {
+	local_rare_materials = -0.83
+}
+res_trim_rares_m84 = {
+	local_rare_materials = -0.84
+}
+res_trim_rares_m86 = {
+	local_rare_materials = -0.86
+}
+res_trim_rares_m90 = {
+	local_rare_materials = -0.9
+}
+res_trim_rares_m91 = {
+	local_rare_materials = -0.91
+}
+res_trim_rares_m92 = {
+	local_rare_materials = -0.92
+}
+res_trim_rares_m93 = {
+	local_rare_materials = -0.93
+}
+res_trim_rares_m94 = {
+	local_rare_materials = -0.94
+}
+res_trim_rares_m95 = {
+	local_rare_materials = -0.95
+}
+res_trim_rares_m96 = {
+	local_rare_materials = -0.96
+}
+res_trim_rares_m97 = {
+	local_rare_materials = -0.97
+}
+res_trim_rares_p02 = {
+	local_rare_materials = 0.02
+}
+res_trim_rares_p03 = {
+	local_rare_materials = 0.03
+}
+res_trim_rares_p04 = {
+	local_rare_materials = 0.04
+}
+res_trim_rares_p05 = {
+	local_rare_materials = 0.05
+}
+res_trim_rares_p07 = {
+	local_rare_materials = 0.07
+}
+res_trim_rares_p08 = {
+	local_rare_materials = 0.08
+}
+res_trim_rares_p09 = {
+	local_rare_materials = 0.09
+}
+res_trim_rares_p10 = {
+	local_rare_materials = 0.1
+}
+res_trim_rares_p13 = {
+	local_rare_materials = 0.13
+}
+res_trim_rares_p24 = {
+	local_rare_materials = 0.24
+}
+res_trim_rares_p32 = {
+	local_rare_materials = 0.32
+}
+res_trim_rares_p36 = {
+	local_rare_materials = 0.36
+}
+res_trim_rares_p42 = {
+	local_rare_materials = 0.42
+}
+res_trim_rares_p43 = {
+	local_rare_materials = 0.43
+}
+res_trim_rares_p45 = {
+	local_rare_materials = 0.45
+}
+res_trim_rares_p46 = {
+	local_rare_materials = 0.46
+}
+
+# Strategic reserves
+energy_delay = {
+
+}
+metal_delay = {
+
+}
+rares_delay = {
+
+}
+crude_delay = {
+
+}
+
+# Chief's modifiers from V1
+peace_of_vladivostock = {
+	ruling_party_support = -0.2
+	global_revolt_risk = 4
+	neutrality_change = 100
+	dissent = 0.02
+	threat_resistance = 0.15
+	drift_speed = -2
+}
+peace_of_vladivostock_drift = {
+	suseptibility_allies = 20
+}
+FRA_dictatorship_drift = {
+	suseptibility_comintern = 20
+}
+vichy_drift = {
+	suseptibility_axis = 20
+}
+chi_conscripts = {
+
+}

@@ -1,0 +1,19 @@
+military_construction = {
+	country = USA
+	name = "9th Armored Division"
+	is_reserve = yes
+	usa_ninth_armor = { name = "9th Armored Division HQ" historical_model = 0 }
+	armor_brigade = { name = "2 Armored Rgt." historical_model = 4 }
+	armor_brigade = { name = "14 Armored Rgt." historical_model = 4 }
+	armor_brigade = { name = "19 Armored Rgt." historical_model = 4 }
+	mechanized_brigade = { name = "27 Armored Infantry Rgt." historical_model = 3 }
+	mechanized_brigade = { name = "52 Armored Infantry Rgt." historical_model = 3 }
+	mechanized_brigade = { name = "60 Armored Infantry Rgt." historical_model = 3 }
+	armored_car_brigade = { name = "89th Armored Recon Sqdrn." historical_model = 3 }
+	sp_artillery_brigade = { name = "3/16/73 Field Artillery Bns." historical_model = 0 }
+	motorized_engineer_brigade = { name = "9th Armored Engineer Bn." historical_model = 1 }
+	USA_truck_transport = { name = "9th Armored Division Trains" historical_model = 7 }
+	cost = 44.9
+	duration = 157
+	progress = 54.95
+}
