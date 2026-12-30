@@ -10,7 +10,7 @@
 requires = { format_parts format_tidy glide list_gap meter_blocks state text_words widens }
 
 masks = {
-	"gfx/openhoi/signs/tech/nation.png" "gfx/openhoi/signs/tech/industry.png" "gfx/openhoi/signs/tech/theory.png" "gfx/openhoi/signs/tech/construction.png"
+	"gfx/openhoi/signs/tech/nation.png" "gfx/openhoi/signs/tech/industry.png" "gfx/openhoi/signs/tech/industryII.png" "gfx/openhoi/signs/tech/theory.png" "gfx/openhoi/signs/tech/construction.png"
 	"gfx/openhoi/signs/tech/secretweapon.png" "gfx/openhoi/signs/tech/special.png" "gfx/openhoi/signs/tech/infantry.png" "gfx/openhoi/signs/tech/artillery.png"
 	"gfx/openhoi/signs/tech/armour.png" "gfx/openhoi/signs/tech/special_forces.png" "gfx/openhoi/signs/tech/antitank.png" "gfx/openhoi/signs/tech/armourII.png"
 	"gfx/openhoi/signs/tech/aircraft.png" "gfx/openhoi/signs/tech/armament.png" "gfx/openhoi/signs/tech/payload.png" "gfx/openhoi/signs/tech/aircraftsystems.png"
@@ -482,7 +482,7 @@ window = {
 	# groups, headings and arrows technology_trees.ui draws.
 	omit = { bg_mainshadow bg_countryskin bg_technology current_research_text tech_cat_name nation_tech_text land_forces_tech_text
 		air_forces_tech_text naval_forces_tech_text doctrines_tech_text coc_tech_text
-		techtree_nation_folder techtree_construction_folder techtree_industry_folder techtree_theory_folder
+		techtree_nation_folder techtree_construction_folder techtree_industry_folder techtree_industryII_folder techtree_theory_folder
 		techtree_secretweapon_folder techtree_special_folder techtree_infantry_folder techtree_artillery_folder
 		techtree_armour_folder techtree_special_forces_folder techtree_antitank_folder techtree_armourII_folder
 		techtree_aircraft_folder techtree_armament_folder techtree_payload_folder techtree_aircraftsystems_folder
@@ -497,7 +497,7 @@ window = {
 		bg_tech_blitzkrieg_folder bg_tech_capitalship_II_folder bg_tech_capitalship_folder bg_tech_carrier_folder
 		bg_tech_command_structure_folder bg_tech_construction_folder bg_tech_cruiser_folder bg_tech_deep_battle_folder
 		bg_tech_division_decrease_folder bg_tech_division_increase_folder bg_tech_grand_battle_plan_folder
-		bg_tech_industry_folder bg_tech_infantry_folder bg_tech_jet_folder bg_tech_land_doctrine_folder bg_tech_nation_folder
+		bg_tech_industry_folder bg_tech_industryII_folder bg_tech_infantry_folder bg_tech_jet_folder bg_tech_land_doctrine_folder bg_tech_nation_folder
 		bg_tech_naval_doctrine_folder bg_tech_payload_folder bg_tech_secretweapon_folder bg_tech_smallship_folder
 		bg_tech_special_folder bg_tech_special_forces_folder bg_tech_submarine_folder bg_tech_superior_firepower_folder
 		bg_tech_theory_folder bg_tech_transports_folder bg_tech_unit_training_folder }
@@ -663,12 +663,13 @@ window = {
 	sample_width = 1040
 	enter = { together = { fade = { time = 0.2 } rise = { from = 14 as = @motion.come } } }
 	use = { template = branch tiles = {
-		use = { template = folder_tile folder = "nation" photo = "university" cut_top = 66 cut_right = 30 cut_foot = 28 cut_left = 26 hue = "@colour.branch_nation" high = 1.25 }
-		use = { template = folder_tile folder = "industry" photo = "ammo_production" hue = "@colour.branch_nation" high = 1.25 }
-		use = { template = folder_tile folder = "theory" photo = "land_based_radar" cut_top = 66 cut_right = 30 cut_foot = 28 cut_left = 26 hue = "@colour.branch_nation" high = 1.25 }
-		use = { template = folder_tile folder = "construction" photo = "port_construction" cut_top = 66 cut_right = 30 cut_foot = 28 cut_left = 26 hue = "@colour.branch_nation" high = 1.25 }
-		use = { template = folder_tile folder = "secretweapon" photo = "strategicrocket_warhead" cut_top = 66 cut_right = 30 cut_foot = 28 cut_left = 26 hue = "@colour.branch_nation" high = 1.25 }
-		use = { template = folder_tile folder = "special" photo = "mixed_support_artillery_upgrade" hue = "@colour.branch_nation" high = 1.25 }
+		use = { template = folder_tile folder = "nation" photo = "university" cut_top = 66 cut_right = 30 cut_foot = 28 cut_left = 26 hue = "@colour.branch_nation" high = 1 }
+		use = { template = folder_tile folder = "industry" photo = "ammo_production" hue = "@colour.branch_nation" high = 1 }
+		use = { template = folder_tile folder = "industryII" photo = "industral_production" hue = "@colour.branch_nation" high = 1 }
+		use = { template = folder_tile folder = "theory" photo = "land_based_radar" cut_top = 66 cut_right = 30 cut_foot = 28 cut_left = 26 hue = "@colour.branch_nation" high = 1 }
+		use = { template = folder_tile folder = "construction" photo = "port_construction" cut_top = 66 cut_right = 30 cut_foot = 28 cut_left = 26 hue = "@colour.branch_nation" high = 1 }
+		use = { template = folder_tile folder = "secretweapon" photo = "strategicrocket_warhead" cut_top = 66 cut_right = 30 cut_foot = 28 cut_left = 26 hue = "@colour.branch_nation" high = 1 }
+		use = { template = folder_tile folder = "special" photo = "mixed_support_artillery_upgrade" hue = "@colour.branch_nation" high = 1 }
 	} }
 }
 
@@ -883,6 +884,7 @@ window = {
 				use = { template = skill_place category = "artillery_practical" }
 				use = { template = skill_place category = "automotive_theory" }
 				use = { template = skill_place category = "armour_practical" }
+				use = { template = skill_place category = "heavy_armour_practical" }
 			} }
 			use = { template = skill_group title = "OPENHOI_TECH_S_NAVAL" hue = "@colour.branch_naval" skills = {
 				use = { template = skill_place category = "naval_engineering" }
@@ -923,6 +925,7 @@ window = {
 				use = { template = skill_place category = "mechanicalengineering_theory" }
 				use = { template = skill_place category = "chemical_engineering" }
 				use = { template = skill_place category = "construction_practical" }
+				use = { template = skill_place category = "industry_practical" }
 				use = { template = skill_place category = "electronic_engineering_theory" }
 				use = { template = skill_place category = "electronic_engineering_practical" }
 			} }

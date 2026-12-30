@@ -60,8 +60,8 @@ style = {
 }
 style = {
 	name = "build_sign"
-	layers = { sign = { kind = picture source = own crop = { 12% 12% 22% 12% } fit = contain material = bi_glyph tint = @colour.white } }
-	disabled = { sign = { tint = @colour.quiet } }
+	layers = { sign = { kind = picture source = own fit = contain } }
+	disabled = { sign = { alpha = 0.6 } }
 	transition = @motion.state
 }
 # What stands there is read whether more of it may be ordered or not; what cannot be added is dark. A long name takes more lines.
@@ -216,6 +216,22 @@ template = {
 		use = { template = pv_level n = 7 }
 		use = { template = pv_level n = 8 }
 		use = { template = pv_level n = 9 }
+	}
+}
+# Black'd Ice: levels 11 to 20, a second row, there only where a building has them.
+template = {
+	name = "pv_levels_more"
+	row = { gap = 2  align = centre  when = { not = { shows = "plupp_10" } shown = no }
+		use = { template = pv_level n = 10 }
+		use = { template = pv_level n = 11 }
+		use = { template = pv_level n = 12 }
+		use = { template = pv_level n = 13 }
+		use = { template = pv_level n = 14 }
+		use = { template = pv_level n = 15 }
+		use = { template = pv_level n = 16 }
+		use = { template = pv_level n = 17 }
+		use = { template = pv_level n = 18 }
+		use = { template = pv_level n = 19 }
 	}
 }
 
@@ -455,6 +471,7 @@ window = {
 			label = { text = "[fact.name]" style = build_name when = { fact = { to_add = yes } style = add_name } states_of = "building_icon" width = fill hit = none }
 			# Of a foreign province it may be known only that a building stands there.
 			row = { width = fill  when = { fact = { to_add = yes } shown = no } when = { fact = { level = unknown } shown = no }  use = { template = pv_levels } }
+			row = { width = fill  when = { fact = { to_add = yes } shown = no } when = { fact = { level = unknown } shown = no }  use = { template = pv_levels_more } }
 			label = { text = "OPENHOI_PV_LEVEL_UNKNOWN" as = @text.small size = 13 leading = 15 colour = @colour.dim width = fill lines = 1 hit = none
 				when = { not = { fact = { level = unknown } } shown = no } when = { fact = { to_add = yes } shown = no } }
 		}

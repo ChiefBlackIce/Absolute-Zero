@@ -26,6 +26,18 @@ guiTypes = {
 		Orientation = "UPPER_LEFT"
 	}
 	windowType = {
+		name = "openhoi_techtree_industryII_folder"
+		backGround = ""
+		position = { x = 0 y = 0 }
+		size = { x = 1030 y = 600 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		verticalBorder = ""
+		fullScreen = no
+		Orientation = "UPPER_LEFT"
+	}
+	windowType = {
 		name = "openhoi_techtree_theory_folder"
 		backGround = ""
 		position = { x = 0 y = 0 }

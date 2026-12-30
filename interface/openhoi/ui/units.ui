@@ -521,7 +521,7 @@ window = {
 				use = { template = status_tile word = "OPENHOI_UP_ATTRITION" figure = { use = { template = status_figure value = "unitattrition" } } }
 				use = { template = status_tile word = "OPENHOI_UP_SPEED" figure = { use = { template = status_figure value = "speed" } } }
 				stack = { width = fill  when = { fact = { land = no } shown = no }
-					use = { template = status_tile word = "OPENHOI_UP_WIDTH" figure = { label = { text = "[fact.width]" as = @text.small_figure size = 16 leading = 19 colour = @colour.white lines = 1 } } }
+					use = { template = status_tile word = "OPENHOI_UP_WIDTH" figure = { label = { text = "[fact.width|before:.]" as = @text.small_figure size = 16 leading = 19 colour = @colour.white lines = 1 } } }
 					icon = { name = "unit_cw_strip" style = nothing_drawn draw = face width = fill height = fill over = yes }
 				}
 				stack = { width = fill  when = { fact = { land = no } shown = no }
@@ -764,7 +764,7 @@ window = {
 						icon = { name = "unit_experience" draw = own fit = contain width = 38 height = 15 when = { density = small width = 18 } when = { of = "unit_experience" frame = 1 shown = no } }
 						row = { gap = 3  align = centre  when = { not = { shows = "unit_cw_strip" } shown = no }
 							icon = { name = "unit_cw_strip" style = width_sign draw = face width = 18 height = 11 }
-							label = { text = "[fact.width]" as = @text.small_figure lines = 1 hit = none }
+							label = { text = "[fact.width|before:.]" as = @text.small_figure lines = 1 hit = none }
 						}
 						stack = { width = 56  when = { density = small width = 50 } when = { fact = { ship = yes } width = 44 tooltip = "OPENHOI_UP_SHIP_STRENGTH_TIP" }
 							text = { name = "subunit_amount" sample = "3,000" draw = face as = @text.small_figure size = 16 leading = 19 colour = @colour.white codes = theme width = fill align = right fit = shrink least = 13 lines = 1 }

@@ -48,6 +48,7 @@ guiTypes = {
 			Orientation = "UPPER_LEFT"
 			guiButtonType = { name = "openhoi_techhome_nation_folder" position = { x = 0 y = 0 } quadTextureSprite = "GFX_tech_button_nation" }
 			guiButtonType = { name = "openhoi_techhome_industry_folder" position = { x = 0 y = 0 } quadTextureSprite = "GFX_tech_button_nation" }
+			guiButtonType = { name = "openhoi_techhome_industryII_folder" position = { x = 0 y = 0 } quadTextureSprite = "GFX_tech_button_nation" }
 			guiButtonType = { name = "openhoi_techhome_theory_folder" position = { x = 0 y = 0 } quadTextureSprite = "GFX_tech_button_nation" }
 			guiButtonType = { name = "openhoi_techhome_construction_folder" position = { x = 0 y = 0 } quadTextureSprite = "GFX_tech_button_nation" }
 			guiButtonType = { name = "openhoi_techhome_secretweapon_folder" position = { x = 0 y = 0 } quadTextureSprite = "GFX_tech_button_nation" }

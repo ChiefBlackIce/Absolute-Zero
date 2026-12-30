@@ -85,6 +85,12 @@ guiTypes = {
 			orientation = "UPPER_LEFT"
 		}
 		iconType = {
+			name ="bg_tech_industryII_folder"
+			spriteType = "GFX_bg_tech_industryII"
+			position = { x=172 y=77 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
 			name ="bg_tech_theory_folder"
 			spriteType = "GFX_bi_bg_tech_theory"
 			position = { x = 55 y = 119 }
@@ -444,6 +450,11 @@ guiTypes = {
 			name = "techtree_industry_folder"
 			position = { x = 85 y = 635 }
 			quadTextureSprite ="GFX_bi_techbtn_industry"
+		}
+		guiButtonType = {
+			name = "techtree_industryII_folder"
+			position = { x=34 y=106 }
+			quadTextureSprite ="GFX_tech_button_industryII"
 		}
 		guiButtonType = {
 			name = "techtree_theory_folder"
@@ -5295,4 +5306,84 @@ guiTypes = {
 		name = "whampoa_tech_position"
 		position = { x=780 y=300 }
 	}
+	# Absolute Zero: technologies its own files still have under the name from before BlackICE corrected it
+	positionType = { name = "air_liason_position" position = { x=300 y=445 } }
+	positionType = { name = "airbourne_warfare_research_position" position = { x=800 y=305 } }
+	positionType = { name = "anti_personel_position" position = { x=300 y=200 } }
+	positionType = { name = "artic_warfare_equipment_position" position = { x=320 y=500 } }
+	positionType = { name = "artillery_flexiblity_position" position = { x=299 y=330 } }
+	positionType = { name = "divisonal_command_structure_position" position = { x=316 y=418 } }
+	positionType = { name = "electronic_mechanical_egineering_position" position = { x=303 y=87 } }
+	positionType = { name = "hardended_airstrip_position" position = { x=604 y=311 } }
+	positionType = { name = "intergrated_AFV_battalions_position" position = { x=320 y=535 } }
+	positionType = { name = "isotope_seperation_position" position = { x=700 y=165 } }
+	positionType = { name = "mechnical_computing_machine_position" position = { x=810 y=87 } }
+	positionType = { name = "raremetal_refinning_techniques_position" position = { x=310 y=250 } }
+	positionType = { name = "submarine_construction_technolgies_info_position" position = { x=810 y=356 } }
+	positionType = { name = "theorical_jet_engine_position" position = { x=560 y=460 } }
+	positionType = { name = "turrent_size_position" position = { x=300 y=126 } }
+	# Black'd Ice: the places of its own technologies
+	positionType = { name = "mobile_warfare_position" position = { x=831 y=260 } }
+	positionType = { name = "interservice_coordinationBK_position" position = { x=832 y=160 } }
+	positionType = { name = "Tactical_Reconnaissance_position" position = { x=300 y=340 } }
+	positionType = { name = "delay_doctrine_position" position = { x=832 y=340 } }
+	positionType = { name = "Local_Counterattacks_position" position = { x=300 y=260 } }
+	positionType = { name = "Mobile_Reserves_position" position = { x=566 y=425 } }
+	positionType = { name = "Combined_Arms_Defense_position" position = { x=566 y=465 } }
+	positionType = { name = "artillery_liason_position" position = { x=566 y=530 } }
+	positionType = { name = "interservice_communicationBK_position" position = { x=832 y=530 } }
+	positionType = { name = "assault_concentrationGB_position" position = { x=299 y=210 } }
+	positionType = { name = "artillery_flexiblityGB_position" position = { x=299 y=330 } }
+	positionType = { name = "Trench_Warfare_Doctrine_position" position = { x=596 y=190 } }
+	positionType = { name = "Preplanned_Defense_Doctrine_position" position = { x=796 y=190 } }
+	positionType = { name = "Attritional_Containment_Doctrine_position" position = { x=596 y=230 } }
+	positionType = { name = "Operational_Stages_Doctrine_position" position = { x=796 y=230 } }
+	positionType = { name = "interservice_coordinationGB_position" position = { x=696 y=270 } }
+	positionType = { name = "mobile_warfareGB_position" position = { x=596 y=370 } }
+	positionType = { name = "Combined_Arms_Warfare_position" position = { x=796 y=370 } }
+	positionType = { name = "BefehlstaktikGB_position" position = { x=299 y=490 } }
+	positionType = { name = "ww1_warfareGB_position" position = { x=499 y=490 } }
+	positionType = { name = "Multiple_emphasis_position" position = { x=299 y=270 } }
+	positionType = { name = "combined_arms_assault_position" position = { x=299 y=310 } }
+	positionType = { name = "tactical_deception_position" position = { x=299 y=350 } }
+	positionType = { name = "defense_in_depthDB_position" position = { x=566 y=350 } }
+	positionType = { name = "pakfrontDB_position" position = { x=566 y=390 } }
+	positionType = { name = "Mechanized_Reserves_position" position = { x=566 y=230 } }
+	positionType = { name = "Reserves_Tempo_position" position = { x=833 y=230 } }
+	positionType = { name = "Strategic_Reserves_position" position = { x=833 y=270 } }
+	positionType = { name = "Logistics_Focus_position" position = { x=833 y=310 } }
+	positionType = { name = "political_indoctrination_position" position = { x=664 y=493 } }
+	positionType = { name = "political_integration_position" position = { x=463 y=493 } }
+	positionType = { name = "delaySF_position" position = { x=300 y=215 } }
+	positionType = { name = "low_echelon_fire_support_position" position = { x=300 y=255 } }
+	positionType = { name = "Combined_Arms_AssaultSF_position" position = { x=833 y=215 } }
+	positionType = { name = "air_liasonSF_position" position = { x=300 y=335 } }
+	positionType = { name = "mobile_firepower_focus_position" position = { x=833 y=135 } }
+	positionType = { name = "assault_concentrationSF_position" position = { x=566 y=215 } }
+	positionType = { name = "artillery_flexiblitySF_position" position = { x=566 y=255 } }
+	positionType = { name = "BefehlstaktikSF_position" position = { x=466 y=510 } }
+	positionType = { name = "strongpoint_tacticsSF_position" position = { x=666 y=510 } }
+	positionType = { name = "scientific_management_position" position = { x=340 y=90 } }
+	positionType = { name = "high_speed_steel_position" position = { x=366 y=136 } }
+	positionType = { name = "facilities_design_position" position = { x=366 y=171 } }
+	positionType = { name = "manufacturing_support_systems_position" position = { x=366 y=206 } }
+	positionType = { name = "process_engineering_position" position = { x=366 y=241 } }
+	positionType = { name = "product_standardization_position" position = { x=366 y=276 } }
+	positionType = { name = "assembly_line_experimentation_position" position = { x=366 y=342 } }
+	positionType = { name = "mass_production_position" position = { x=660 y=322 } }
+	positionType = { name = "production_scheduling_position" position = { x=686 y=368 } }
+	positionType = { name = "distributed_control_system_position" position = { x=686 y=403 } }
+	positionType = { name = "mass_customization_position" position = { x=686 y=438 } }
+	positionType = { name = "advanced_planning_and_scheduling_position" position = { x=686 y=473 } }
+	positionType = { name = "computer_integrated_manufacturing_position" position = { x=686 y=508 } }
+	positionType = { name = "plastics_position" position = { x=366 y=412 } }
+	positionType = { name = "advanced_material_science_position" position = { x=366 y=482 } }
+	positionType = { name = "interchangeable_parts_position" position = { x=660 y=90 } }
+	positionType = { name = "basic_machine_tools_position" position = { x=686 y=136 } }
+	positionType = { name = "line_shaft_steam_position" position = { x=686 y=171 } }
+	positionType = { name = "specialized_machine_tools_position" position = { x=686 y=206 } }
+	positionType = { name = "factory_electrification_position" position = { x=686 y=241 } }
+	positionType = { name = "individiual_electric_drives_position" position = { x=686 y=276 } }
+	positionType = { name = "heavy_armour_practical_position" position = { x=110 y=164 } }
+	positionType = { name = "industry_practical_position" position = { x=855 y=171 } }
 }

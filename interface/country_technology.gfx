@@ -1234,6 +1234,40 @@ spriteTypes = {
 		norefcount = yes
 	}
 	spriteType = {
+		name = "GFX_tech_button_industryII"
+		texturefile = "gfx\\interface\\technologies\\nation\\tech_btn_industryII.dds"
+		noOfFrames = 2
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_tech_button_nation_slim"
+		texturefile = "gfx\\interface\\technologies\\nation\\tech_btn_nation_slim.dds"
+		noOfFrames = 2
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_tech_button_industry_slim"
+		texturefile = "gfx\\interface\\technologies\\nation\\tech_btn_industry_slim.dds"
+		noOfFrames = 2
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_tech_button_theory_slim"
+		texturefile = "gfx\\interface\\technologies\\nation\\tech_btn_theory_slim.dds"
+		noOfFrames = 2
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_bg_tech_industryII"
+		texturefile = "gfx\\interface\\technologies\\nation\\bg_tech_industryII.dds"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
 		name = "GFX_tech_button_secret"
 		texturefile = "gfx\\interface\\technologies\\nation\\tech_btn_secret.dds"
 		noOfFrames = 2
@@ -1936,5 +1970,30 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_tech_prio_down"
 		texturefile = "gfx\\interface\\tech_prio_down.dds"
+	}
+	# Black'd Ice's own
+	spriteType = {
+	  name = "icon_heavy_armour_practical"
+	  texturefile = "gfx\\interface\\heavy_armour_practical.dds"
+	  noOfFrames = 1
+	  norefcount = yes
+	}
+	spriteType = {
+	  name = "icon_heavy_armour_practical_small"
+	  texturefile = "gfx\\interface\\heavy_armour_practical_small.dds"
+	  noOfFrames = 1
+	  norefcount = yes
+	}
+	spriteType = {
+	  name = "icon_industry_practical"
+	  texturefile = "gfx\\interface\\industry_practical.dds"
+	  noOfFrames = 1
+	  norefcount = yes
+	}
+	spriteType = {
+	  name = "icon_industry_practical_small"
+	  texturefile = "gfx\\interface\\industry_practical_small.dds"
+	  noOfFrames = 1
+	  norefcount = yes
 	}
 }

@@ -11,6 +11,11 @@ OPENHOI_TREE_industry_fuel;Fuel conservation;;;;;;;;;;;;;x
 OPENHOI_TREE_industry_land;What a land factory gives;;;;;;;;;;;;;x
 OPENHOI_TREE_industry_naval;What a shipyard gives;;;;;;;;;;;;;x
 OPENHOI_TREE_industry_air;What an aircraft factory gives;;;;;;;;;;;;;x
+OPENHOI_TREE_industryII_management;Scientific management;;;;;;;;;;;;;x
+OPENHOI_TREE_industryII_machines;Interchangeable parts;;;;;;;;;;;;;x
+OPENHOI_TREE_industryII_standard;Assembly line;;;;;;;;;;;;;x
+OPENHOI_TREE_industryII_mass;Mass production;;;;;;;;;;;;;x
+OPENHOI_TREE_industryII_materials;Materials;;;;;;;;;;;;;x
 OPENHOI_TREE_theory_electronic;Electronics;;;;;;;;;;;;;x
 OPENHOI_TREE_theory_tabulation;Tabulation;;;;;;;;;;;;;x
 OPENHOI_TREE_theory_computing;Computing;;;;;;;;;;;;;x
@@ -153,32 +158,27 @@ OPENHOI_TREE_carrier_propulsion;Propulsion;;;;;;;;;;;;;x
 OPENHOI_TREE_carrier_deck;Hangar and flight deck;;;;;;;;;;;;;x
 OPENHOI_TREE_carrier_wing;Air group;;;;;;;;;;;;;x
 OPENHOI_TREE_blitzkrieg_doctrine;Blitzkrieg;;;;;;;;;;;;;x
-OPENHOI_TREE_blitzkrieg_troops;Stormtroops;;;;;;;;;;;;;x
-OPENHOI_TREE_blitzkrieg_training;Training;;;;;;;;;;;;;x
-OPENHOI_TREE_blitzkrieg_spearhead;Tank crews;;;;;;;;;;;;;x
-OPENHOI_TREE_blitzkrieg_schwerpunkt;Schwerpunkt;;;;;;;;;;;;;x
+OPENHOI_TREE_blitzkrieg_mission;Mission command;;;;;;;;;;;;;x
+OPENHOI_TREE_blitzkrieg_thrust;Schwerpunkt;;;;;;;;;;;;;x
 OPENHOI_TREE_blitzkrieg_encircle;Encirclement;;;;;;;;;;;;;x
-OPENHOI_TREE_blitzkrieg_command;Command;;;;;;;;;;;;;x
+OPENHOI_TREE_blitzkrieg_defence;Defence;;;;;;;;;;;;;x
 OPENHOI_TREE_blitzkrieg_liaison;Liaison;;;;;;;;;;;;;x
-OPENHOI_TREE_blitzkrieg_support;Air support;;;;;;;;;;;;;x
-OPENHOI_TREE_blitzkrieg_focus;Attack focus;;;;;;;;;;;;;x
-OPENHOI_TREE_blitzkrieg_front;Front and politics;;;;;;;;;;;;;x
 OPENHOI_TREE_deep_battle_doctrine;Deep battle;;;;;;;;;;;;;x
 OPENHOI_TREE_deep_battle_first;First echelon;;;;;;;;;;;;;x
 OPENHOI_TREE_deep_battle_second;Second echelon;;;;;;;;;;;;;x
 OPENHOI_TREE_deep_battle_third;Third echelon;;;;;;;;;;;;;x
-OPENHOI_TREE_deep_battle_more;Tactics;;;;;;;;;;;;;x
+OPENHOI_TREE_deep_battle_war;Experience of war and politics;;;;;;;;;;;;;x
 OPENHOI_TREE_grand_battle_plan_doctrine;Grand battle plan;;;;;;;;;;;;;x
 OPENHOI_TREE_grand_battle_plan_assault;Assault and defence;;;;;;;;;;;;;x
 OPENHOI_TREE_grand_battle_plan_planning;Planning;;;;;;;;;;;;;x
-OPENHOI_TREE_grand_battle_plan_logistics;Logistics;;;;;;;;;;;;;x
+OPENHOI_TREE_grand_battle_plan_mobile;Mobile warfare;;;;;;;;;;;;;x
 OPENHOI_TREE_grand_battle_plan_war;Experience of war;;;;;;;;;;;;;x
 OPENHOI_TREE_superior_firepower_doctrine;Superior firepower;;;;;;;;;;;;;x
-OPENHOI_TREE_superior_firepower_focus;Focus;;;;;;;;;;;;;x
-OPENHOI_TREE_superior_firepower_command;Command;;;;;;;;;;;;;x
-OPENHOI_TREE_superior_firepower_operations;Operations;;;;;;;;;;;;;x
-OPENHOI_TREE_superior_firepower_mobile;Mobile warfare;;;;;;;;;;;;;x
+OPENHOI_TREE_superior_firepower_infantry;Infantry firepower;;;;;;;;;;;;;x
+OPENHOI_TREE_superior_firepower_guns;Artillery firepower;;;;;;;;;;;;;x
+OPENHOI_TREE_superior_firepower_mobile;Mobile firepower;;;;;;;;;;;;;x
 OPENHOI_TREE_superior_firepower_artillery;Artillery;;;;;;;;;;;;;x
+OPENHOI_TREE_superior_firepower_command;Command and defence;;;;;;;;;;;;;x
 OPENHOI_TREE_naval_doctrine_carriers;Carriers;;;;;;;;;;;;;x
 OPENHOI_TREE_naval_doctrine_defence;Sea lane defence;;;;;;;;;;;;;x
 OPENHOI_TREE_naval_doctrine_raiding;Trade raiding;;;;;;;;;;;;;x

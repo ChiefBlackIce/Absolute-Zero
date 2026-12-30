@@ -383,11 +383,10 @@ window = {
 					}
 				}
 			}
-			# As high as what is known, up to three fifths of the room under the estimates; the rest is their state's.
-			use = { template = wide_section title = "OPENHOI_INT_RESEARCH" panel = int_research
+			# What the estimates and their state leave: more of it is scrolled to (Black'd Ice UI).
+			use = { template = wide_section title = "OPENHOI_INT_RESEARCH" panel = int_research height = fill
 				body = {
-					scroll = { width = fill  most_height = "(screen.bottom - @size.page_top - 380) * 0.6"  margin = @size.row_pad
-						when = { fact = { wide = int_research } height = fill most_height = "screen.bottom" }
+					scroll = { width = fill  height = fill  margin = @size.row_pad
 						rail = { style = rail thumb = rail_thumb }
 						# As large as the page, what is researched now, what they are strong in and what they are weak in stand side by side.
 						grid = { columns = 1  width = fill  gap = 8  when = { fact = { wide = int_research } columns = 3 gap = 16 }
@@ -398,9 +397,13 @@ window = {
 					}
 				}
 			}
-			use = { template = wide_section title = "OPENHOI_INT_STATE" panel = int_state height = fill
+			# The same height for every country: eight rows of what they build; fewer where the screen would leave the research under 120.
+			use = { template = wide_section title = "OPENHOI_INT_STATE" panel = int_state
 				body = {
-					column = { width = fill  height = fill  pad = @size.row_pad  gap = 6
+					column = { width = fill  height = "min(@size.state_tab + 34 + 2 * @size.row_pad + 8 * max(@size.row_seen + 8, 56) + 7 * @size.row_gap, screen.bottom - 687)"  pad = @size.row_pad  gap = 6
+						when = { density = compact height = "min(@size.state_tab + 34 + 2 * @size.row_pad + 8 * max(@size.row_seen + 8, 56) + 7 * @size.row_gap, screen.bottom - 588)" }
+						when = { density = small height = "min(@size.state_tab + 34 + 2 * @size.row_pad + 8 * max(@size.row_seen + 8, 56) + 7 * @size.row_gap, screen.bottom - 588)" }
+						when = { fact = { wide = int_state } height = fill }
 						window = { name = "country_info_sections" width = fill when = { fact = { wide = int_state } most_width = 560 } }
 						text = { name = "units_label" draw = face as = @text.nation colour = @colour.white width = fill margin = { 0 @size.row_pad } fit = shrink least = 12 lines = 1 codes = strip }
 						stack = { width = fill  height = fill

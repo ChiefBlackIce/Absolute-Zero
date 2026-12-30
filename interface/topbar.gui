@@ -454,6 +454,7 @@ guiTypes = {
 			tooltipText = ""
 			delayedTooltipText = ""
 			Orientation = "UPPER_LEFT"
+			shortcut = "PAGE_DOWN"
 		}
 		guiButtonType = {
 			name = "button_speedup"
@@ -463,6 +464,7 @@ guiTypes = {
 			tooltipText = ""
 			delayedTooltipText = ""
 			Orientation = "UPPER_LEFT"
+			shortcut = "PAGE_UP"
 		}
 		textBoxType = {
 			name = "DateText"

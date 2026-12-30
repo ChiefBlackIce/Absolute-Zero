@@ -214,7 +214,7 @@ window = {
 			icon = { name = "counter_type" style = unit_counter width = fill height = 24 }
 			row = { gap = 3  align = centre  tooltip = "OPENHOI_BT_UNIT_WIDTH"
 				icon = { name = "unit_cw_strip" style = width_sign draw = face width = 14 height = 10 when = { density = compact shown = no } }
-				label = { text = "[fact.width]" as = @text.small_figure size = 13 leading = 14 colour = @colour.white lines = 1 hit = none }
+				label = { text = "[fact.width|before:.]" as = @text.small_figure size = 13 leading = 14 colour = @colour.white lines = 1 hit = none }
 			}
 		}
 		column = { width = fill  gap = 0

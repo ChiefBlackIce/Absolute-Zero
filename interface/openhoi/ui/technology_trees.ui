@@ -101,7 +101,7 @@ window = {
 				use = { template = tree_place of = "steel_production" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "rares_refining_techniques" }
+				use = { template = tree_place of = "raremetal_refinning_techniques" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "coal_processing_technologies" }
@@ -166,7 +166,7 @@ window = {
 				use = { template = tree_place of = "Capital_Ship_Building_Technologies_info" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "submarine_construction_technologies_info" }
+				use = { template = tree_place of = "submarine_construction_technolgies_info" }
 			}
 		} }
 		use = { template = tree_group group = "air" title = "OPENHOI_TREE_industry_air" x = "66.667% + 18.67" y = "sibling:naval.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
@@ -186,13 +186,106 @@ window = {
 }
 
 window = {
+	name = "openhoi_techtree_industryII_folder"
+	sample_width = 1030
+	column = { width = "clamp(screen.right - @size.right_room - max(screen.right - 1920, 0) * @number.room_beside - 2 * @size.margin - @size.gap - @size.tech_right - 2 * @size.tech_pad - 22, 700, @size.tech_tree_most)"
+	free = { width = fill
+		use = { template = tree_group group = "management" title = "OPENHOI_TREE_industryII_management" x = "0" y = "0" w = "50% - 14" rows = {
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "scientific_management" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "high_speed_steel" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "facilities_design" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "manufacturing_support_systems" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "process_engineering" }
+			}
+		} }
+		use = { template = tree_group group = "machines" title = "OPENHOI_TREE_industryII_machines" x = "50% + 14" y = "0" w = "50% - 14" rows = {
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "interchangeable_parts" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "basic_machine_tools" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "line_shaft_steam" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "specialized_machine_tools" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "factory_electrification" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "individiual_electric_drives" }
+			}
+		} }
+		use = { template = tree_group group = "standard" title = "OPENHOI_TREE_industryII_standard" x = "0" y = "sibling:management.bottom + @size.tech_band" w = "50% - 14" rows = {
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "product_standardization" }
+			}
+			free = { width = fill  height = @size.tech_step  hit = none
+				rule = { style = tree_line left = "50% - 1" top = "0" width = "2" height = "100%" hit = none }
+				rule = { style = tree_down left = "50% - 6" top = "100% - 6" width = 12 height = 8 hit = none }
+			}
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "assembly_line_experimentation" }
+			}
+		} }
+		use = { template = tree_group group = "mass" title = "OPENHOI_TREE_industryII_mass" x = "50% + 14" y = "sibling:machines.bottom + @size.tech_band" w = "50% - 14" rows = {
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "mass_production" }
+			}
+			free = { width = fill  height = @size.tech_step  hit = none
+				rule = { style = tree_line left = "50% - 1" top = "0" width = "2" height = "100%" hit = none }
+				rule = { style = tree_down left = "50% - 6" top = "100% - 6" width = 12 height = 8 hit = none }
+			}
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "production_scheduling" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "distributed_control_system" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "mass_customization" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "advanced_planning_and_scheduling" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "computer_integrated_manufacturing" }
+			}
+		} }
+		use = { template = tree_group group = "materials" title = "OPENHOI_TREE_industryII_materials" x = "0" y = "sibling:standard.bottom + @size.tech_band" w = "50% - 14" rows = {
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "plastics" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "advanced_material_science" }
+			}
+		} }
+		rule = { style = tree_line left = "50% - 14" top = "min(max(sibling:standard.top, sibling:mass.top) + @size.tech_head + @size.tech_row / 2, sibling:standard.bottom - @size.tech_foot - 12) - 1" width = "28" height = "2" hit = none }
+		rule = { style = tree_right left = "50% + 8" top = "min(max(sibling:standard.top, sibling:mass.top) + @size.tech_head + @size.tech_row / 2, sibling:standard.bottom - @size.tech_foot - 12) - 6" width = 8 height = 12 hit = none }
+	}
+	place = { name = "openhoi_tech_others" as = grid columns = 3 gap = @size.tech_gut width = fill item = { width = fill height = "@size.tech_row * 1.5" } }
+	}
+}
+
+window = {
 	name = "openhoi_techtree_theory_folder"
 	sample_width = 1030
 	column = { width = "clamp(screen.right - @size.right_room - max(screen.right - 1920, 0) * @number.room_beside - 2 * @size.margin - @size.gap - @size.tech_right - 2 * @size.tech_pad - 22, 700, @size.tech_tree_most)"
 	free = { width = fill
 		use = { template = tree_group group = "electronic" title = "OPENHOI_TREE_theory_electronic" x = "0" y = "0" w = "33.333% - 18.67" rows = {
 			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "electronic_mechanical_engineering" }
+				use = { template = tree_place of = "electronic_mechanical_egineering" }
 			}
 		} }
 		use = { template = tree_group group = "tabulation" title = "OPENHOI_TREE_theory_tabulation" x = "33.333% + 9.33" y = "0" w = "33.333% - 18.67" rows = {
@@ -202,7 +295,7 @@ window = {
 		} }
 		use = { template = tree_group group = "computing" title = "OPENHOI_TREE_theory_computing" x = "66.667% + 18.67" y = "0" w = "33.333% - 18.67" rows = {
 			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "mechanical_computing_machine" }
+				use = { template = tree_place of = "mechnical_computing_machine" }
 			}
 			free = { width = fill  height = @size.tech_step  hit = none
 				rule = { style = tree_line left = "50% - 1" top = "0" width = "2" height = "100%" hit = none }
@@ -369,7 +462,7 @@ window = {
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "Hangar_Maintenance" }
-				use = { template = tree_place of = "hardened_airstrip" }
+				use = { template = tree_place of = "hardended_airstrip" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "control_tower" }
@@ -466,7 +559,7 @@ window = {
 			}
 		} }
 		use = { template = tree_group group = "isotopes" title = "OPENHOI_TREE_secretweapon_isotopes" x = "33.333% + 9.33" y = "sibling:fission.bottom + @size.tech_band" w = "66.667% - 9.33" rows = {
-			row = { width = fill  justify = centre  stack = { width = "50% - 22" use = { template = tree_place of = "isotope_separation" } } }
+			row = { width = fill  justify = centre  stack = { width = "50% - 22" use = { template = tree_place of = "isotope_seperation" } } }
 			stack = { width = fill  margin = { @size.tech_gap 0 0 0 }  
 				grid = { width = fill  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 					use = { template = tree_place of = "thermal_diffusion" }
@@ -720,7 +813,7 @@ window = {
 				use = { template = tree_place of = "officer_recruitment_program" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "integrated_AFV_battalions" }
+				use = { template = tree_place of = "intergrated_AFV_battalions" }
 				use = { template = tree_place of = "improved_police_brigade" }
 				use = { template = tree_place of = "emergency_recruitment_legislation" }
 			}
@@ -955,7 +1048,7 @@ window = {
 				use = { template = tree_place of = "extreme_terrain_combat_tactics" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "airborne_warfare_research" }
+				use = { template = tree_place of = "airbourne_warfare_research" }
 			}
 		} }
 		use = { template = tree_group group = "units" title = "OPENHOI_TREE_special_forces_units" x = "0" y = "sibling:branch.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
@@ -991,7 +1084,7 @@ window = {
 				use = { template = tree_place of = "mountain_warfare_equipment" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "arctic_warfare_equipment" }
+				use = { template = tree_place of = "artic_warfare_equipment" }
 			}
 		} }
 		use = { template = tree_group group = "air" title = "OPENHOI_TREE_special_forces_air" x = "33.333% + 9.33" y = "sibling:naval.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
@@ -1094,13 +1187,13 @@ window = {
 				use = { template = tree_place of = "tank_optics" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "turret_size" }
+				use = { template = tree_place of = "turrent_size" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "wet_ammo_stowage" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "anti_personnel" }
+				use = { template = tree_place of = "anti_personel" }
 			}
 		} }
 		use = { template = tree_group group = "plating" title = "OPENHOI_TREE_armourII_plating" x = "33.333% + 9.33" y = "0" w = "66.667% - 9.33" rows = {
@@ -1684,7 +1777,7 @@ window = {
 		use = { template = tree_group group = "theory" title = "OPENHOI_TREE_jet_theory" x = "33.333% + 9.33" y = "max(sibling:cockpit.bottom, sibling:speed.bottom) + @size.tech_band" w = "66.667% - 9.33" rows = {
 			stack = { width = fill  
 				grid = { width = fill  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-					use = { template = tree_place of = "theoretical_jet_engine" }
+					use = { template = tree_place of = "theorical_jet_engine" }
 					use = { template = tree_place of = "jetengine_research" }
 				}
 				free = { width = fill  height = fill  over = yes  hit = none
@@ -2354,7 +2447,7 @@ window = {
 				use = { template = tree_place of = "blitzkrieg" }
 			}
 		} }
-		use = { template = tree_group group = "troops" title = "OPENHOI_TREE_blitzkrieg_troops" x = "0" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
+		use = { template = tree_group group = "mission" title = "OPENHOI_TREE_blitzkrieg_mission" x = "0" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
 			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "stormtrooper_tactics" }
 			}
@@ -2364,89 +2457,83 @@ window = {
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "Auftragstaktik" }
 			}
-			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+			free = { width = fill  height = @size.tech_step  hit = none
+				rule = { style = tree_line left = "50% - 1" top = "0" width = "2" height = "100%" hit = none }
+				rule = { style = tree_down left = "50% - 6" top = "100% - 6" width = 12 height = 8 hit = none }
+			}
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "Local_Counterattacks" }
+			}
+			free = { width = fill  height = @size.tech_step  hit = none
+				rule = { style = tree_line left = "50% - 1" top = "0" width = "2" height = "100%" hit = none }
+				rule = { style = tree_down left = "50% - 6" top = "100% - 6" width = 12 height = 8 hit = none }
+			}
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "elastic_defense" }
 			}
-			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "sturmpioniere" }
-			}
 		} }
-		use = { template = tree_group group = "training" title = "OPENHOI_TREE_blitzkrieg_training" x = "33.333% + 9.33" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
-			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "advanced_training_tech" }
-			}
-		} }
-		use = { template = tree_group group = "spearhead" title = "OPENHOI_TREE_blitzkrieg_spearhead" x = "66.667% + 18.67" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
-			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "tank_crews_training" }
-			}
-			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "kampfgruppe" }
-			}
-		} }
-		use = { template = tree_group group = "schwerpunkt" title = "OPENHOI_TREE_blitzkrieg_schwerpunkt" x = "33.333% + 9.33" y = "sibling:training.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
+		use = { template = tree_group group = "thrust" title = "OPENHOI_TREE_blitzkrieg_thrust" x = "33.333% + 9.33" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
 			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "schwerpunkt" }
 			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "spearhead" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "artillery_flexiblity" }
+			}
 		} }
-		use = { template = tree_group group = "encircle" title = "OPENHOI_TREE_blitzkrieg_encircle" x = "66.667% + 18.67" y = "sibling:spearhead.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
+		use = { template = tree_group group = "encircle" title = "OPENHOI_TREE_blitzkrieg_encircle" x = "66.667% + 18.67" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
 			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "kesselschlacht" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "armored_spearhead" }
-			}
-		} }
-		use = { template = tree_group group = "command" title = "OPENHOI_TREE_blitzkrieg_command" x = "0" y = "max(sibling:troops.bottom, sibling:schwerpunkt.bottom, sibling:encircle.bottom) + @size.tech_band" w = "100%" rows = {
-			grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "brigade_command_structure_BK" }
-				use = { template = tree_place of = "divisional_command_structure_BK" }
-				use = { template = tree_place of = "Corps_command_structure_BK" }
-			}
-		} }
-		use = { template = tree_group group = "liaison" title = "OPENHOI_TREE_blitzkrieg_liaison" x = "0" y = "sibling:command.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
-			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "air_liaison" }
-			}
-		} }
-		use = { template = tree_group group = "support" title = "OPENHOI_TREE_blitzkrieg_support" x = "33.333% + 9.33" y = "sibling:command.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
-			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "close_air_support" }
+				use = { template = tree_place of = "interservice_coordinationBK" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "tactical_air_support" }
-			}
-		} }
-		use = { template = tree_group group = "focus" title = "OPENHOI_TREE_blitzkrieg_focus" x = "66.667% + 18.67" y = "sibling:command.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
-			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "ground_attack_focus" }
+				use = { template = tree_place of = "assault_concentration" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "tactical_attack_focus" }
+				use = { template = tree_place of = "mobile_warfare" }
 			}
 		} }
-		use = { template = tree_group group = "front" title = "OPENHOI_TREE_blitzkrieg_front" x = "0" y = "max(sibling:liaison.bottom, sibling:support.bottom, sibling:focus.bottom) + @size.tech_band" w = "100%" rows = {
+		use = { template = tree_group group = "defence" title = "OPENHOI_TREE_blitzkrieg_defence" x = "0" y = "max(sibling:mission.bottom, sibling:thrust.bottom, sibling:encircle.bottom) + @size.tech_band" w = "100%" rows = {
 			grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "Tactical_Reconnaissance" }
+				use = { template = tree_place of = "delay_doctrine" }
+				use = { template = tree_place of = "Mobile_Reserves" }
+			}
+			stack = { width = fill  margin = { @size.tech_gap 0 0 0 }  
+				grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+					use = { template = tree_place of = "Combined_Arms_Defense" }
+					use = { template = tree_place of = "defense_in_depth" }
+					spacer = { height = 1 }
+				}
+				free = { width = fill  height = fill  over = yes  hit = none
+					rule = { style = tree_line left = "33.333% - 29.33" top = "50% - 1" width = "44" height = "2" hit = none }
+					rule = { style = tree_right left = "33.333% + 8.67" top = "50% - 6" width = 8 height = 12 hit = none }
+				}
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				spacer = { height = 1 }
 				use = { template = tree_place of = "pakfront" }
-				use = { template = tree_place of = "panzerkeil" }
-				use = { template = tree_place of = "political_integration" }
+				spacer = { height = 1 }
+			}
+		} }
+		use = { template = tree_group group = "liaison" title = "OPENHOI_TREE_blitzkrieg_liaison" x = "0" y = "sibling:defence.bottom + @size.tech_band" w = "100%" rows = {
+			grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "air_liason" }
+				use = { template = tree_place of = "artillery_liason" }
+				use = { template = tree_place of = "interservice_communicationBK" }
 			}
 		} }
 		rule = { style = tree_line left = "16.667% - 10.33" top = "sibling:doctrine.top + @size.tech_head + @size.tech_row / 2 - 1" width = "16.667% + 19.67" height = "2" hit = none }
-		rule = { style = tree_line left = "16.667% - 10.33" top = "sibling:doctrine.top + @size.tech_head + @size.tech_row / 2" width = "2" height = "sibling:troops.top - sibling:doctrine.top - @size.tech_head - @size.tech_row / 2" hit = none }
-		rule = { style = tree_down left = "16.667% - 15.33" top = "sibling:troops.top - 6" width = 12 height = 8 hit = none }
-		rule = { style = tree_line left = "50% - 1" top = "sibling:doctrine.bottom" width = "2" height = "sibling:training.top - sibling:doctrine.bottom" hit = none }
-		rule = { style = tree_down left = "50% - 6" top = "sibling:training.top - 6" width = 12 height = 8 hit = none }
-		rule = { style = tree_line left = "66.667% - 9.33" top = "min(max(sibling:training.top, sibling:spearhead.top) + @size.tech_head + @size.tech_row / 2, sibling:training.bottom - @size.tech_foot - 12) - 1" width = "28" height = "2" hit = none }
-		rule = { style = tree_right left = "66.667% + 12.67" top = "min(max(sibling:training.top, sibling:spearhead.top) + @size.tech_head + @size.tech_row / 2, sibling:training.bottom - @size.tech_foot - 12) - 6" width = 8 height = 12 hit = none }
-		rule = { style = tree_line left = "50% - 1" top = "sibling:training.bottom" width = "2" height = "sibling:schwerpunkt.top - sibling:training.bottom" hit = none }
-		rule = { style = tree_down left = "50% - 6" top = "sibling:schwerpunkt.top - 6" width = 12 height = 8 hit = none }
-		rule = { style = tree_line left = "66.667% - 9.33" top = "min(max(sibling:schwerpunkt.top, sibling:encircle.top) + @size.tech_head + @size.tech_row / 2, sibling:schwerpunkt.bottom - @size.tech_foot - 12) - 1" width = "28" height = "2" hit = none }
-		rule = { style = tree_right left = "66.667% + 12.67" top = "min(max(sibling:schwerpunkt.top, sibling:encircle.top) + @size.tech_head + @size.tech_row / 2, sibling:schwerpunkt.bottom - @size.tech_foot - 12) - 6" width = 8 height = 12 hit = none }
-		rule = { style = tree_line left = "33.333% - 18.67" top = "min(max(sibling:liaison.top, sibling:support.top) + @size.tech_head + @size.tech_row / 2, sibling:liaison.bottom - @size.tech_foot - 12) - 1" width = "28" height = "2" hit = none }
-		rule = { style = tree_right left = "33.333% + 3.33" top = "min(max(sibling:liaison.top, sibling:support.top) + @size.tech_head + @size.tech_row / 2, sibling:liaison.bottom - @size.tech_foot - 12) - 6" width = 8 height = 12 hit = none }
-		rule = { style = tree_line left = "66.667% - 9.33" top = "min(max(sibling:support.top, sibling:focus.top) + @size.tech_head + @size.tech_row / 2, sibling:support.bottom - @size.tech_foot - 12) - 1" width = "28" height = "2" hit = none }
-		rule = { style = tree_right left = "66.667% + 12.67" top = "min(max(sibling:support.top, sibling:focus.top) + @size.tech_head + @size.tech_row / 2, sibling:support.bottom - @size.tech_foot - 12) - 6" width = 8 height = 12 hit = none }
+		rule = { style = tree_line left = "16.667% - 10.33" top = "sibling:doctrine.top + @size.tech_head + @size.tech_row / 2" width = "2" height = "sibling:mission.top - sibling:doctrine.top - @size.tech_head - @size.tech_row / 2" hit = none }
+		rule = { style = tree_down left = "16.667% - 15.33" top = "sibling:mission.top - 6" width = 12 height = 8 hit = none }
+		rule = { style = tree_line left = "50% - 1" top = "sibling:doctrine.bottom" width = "2" height = "sibling:thrust.top - sibling:doctrine.bottom" hit = none }
+		rule = { style = tree_down left = "50% - 6" top = "sibling:thrust.top - 6" width = 12 height = 8 hit = none }
+		rule = { style = tree_line left = "66.667% - 9.33" top = "min(max(sibling:thrust.top, sibling:encircle.top) + @size.tech_head + @size.tech_row / 2, sibling:thrust.bottom - @size.tech_foot - 12) - 1" width = "28" height = "2" hit = none }
+		rule = { style = tree_right left = "66.667% + 12.67" top = "min(max(sibling:thrust.top, sibling:encircle.top) + @size.tech_head + @size.tech_row / 2, sibling:thrust.bottom - @size.tech_foot - 12) - 6" width = 8 height = 12 hit = none }
 	}
 	place = { name = "openhoi_tech_others" as = grid columns = 3 gap = @size.tech_gut width = fill item = { width = fill height = "@size.tech_row * 1.5" } }
 	}
@@ -2467,19 +2554,19 @@ window = {
 				use = { template = tree_place of = "first_echelon" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "initial_breakthrough" }
+				use = { template = tree_place of = "Befehlstaktik" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "human_wave" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "artillery_support" }
+				use = { template = tree_place of = "Multiple_emphasis" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "shock_troops" }
+				use = { template = tree_place of = "combined_arms_assault" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "division_HQ_DB" }
+				use = { template = tree_place of = "tactical_deception" }
 			}
 		} }
 		use = { template = tree_group group = "second" title = "OPENHOI_TREE_deep_battle_second" x = "33.333% + 9.33" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
@@ -2490,19 +2577,19 @@ window = {
 				use = { template = tree_place of = "mechanised_exploitation" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "air_support" }
+				use = { template = tree_place of = "Mechanized_Reserves" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "paratrooper_support" }
+				use = { template = tree_place of = "tactical_air_support" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "corps_HQ_DB" }
+				use = { template = tree_place of = "delay_and_diversion" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "army_HQ_DB" }
+				use = { template = tree_place of = "defense_in_depthDB" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "defense_in_depth" }
+				use = { template = tree_place of = "pakfrontDB" }
 			}
 		} }
 		use = { template = tree_group group = "third" title = "OPENHOI_TREE_deep_battle_third" x = "66.667% + 18.67" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
@@ -2510,26 +2597,28 @@ window = {
 				use = { template = tree_place of = "third_echelon" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "delay_and_diversion" }
+				use = { template = tree_place of = "paratrooper_support" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "army_group_HQ_DB" }
+				use = { template = tree_place of = "Reserves_Tempo" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "theater_HQ_DB" }
+				use = { template = tree_place of = "Strategic_Reserves" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "supply_organisation_DB" }
+				use = { template = tree_place of = "Logistics_Focus" }
 			}
 		} }
-		use = { template = tree_group group = "more" title = "OPENHOI_TREE_deep_battle_more" x = "0" y = "max(sibling:first.bottom, sibling:second.bottom, sibling:third.bottom) + @size.tech_band" w = "66.667% - 9.33" rows = {
-			grid = { width = fill  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+		use = { template = tree_group group = "war" title = "OPENHOI_TREE_deep_battle_war" x = "0" y = "max(sibling:first.bottom, sibling:second.bottom, sibling:third.bottom) + @size.tech_band" w = "100%" rows = {
+			grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "ww1_warfare" }
 				use = { template = tree_place of = "cavalry_pursuit_tactics" }
-				use = { template = tree_place of = "sniper_tactics" }
+				spacer = { height = 1 }
 			}
-			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "banzai" }
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "political_integration" }
 				use = { template = tree_place of = "political_indoctrination" }
+				spacer = { height = 1 }
 			}
 		} }
 		rule = { style = tree_line left = "16.667% - 10.33" top = "sibling:doctrine.top + @size.tech_head + @size.tech_row / 2 - 1" width = "16.667% + 19.67" height = "2" hit = none }
@@ -2563,7 +2652,7 @@ window = {
 				use = { template = tree_place of = "strongpoint_tactics" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "assault_concentration" }
+				use = { template = tree_place of = "assault_concentrationGB" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "mg_mortar_support" }
@@ -2572,7 +2661,7 @@ window = {
 				use = { template = tree_place of = "attrition_warfare" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "artillery_flexibility" }
+				use = { template = tree_place of = "artillery_flexiblityGB" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "special_ops" }
@@ -2590,26 +2679,38 @@ window = {
 				rule = { style = tree_down left = "75% - 41" top = "100% - 6" width = 12 height = 8 hit = none }
 			}
 			grid = { width = fill  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "divisional_command_structure_grand_battle" }
-				use = { template = tree_place of = "Corps_command_structure_grand_battle" }
+				use = { template = tree_place of = "Trench_Warfare_Doctrine" }
+				use = { template = tree_place of = "Preplanned_Defense_Doctrine" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "army_command_structure_grand_battle" }
-				use = { template = tree_place of = "armygroup_command_structure_grand_battle" }
+				use = { template = tree_place of = "Attritional_Containment_Doctrine" }
+				use = { template = tree_place of = "Operational_Stages_Doctrine" }
 			}
-			row = { width = fill  margin = { @size.tech_gap 0 0 0 }  justify = centre  stack = { width = "50% - 22" use = { template = tree_place of = "supreme_command_coordination_grand_battle" } } }
+			row = { width = fill  margin = { @size.tech_gap 0 0 0 }  justify = centre  stack = { width = "50% - 22" use = { template = tree_place of = "interservice_coordinationGB" } } }
 		} }
-		use = { template = tree_group group = "logistics" title = "OPENHOI_TREE_grand_battle_plan_logistics" x = "33.333% + 9.33" y = "sibling:planning.bottom + @size.tech_band" w = "66.667% - 9.33" rows = {
-			grid = { width = fill  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "logistic_organisation" }
-				use = { template = tree_place of = "infrastructure_and_transport_development" }
+		use = { template = tree_group group = "mobile" title = "OPENHOI_TREE_grand_battle_plan_mobile" x = "33.333% + 9.33" y = "sibling:planning.bottom + @size.tech_band" w = "66.667% - 9.33" rows = {
+			stack = { width = fill  
+				grid = { width = fill  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+					use = { template = tree_place of = "mobile_warfareGB" }
+					use = { template = tree_place of = "Combined_Arms_Warfare" }
+				}
+				free = { width = fill  height = fill  over = yes  hit = none
+					rule = { style = tree_line left = "50% - 22" top = "50% - 1" width = "44" height = "2" hit = none }
+					rule = { style = tree_right left = "50% + 16" top = "50% - 6" width = 8 height = 12 hit = none }
+				}
 			}
 		} }
-		use = { template = tree_group group = "war" title = "OPENHOI_TREE_grand_battle_plan_war" x = "0" y = "max(sibling:assault.bottom, sibling:logistics.bottom) + @size.tech_band" w = "100%" rows = {
-			grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "Befehlstaktik" }
-				use = { template = tree_place of = "ww1_warfare" }
-				use = { template = tree_place of = "artillery_barrage" }
+		use = { template = tree_group group = "war" title = "OPENHOI_TREE_grand_battle_plan_war" x = "0" y = "max(sibling:assault.bottom, sibling:mobile.bottom) + @size.tech_band" w = "100%" rows = {
+			stack = { width = fill  
+				grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+					use = { template = tree_place of = "BefehlstaktikGB" }
+					use = { template = tree_place of = "ww1_warfareGB" }
+					use = { template = tree_place of = "artillery_barrage" }
+				}
+				free = { width = fill  height = fill  over = yes  hit = none
+					rule = { style = tree_line left = "66.667% - 14.67" top = "50% - 1" width = "44" height = "2" hit = none }
+					rule = { style = tree_right left = "66.667% + 23.33" top = "50% - 6" width = 8 height = 12 hit = none }
+				}
 			}
 		} }
 		rule = { style = tree_line left = "16.667% - 10.33" top = "sibling:doctrine.top + @size.tech_head + @size.tech_row / 2 - 1" width = "16.667% + 19.67" height = "2" hit = none }
@@ -2617,6 +2718,8 @@ window = {
 		rule = { style = tree_down left = "16.667% - 15.33" top = "sibling:assault.top - 6" width = 12 height = 8 hit = none }
 		rule = { style = tree_line left = "50% - 1" top = "sibling:doctrine.bottom" width = "2" height = "sibling:planning.top - sibling:doctrine.bottom" hit = none }
 		rule = { style = tree_down left = "50% - 6" top = "sibling:planning.top - 6" width = 12 height = 8 hit = none }
+		rule = { style = tree_line left = "66.667% + 3.67" top = "sibling:planning.bottom" width = "2" height = "sibling:mobile.top - sibling:planning.bottom" hit = none }
+		rule = { style = tree_down left = "66.667% - 1.33" top = "sibling:mobile.top - 6" width = 12 height = 8 hit = none }
 	}
 	place = { name = "openhoi_tech_others" as = grid columns = 3 gap = @size.tech_gut width = fill item = { width = fill height = "@size.tech_row * 1.5" } }
 	}
@@ -2632,48 +2735,55 @@ window = {
 				use = { template = tree_place of = "superior_firepower" }
 			}
 		} }
-		use = { template = tree_group group = "focus" title = "OPENHOI_TREE_superior_firepower_focus" x = "0" y = "sibling:doctrine.bottom + @size.tech_band" w = "100%" rows = {
-			grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+		use = { template = tree_group group = "infantry" title = "OPENHOI_TREE_superior_firepower_infantry" x = "0" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "infantry_firepower_focus" }
-				use = { template = tree_place of = "artillery_firepower_focus" }
-				use = { template = tree_place of = "air_support_focus" }
-			}
-		} }
-		use = { template = tree_group group = "command" title = "OPENHOI_TREE_superior_firepower_command" x = "0" y = "sibling:focus.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
-			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "brigade_command_structure_SF" }
-			}
-			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "division_HQ_SF" }
-			}
-			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "corps_HQ_SF" }
-			}
-			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "army_HQ_SF" }
-			}
-		} }
-		use = { template = tree_group group = "operations" title = "OPENHOI_TREE_superior_firepower_operations" x = "33.333% + 9.33" y = "sibling:focus.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
-			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "tactical_command" }
-			}
-			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "integrated_support" }
 			}
 			free = { width = fill  height = @size.tech_step  hit = none
 				rule = { style = tree_line left = "50% - 1" top = "0" width = "2" height = "100%" hit = none }
 				rule = { style = tree_down left = "50% - 6" top = "100% - 6" width = 12 height = 8 hit = none }
 			}
 			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "rct" }
+				use = { template = tree_place of = "delaySF" }
 			}
-		} }
-		use = { template = tree_group group = "mobile" title = "OPENHOI_TREE_superior_firepower_mobile" x = "66.667% + 18.67" y = "sibling:focus.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
-			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "mobile_defense" }
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "low_echelon_fire_support" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "stand_off" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "air_liasonSF" }
+			}
+		} }
+		use = { template = tree_group group = "guns" title = "OPENHOI_TREE_superior_firepower_guns" x = "33.333% + 9.33" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "artillery_firepower_focus" }
+			}
+			free = { width = fill  height = @size.tech_step  hit = none
+				rule = { style = tree_line left = "50% - 1" top = "0" width = "2" height = "100%" hit = none }
+				rule = { style = tree_down left = "50% - 6" top = "100% - 6" width = 12 height = 8 hit = none }
+			}
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "assault_concentrationSF" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "artillery_flexiblitySF" }
+			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "rct" }
+			}
+		} }
+		use = { template = tree_group group = "mobile" title = "OPENHOI_TREE_superior_firepower_mobile" x = "66.667% + 18.67" y = "sibling:doctrine.bottom + @size.tech_band" w = "33.333% - 18.67" rows = {
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "mobile_firepower_focus" }
+			}
+			free = { width = fill  height = @size.tech_step  hit = none
+				rule = { style = tree_line left = "50% - 1" top = "0" width = "2" height = "100%" hit = none }
+				rule = { style = tree_down left = "50% - 6" top = "100% - 6" width = 12 height = 8 hit = none }
+			}
+			grid = { width = fill  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "mobile_defense" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "mechanised_offensive" }
@@ -2681,8 +2791,11 @@ window = {
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 				use = { template = tree_place of = "combined_arms_defence" }
 			}
+			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 1  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "Combined_Arms_AssaultSF" }
+			}
 		} }
-		use = { template = tree_group group = "artillery" title = "OPENHOI_TREE_superior_firepower_artillery" x = "0" y = "max(sibling:command.bottom, sibling:operations.bottom, sibling:mobile.bottom) + @size.tech_band" w = "100%" rows = {
+		use = { template = tree_group group = "artillery" title = "OPENHOI_TREE_superior_firepower_artillery" x = "0" y = "max(sibling:infantry.bottom, sibling:guns.bottom, sibling:mobile.bottom) + @size.tech_band" w = "100%" rows = {
 			stack = { width = fill  
 				grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
 					use = { template = tree_place of = "pre_calculating_artillery" }
@@ -2697,8 +2810,21 @@ window = {
 				}
 			}
 		} }
-		rule = { style = tree_line left = "50% - 1" top = "sibling:doctrine.bottom" width = "2" height = "sibling:focus.top - sibling:doctrine.bottom" hit = none }
-		rule = { style = tree_down left = "50% - 6" top = "sibling:focus.top - 6" width = 12 height = 8 hit = none }
+		use = { template = tree_group group = "command" title = "OPENHOI_TREE_superior_firepower_command" x = "0" y = "sibling:artillery.bottom + @size.tech_band" w = "100%" rows = {
+			grid = { width = fill  columns = 3  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
+				use = { template = tree_place of = "BefehlstaktikSF" }
+				use = { template = tree_place of = "strongpoint_tacticsSF" }
+				spacer = { height = 1 }
+			}
+		} }
+		rule = { style = tree_line left = "16.667% - 10.33" top = "sibling:doctrine.top + @size.tech_head + @size.tech_row / 2 - 1" width = "16.667% + 19.67" height = "2" hit = none }
+		rule = { style = tree_line left = "16.667% - 10.33" top = "sibling:doctrine.top + @size.tech_head + @size.tech_row / 2" width = "2" height = "sibling:infantry.top - sibling:doctrine.top - @size.tech_head - @size.tech_row / 2" hit = none }
+		rule = { style = tree_down left = "16.667% - 15.33" top = "sibling:infantry.top - 6" width = 12 height = 8 hit = none }
+		rule = { style = tree_line left = "50% - 1" top = "sibling:doctrine.bottom" width = "2" height = "sibling:guns.top - sibling:doctrine.bottom" hit = none }
+		rule = { style = tree_down left = "50% - 6" top = "sibling:guns.top - 6" width = 12 height = 8 hit = none }
+		rule = { style = tree_line left = "66.667% - 9.33" top = "sibling:doctrine.top + @size.tech_head + @size.tech_row / 2 - 1" width = "16.667% + 19.67" height = "2" hit = none }
+		rule = { style = tree_line left = "83.333% + 8.33" top = "sibling:doctrine.top + @size.tech_head + @size.tech_row / 2" width = "2" height = "sibling:mobile.top - sibling:doctrine.top - @size.tech_head - @size.tech_row / 2" hit = none }
+		rule = { style = tree_down left = "83.333% + 3.33" top = "sibling:mobile.top - 6" width = 12 height = 8 hit = none }
 	}
 	place = { name = "openhoi_tech_others" as = grid columns = 3 gap = @size.tech_gut width = fill item = { width = fill height = "@size.tech_row * 1.5" } }
 	}
@@ -3186,7 +3312,7 @@ window = {
 				use = { template = tree_place of = "army_command_structure" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch
-				use = { template = tree_place of = "divisional_command_structure" }
+				use = { template = tree_place of = "divisonal_command_structure" }
 				use = { template = tree_place of = "armygroup_command_structure" }
 			}
 			grid = { width = fill  margin = { @size.tech_gap 0 0 0 }  columns = 2  gap = "@size.tech_gut + 2 * @size.tech_foot"  align = stretch

@@ -939,7 +939,6 @@ guiTypes = {
 			quadTextureSprite = "GFX_bi_zoom_in"
 			orientation = "LOWER_RIGHT"
 			clicksound = click
-			shortcut="PAGE_DOWN"
 		}
 		guiButtonType = {
 			name = "map_zoom_out"
@@ -947,7 +946,6 @@ guiTypes = {
 			quadTextureSprite = "GFX_bi_zoom_out"
 			orientation = "LOWER_RIGHT"
 			clicksound = click
-			shortcut="PAGE_UP"
 		}
 		iconType = {
 			name ="minimap_bg_shadow"
@@ -966,6 +964,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "1"
 		}
 		guiButtonType = {
 			name = "mapmode_14"
@@ -978,6 +977,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "2"
 		}
 		guiButtonType = {
 			name = "mapmode_2"
@@ -1026,6 +1026,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "3"
 		}
 		guiButtonType = {
 			name = "mapmode_6"
@@ -1050,6 +1051,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "4"
 		}
 		guiButtonType = {
 			name = "mapmode_8"
@@ -1062,6 +1064,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "5"
 		}
 		guiButtonType = {
 			name = "mapmode_9"
@@ -1074,6 +1077,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "6"
 		}
 		guiButtonType = {
 			name = "mapmode_10"
@@ -1086,6 +1090,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "7"
 		}
 		guiButtonType = {
 			name = "mapmode_11"
@@ -1098,6 +1103,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "8"
 		}
 		guiButtonType = {
 			name = "mapmode_15"
@@ -1110,6 +1116,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "9"
 		}
 		guiButtonType = {
 			name = "mapmode_16"
@@ -1146,6 +1153,7 @@ guiTypes = {
 			buttonFont = ""
 			orientation = "LOWER_RIGHT"
 			clicksound = click
+			shortcut = "0"
 		}
 		#		iconType =
 		#		{

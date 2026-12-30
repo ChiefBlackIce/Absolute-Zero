@@ -257,6 +257,34 @@ guiTypes = {
 			#buttonText = "B_ESCORT"
 			#buttonFont = "Arial12_bold_black"
 		}
+		guiButtonType = {
+			name = "naval_base"
+			position = { x = 283 y = 324 }
+			quadTextureSprite = "GFX_production_button_navalbase"
+			tooltip = ""
+			tooltipText = ""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12_bold_black"
+		}
+		guiButtonType = {
+			name = "air_base"
+			position = { x = 283 y = 412 }
+			quadTextureSprite = "GFX_production_button_airbase"
+			tooltip = ""
+			tooltipText = ""
+			delayedTooltipText = ""
+			buttonText = ""
+			buttonFont = "Arial12_bold_black"
+		}
+		guiButtonType = {
+			name = "industry"
+			position = { x = 290 y = 486 }
+			quadTextureSprite = "GFX_production_button_industry"
+			tooltip = ""
+			tooltipText = ""
+			delayedTooltipText = ""
+		}
 
 		# Resource Information
 		# iconType = {

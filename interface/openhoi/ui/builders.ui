@@ -209,11 +209,7 @@ template = {
 					}
 					use = { template = build_fact label = "mp_cost_label" value = "mp_cost_value" }
 				}
-				row = { width = fill  height = 34  gap = 8  align = centre
-					label = { text = "OPENHOI_BUILD_PRACTICALS" as = @text.kicker spacing = 0 lines = 1 }
-					row = { style = counter_well  width = fill  height = fill  pad = { 2 8 }  align = centre  clip = yes  block = { name = gains } }
-				}
-				spacer = { }
+				block = { name = gains }
 				block = { name = option }
 				button = { name = "accept" style = key_order off_tooltip = "$why$" width = fill height = @size.build_accept }
 			}
@@ -269,7 +265,13 @@ template = {
 					use = { template = section title = "OPENHOI_BUILD_SELECTED" height = fill }
 					column = { width = @size.build_order  height = fill
 						use = { template = build_order why = "OPENHOI_BUILD_WHY_TYPE" height = fill
-							gains = { use = { template = one_gain } }
+							gains = {
+								row = { width = fill  height = 34  gap = 8  align = centre
+									label = { text = "OPENHOI_BUILD_PRACTICALS" as = @text.kicker spacing = 0 lines = 1 }
+									row = { style = counter_well  width = fill  height = fill  pad = { 2 8 }  align = centre  clip = yes  use = { template = one_gain } }
+								}
+								spacer = { }
+							}
 							option = { block = { name = option } } }
 					}
 				}
@@ -830,7 +832,9 @@ window = {
 			}
 			column = { width = @size.build_order  height = fill
 				use = { template = build_order why = "OPENHOI_BUILD_WHY_DIVISION" height = fill
-					gains = { box = { name = "on_complete_box" from = left width = fill height = fill scroll = glide gap = 4 rail = { style = rail_thin thumb = rail_thin_thumb width = 2 gap = 2 } } }
+					# Every brigade's, five abreast and three lines of them; more than fifteen are scrolled to.
+					gains = { row = { style = counter_well  width = fill  height = fill  pad = { 0 2 0 6 }  align = centre  clip = yes
+						box = { name = "on_complete_box" from = left width = fill height = fill scroll = glide across = 5 rail = { style = rail_thin thumb = rail_thin_thumb width = 2 gap = 2 } } } }
 					option = { use = { template = build_option box = "as_reserves" label = "reserves_label" tip = "OPENHOI_BUILD_RESERVES_TIP" why = "" } } }
 			}
 		}
@@ -1041,11 +1045,11 @@ window = {
 # What a type teaches as it is done, beside the others of a division's.
 window = {
 	name = "on_complete_entry"
-	width = 68
-	height = 26
+	width = 66
+	height = @size.build_gain
 	omit = { on_complete_frame }
-	row = { width = fill  height = fill  gap = 5  align = centre
-		icon = { name = "on_complete_icon" draw = own fit = contain width = 22 height = 22 }
+	row = { width = fill  height = fill  gap = 3  align = centre
+		icon = { name = "on_complete_icon" draw = own fit = contain width = "@size.build_gain - 2" height = "@size.build_gain - 2" }
 		text = { name = "on_complete_impact" draw = face as = @text.nation size = 15 colour = @colour.good codes = theme lines = 1 }
 	}
 }

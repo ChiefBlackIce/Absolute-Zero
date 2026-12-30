@@ -855,7 +855,7 @@ spriteTypes = {
 		loadType = "INGAME"
 		norefcount = yes
 	}
-	spriteType = {
+	textSpriteType = {
 		name = "GFX_production_button_rocket"
 		texturefile = "gfx\\interface\\production_button_rocket.tga"
 		noOfFrames = 1
@@ -863,7 +863,7 @@ spriteTypes = {
 		loadType = "INGAME"
 		norefcount = yes
 	}
-	spriteType = {
+	textSpriteType = {
 		name = "GFX_production_button_brigattach"
 		texturefile = "gfx\\interface\\production\\production_button_brigattach.tga"
 		noOfFrames = 1
@@ -1688,6 +1688,29 @@ spriteTypes = {
 		texturefile = "gfx\\interface\\CA_bonus\\ca_groups.dds"
 		noOfFrames = 48
 		effectFile = "gfx\\FX\\buttonstate.fx"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	# Black'd Ice's own
+	spriteType = {
+		name = "GFX_production_divdesign_bg_15"
+		texturefile = "gfx\\interface\\production_divdesign_bg_15.tga"
+		noOfFrames = 1
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	textSpriteType = {
+		name = "GFX_divdesign_button_narrow"
+		texturefile = "gfx\\interface\\divdesign_button_narrow.tga"
+		noOfFrames = 1
+		effectFile = "gfx\\FX\\buttonstate.fx"
+		loadType = "INGAME"
+		norefcount = yes
+	}
+	spriteType = {
+		name = "GFX_designer_brigade_frame_slim"
+		texturefile = "gfx\\interface\\designer_brigade_frame_slim.tga"
+		noOfFrames = 1
 		loadType = "INGAME"
 		norefcount = yes
 	}

@@ -150,7 +150,7 @@ theme = {
 			prod_industry = 188 row_build = 50 build_counter = 38 build_date = 112 build_ic = 70 row_need = 50 row_convoy = 30 row_trade = 32 trade_col = 78
 			prod_share = 56 prod_value = 96 convoy_tile = 36 build_key = 24 row_figure = 26
 			# The build windows: their upper band, its columns, the table's name column and line.
-			build_band = 330 build_order = 380 build_arms = 306 build_arm = 28 build_templates = 270 build_photo = 250 build_name = 302 row_type = 30 row_design = 32 build_gap = 7 build_accept = 44
+			build_band = 330 build_order = 380 build_arms = 306 build_arm = 28 build_templates = 270 build_photo = 250 build_name = 302 row_type = 30 row_design = 32 build_gap = 7 build_accept = 44 build_gain = 20
 			# BlackICE's automatons: their widths, the trades' height, a row and a box in it, the columns.
 			ai_shares_w = 860 ai_between_w = 560 ai_trades_w = 640 ai_row = 44 ai_box = 30 ai_gap = 8 ai_gap_across = 12 ai_key = 34 ai_key_w = 100
 			ai_order = 104 ai_amount = 74 ai_mode = 112 ai_extra = 226 ai_wide = 104 ai_limit = 150 ai_limit_box = 84
@@ -323,7 +323,7 @@ density = {
 			prod_left = 360 prod_right = 380 ic_high = 44 ic_wide = 126 stock_tile = 46 stock_icon = 24 strat = 38 order_key = 38 order_small = 30 order_sign = 30
 			prod_industry = 124 row_build = 44 build_counter = 36 build_date = 108 build_ic = 69 row_need = 46 row_convoy = 28 row_trade = 30 trade_col = 72
 			prod_share = 60 prod_value = 84 convoy_tile = 32 build_key = 22 row_figure = 34
-			build_band = 296 build_order = 370 build_arms = 330 build_arm = 23 build_photo = 196 build_name = 270 row_type = 27 row_design = 28 build_gap = 5 build_accept = 38
+			build_band = 296 build_order = 370 build_arms = 330 build_arm = 23 build_photo = 196 build_name = 270 row_type = 27 row_design = 28 build_gap = 5 build_accept = 38 build_gain = 17
 			ai_shares_w = 780 ai_between_w = 500 ai_trades_w = 580 ai_row = 40 ai_box = 28 ai_gap = 8 ai_gap_across = 10 ai_key = 32 ai_key_w = 96
 			ai_order = 100 ai_amount = 74 ai_mode = 108 ai_extra = 220 ai_wide = 100 ai_limit = 138 ai_limit_box = 80
 			pv_w = 400 pv_level_h = 8 pv_h = 800 pv_photo_w = 228 pv_photo_h = 136 pv_side = 116 pv_figure = 26 row_level = 37 pv_key = 34 pv_level = 14
@@ -371,11 +371,11 @@ masks = {
 	"gfx/openhoi/signs/arrow_left.png" "gfx/openhoi/signs/arrow_right.png" "gfx/openhoi/signs/chevron.png"
 	"gfx/openhoi/signs/bell.png" "gfx/openhoi/signs/about.png"
 	"gfx/openhoi/signs/cards_behind.png" "gfx/openhoi/signs/cards_front.png"
-	"gfx/openhoi/signs/card_out.png" "gfx/openhoi/signs/card_in.png"
+	"gfx/openhoi/signs/card_out.png" "gfx/openhoi/signs/card_in.png" "gfx/openhoi/signs/cards_close.png"
 	"gfx/openhoi/signs/lock.png" "gfx/openhoi/signs/tick.png" "gfx/openhoi/signs/to_top.png" "gfx/openhoi/signs/to_bottom.png"
 	"gfx/openhoi/signs/one_up.png" "gfx/openhoi/signs/one_down.png"
 	"gfx/openhoi/signs/route.png" "gfx/openhoi/signs/retreat.png" "gfx/openhoi/signs/order_division.png" "gfx/openhoi/signs/order_air.png" "gfx/openhoi/signs/order_ship.png" "gfx/openhoi/signs/order_brigade.png"
-	"gfx/openhoi/signs/order_resistance.png" "gfx/openhoi/signs/order_transports.png" "gfx/openhoi/signs/order_escorts.png"
+	"gfx/openhoi/signs/order_naval_base.png" "gfx/openhoi/signs/order_air_base.png" "gfx/openhoi/signs/order_industry.png" "gfx/openhoi/signs/order_resistance.png" "gfx/openhoi/signs/order_transports.png" "gfx/openhoi/signs/order_escorts.png"
 	# the in-game interface's, by tools/openhoi/ui/make_hud_signs.py
 	"gfx/openhoi/signs/hud/more.png" "gfx/openhoi/signs/hud/less.png" "gfx/openhoi/signs/hud/cap.png" "gfx/openhoi/signs/hud/no_focus.png"
 	"gfx/openhoi/signs/hud/swords.png" "gfx/openhoi/signs/hud/ic_days.png" "gfx/openhoi/signs/hud/emblem.png"

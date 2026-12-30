@@ -600,6 +600,76 @@ guiTypes = {
 			position = { x= 106 y = 168 }
 			orientation = "UPPER_LEFT"
 		}
+		iconType = {
+			name = "plupp_10"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=34 y=168 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "plupp_11"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=42 y=168 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "plupp_12"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=50 y=168 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "plupp_13"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=58 y=168 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "plupp_14"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=66 y=168 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "plupp_15"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=74 y=168 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "plupp_16"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=82 y=168 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "plupp_17"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=90 y=168 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "plupp_18"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=98 y=168 }
+			orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "plupp_19"
+			spriteType = "GFX_prov_building_plupp"
+			frame = 1
+			position = { x=106 y=168 }
+			orientation = "UPPER_LEFT"
+		}
 	}
 	#adj_member
 	windowType = {

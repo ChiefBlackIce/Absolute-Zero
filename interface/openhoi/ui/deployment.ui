@@ -7,7 +7,7 @@
 requires = { list_gap text_words }
 
 # A building waiting: its sign, as the province view has it.
-style = { name = "waiting_building" layers = { sign = { kind = picture crop = { 19% 14% 25% 14% } fit = contain material = bi_glyph tint = @colour.rest } } }
+style = { name = "waiting_building" layers = { sign = { kind = picture fit = contain } } }
 
 window = {
 	name = "sidebar_deploy"

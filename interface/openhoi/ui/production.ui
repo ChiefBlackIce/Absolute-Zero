@@ -297,6 +297,12 @@ template = {
 					use = { template = small_order button = "convoy" title = "OPENHOI_PROD_TRANSPORTS" sign = "order_transports" tip = "OPENHOI_PROD_TRANSPORTS_TIP" }
 					use = { template = small_order button = "escort" title = "OPENHOI_PROD_ESCORTS" sign = "order_escorts" tip = "OPENHOI_PROD_ESCORTS_TIP" }
 				}
+				# Black'd Ice: three buildings ordered from here.
+				row = { width = fill  gap = 8
+					use = { template = small_order button = "naval_base" title = "OPENHOI_BD_NAVAL_BASE" sign = "order_naval_base" tip = "OPENHOI_BD_NAVAL_BASE_TIP" }
+					use = { template = small_order button = "air_base" title = "OPENHOI_BD_AIR_BASE" sign = "order_air_base" tip = "OPENHOI_BD_AIR_BASE_TIP" }
+					use = { template = small_order button = "industry" title = "OPENHOI_BD_INDUSTRY" sign = "order_industry" tip = "OPENHOI_BD_INDUSTRY_TIP" }
+				}
 			}
 		}
 	}
