@@ -1,0 +1,90 @@
+division = {
+	name = "Cape Command"
+	location = 8054
+	is_reserve = yes
+	regiment = { type = garrison_brigade name = "1st South African Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "7th South African Bde." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "1st Artillery Rgt." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "2nd Air Defence Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd Air Defence Bde." historical_model = 0 }
+}
+division = {
+	name = "Witwatersrand Command"
+	location = 7978
+	is_reserve = yes
+	regiment = { type = garrison_brigade name = "5th South African Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "6th South African Bde." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "1st Artillery Rgt." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "2nd Air Defence Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd Air Defence Bde." historical_model = 0 }
+}
+division = {
+	name = "Natal Command"
+	location = 7965
+	is_reserve = yes
+	regiment = { type = garrison_brigade name = "2nd South African Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd South African Bde." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "1st Artillery Rgt." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "2nd Air Defence Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd Air Defence Bde." historical_model = 0 }
+}
+division = {
+	name = "2.Cape Command"
+	location = 8054
+	is_reserve = yes
+	regiment = { type = garrison_brigade name = "1st South African Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "7th South African Bde." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "1st Artillery Rgt." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "2nd Air Defence Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd Air Defence Bde." historical_model = 0 }
+}
+division = {
+	name = "2.Witwatersrand Command"
+	location = 7978
+	is_reserve = yes
+	regiment = { type = garrison_brigade name = "5th South African Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "6th South African Bde." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "1st Artillery Rgt." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "2nd Air Defence Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd Air Defence Bde." historical_model = 0 }
+}
+division = {
+	name = "2.Natal Command"
+	location = 7965
+	is_reserve = yes
+	regiment = { type = garrison_brigade name = "2nd South African Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd South African Bde." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "1st Artillery Rgt." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "2nd Air Defence Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd Air Defence Bde." historical_model = 0 }
+}
+division = {
+	name = "3.Cape Command"
+	location = 8054
+	is_reserve = yes
+	regiment = { type = garrison_brigade name = "1st South African Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "7th South African Bde." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "1st Artillery Rgt." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "2nd Air Defence Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd Air Defence Bde." historical_model = 0 }
+}
+division = {
+	name = "3.Witwatersrand Command"
+	location = 7978
+	is_reserve = yes
+	regiment = { type = garrison_brigade name = "5th South African Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "6th South African Bde." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "1st Artillery Rgt." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "2nd Air Defence Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd Air Defence Bde." historical_model = 0 }
+}
+division = {
+	name = "3.Natal Command"
+	location = 7965
+	is_reserve = yes
+	regiment = { type = garrison_brigade name = "2nd South African Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd South African Bde." historical_model = 0 }
+	regiment = { type = artillery_brigade name = "1st Artillery Rgt." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "2nd Air Defence Bde." historical_model = 0 }
+	regiment = { type = anti_air_brigade name = "3rd Air Defence Bde." historical_model = 0 }
+}

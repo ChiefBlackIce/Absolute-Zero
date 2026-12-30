@@ -1,0 +1,2763 @@
+# Chief's Superior Firepower doctrine
+
+superior_firepower = {
+	allow = {
+		has_global_flag = BICE_36
+		not = { deep_battle_doctrine = 1}
+		not = { blitzkrieg = 1}
+		not = { grand_battle_plan = 1}
+	}	
+	artillery_brigade = {
+		supply_consumption = 0.15
+		build_cost_ic = 1
+	}
+	ss_artillery_brigade = {
+		supply_consumption = 0.15
+		build_cost_ic = 1
+	}
+	heavy_artillery_brigade = {
+		supply_consumption = 0.6
+		build_cost_ic = 1.2
+	}
+	ss_heavy_artillery_brigade = {
+		supply_consumption = 0.6
+		build_cost_ic = 1.2
+	}
+	medium_artillery_brigade = {
+		supply_consumption = 0.25
+		build_cost_ic = 1.1
+	}
+	ss_motorized_medium_artillery_brigade = {
+		supply_consumption = 0.15
+		build_cost_ic = 1
+	}
+	ss_medium_artillery_brigade = {
+		supply_consumption = 0.25
+		build_cost_ic = 1.1
+	}
+	motorized_medium_artillery_brigade = {
+		supply_consumption = 0.15
+		build_cost_ic = 1
+	}
+	sp_artillery_brigade = {
+		supply_consumption = 0.25
+		build_cost_ic = 1.5
+	}
+	ss_sp_artillery_brigade = {
+		supply_consumption = 0.25
+		build_cost_ic = 1.5
+	}
+	pack_artillery_brigade = {
+		supply_consumption = 0.05
+		build_cost_ic = 1
+	}
+	ss_pack_artillery_brigade = {
+		supply_consumption = 0.05
+		build_cost_ic = 1
+	}
+	sp_rct_artillery_brigade = {
+		supply_consumption = 0.4
+		build_cost_ic = 1.5
+	}
+	ss_sp_rct_artillery_brigade = {
+		supply_consumption = 0.4
+		build_cost_ic = 1.5
+	}
+	rocket_artillery_brigade = {
+		supply_consumption = 0.25
+		build_cost_ic = 1
+	}
+	ss_rocket_artillery_brigade = {
+		supply_consumption = 0.25
+		build_cost_ic = 1
+	}
+	heavy_anti_air_brigade = {
+		supply_consumption = 0.075
+		build_cost_ic = 1
+	}
+	ss_heavy_anti_air_brigade = {
+		supply_consumption = 0.075
+		build_cost_ic = 1
+	}
+	infantry_brigade = {
+		supply_consumption = 0.067
+		build_cost_ic = 0.5
+	}
+	ss_infantry_brigade = {
+		supply_consumption = 0.078
+		build_cost_ic = 0.583
+	}
+	colonial_infantry_brigade = {
+		supply_consumption = 0.067
+		build_cost_ic = 0.5
+	}
+	infantry_bat = {
+		supply_consumption = 0.02
+		build_cost_ic = 0.45
+	}
+	ss_infantry_bat = {
+		supply_consumption = 0.02
+		build_cost_ic = 0.45
+	}
+	paratrooper_brigade = {
+		supply_consumption = 0.075
+		build_cost_ic = 0.75
+	}
+	ss_paratrooper_brigade = {
+		supply_consumption = 0.075
+		build_cost_ic = 0.75
+	}
+	airlanding_infantry_brigade = {
+		supply_consumption = 0.175
+		build_cost_ic = 1.5
+	}
+	marine_brigade = {
+		supply_consumption = 0.05
+		build_cost_ic = 0.75
+	}
+	ss_marine_brigade = {
+		supply_consumption = 0.05
+		build_cost_ic = 0.75
+	}
+	naval_infantry_brigade = {
+		supply_consumption = 0.05
+		build_cost_ic = 0.75
+	}
+	ss_naval_infantry_brigade = {
+		supply_consumption = 0.05
+		build_cost_ic = 0.75
+	}
+	elite_light_infantry_brigade = {
+		supply_consumption = 0.05
+		build_cost_ic = 0.5
+	}
+	bergsjaeger_brigade = {
+		supply_consumption = 0.015
+		build_cost_ic = 0.75
+	}
+	ss_bergsjaeger_brigade = {
+		supply_consumption = 0.015
+		build_cost_ic = 0.75
+	}
+	colonial_bergsjaeger_brigade = {
+		supply_consumption = 0.015
+		build_cost_ic = 0.75
+	}
+	semi_motorized_brigade = {
+		supply_consumption = 0.083
+		build_cost_ic = 0.5
+	}
+	motorized_brigade = {
+		supply_consumption = 0.175
+		build_cost_ic = 1.075
+	}
+	ss_motorized_brigade = {
+		supply_consumption = 0.175
+		build_cost_ic = 1.075
+	}
+	mechanized_brigade = {
+		supply_consumption = 0.225
+		build_cost_ic = 1.25
+	}
+	ss_mechanized_brigade = {
+		supply_consumption = 0.225
+		build_cost_ic = 1.25
+	}
+	combined_arms_brigade = {
+		supply_consumption = 0.2
+		build_cost_ic = 1.5
+	}
+	motorized_infantry_bat = {
+		supply_consumption = 0.112
+		build_cost_ic = 0.862
+	}
+	ss_motorized_infantry_bat = {
+		supply_consumption = 0.112
+		build_cost_ic = 0.862
+	}
+	mechanized_infantry_bat = {
+		supply_consumption = 0.173
+		build_cost_ic = 0.862
+	}
+	ss_mechanized_infantry_bat = {
+		supply_consumption = 0.173
+		build_cost_ic = 0.862
+	}
+	division_size = 3
+	research_bonus_from = {
+		superior_firepower_theory = 0.5
+	}
+	on_completion = superior_firepower_theory
+	difficulty = 12
+	start_year = 1936
+	folder = superior_firepower_folder
+}
+
+artillery_firepower_focus = {
+	allow = { has_global_flag = BICE_36
+		superior_firepower = 1
+	}	
+	artillery_brigade = {
+		soft_attack = 1.75
+	}
+	ss_artillery_brigade = {
+		soft_attack = 1.75
+	}
+	heavy_artillery_brigade = {
+		soft_attack = 3
+	}
+	ss_heavy_artillery_brigade = {
+		soft_attack = 3
+	}
+	medium_artillery_brigade = {
+		soft_attack = 2.25
+	}
+	ss_motorized_medium_artillery_brigade = {
+		soft_attack = 1.75
+	}
+	ss_medium_artillery_brigade = {
+		soft_attack = 2.25
+	}
+	motorized_medium_artillery_brigade = {
+		soft_attack = 1.75
+	}
+	sp_artillery_brigade = {
+		soft_attack = 2.5
+	}
+	ss_sp_artillery_brigade = {
+		soft_attack = 2.5
+	}
+	pack_artillery_brigade = {
+		soft_attack = 1.45
+	}
+	ss_pack_artillery_brigade = {
+		soft_attack = 1.45
+	}
+	sp_rct_artillery_brigade = {
+		soft_attack = 2.5
+	}
+	ss_sp_rct_artillery_brigade = {
+		soft_attack = 2.5
+	}
+	rocket_artillery_brigade = {
+		soft_attack = 2
+	}
+	ss_rocket_artillery_brigade = {
+		soft_attack = 2
+	}
+	heavy_anti_air_brigade = {
+		soft_attack = 0.5
+	}
+	ss_heavy_anti_air_brigade = {
+		soft_attack = 0.5
+	}
+	research_bonus_from = {
+		superior_firepower_theory = 0.5
+		artillery_theory = 0.5
+        land_doctrine_practical = 0.5
+	}
+	on_completion = superior_firepower_theory
+	difficulty = 8
+	start_year = 1938
+	first_offset = 1940 	
+	additional_offset = 3   
+	max_level = 3
+	folder = superior_firepower_folder
+}
+
+infantry_firepower_focus = {
+	allow = {
+		has_global_flag = BICE_36
+		superior_firepower = 1
+	}	
+	infantry_brigade = {
+		soft_attack = 0.283
+	}
+	ss_infantry_brigade = {
+		soft_attack = 0.33
+	}
+	colonial_infantry_brigade = {
+		soft_attack = 0.283
+	}
+	infantry_bat = {
+		soft_attack = 0.2
+	}
+	ss_infantry_bat = {
+		soft_attack = 0.2
+	}
+	commando_brigade = {
+		soft_attack = 0.85
+	}
+	ss_commando_brigade = {
+		soft_attack = 0.85
+	}
+	elite_light_infantry_brigade = {
+		soft_attack = 0.283
+	}
+	elite_light_infantry_battalion = {
+		soft_attack = 0.4
+	}
+	airborne_combined_arms_brigade = {
+		soft_attack = 0.85
+	}
+	ski_brigade = {
+		soft_attack = 0.425
+	}
+	ss_ski_brigade = {
+		soft_attack = 0.425
+	}
+	paratrooper_brigade = {
+		soft_attack = 0.425
+	}
+	ss_paratrooper_brigade = {
+		soft_attack = 0.425
+	}
+	airlanding_infantry_brigade = {
+		soft_attack = 0.85
+	}
+	marine_brigade = {
+		soft_attack = 0.475
+	}
+	ss_marine_brigade = {
+		soft_attack = 0.475
+	}
+	naval_infantry_brigade = {
+		soft_attack = 0.475
+	}
+	ss_naval_infantry_brigade = {
+		soft_attack = 0.475
+	}
+	bergsjaeger_brigade = {
+		soft_attack = 0.325
+	}
+	ss_bergsjaeger_brigade = {
+		soft_attack = 0.325
+	}
+	colonial_bergsjaeger_brigade = {
+		soft_attack = 0.325
+	}
+	semi_motorized_brigade = {
+		soft_attack = 0.283
+	}
+	garrison_brigade = {
+		soft_attack = 0.85
+	}
+	ss_garrison_brigade = {
+		soft_attack = 0.85
+	}
+	tropical_island_garrison_brigade = {
+		soft_attack = 0.85
+	}
+	garrison_detachment = {
+		soft_attack = 0.4
+	}
+	colonial_garrison_brigade = {
+		soft_attack = 0.85
+	}
+	research_bonus_from = {
+		superior_firepower_theory = 0.5
+		infantry_theory = 0.5
+        land_doctrine_practical = 0.5
+	}
+	on_completion = superior_firepower_theory
+	difficulty = 8
+	start_year = 1937
+	first_offset = 1940 	
+	additional_offset = 2   
+	max_level = 3
+	folder = superior_firepower_folder
+}
+
+delaySF = {
+	allow = {  has_global_flag = BICE_36
+		superior_firepower = 1
+		infantry_firepower_focus = 1
+	}	
+	tactic_delay = 1
+	tactic_slower_delay = 0.5
+	change = no
+    research_bonus_from = {
+		superior_firepower_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 6
+    start_year = 1936
+    first_offset = 1937 	
+    additional_offset = 1   
+	max_level = 6
+    folder = superior_firepower_folder
+}
+
+low_echelon_fire_support = {
+	allow = {  has_global_flag = BICE_36
+		superior_firepower = 1
+		infantry_firepower_focus = 1
+	}	
+	tactic_assault = 4
+	tactic_shock = 2
+	tactic_breakthrough = 0.05
+	change = no
+    research_bonus_from = {
+		superior_firepower_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 6
+    start_year = 1936
+    first_offset = 1938	
+    additional_offset = 1   
+	max_level = 5
+    folder = superior_firepower_folder
+}
+
+Combined_Arms_AssaultSF = {
+	allow = {  has_global_flag = BICE_36
+		superior_firepower = 1
+		infantry_firepower_focus = 1
+	}	
+	infantry_unit_type = 0.02
+	mobile_unit_type = 0.02
+	mixed_support_unit_type = 0.02
+	tank_support_unit_type = 0.02
+	direct_fire_unit_type = 0.02
+	armor_unit_type = 0.02
+	assault_unit_type = 0.02
+	recon_unit_type = 0.02
+	attack_delay = 4
+	armor_brigade = {
+		default_organisation = 5		
+	}
+	ss_armor_brigade = {
+		default_organisation = 5		
+	}
+	armor_bat = {
+		default_organisation = 5		
+	}
+	ss_armor_bat = {
+		default_organisation = 5		
+	}
+    heavy_armor_brigade = {
+		default_organisation = 5
+	}
+    ss_heavy_armor_brigade = {
+		default_organisation = 5
+	}
+    light_armor_brigade = {
+		default_organisation = 5
+	}
+    ss_light_armor_brigade = {
+		default_organisation = 5
+	}
+	light_armor_bat = {
+		default_organisation = 5
+	}
+	ss_light_armor_bat = {
+		default_organisation = 5
+	}
+    super_heavy_armor_brigade = {
+		default_organisation = 5
+	}
+	tactic_assault = 4
+	tactic_shock = 2
+	tactic_breakthrough = 2
+	tactic_superior_breakthrough = 1
+	tactic_blitz = 1
+	change = no
+    research_bonus_from = {
+		superior_firepower_theory = 0.5
+		automotive_theory = 0.5
+		mobile_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 6
+    start_year = 1940
+    first_offset = 1941	
+    additional_offset = 1   
+	max_level = 5
+    folder = superior_firepower_folder
+}
+
+air_liasonSF = {
+	allow = { has_global_flag = BICE_36
+		superior_firepower = 1
+		infantry_firepower_focus = 1
+		or = {infantry_radios = 2 
+		tank_radios =2}
+	}	
+	interdiction = {
+		efficiency = 0.04 
+	}
+	ground_attack = {
+	efficiency = 0.04}
+	reserve_focus = 0.04
+	frontline_focus = 0.04
+	change = no
+    research_bonus_from = {
+       superior_firepower_theory = 0.5
+	   air_doctrine_practical = 0.5
+	   cas_focus = 0.25
+	   tac_focus = 0.25
+	}
+    on_completion = superior_firepower_theory
+    difficulty = 8
+    start_year = 1941
+    first_offset = 1942 	
+    additional_offset = 1   
+	max_level = 10
+    folder = superior_firepower_folder
+}
+
+mobile_firepower_focus = {
+	allow = { has_global_flag = BICE_36
+		superior_firepower = 1
+		or = {
+		motorized_infantry = 1
+		mechanised_infantry = 1}
+	}		
+	attack_delay = 4
+	motorized_brigade = {
+		soft_attack = 1
+	}
+	ss_motorized_brigade = {
+		soft_attack = 1
+	}
+	mechanized_brigade = {
+		soft_attack = 1.4
+	}
+	ss_mechanized_brigade = {
+		soft_attack = 1.4
+	}
+	combined_arms_brigade = {
+		soft_attack = 1.5
+	}
+	elite_light_infantry_brigade = {
+		soft_attack = 0.4
+	}
+	motorized_infantry_bat = {
+		soft_attack = 0.75
+	}
+	ss_motorized_infantry_bat = {
+		soft_attack = 0.75
+	}
+	mechanized_infantry_bat = {
+		soft_attack = 1.125
+	}
+	ss_mechanized_infantry_bat = {
+		soft_attack = 1.125
+	}
+	research_bonus_from = {
+		superior_firepower_theory = 0.5
+		mobile_theory = 0.5
+        land_doctrine_practical = 0.5
+	}
+	on_completion = superior_firepower_theory
+	difficulty = 8
+	start_year = 1939
+	first_offset = 1942 	
+	additional_offset = 2   
+	max_level = 3
+	folder = superior_firepower_folder
+}
+
+mobile_defense = {
+	allow = { has_global_flag = BICE_36
+		mobile_firepower_focus = 1
+	}	
+	defend_reinforce_chance = 0.15
+	tactic_counterattack = 4
+	tactic_elastic_defence = 4
+	tactic_tactical_withdrawal = 1
+	tactic_backhand_blow = 1.5	
+	research_bonus_from = {
+		superior_firepower_theory = 0.5
+		automotive_theory = 0.5
+		mobile_theory = 0.5
+        land_doctrine_practical = 0.5
+	}
+	on_completion = superior_firepower_theory
+	difficulty = 8
+	start_year = 1940
+	first_offset = 1941 	
+	additional_offset = 1   
+	max_level = 6
+	folder = superior_firepower_folder
+}
+
+stand_off = {
+	allow = { has_global_flag = BICE_36
+		mobile_firepower_focus = 1
+	}	
+	research_bonus_from = {
+		superior_firepower_theory = 0.5
+        land_doctrine_practical = 0.5
+	}
+	tactic_delay = 3
+	tactic_slower_delay = 1
+	tactic_ambush = 2
+	tactic_elastic_defence = 2
+	tactic_tactical_withdrawal = 2
+	on_completion = superior_firepower_theory
+	difficulty = 8
+	start_year = 1939
+	first_offset = 1940 	
+	additional_offset = 1   
+	max_level = 6
+	folder = superior_firepower_folder
+}
+
+mechanised_offensive = {
+	allow = { has_global_flag = BICE_36
+		mobile_firepower_focus = 2
+	}	
+	research_bonus_from = {
+		superior_firepower_theory = 0.5
+		automotive_theory = 0.5
+		mobile_theory = 0.5
+        land_doctrine_practical = 0.5
+	}
+	tactic_blitz = 2
+	tactic_super_blitz = 0.5
+	tactic_breakthrough = 4
+	tactic_superior_breakthrough = 0.5
+	tactic_encirclement = 1
+	attack_movement_speed = 0.08
+	attack_delay = 4
+	motorized_brigade = {
+		default_organisation = 1.25
+	}
+	ss_motorized_brigade = {
+		default_organisation = 1.25
+	}
+	mechanized_brigade = {
+		default_organisation = 1.25
+	}
+	ss_mechanized_brigade = {
+		default_organisation = 1.25
+	}
+	mechanized_infantry_bat = {
+		default_organisation = 1.25
+	}
+	ss_mechanized_infantry_bat = {
+		default_organisation = 1.25
+	}
+	motorized_infantry_bat = {
+		default_organisation = 1.25
+	}
+	ss_motorized_infantry_bat = {
+		default_organisation = 1.25
+	}
+	on_completion = superior_firepower_theory
+	difficulty = 8
+	start_year = 1941
+	first_offset = 1942 	
+	additional_offset = 1   
+	max_level = 6
+	folder = superior_firepower_folder
+}
+
+combined_arms_defence = {
+	allow = { has_global_flag = BICE_36
+		mobile_firepower_focus = 2
+	}	
+	research_bonus_from = {
+	superior_firepower_theory = 0.5
+	   automotive_theory = 0.5
+       mobile_theory = 0.5
+       land_doctrine_practical = 0.5
+	}
+	tactic_elastic_defence = 2
+	tactic_backhand_blow = 2
+	on_completion = superior_firepower_theory
+	difficulty = 8
+	start_year = 1941
+	first_offset = 1942 	
+	additional_offset = 1   
+	max_level = 6
+	folder = superior_firepower_folder
+}
+
+artillery_preparation_and_training = {
+	allow = { has_global_flag = BICE_36
+		artillery_firepower_focus = 2
+	}
+	artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	ss_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	heavy_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	ss_heavy_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	medium_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	ss_motorized_medium_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	ss_medium_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	motorized_medium_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	sp_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	ss_sp_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	pack_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	ss_pack_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	sp_rct_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	ss_sp_rct_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	rocket_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	ss_rocket_artillery_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	heavy_anti_air_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	ss_heavy_anti_air_brigade = {
+		default_organisation = 1
+		default_morale = 0.02
+		build_time = 1.5
+	}
+	change = no
+    research_bonus_from = {
+        superior_firepower_theory = 0.5
+		artillery_theory = 0.5
+        land_doctrine_practical = 0.25
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 6
+    start_year = 1936
+    first_offset = 1939	
+    additional_offset = 2   
+	max_level = 6
+    folder = superior_firepower_folder
+}
+
+pre_calculating_artillery = {
+	allow = { has_global_flag = BICE_36
+		artillery_firepower_focus = 2
+	}
+	artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	ss_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	heavy_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	ss_heavy_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	medium_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	ss_motorized_medium_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	ss_medium_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	motorized_medium_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	sp_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	ss_sp_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	pack_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	ss_pack_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	sp_rct_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	ss_sp_rct_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	rocket_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	ss_rocket_artillery_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	heavy_anti_air_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	ss_heavy_anti_air_brigade = {
+		plains = {
+			defence = 0.015
+			attack = 0.015
+		}
+		river = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		urban = {
+			defence = 0.015
+			attack = 0.015
+		}
+		arctic = {
+			defence = 0.015
+			attack = 0.015
+		}
+		desert = {
+			defence = 0.015
+			attack = 0.015
+		}
+		woods = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		forest = {
+			defence = 0.015
+			attack = 0.015
+		}
+		jungle = {
+			defence = 0.015
+			attack = 0.015
+		}
+		hills = { 
+			defence = 0.015
+			attack = 0.015
+		}
+		mountain = {
+			defence = 0.015
+			attack = 0.015
+		}
+		marsh = {
+			defence = 0.015
+			attack = 0.015
+		}
+		fort = { 
+			defence = 0.015
+			attack = 0.015
+		}
+	}
+	change = no
+    research_bonus_from = {
+        superior_firepower_theory = 0.5
+		artillery_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 6
+    start_year = 1931
+    first_offset = 1933	
+    additional_offset = 2   
+	max_level = 10
+    folder = superior_firepower_folder
+}
+
+time_on_target_SF = { 
+	allow = { has_global_flag = BICE_36
+		artillery_firepower_focus = 2
+	}
+	tactic_shock = 2
+	artillery_brigade = {
+		soft_attack = 4
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	ss_artillery_brigade = {
+		soft_attack = 4
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	pack_artillery_brigade = {
+		soft_attack = 2
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	ss_pack_artillery_brigade = {
+		soft_attack = 2
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	medium_artillery_brigade = {
+		soft_attack = 4
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	ss_motorized_medium_artillery_brigade = {
+		soft_attack = 4
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	ss_medium_artillery_brigade = {
+		soft_attack = 4
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	motorized_medium_artillery_brigade = {
+		soft_attack = 4
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	rocket_artillery_brigade = {
+		soft_attack = 4
+	}
+	ss_rocket_artillery_brigade = {
+		soft_attack = 4
+	}
+	sp_artillery_brigade = {
+		soft_attack = 4
+	plains = {
+		defence = 0.075
+		attack = 0.075
+	}
+	river = { 
+		attack = 0.075
+		defence = 0.075
+	}
+	urban = {
+		attack = 0.075
+	}
+	arctic = {
+		attack = 0.075
+		defence = 0.075
+	}
+	desert = {
+		attack = 0.075
+		defence = 0.075
+	}
+	woods = { 
+		attack = 0.075
+		defence = 0.075
+	}
+	forest = {
+		attack = 0.075
+		defence = 0.075
+	}
+	jungle = {
+		attack = 0.075
+		defence = 0.075
+	}
+	hills = { 
+		attack = 0.075
+		defence = 0.075
+	}
+	mountain = {
+		attack = 0.075
+		defence = 0.075
+	}
+	marsh = {
+		attack = 0.075
+		defence = 0.075
+	}
+	fort = { 
+		attack = 0.075
+		defence = 0.075
+	}
+	}
+	ss_sp_artillery_brigade = {
+		soft_attack = 4
+	plains = {
+		defence = 0.075
+		attack = 0.075
+	}
+	river = { 
+		attack = 0.075
+		defence = 0.075
+	}
+	urban = {
+		attack = 0.075
+	}
+	arctic = {
+		attack = 0.075
+		defence = 0.075
+	}
+	desert = {
+		attack = 0.075
+		defence = 0.075
+	}
+	woods = { 
+		attack = 0.075
+		defence = 0.075
+	}
+	forest = {
+		attack = 0.075
+		defence = 0.075
+	}
+	jungle = {
+		attack = 0.075
+		defence = 0.075
+	}
+	hills = { 
+		attack = 0.075
+		defence = 0.075
+	}
+	mountain = {
+		attack = 0.075
+		defence = 0.075
+	}
+	marsh = {
+		attack = 0.075
+		defence = 0.075
+	}
+	fort = { 
+		attack = 0.075
+		defence = 0.075
+	}
+	}
+	sp_rct_artillery_brigade = {
+		soft_attack = 4
+		defensiveness = 1.4
+	}
+	ss_sp_rct_artillery_brigade = {
+		soft_attack = 4
+		defensiveness = 1.4
+	}
+	heavy_artillery_brigade = {
+		defensiveness = 3.6
+		soft_attack = 6
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	ss_heavy_artillery_brigade = {
+		defensiveness = 3.6
+		soft_attack = 6
+		plains = {
+			defence = 0.075
+			attack = 0.075
+		}
+		river = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		urban = {
+			attack = 0.075
+		}
+		arctic = {
+			attack = 0.075
+			defence = 0.075
+		}
+		desert = {
+			attack = 0.075
+			defence = 0.075
+		}
+		woods = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		forest = {
+			attack = 0.075
+			defence = 0.075
+		}
+		jungle = {
+			attack = 0.075
+			defence = 0.075
+		}
+		hills = { 
+			attack = 0.075
+			defence = 0.075
+		}
+		mountain = {
+			attack = 0.075
+			defence = 0.075
+		}
+		marsh = {
+			attack = 0.075
+			defence = 0.075
+		}
+		fort = { 
+			attack = 0.075
+			defence = 0.075
+		}
+	}
+	change = no
+    research_bonus_from = {
+        superior_firepower_theory = 0.5
+		artillery_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 8
+    start_year = 1940
+    first_offset = 1942 	
+    additional_offset = 2   
+	max_level = 3
+    folder = superior_firepower_folder
+}
+
+assault_concentrationSF = {
+	allow = { has_global_flag = BICE_36
+		artillery_firepower_focus = 2
+	}
+	reinforce_chance = 0.1
+	tactic_shock = 2
+	artillery_unit_type = 0.01
+	mixed_support_unit_type = 0.01
+	tank_support_unit_type = 0.01
+	tactic_assault = 1
+	attack_delay = 4
+	change = no
+    research_bonus_from = {
+        superior_firepower_theory = 0.5
+		artillery_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 6
+    start_year = 1935
+    first_offset = 1937 	
+    additional_offset = 2   
+	max_level = 10
+    folder = superior_firepower_folder
+}
+
+artillery_flexiblitySF = {
+	allow = {  has_global_flag = BICE_36
+		superior_firepower = 1
+		artillery_command_and_control = 3
+		artillery_training = 3
+	}
+	tactic_delay = 1
+	tactic_slower_delay = 2
+	tactic_elastic_defence = 2
+	artillery_unit_type = 0.01
+	attack_delay = 4
+	artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	ss_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	medium_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.3
+	}
+	ss_motorized_medium_artillery_brigade = {
+		defensiveness = 0.2
+		maximum_speed = 0.2
+	}
+	ss_medium_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.3
+	}
+	motorized_medium_artillery_brigade = {
+		defensiveness = 0.2
+		maximum_speed = 0.2
+	}
+	heavy_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	ss_heavy_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	sp_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.4
+	}
+	ss_sp_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.4
+	}
+	pack_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_pack_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	rocket_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	ss_rocket_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	sp_rct_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	ss_sp_rct_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.2
+	}
+	mixed_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_mixed_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	airborne_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_airborne_artillery_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	motorized_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_motorized_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	armored_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	ss_armored_support_brigade = {
+		maximum_speed = 0.2
+		defensiveness = 0.1
+	}
+	change = no
+    research_bonus_from = {
+        superior_firepower_theory = 0.5
+		artillery_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 8
+    start_year = 1936
+    first_offset = 1938 	
+    additional_offset = 2   
+	max_level = 6
+    folder = superior_firepower_folder
+}
+
+rct = {
+	allow = {
+		has_global_flag = BICE_36
+		superior_firepower = 1
+	}
+	kampfgruppe_unit_type = 0.05
+	mixed_support_unit_type = 0.05
+	tank_support_unit_type = 0.05
+	combined_arms_brigade = {
+		default_organisation = 3
+		default_morale = 0.04 
+	}
+   	mixed_support_brigade = {    
+		default_organisation = 3
+		default_morale = 0.04 
+ 	}
+   	ss_mixed_support_brigade = {    
+		default_organisation = 3
+		default_morale = 0.04 
+ 	}
+ 	motorized_support_brigade = {    
+		default_organisation = 3
+		default_morale = 0.04 
+ 	}
+ 	ss_motorized_support_brigade = {    
+		default_organisation = 3
+		default_morale = 0.04 
+ 	}
+ 	armored_support_brigade = {    
+		default_organisation = 3
+		default_morale = 0.04 
+ 	}
+ 	ss_armored_support_brigade = {    
+		default_organisation = 3
+		default_morale = 0.04 
+ 	}
+ 	airborne_artillery_brigade = {    
+		default_organisation = 3
+		default_morale = 0.04 
+ 	}
+ 	ss_airborne_artillery_brigade = {    
+		default_organisation = 3
+		default_morale = 0.04 
+ 	}
+	change = no
+    research_bonus_from = {
+        superior_firepower_theory = 0.5
+		artillery_theory = 0.5
+		infantry_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 8
+    start_year = 1940
+    first_offset = 1941 	
+    additional_offset = 2   
+	max_level = 3
+    folder = superior_firepower_folder
+}
+
+BefehlstaktikSF = {
+	allow = {  has_global_flag = BICE_36
+		superior_firepower = 1
+		not = {
+			Auftragstaktik = 1
+		}
+	}	
+	reinforce_chance = 0.15
+	attack_movement_speed = 0.10
+	unit_cooperation = 0.05	
+	combat_efficiency = 0.01
+	attack_delay = 4
+	tactic_chaos = -0.15
+	infantry_brigade = { defensiveness = 0.167  }
+	ss_infantry_brigade = { defensiveness = 0.195  }
+	colonial_infantry_brigade = { defensiveness = 0.167  }
+	infantry_bat = { defensiveness = 0.25  }
+	ss_infantry_bat = { defensiveness = 0.25  }
+	light_infantry_brigade = { defensiveness = 0.25  }
+	colonial_light_infantry_brigade = { defensiveness = 0.167  }
+	elite_light_infantry_brigade = { defensiveness = 0.167  }
+	elite_light_infantry_battalion = { defensiveness = 0.5  }
+	semi_motorized_brigade = { defensiveness = 0.167  }
+	motorized_brigade = { defensiveness = 0.25  }
+	ss_motorized_brigade = { defensiveness = 0.25  }
+	ski_brigade = { defensiveness = 0.25  }
+	ss_ski_brigade = { defensiveness = 0.25  }
+	mechanized_brigade = { defensiveness = 0.1
+				 }
+	ss_mechanized_brigade = { defensiveness = 0.1
+				 }
+	paratrooper_brigade = { defensiveness = 0.25  }
+	ss_paratrooper_brigade = { defensiveness = 0.25  }
+	airborne_combined_arms_brigade = { defensiveness = 0.5  }
+	bergsjaeger_brigade = { defensiveness = 0.25  }
+	ss_bergsjaeger_brigade = { defensiveness = 0.25  }
+	colonial_bergsjaeger_brigade = { defensiveness = 0.25  }
+	marine_brigade = { defensiveness = 0.25
+				 }
+	ss_marine_brigade = { defensiveness = 0.25
+				 }
+	naval_infantry_brigade = { defensiveness = 0.25
+				 }
+	ss_naval_infantry_brigade = { defensiveness = 0.25
+				 }
+	commando_brigade = { defensiveness = 0.5
+				 }
+	ss_commando_brigade = { defensiveness = 0.5
+				 }
+	mechanized_infantry_bat = { defensiveness = 0.375
+				 }
+	ss_mechanized_infantry_bat = { defensiveness = 0.375
+				 }
+	motorized_infantry_bat = { defensiveness = 0.375
+				 }
+	ss_motorized_infantry_bat = { defensiveness = 0.375
+				 }
+	airlanding_infantry_brigade = { defensiveness = 0.5
+	}
+	change = no
+    research_bonus_from = {
+        superior_firepower_theory = 0.5
+		artillery_theory = 0.5
+		infantry_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 6
+    start_year = 1938
+    first_offset = 1939 	
+    additional_offset = 2
+	max_level = 5
+	stealable=no 
+    folder = superior_firepower_folder
+}
+
+strongpoint_tacticsSF = {
+	allow = {  has_global_flag = BICE_36
+		superior_firepower = 1
+		defense_work_designs = 2
+	}
+	tactic_ambush = 1 
+	tactic_delay = 2
+	tactic_counterattack = 1
+	infantry_brigade = {
+		default_morale = 0.1
+		defensiveness = 0.667
+	}
+	ss_infantry_brigade = {
+		default_morale = 0.1
+		defensiveness = 0.778
+	}
+	airlanding_infantry_brigade = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	light_infantry_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	bergsjaeger_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	ss_bergsjaeger_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	colonial_bergsjaeger_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	commando_brigade = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	ss_commando_brigade = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	elite_light_infantry_brigade = {
+		default_morale = 0.1
+		defensiveness = 0.667
+	}
+	elite_light_infantry_battalion = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	paratrooper_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	ss_paratrooper_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	airborne_combined_arms_brigade = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	ski_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	ss_ski_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	naval_infantry_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	ss_naval_infantry_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	marine_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	ss_marine_brigade = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	colonial_infantry_brigade = {
+		default_morale = 0.1
+		defensiveness = 0.667
+	}
+	infantry_bat = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	ss_infantry_bat = {
+		default_morale = 0.1
+		defensiveness = 1
+	}
+	garrison_brigade = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	ss_garrison_brigade = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	tropical_island_garrison_brigade = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	garrison_detachment = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	colonial_garrison_brigade = {
+		default_morale = 0.1
+		defensiveness = 2
+	}
+	change = no
+    research_bonus_from = {
+        superior_firepower_theory = 0.5
+		artillery_theory = 0.5
+		infantry_theory = 0.5
+        land_doctrine_practical = 0.5
+    }
+    on_completion = superior_firepower_theory
+    difficulty = 6
+    start_year = 1936
+    first_offset = 1939 	
+    additional_offset = 1   
+	max_level = 5
+    folder = superior_firepower_folder
+}

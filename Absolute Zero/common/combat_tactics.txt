@@ -1,0 +1,547 @@
+
+
+
+
+
+tactic_basic_attack = { 
+
+	trigger = { 
+		is_attacker = yes
+	}
+
+	base = 5
+	picture = attack
+	countered_by = tactic_counterattack
+	attacker = 0.15
+	movement_speed = 0.1
+}
+
+tactic_basic_defend = {
+	base = 10
+	picture = defend
+	trigger = {
+		is_attacker = no
+	}
+	
+	defender = -0.15
+}
+
+
+tactic_assault = { 
+	trigger = {
+		is_attacker = yes
+	}
+	
+	base = 10
+	picture = assault
+	countered_by = tactic_counterattack
+	
+	attacker = 0.25			
+	
+}
+
+tactic_reckless_assault = { 
+	trigger = {
+		is_attacker = yes
+	}
+	
+	base = 3
+	aggressiveness = 1
+	picture = reckless_assault
+	countered_by = tactic_counterattack
+	
+	attacker = 0.50
+	defender = 0.25
+	movement_speed = 0.15
+}
+tactic_human_wave = { 
+	trigger = {
+		is_attacker = yes
+		
+	}
+	countered_by = tactic_elastic_defence
+	base = 0
+	aggressiveness = 1
+	picture = banzai
+	combat_width = 900
+	attacker = 0.30
+	defender = 0.30
+	movement_speed = 0.15
+}
+tactic_encirclement = {
+	trigger = {
+		is_attacker = yes
+		or = {
+		and = {
+		frontage_full = yes
+		reserves = yes
+		skill_advantage = 1
+		}
+		AND = {
+			skill_advantage = 2
+		OR = {
+				has_armour_unit = yes
+				has_mobile_unit = yes
+			}
+		}
+		}
+	}
+	
+	base = 1
+	aggressiveness = 1
+	picture = encircle
+	countered_by = tactic_breakout
+	
+	attacker = 0.45
+	defender = -0.25
+	movement_speed = 0.25
+}
+
+tactic_breakout = {
+	trigger = {
+		is_attacker = no
+		skill_advantage = 1
+	}
+	
+	base = 1
+	aggressiveness = 1
+	picture = withdraw
+	
+	
+	movement_speed = -0.1
+	attacker = 0.25
+	defender = -0.25
+}
+
+tactic_delay = {
+	trigger = {
+		is_attacker = no
+		skill_advantage = 2
+	}
+	
+	base = 1
+	aggressiveness = -1
+	picture = delay
+	countered_by = tactic_shock
+	
+	movement_speed = -0.25		
+	attacker = -0.15
+	defender = -0.15
+}
+
+tactic_slower_delay = {
+	trigger = {
+		is_attacker = no
+		skill_advantage = 3
+		
+	}
+	
+	base = 0
+	aggressiveness = -1
+	picture = slower_delay
+	countered_by = tactic_shock
+	
+	movement_speed = -0.35		
+	attacker = -0.25
+	defender = -0.05
+}
+
+tactic_shock = { 
+	trigger = {
+		is_attacker = yes
+		skill_advantage = 1
+	}
+	
+	base = 1
+	aggressiveness = 1
+	picture = shock
+	countered_by = tactic_ambush
+	
+	attacker = 0.1
+	defender = -0.35
+	movement_speed = 0.1
+}
+
+tactic_counterattack = { 
+	trigger = {
+		is_attacker = no
+		OR = {
+			skill_advantage = 1
+			trait = trickster
+			trait = defensive_doctrine
+		}
+	}
+	
+	base = 1
+	aggressiveness = 1
+	picture = counterattack
+	
+	attacker = -0.15
+	defender = 0.25			
+}
+
+tactic_tactical_withdrawal = { 
+	trigger = {
+		is_attacker = no
+		skill_advantage = 2
+	}
+	
+	base = 1
+	aggressiveness = -1
+	picture = withdraw
+	countered_by = tactic_encirclement
+	
+	attacker = -0.35
+	defender = -0.15
+	movement_speed = -0.1
+}
+
+tactic_breakthrough = { 
+	trigger = {
+		is_attacker = yes
+		OR = {
+			skill_advantage = 1
+			AND = {
+				has_armour_unit = yes
+				skill = 3
+			}	
+			AND = {
+				has_mobile_unit = yes
+				skill = 3
+			}
+		}
+	}
+	
+	base = 1
+	aggressiveness = 1
+	picture = breakthrough
+	
+	countered_by = tactic_backhand_blow
+	movement_speed = 0.35
+	attacker = 0.35
+	defender = -0.15
+}
+
+tactic_superior_breakthrough = {
+	trigger = {
+		is_attacker = yes
+		OR = {
+			skill_advantage = 3
+			AND = {
+				has_armour_unit = yes
+				skill = 4
+			}	
+			AND = {
+				has_mobile_unit = yes
+				skill = 4
+			}
+		}
+	}
+	
+	base = 0
+	aggressiveness = 1
+	picture = superior_breakthrough
+	
+	countered_by = tactic_backhand_blow
+	
+	movement_speed = 0.45
+	attacker = 0.45
+	defender = -0.25
+}
+
+tactic_ambush = { 
+	trigger = {
+		is_attacker = no
+		OR = {
+			skill_advantage = 1
+			skill = 4
+		}
+	}
+	
+	base = 1
+	aggressiveness = 1
+	picture = ambush
+	countered_by = tactic_breakthrough
+	
+	attacker = -0.25
+	movement_speed = -0.1
+}
+
+tactic_infiltration = { 
+	trigger = {
+		is_attacker = yes
+		has_armour_unit = no
+		OR = {
+			skill_advantage = 1
+			skill = 3
+		}
+	}
+	
+	base = 1
+	aggressiveness = 1
+	picture = flank
+	countered_by = tactic_ambush
+	
+	movement_speed = 0.05
+	defender = -0.15
+}
+
+tactic_blitz = {
+	trigger = {
+		is_attacker = yes
+		or = {
+		has_armour_unit = yes
+		has_mobile_unit = yes
+		}}
+	
+	base = 1
+	aggressiveness = 1
+	picture = blitz
+	countered_by = tactic_elastic_defence
+	
+	movement_speed = 0.25
+	attacker = 0.25
+	defender = -0.15
+}
+
+tactic_super_blitz = {
+	trigger = {
+		is_attacker = yes
+		or = {
+		has_armour_unit = yes
+		has_mobile_unit = yes
+		skill = 4}}
+	
+	base = 0
+	aggressiveness = 1
+	picture = super_blitz
+	
+	countered_by = tactic_backhand_blow
+	movement_speed = 0.35
+	attacker = 0.35
+	defender = -0.25
+}
+
+tactic_elastic_defence = { 
+	trigger = {
+		is_attacker = no
+		OR = {
+			skill = 2
+			has_armour_unit = yes
+			has_mobile_unit = yes
+			trait = defensive_doctrine
+			trait = trickster
+			trait = panzer_leader
+		}
+	}
+	
+	base = 1
+	aggressiveness = 0
+	picture = elastic_defence
+	
+	movement_speed = -0.15
+	attacker = -0.25
+	defender = 0.15
+}
+
+tactic_backhand_blow = { 
+	trigger = {
+		is_attacker = no
+		OR = {
+			AND = {
+				has_armour_unit = yes
+				skill_advantage = 3
+			}
+			AND = {
+				has_mobile_unit = yes
+				skill_advantage = 3
+			}
+			AND = {
+				has_armour_unit = yes
+				has_mobile_unit = yes
+				skill_advantage = 2
+			}
+		}
+	}
+	
+	base = 1
+	aggressiveness = 1
+	picture = backhand_blow
+	
+	movement_speed = -0.3
+	attacker = -0.25
+	defender = 0.45
+}
+
+tactic_banzai = { 
+	trigger = {
+		is_attacker = yes
+		trait = JAP_tag
+	}
+	
+	base = 0
+	aggressiveness = 1
+	picture = banzai
+	countered_by = tactic_elastic_defence
+	
+	attacker = 0.40
+	defender = 0.60
+}
+
+tactic_conscripts = { 
+	trigger = {
+		trait = NKVD
+		is_attacker = yes
+	}
+	
+	base = 0
+	aggressiveness = 1
+	picture = reckless_assault
+	countered_by = tactic_elastic_defence
+	
+	attacker = 0.30
+	defender = 0.20
+}
+
+tactic_snipers = {
+	trigger = {
+		is_attacker = no
+	}
+	
+	base = 0
+	aggressiveness = -1
+	picture = snipers
+	
+	
+	movement_speed = -0.05		
+	defender = 0.15
+}
+
+tactic_asymmetric = { 
+	trigger = {
+		is_attacker = no
+		frontage_full = no
+		reserves = no
+		has_armour_unit = no
+		OR = {
+			skill_advantage = 1
+			skill = 3
+			trait = defensive_doctrine
+			trait = trickster
+		}
+	}
+	
+	base = 0
+	aggressiveness = -1
+	picture = asymmetric
+	attacker = -0.25
+	movement_speed = -0.10
+}
+tactic_disrupted_attack= {
+	trigger = {
+		is_attacker = yes
+		or ={
+			not = { skill = 3 }
+			and = {
+			trait = old_guard
+			not = {trait = Trial_by_fire}
+			}
+		}
+		
+	}
+	
+	base = 7.5
+	picture = disrupt
+	
+	
+	movement_speed = -0.15
+	attacker = -0.30
+}
+tactic_disrupted_attackII= {
+	trigger = {
+		is_attacker = yes
+
+	}
+	
+	base = 2.5
+	picture = disrupt
+	
+	
+	movement_speed = -0.15
+	attacker = -0.25
+}
+tactic_d_chaos= {
+	trigger = {
+		is_attacker = no
+	}
+	
+	base = 5
+	picture = chaos
+	
+	
+	movement_speed = 0.25		
+	attacker = 0.25
+}
+tactic_chaos = {
+	trigger = {
+		is_attacker = yes
+	}
+	
+	base = 5
+	picture = chaos
+	
+	movement_speed = -0.25		
+	defender = 0.25
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

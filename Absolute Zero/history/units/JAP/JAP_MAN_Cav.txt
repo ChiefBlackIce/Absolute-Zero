@@ -1,0 +1,63 @@
+corps = {
+	name = "Manchukuo Chuton Gun"
+	location = 7139
+	can_upgrade = no
+	expeditionary_owner = MAN
+	regiment = { type = jap_mongol_corps name = "Manchukuo Chuton Gun Shireibu" historical_model = 0 experience = 15}
+	regiment = { type = anti_air_brigade name = "Moukogo Chuton Gun koshaho Rentai" historical_model = 0 experience = 15}
+
+	division = {
+		name = "1 Manchuko Kiheishidan"
+		location = 7139
+		can_upgrade = no
+		expeditionary_owner = MAN
+		regiment = { type = cavalry_brigade name = "11 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = cavalry_brigade name = "23 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = Recon_cavalry_brigade name = "12 Dokuritsu Sosakutai" historical_model = 1 experience = 15}
+	}
+	division = {
+		name = "2 Manchuko Kiheishidan"
+		location = 7139
+		can_upgrade = no
+		expeditionary_owner = MAN
+		regiment = { type = cavalry_brigade name = "12 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = cavalry_brigade name = "24 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = Recon_cavalry_brigade name = "14 Dokuritsu Sosakutai" historical_model = 1 experience = 15}
+	}
+	division = {
+		name = "3 Manchuko Kiheishidan"
+		location = 7139
+		can_upgrade = no
+		expeditionary_owner = MAN
+		regiment = { type = cavalry_brigade name = "15 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = cavalry_brigade name = "25 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = Recon_cavalry_brigade name = "16 Dokuritsu Sosakutai" historical_model = 1 experience = 15}
+	}
+	division = {
+		name = "7 Manchuko Kiheishidan"
+		location = 7139
+		can_upgrade = no
+		expeditionary_owner = MAN
+		regiment = { type = cavalry_brigade name = "101 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = cavalry_brigade name = "203 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = Recon_cavalry_brigade name = "102 Dokuritsu Sosakutai" historical_model = 1 experience = 15}
+	}
+	division = {
+		name = "8 Manchuko Kiheishidan"
+		location = 7139
+		can_upgrade = no
+		expeditionary_owner = MAN
+		regiment = { type = cavalry_brigade name = "102 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = cavalry_brigade name = "204 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = Recon_cavalry_brigade name = "104 Dokuritsu Sosakutai" historical_model = 1 experience = 15}
+	}
+	division = {
+		name = "9 Manchuko Kiheishidan"
+		location = 7139
+		can_upgrade = no
+		expeditionary_owner = MAN
+		regiment = { type = cavalry_brigade name = "105 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = cavalry_brigade name = "205 Kihei Rentai" historical_model = 1 experience = 15}
+		regiment = { type = Recon_cavalry_brigade name = "106 Dokuritsu Sosaku-Daitai" historical_model = 1 experience = 15}
+	}
+}

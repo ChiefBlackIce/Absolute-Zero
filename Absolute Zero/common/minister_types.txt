@@ -1,0 +1,844 @@
+# If you add types, and use those tags, do not change them without changing everywhere they are used.
+# Uses all 'modifiers' possible thats exported as a Modifier.
+
+biased_intellectual = {
+	suseptibility = 0.05
+	threat_resistance = -0.05
+} 
+
+ideological_crusader = {
+	drift_speed = 0.05
+	threat_impact = 0.05
+	ruling_party_support = 0.05
+} 
+
+apologetic_clerk = {
+	drift_speed = -0.05
+	threat_impact = -0.05
+	threat_resistance = -0.05
+} 
+
+iron_fisted_brute = {
+	drift_speed = 0.05
+	threat_impact = 0.1
+	threat_resistance = 0.05
+	suseptibility = -0.1
+} 
+great_compromiser = {
+	threat_impact = -0.05
+	threat_resistance = 0.05
+	ruling_party_support = 0.05
+} 
+
+general_staffer = {
+	threat_impact = 0.025
+	threat_resistance = 0.05
+	suseptibility = -0.05
+} 
+
+the_cloak_n_dagger_schemer = {
+	espionage_bonus = 0.05
+	threat_impact = -0.05
+	threat_resistance = 0.05
+	suseptibility = 0.05
+} 
+
+administrative_genius = {
+	decay = { industry_practical = -0.2 }
+	decay = { construction_practical = -0.2 }
+	industrial_efficiency = 0.05
+	global_money = -0.15
+} 
+
+resource_industrialist = {
+	global_resources = 0.15
+	global_supplies = -0.25
+	global_money = -0.25
+} 
+
+laissez_faires_capitalist = {
+	ruling_party_support = 0.025
+	peace_consumer_goods_demand = -0.1 
+	global_money = 0.25
+	global_resources = -0.05
+} 
+
+theoretical_scientist = {
+	global_leadership_modifier = 0.1
+	research_efficiency = 0.1
+	industrial_efficiency = -0.025
+	global_money = -0.15
+} 
+military_entrepreneur = {
+	land_build_speed = -0.1
+	industrial_efficiency = -0.025
+	air_build_speed = -0.1
+	global_money = -0.1
+} 
+
+battle_fleet_proponent = {
+	naval_base_efficiency = 0.05
+	naval_build_speed = -0.1
+	global_money = -0.1
+	decay = { capitalship_practical = -0.2 }
+	decay = { naval_engineering = -0.2 }
+} 
+
+submarine_proponent = {
+	decay = { submarine_engineering = -0.2 }
+	decay = { submarine_practical = -0.2 }
+	global_money = -0.1
+} 
+
+tank_proponent = {
+	tank_build_speed = -0.1
+	decay = { armour_practical = -0.2 }
+	decay = { automotive_theory = -0.2 }
+	global_money = -0.05
+} 
+
+infantry_proponent = {
+	global_manpower_modifier = 0.1
+	decay = { infantry_practical = -0.2 }
+	land_organisation = 0.1
+	global_ic = -0.025
+	global_money = -0.25
+	global_supplies = 0.25
+} 
+
+air_superiority_proponent = {
+	decay = { single_engine_aircraft_practical = -0.2 }
+	decay = { aeronautic_engineering = -0.2 }
+	#air_organisation = 0.1
+	global_money = -0.1
+	air_build_speed = -0.1
+} 
+
+air_to_ground_proponent = {
+	global_money = -0.1
+	air_build_speed = -0.1
+	decay = { twin_engine_aircraft_practical = -0.2 }
+	decay = { four_engine_aircraft_practical = -0.2 }
+	decay = { aeronautic_engineering = -0.2 }
+} 
+
+air_to_sea_proponent = {
+	global_money = -0.1
+	air_build_speed = -0.1
+	decay = { twin_engine_aircraft_practical = -0.2 }
+	decay = { aeronautic_engineering = -0.2 }
+} 
+
+strategic_air_proponent = {
+	global_money = -0.1
+	air_build_speed = -0.1
+	decay = { four_engine_aircraft_practical = -0.2 }
+	decay = { aeronautic_engineering = -0.2 }
+} 
+
+silent_lawyer = {
+	#global_leadership_modifier = 0.05
+	counter_espionage = 0.05
+	espionage_bonus = 0.05
+	global_revolt_risk = -2
+}
+
+# Chief: BlackICE's version of this type
+compassionate_gentleman = {
+	national_unity_effect = 0.03
+	global_money = 0.1
+	global_manpower_modifier = 0.05
+	ruling_party_support = 0.02
+	war_exhaustion = -5
+}
+
+crime_fighter = {
+	counter_espionage = 0.05
+	global_money = -0.1
+	ruling_party_support = 0.05
+	global_revolt_risk = -2
+}
+
+prince_of_terror = {
+	ruling_party_support = -0.2
+	partisan_efficiency = -20
+	dissent = 0.01
+	counter_espionage = 0.1	
+	global_revolt_risk = -10
+	
+}
+
+back_stabber = {
+	dissent = 0.01
+	counter_espionage = 0.05
+	national_unity_effect = 0.05
+	ruling_party_support = -0.05
+}
+
+man_of_the_people = {
+	dissent = -0.005
+	ruling_party_support = 0.05
+	national_unity_effect = -0.05
+}
+
+efficient_sociopath = {
+	counter_espionage = 0.1
+	partisan_efficiency = -10
+	dissent = 0.01
+	global_revolt_risk = -5
+	ruling_party_support = -0.05
+} 
+
+technical_specialist = {
+	global_leadership_modifier = 0.1
+	research_efficiency = 0.05
+	global_money = -0.2
+}
+
+research_specialist = {
+	research_efficiency = 0.05
+	espionage_bonus = 0.05
+	global_money = -0.1
+}
+
+political_specialist = {
+	offmap_political_intel = 0.2
+	ruling_party_support = 0.05
+	espionage_bonus = 0.05
+	global_money = -0.05
+	
+}
+
+dismal_enigma = {
+	offmap_land_intel = 0.1
+	offmap_naval_intel = 0.1
+	global_leadership_modifier = -0.025
+}
+
+industrial_specialist = {
+	offmap_industry_intel = 0.2
+	global_money = -0.05
+	espionage_bonus = 0.05
+}
+
+naval_intelligence_specialist = {
+	offmap_naval_intel = 0.2
+	espionage_bonus = 0.05
+	global_money = -0.05
+}
+
+school_of_manoeuvre = {
+	supply_consumption = 0.05
+	combat_movement_speed = 0.05
+	attack_reinforce_chance = 0.05
+	defend_reinforce_chance = 0.05
+	org_regain = 0.1
+}
+
+school_of_fire_support = {
+	supply_consumption = 0.05
+	attack_reinforce_chance = 0.1
+	defend_reinforce_chance = 0.1
+	soft_attack = 0.1
+	land_organisation = 0.05
+}
+
+school_of_mass_combat = {
+	land_build_speed = -0.1
+	#land_organisation = 0.15
+	#org_regain = -0.075
+	global_manpower_modifier = 0.25
+	unit_start_experience = -5
+
+}
+
+school_of_psychology = {
+	org_regain = 0.05
+	global_manpower_modifier = -0.25
+	unit_start_experience = 10
+}
+
+school_of_defence = {
+	defend_reinforce_chance = 0.35
+	land_organisation = 0.15
+	org_regain = -0.2
+	decay = { artillery_practical = -0.2 }
+	decay = { artillery_theory = -0.2 }
+}
+
+logistics_specialist = {
+	supply_throughput = 0.15
+	org_regain = 0.05
+	supply_consumption = -0.1
+}
+
+school_of_fire_supportGB = {
+	supply_consumption = 0.05
+	attack_reinforce_chance = 0.1
+	defend_reinforce_chance = 0.1
+	soft_attack = 0.1
+	decay = { grand_battleplan_theory = -0.2 }
+	land_organisation = 0.05
+}
+
+school_of_mass_combatGB = {
+	land_build_speed = -0.1
+	#land_organisation = 0.15
+	#org_regain = -0.075
+	global_manpower_modifier = 0.25
+	decay = { grand_battleplan_theory = -0.2 }
+	unit_start_experience = -5
+
+}
+
+school_of_psychologyGB = {
+	org_regain = 0.05
+	global_manpower_modifier = -0.25
+	decay = { grand_battleplan_theory = -0.2 }
+	unit_start_experience = 10
+}
+
+school_of_defenceGB = {
+	defend_reinforce_chance = 0.35
+	land_organisation = 0.15
+	org_regain = -0.2
+	decay = { grand_battleplan_theory = -0.2 }
+	decay = { artillery_practical = -0.2 }
+	decay = { artillery_theory = -0.2 }
+}
+
+logistics_specialistGB = {
+	supply_throughput = 0.15
+	org_regain = 0.05
+	decay = { grand_battleplan_theory = -0.2 }
+	supply_consumption = -0.1
+}
+school_of_manoeuvreBK = {
+	supply_consumption = 0.05
+	combat_movement_speed = 0.05
+	attack_reinforce_chance = 0.05
+	defend_reinforce_chance = 0.05
+	decay = { spearhead_theory = -0.2 }
+	org_regain = 0.1
+}
+
+school_of_fire_supportBK = {
+	supply_consumption = 0.05
+	attack_reinforce_chance = 0.1
+	defend_reinforce_chance = 0.1
+	soft_attack = 0.1
+	decay = { spearhead_theory = -0.2 }
+	land_organisation = 0.05
+}
+
+school_of_mass_combatBK = {
+	land_build_speed = -0.1
+	#land_organisation = 0.15
+	#org_regain = -0.075
+	global_manpower_modifier = 0.25
+	decay = { spearhead_theory = -0.2 }
+	unit_start_experience = -5
+
+}
+
+school_of_psychologyBK = {
+	org_regain = 0.05
+	global_manpower_modifier = -0.25
+	decay = { spearhead_theory = -0.2 }
+	unit_start_experience = 10
+}
+
+school_of_defenceBK = {
+	defend_reinforce_chance = 0.35
+	land_organisation = 0.15
+	org_regain = -0.2
+	decay = { spearhead_theory = -0.2 }
+	decay = { artillery_practical = -0.2 }
+	decay = { artillery_theory = -0.2 }
+}
+
+logistics_specialistBK = {
+	supply_throughput = 0.15
+	org_regain = 0.05
+	decay = { spearhead_theory = -0.2 }
+	supply_consumption = -0.1
+}
+school_of_manoeuvreDB = {
+	supply_consumption = 0.05
+	combat_movement_speed = 0.05
+	attack_reinforce_chance = 0.05
+	defend_reinforce_chance = 0.05
+	decay = { human_wave_theory = -0.2 }
+	org_regain = 0.1
+}
+
+school_of_fire_supportDB = {
+	supply_consumption = 0.05
+	attack_reinforce_chance = 0.1
+	defend_reinforce_chance = 0.1
+	soft_attack = 0.1
+	decay = { human_wave_theory = -0.2 }
+	land_organisation = 0.05
+}
+
+school_of_mass_combatDB = {
+	land_build_speed = -0.1
+	#land_organisation = 0.15
+	#org_regain = -0.075
+	global_manpower_modifier = 0.25
+	decay = { human_wave_theory = -0.2 }
+	unit_start_experience = -5
+
+}
+
+school_of_psychologyDB = {
+	org_regain = 0.05
+	global_manpower_modifier = -0.25
+	decay = { human_wave_theory = -0.2 }
+	unit_start_experience = 10
+}
+
+school_of_defenceDB = {
+	defend_reinforce_chance = 0.35
+	land_organisation = 0.15
+	org_regain = -0.2
+	decay = { human_wave_theory = -0.2 }
+	decay = { artillery_practical = -0.2 }
+	decay = { artillery_theory = -0.2 }
+}
+
+logistics_specialistDB = {
+	supply_throughput = 0.15
+	org_regain = 0.05
+	decay = { human_wave_theory = -0.2 }
+	supply_consumption = -0.1
+}
+school_of_manoeuvreSF = {
+	supply_consumption = 0.05
+	combat_movement_speed = 0.05
+	attack_reinforce_chance = 0.05
+	defend_reinforce_chance = 0.05
+	decay = { superior_firepower_theory = -0.2 }
+	org_regain = 0.1
+}
+
+school_of_fire_supportSF = {
+	supply_consumption = 0.05
+	attack_reinforce_chance = 0.1
+	defend_reinforce_chance = 0.1
+	soft_attack = 0.1
+	decay = { superior_firepower_theory = -0.2 }
+	land_organisation = 0.05
+}
+
+school_of_mass_combatSF = {
+	land_build_speed = -0.1
+	#land_organisation = 0.15
+	#org_regain = -0.075
+	global_manpower_modifier = 0.25
+	decay = { superior_firepower_theory = -0.2 }
+	unit_start_experience = -5
+
+}
+
+school_of_psychologySF = {
+	org_regain = 0.05
+	global_manpower_modifier = -0.25
+	decay = { superior_firepower_theory = -0.2 }
+	unit_start_experience = 10
+}
+
+school_of_defenceSF = {
+	defend_reinforce_chance = 0.35
+	land_organisation = 0.15
+	org_regain = -0.2
+	decay = { artillery_practical = -0.2 }
+	decay = { artillery_theory = -0.2 }
+	decay = { superior_firepower_theory = -0.2 }
+}
+
+logistics_specialistSF = {
+	supply_throughput = 0.15
+	org_regain = 0.05
+	supply_consumption = -0.1
+	decay = { superior_firepower_theory = -0.2 }
+}
+elastic_defence_doctrine = {
+	supply_consumption = 0.05
+	combat_movement_speed = 0.05
+	defend_reinforce_chance = 0.15
+	org_regain = 0.075
+	decay = { mobile_practical = -0.2 }
+	decay = { mobile_theory = -0.2 }
+}
+
+static_defence_doctrine = {
+	defend_reinforce_chance = 0.15
+	land_organisation = 0.1
+	combat_movement_speed = -0.05
+	org_regain = -0.05
+	decay = { construction_practical = -0.2 }
+}
+
+decisive_battle_doctrine = {
+	supply_consumption = 0.05
+	territorial_pride = 0.10
+	land_organisation = 0.1
+}
+
+armoured_spearhead_doctrine = {
+	supply_consumption = 0.05
+	org_regain = 0.1
+	decay = { armour_practical = -0.2 }
+	combat_movement_speed = 0.05
+	attack_reinforce_chance = 0.1
+}
+
+guns_and_butter_doctrine = {
+	supply_consumption = -0.25
+	#global_supplies = -0.25
+	global_money = -0.25
+}
+
+open_seas_doctrine = {
+	decay = { destroyer_practical = -0.2 }
+	decay = { cruiser_practical = -0.2 }
+	naval_organisation = 0.1
+	decay = { fleet_in_being_doctrine = -0.2 }
+}
+
+decisive_naval_battle_doctrine = {
+	decay = { capitalship_practical = -0.2 }
+	decay = { naval_engineering = -0.2 }
+	naval_organisation = 0.1
+	decay = { fleet_in_being_doctrine = -0.2 }
+}
+
+power_projection_doctrine = {
+	carrier_protection = 0.1
+	decay = { carrier_practical = -0.2 }
+	decay = { naval_engineering = -0.2 }
+	naval_strike = 0.1
+	decay = { base_strike_doctrine = -0.2 }
+}
+
+indirect_approach_doctrine = {
+	convoy_raid = 0.1
+	naval_organisation = 0.1
+	decay = { sealane_interdiction_doctrine = -0.2 }
+}
+
+base_control_doctrine = {
+	naval_base_efficiency = 0.1
+	naval_organisation = 0.1
+	decay = { fleet_in_being_doctrine = -0.2 }
+}
+
+air_superiority_doctrine = {
+	air_organisation = 0.1
+	air_intercept = 0.1
+	air_superiority = 0.1
+	decay = {fighter_focus = -0.2 }
+}
+
+naval_aviation_doctrine = {
+	naval_strike = 0.1
+	port_strike = 0.1
+	carrier_protection = 0.05
+	naval_organisation = 0.05
+	air_organisation = 0.05
+	decay = {nav_focus = -0.2 }
+}
+
+army_aviation_doctrine = {
+	ground_attack = 0.1
+	air_organisation = 0.1
+	interdiction = 0.1
+	decay = {cas_focus = -0.2 }
+	decay = {tac_focus = -0.2 }
+}
+
+carpet_bombing_doctrine = {
+	strategic_bomb = 0.1
+	air_organisation = 0.1
+	decay = {strategic_air_focus = -0.2 }
+}
+
+vertical_envelopment_doctrine = {
+	interdiction = 0.1 
+	air_organisation = 0.1
+	paradrop_mission = 0.1
+	decay = {tac_focus = -0.2 }
+}
+
+undistinguished_suit = {
+	ruling_party_support = 0.05
+}
+
+corrupt_kleptocrat = {
+	global_supplies = -0.1
+	global_money = -0.5
+	ruling_party_support = -0.05
+}
+
+crooked_kleptocrat = {
+	global_ic = -0.03
+	global_money = -0.25
+	ruling_party_support = -0.05
+}
+
+power_hungry_demagogue = {
+	national_unity_effect = -0.1
+	threat_impact = 0.15
+	ruling_party_support = 0.1
+}
+
+barking_buffoon = {
+	national_unity_effect = 0.05
+	peace_offmap_intel = 0.05
+	ruling_party_support = -0.1
+}
+
+stern_imperialist = {
+	global_ic = 0.025
+	global_leadership_modifier = 0.05
+	ruling_party_support = -0.025
+}
+
+ruthless_powermonger = {
+	land_organisation = -0.05
+	national_unity_effect = 0.25
+	ruling_party_support = -0.05
+}
+
+autocratic_charmer = {
+	global_ic = -0.025
+	suseptibility = 0.05
+	ruling_party_support = 0.1
+	global_money = -0.1
+}
+
+resigned_generalissimo = {
+	global_supplies = 0.15
+	global_money = -0.1
+}
+
+benevolent_gentleman = {
+	ruling_party_support = 0.05
+	suseptibility = -0.05
+} 
+
+weary_stiff_neck = {
+	suseptibility = 0.1
+} 
+
+insignificant_layman = {
+	drift_speed = 0.05
+} 
+
+die_hard_reformer = {
+	industrial_efficiency = 0.025
+} 
+pig_headed_isolationist = {
+	suseptibility = -0.5
+	threat_resistance = 0.1
+}
+
+popular_figurehead = {
+	ruling_party_support = 0.25
+	global_money = -0.05
+}
+
+silent_workhorse = {
+	global_ic = 0.025
+	industrial_efficiency = 0.025
+} 
+naive_optimist = {
+	threat_resistance = 0.25
+} 
+flamboyant_tough_guy = {
+	drift_speed = 0.05
+	national_unity_effect = -0.1
+	ruling_party_support = 0.1
+} 
+
+happy_amateur = {
+	global_money = -0.2
+	peace_consumer_goods_demand = -0.05
+} 
+backroom_backstabber = {
+	global_ic = -0.05
+	ruling_party_support = 0.1
+} 
+
+smiling_oilman = {
+	global_money = 0.1
+	ruling_party_support = -0.025
+} 
+
+old_general = {
+	land_organisation = 0.1
+	
+} 
+
+old_admiral = {
+	naval_organisation = 0.1
+} 
+
+old_air_marshal = {
+	air_organisation = 0.1		
+} 
+
+political_protege = {
+	ruling_party_support = 0.05
+	peace_consumer_goods_demand = -0.025 	
+} 
+ambitious_union_boss = {
+	war_consumer_goods_demand = 0.025
+	dissent = -0.01	
+	global_supplies = 0.1
+} 
+corporate_suit = {
+	global_money = 0.5
+	ruling_party_support = -0.025
+} 
+marshal_of_romania = { 
+    land_organisation = 0.1
+    suseptibility_axis = 1.4
+}
+
+father_his_country = {
+	dissent = -0.05
+	suseptibility_comintern = 0.10
+}
+master_of_smears = {
+	dissent = -0.05
+	global_money = 0.5
+}
+mad_proponent = {
+	dissent = -0.05
+	threat_impact = 0.1
+}
+
+# Written like the BK, DB and SF ones: used by ministers but missing in the file
+school_of_manoeuvreGB = {
+	supply_consumption = 0.05
+	combat_movement_speed = 0.05
+	attack_reinforce_chance = 0.05
+	defend_reinforce_chance = 0.05
+	decay = { grand_battleplan_theory = -0.2 }
+	org_regain = 0.1
+}
+
+# BlackICE's own extra types
+VIC_no_faction_leader = {
+	threat_impact = -2
+	threat_resistance = 2
+	suseptibility_comintern = -10
+	suseptibility_allies = -10
+	suseptibility_axis = -10
+}
+single_engine_aircraft_proponent = {				# small planes fact	air_to_ground_proponent
+	air_organisation = 0.1
+	decay = { single_engine_aircraft_practical = -0.05 }
+}
+twin_engine_aircraft_proponent = {					# sea attack plane techs 		air_to_sea_proponent
+	air_organisation = 0.1
+	decay = { twin_engine_aircraft_practical = -0.075 }
+}
+medium_tank_specialist = {				# tank techs bt
+	decay = { armour_practical = -0.075 }
+	global_metal = -0.015
+	global_money = -0.05
+}
+heavy_tank_specialist = {				# tank techs bt
+	decay = { armour_practical = -0.075 }
+	global_metal = -0.03
+	global_money = -0.1
+}
+artillery_specialist = {				# art techs bt and naval guns
+	decay = { artillery_practical = -0.05 }
+	global_metal = -0.01
+	global_money = -0.05
+}
+infantry_specialist = {				# NOT INCLUDED
+	decay = { infantry_practical = -0.05 }
+	global_money = -0.05
+}
+rocket_specialist = {				# rockets techs bt
+	decay = { rocket_practical = -0.05 }
+	global_rare_materials = -0.05
+	global_money = -0.15
+}
+destroyer_specialist = {				# DDs techs bt
+	decay = { destroyer_practical = -0.05 }
+	global_money = -0.05
+}
+cruiser_specialist = {				# CL/CA techs bt
+	decay = { cruiser_practical = -0.1}
+	global_money = -0.05
+}
+capitalship_specialist = {				# BB/BS techs bt
+	decay = { capitalship_practical = -0.15 }
+	global_money = -0.05
+}
+carrier_specialist = {				# CV techs bt
+	decay = { carrier_practical= -0.15 }
+	global_money = -0.05
+}
+submarine_specialist = {				# SS techs bt
+	decay = { submarine_practical = -0.1 }
+	global_money = -0.01
+}
+electronics_specialist = {				# electronics, radars, radios, fire control techs bt
+	decay = { electronic_engineering_practical = -0.05 }
+	global_money = -0.1
+}
+decryption_specialist = {				# decryption
+	decay = { electronic_engineering_practical = -0.05 }
+	global_money = -0.1
+}
+smallplane_specialist = {				# small planes techs bt
+	decay = { single_engine_aircraft_practical = -0.05 }
+	global_money = -0.05
+}
+mediumplane_specialist = {				# medium planes techs bt
+	decay = { twin_engine_aircraft_practical = -0.1 }
+	global_money = -0.05
+}
+largeplane_specialist = {				# large planes techs bt
+	decay = { four_engine_aircraft_practical = -0.15 }
+	global_money = -0.05
+}
+jet_specialist = {				# jet planes techs bt
+	decay = { jetengine_practical = -0.05 }
+	global_money = -0.1
+}
+nuclear_specialist = {				# nuke techs bt
+	decay = { nuclear_bomb = -0.05 }
+	global_rare_materials = -0.1
+	global_money = -0.3
+}
+ideological_fanatic = {
+	ruling_party_support = 0.025
+	global_revolt_risk = -1
+	peace_consumer_goods_demand = 0.05
+	counter_espionage = 0.125
+	espionage_bonus = 0.1
+}
+ruthless_monster = {
+	counter_espionage = 0.15
+	espionage_bonus = -0.15
+	global_manpower_modifier = -0.1
+	global_money = -0.1
+}
+Yuzuru_Hiraga = {	#Naval Engineering Genius
+	decay = { destroyer_practical = -0.05 }		# 13.02.1943 - Death
+	decay = { cruiser_practical = -0.1}
+	decay = { capitalship_practical = -0.15 }
+}
+Willy_Messerschmitt = {	#Air Engineering Genius
+	decay = { single_engine_aircraft_practical = -0.05 }
+	decay = { twin_engine_aircraft_practical = -0.1 }
+	decay = { jetengine_practical = -0.05 }
+}

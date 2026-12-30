@@ -1,0 +1,56 @@
+division= {
+	name = "132nd Ariete Armored Division"
+	location = 5445
+	leader=6036 #Carboni
+	regiment = { type = division_hq_veteran historical_model = 0 }
+	regiment = { type = elite_light_infantry_brigade name = "8th Bersaglieri (mot) Rgt." historical_model = 2 experience = 30 }
+	regiment = { type = armor_bat name = "132nd Armored Rgt." historical_model = 2 experience = 30 }
+	regiment = { type = artillery_brigade name = "132nd Motorized Artillery Rgt." historical_model = 1 experience = 30 }
+	regiment = { type = anti_tank_brigade historical_model = 2 experience = 30 }
+	regiment = { type = truck_transport name = "" historical_model = 6 }
+}
+division= {
+	name = "102nd Trento (mot) Division"
+	location = 5445
+	leader=6098 #Marinetti
+	regiment = { type = division_hq_veteran historical_model = 0 }
+	regiment = { type = motorized_brigade name = "61st Sicilia Infantry Rgt." historical_model = 2 experience = 30 }
+	regiment = { type = motorized_brigade name = "62nd Sicilia Infantry Rgt." historical_model = 2 experience = 30 }
+	regiment = { type = anti_tank_brigade historical_model = 2 experience = 30 }
+	regiment = { type = elite_light_infantry_battalion name = "7th Bersaglieri(mot) Rgt." historical_model = 2 experience = 30 }
+	regiment = { type = motorized_medium_artillery_brigade name = "46th Trento (motorized) Artillery Rgt." historical_model = 1 experience = 30 }
+	regiment = { type = truck_transport name = "" historical_model = 6 }
+}
+division= {
+	name = "17th Pavia Division"
+	location = 5445
+	leader=6136 #Terziani
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = semi_motorized_brigade name = "27th Pavia Infantry Rgt." historical_model = 2 }
+	regiment = { type = semi_motorized_brigade name = "28th Pavia Infantry Rgt." historical_model = 2 }
+	regiment = { type = motorized_medium_artillery_brigade name = "26th Rubicone Artillery Rgt." historical_model = 3 }
+	regiment = { type = anti_tank_brigade historical_model = 0 }
+	regiment = { type = ITA_light_transport name = "" historical_model = 7 }
+}
+division= {
+	name = "27th Brescia Division"
+	location = 5445
+	leader=6047 #Clerici
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = semi_motorized_brigade name = "19th Bresica Infantry Rgt." historical_model = 2 }
+	regiment = { type = semi_motorized_brigade name = "20th Bresica Infantry Rgt." historical_model = 2 }
+	regiment = { type = motorized_medium_artillery_brigade name = "55th Artillery Rgt." historical_model = 3 }
+	regiment = { type = anti_tank_brigade historical_model = 0 }
+	regiment = { type = ITA_light_transport name = "" historical_model = 7 }
+}
+division= {
+	name = "55th Savona Division"
+	location = 5445
+	leader=6068 #Filiberto Duca di Pistoia
+	regiment = { type = division_hq_standard historical_model = 0 }
+	regiment = { type = semi_motorized_brigade name = "15th Savona Infantry Rgt." historical_model = 2 }
+	regiment = { type = semi_motorized_brigade name = "16th Savona Infantry Rgt." historical_model = 2 }
+	regiment = { type = motorized_medium_artillery_brigade name = "1/2/3/12th Sila Artillery Regimen" historical_model = 3 }
+	regiment = { type = anti_tank_brigade historical_model = 0 }
+	regiment = { type = ITA_light_transport name = "" historical_model = 7 }
+}

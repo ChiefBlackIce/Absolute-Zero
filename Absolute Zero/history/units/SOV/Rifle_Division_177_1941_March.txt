@@ -1,0 +1,14 @@
+division= {
+	name = "177-ya Strelk. Div."
+	location = 782 #Leningrad
+	leader = 11308 #Mashoshin, Andrei F.
+	regiment = { type = division_hq_standard name = "Shtab-K. 177-y Strelk. Div." historical_model = 0 experience = 10 }
+	regiment = { type = infantry_brigade name = "483-y Strelkovyy Polk" historical_model = 5 }
+	regiment = { type = infantry_brigade name = "486-y Strelkovyy Polk" historical_model = 5 }
+	regiment = { type = infantry_brigade name = "502-y Strelkovyy Polk" historical_model = 5 }
+	regiment = { type = artillery_brigade name = "706-y Artileriyskiy Polk" historical_model = 4 experience = 10 }
+	regiment = { type = anti_tank_brigade name = "6-y Protivotankoviy B-n" historical_model = 2 experience = 10 }
+	regiment = { type = engineer_brigade name = "333-y Sap'ornyy B-n" historical_model = 2 experience = 10 }
+	regiment = { type = Recon_cavalry_brigade name = "254-ya Razvedovatelnaya Rota" historical_model = 3 experience = 10 }
+	regiment = { type = horse_transport name = "243-ya Transportnaya Rota" historical_model = 5 experience = 10 }
+}

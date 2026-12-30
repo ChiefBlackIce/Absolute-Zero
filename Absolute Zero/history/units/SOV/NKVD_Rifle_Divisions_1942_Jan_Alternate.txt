@@ -1,0 +1,46 @@
+division = {
+	name = "5-ya Strelkovaya Diviziya V.V. NKVD"
+	location = 2068 #Saratov
+	leader = 13149 #Leontev, Piotr A.
+	regiment = { type = division_hq_NKVD name = "Shtab-K. 5-y SD V.V. NKVD" historical_model = 0 experience = 10 }
+	regiment = { type = NKVD_brigade name = "137-y Strelkovyy Polk NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "138-y Strelkovyy Polk NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "260-y Strelkovyy Polk NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "261-y Strelkovyy Polk NKVD" historical_model = 4 experience = 10}
+	regiment = { type = SOV_horse_transport name = "Transportnaya Rota 5-y SD V.V. NKVD" historical_model = 5 experience = 10}
+}
+division = {
+	name = "6-ya Strelkovaya Diviziya V.V. NKVD"
+	location = 2068 #Saratov
+	leader = 13270 #Ovchinnikov, Anatolii I.
+	regiment = { type = division_hq_NKVD name = "Shtab-K. 6-y SD V.V. NKVD" historical_model = 0 experience = 10 }
+	regiment = { type = NKVD_brigade name = "Strelkovyye Polki 6-y SD V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "Strelkovyye Polki 6-y SD V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = SOV_horse_transport name = "Transportnaya Rota 6-y SD V.V. NKVD" historical_model = 5 experience = 10}
+}
+division = {
+	name = "§Y10-ya Stalingradskaya SD V.V. NKVD§W"
+	location = 2068 #Saratov
+	leader = 13395 #Saraev, Aleksandr A.
+	regiment = { type = division_hq_NKVD name = "Shtab-K. 10-y SD V.V. NKVD" historical_model = 0 experience = 10 }
+	regiment = { type = NKVD_brigade name = "269-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "270-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "271-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "272-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "273-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = artillery_brigade name = "Artilleriyskiy D-n 10-y SD V.V. NKVD" historical_model = 3 experience = 10}
+	regiment = { type = anti_tank_brigade name = "Istr. Protivotankovyy D-n 10-y SD V.V. NKVD" historical_model = 3 experience = 10}
+	regiment = { type = SOV_horse_transport name = "Transportnaya Rota 1-y SD V.V. NKVD" historical_model = 5 experience = 10}
+}
+division = {
+	name = "11-ya Strelkovaya Diviziya V.V. NKVD"
+	location = 2068 #Saratov
+	leader = 13670 #Khazov, Ivan F.
+	regiment = { type = division_hq_NKVD name = "Shtab-K. 11-y SD V.V. NKVD" historical_model = 0 experience = 10 }
+	regiment = { type = NKVD_brigade name = "275-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "276-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "277-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "278-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = NKVD_brigade name = "279-y Strelkovyy Polk V.V. NKVD" historical_model = 4 experience = 10}
+	regiment = { type = SOV_horse_transport name = "Transportnaya Rota 11-y SD V.V. NKVD" historical_model = 5 experience = 10}
+}

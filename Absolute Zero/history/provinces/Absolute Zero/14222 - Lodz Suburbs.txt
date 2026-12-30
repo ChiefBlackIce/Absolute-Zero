@@ -1,0 +1,7 @@
+owner = POL
+controller = POL
+add_core = POL
+terrain = urban
+energy = 3.00
+coal_mining = 1
+infra = 8

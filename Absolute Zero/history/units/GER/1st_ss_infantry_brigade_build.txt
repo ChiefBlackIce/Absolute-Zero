@@ -1,0 +1,13 @@
+military_construction = {
+	country = GER
+	name = "1. SS-Infanterie-Bde."
+	is_reserve = yes
+	ss_infantry_brigade = { name = "8. SS-Infanterie-Rgt." historical_model = 0 }
+	ss_infantry_brigade = { name = "10. SS-Infanterie-Rgt." historical_model = 0 }
+	ss_mixed_support_brigade = { name = "1. SS-Unterstutz.-gruppe" historical_model = 0 }
+	ss_police_brigade = { name = "III.Sondercommando" historical_model = 0 }
+	GER_light_transport = { name = "Gefechtstross-Bat 1. SS-Infanterie-Bde.'" historical_model = 8 }
+	cost = 13.2
+	duration = 120
+	progress = 66
+}

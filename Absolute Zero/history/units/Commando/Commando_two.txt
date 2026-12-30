@@ -1,0 +1,8 @@
+military_construction = {
+	name = "2. Commando"
+	is_reserve = no
+	commando_brigade = { name = "2. Commando Bn." historical_model = 2 experience = 80 }
+	cost = 14
+	progress = 0
+	duration = 375
+}

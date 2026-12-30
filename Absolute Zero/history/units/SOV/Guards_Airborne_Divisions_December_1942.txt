@@ -1,0 +1,139 @@
+division = {
+	name = "1-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	leader = 10816 #Kazankin, Aleksandr F.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 1-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "3-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "6-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "13-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "4-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "2-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "7-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "5-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "10-y Otd. Avtomobilnyy Rota" historical_model = 6 }
+}
+division = {
+	name = "2-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	leader = 11198 #Liapin, Piotr I.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 2-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "4-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "5-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "7-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "3-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "14-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "8-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "6-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "11-y Otd. Avtomobilnyy Rota" historical_model = 6 }
+}
+division = {
+	name = "3-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	leader = 10935 #Konev, Ivan N.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 3-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "2-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "8-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "10-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "2-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "4-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "9-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "7-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "13-y Otd. Avtomobilnyy Rota" historical_model = 6 }
+}
+division = {
+	name = "4-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	leader = 9831 #Aleksandrov, Piotr A.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 4-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "9-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "12-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "15-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "1-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "6-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "5-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "3-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "8-y Otd. Avtomobilnyy Rota" historical_model = 6 }
+}
+division = {
+	name = "5-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	leader = 12289 #Travnikov, Nikolai G.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 5-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "1-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "11-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "16-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "6-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "13-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "3-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "2-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "7-y Otd. Avtomobilnyy Rota" historical_model = 6 }
+}
+division = {
+	name = "6-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	leader = 10876 #Kirzimov, Aleksandr I.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 6-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "14-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "17-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "20-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "8-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "5-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "2-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "1-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "5-y Otd. Avtomobilnyy Rota" historical_model = 6 }
+}
+division = {
+	name = "7-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	leader = 14599 #Parafilo, Terentii M.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 7-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "18-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "21-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "29-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "10-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "8-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "11-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "9-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "2-y Otd. Avtomobilnyy Rota" historical_model = 6 }
+}
+division = {
+	name = "8-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	leader = 10769 #Kapitokhin, Aleksandr G.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 8-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "22-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "25-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "27-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "9-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "7-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "6-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "4-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "Otd. Avtomobilnyy Rota" historical_model = 6 }
+}
+division = {
+	name = "9-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 9-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "23-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "26-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "28-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "7-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "10-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "10-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "8-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "4-y Otd. Avtomobilnyy Rota" historical_model = 6 }
+}
+division = {
+	name = "10-ya Gv. Vozdushno-Desantnaya Div."
+	location = 1330 #Kazan
+	leader = 10737 #Ivanov, Vasilii P.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 10-y Gv. V.-Desantnyy Div." historical_model = 0 }
+	regiment = { type = guard_paratrooper_brigade name = "19-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "24-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = guard_paratrooper_brigade name = "30-y Gv. V.-Desantnyy Polk" historical_model = 5 experience = 50}
+	regiment = { type = airborne_artillery_brigade name = "5-y Gv. V.-D. Artilleriyskiy Polk" historical_model = 3 experience = 50}
+	regiment = { type = anti_tank_brigade name = "9-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 50}
+	regiment = { type = engineer_brigade name = "1-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 50}
+	regiment = { type = motorcycle_recon_brigade name = "11-y Gv. Otd. Razvedovatelniy Rota" historical_model = 5 experience = 50 }
+	regiment = { type = light_transport name = "12-y Otd. Avtomobilnyy Rota" historical_model = 6 }
+}

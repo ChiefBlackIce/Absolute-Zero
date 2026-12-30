@@ -1,0 +1,17 @@
+military_construction = {
+	country = USA
+	name = "97th Infantry Division 'Trident'"
+	is_reserve = yes
+	usa_ninetyseventh_id = { name = "97th Infantry Division HQ" historical_model = 0 }
+	motorized_brigade = { name = "303 Infantry Rgt." historical_model = 3 }
+	motorized_brigade = { name = "386 Infantry Rgt." historical_model = 3 }
+	motorized_brigade = { name = "387 Infantry Rgt." historical_model = 3 }
+	motorcycle_recon_brigade = { name = "97th Recon Troop" historical_model = 3 }
+	anti_tank_brigade = { name = "97th Anti Tank Bn." historical_model = 2 }
+	artillery_brigade = { name = "303/365/389/922 Field Artillery Bns." historical_model = 3 }
+	motorized_engineer_brigade = { name = "322nd Engineer Combat Bn." historical_model = 1 }
+	USA_truck_transport = { name = "97th Quartermaster Company" historical_model = 7 }
+	cost = 25.8
+	duration = 125
+	progress = 43.75
+}

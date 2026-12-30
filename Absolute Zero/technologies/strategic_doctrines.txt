@@ -1,0 +1,85 @@
+# BlackICE's doctrine pages are replaced by the BD_ files. These two only unlock combat tactics.
+
+banzai = {
+	allow = {
+		has_country_flag = impossible
+	}
+	tactic_reckless_assault = 8
+	tactic_shock = 4
+	infantry_brigade = {
+		combat_width = -1.667
+	}
+	ss_infantry_brigade = {
+		combat_width = -1.945
+	}
+	colonial_infantry_brigade = {
+		combat_width = -1.667
+	}
+	luftwaffe_brigade = {
+		combat_width = -3
+	}
+	light_infantry_brigade = {
+		combat_width = -2.5
+	}
+	colonial_light_infantry_brigade = {
+		combat_width = -1.667
+	}
+	elite_light_infantry_brigade = {
+		combat_width = -1.667
+	}
+	guard_infantry_brigade = {
+		combat_width = -1.667
+	}
+	Communist_militia_brigade = {
+		combat_width = -1.667
+	}
+	militia_brigade = {
+		combat_width = -3.75
+	}
+	colonial_militia_brigade = {
+		combat_width = -3.75
+	}
+	fascist_militia_brigade = {
+		combat_width = -5
+	}
+	ger_sa_militia_brigade = {
+		combat_width = -5
+	}
+	ger_sa_militia_detachment = {
+		combat_width = -5
+	}
+	conscript_brigade = {
+		combat_width = -1.667
+	}
+	change = no
+	research_bonus_from = {
+		human_wave_theory = 0.15
+	}
+	on_completion = human_wave_theory
+	difficulty = 6
+	# common for all techs.
+	start_year = 1937
+	first_offset = 1942 # 2nd model is from 1936
+	additional_offset = 1 # one new every 2 years
+	max_level = 5
+	stealable=no
+}
+
+sniper_tactics = {
+	allow = {
+		has_country_flag = impossible
+	}
+	tactic_delay = 2
+	tactic_asymmetric = 1
+	change = no
+	research_bonus_from = {
+		grand_battleplan_theory = 0.1
+	}
+	on_completion = grand_battleplan_theory
+	difficulty = 8
+	# common for all techs.
+	start_year = 1939
+	first_offset = 1941	# 2nd model is from 1941
+	additional_offset = 2
+	max_level = 3
+}

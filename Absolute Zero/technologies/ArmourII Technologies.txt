@@ -1,0 +1,5563 @@
+tank_optics = {	# Advanced Tank Optics
+	allow = {
+		range_finding = 3
+		raremetal_refinning_techniques = 2
+		electronic_computing_machine = 1
+		mechnical_computing_machine = 2
+	}
+	captured_armor_brigade = {
+		defensiveness = 1.125
+		toughness = 0.75
+		soft_attack = 0.375
+		hard_attack = 0.75
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	light_armor_brigade = {
+		defensiveness = 1.125
+		toughness = 0.75
+		soft_attack = 0.375
+		hard_attack = 0.75
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	light_armor_bat = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	light_armor_recon = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	amph_armour_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	armor_brigade = {
+		defensiveness = 1.125
+		toughness = 0.75
+		soft_attack = 0.375
+		hard_attack = 0.75
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	armor_bat = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_armor_bat = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	guard_armor_bat = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_light_armor_brigade = {
+		defensiveness = 1.125
+		toughness = 0.75
+		soft_attack = 0.375
+		hard_attack = 0.75
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_light_armor_bat = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_light_armor_recon = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	heavy_armor_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_heavy_armor_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	guard_heavy_armor_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	super_heavy_armor_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	infantry_tank_brigade = {
+		defensiveness = 0.6
+		toughness = 0.4
+		soft_attack = 0.2
+		hard_attack = 0.4
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	guard_armor_brigade = {
+		defensiveness = 1.125
+		toughness = 0.75
+		soft_attack = 0.375
+		hard_attack = 0.75
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_armor_brigade = {
+		defensiveness = 1.125
+		toughness = 0.75
+		soft_attack = 0.375
+		hard_attack = 0.75
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	assault_gun_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_assault_gun_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	heavy_assault_gun_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_heavy_assault_gun_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	tank_destroyer_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	medium_tank_destroyer_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	heavy_tank_destroyer_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_light_tank_destroyer_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	ss_tank_destroyer_brigade = {
+		defensiveness = 1.5
+		toughness = 1
+		soft_attack = 0.5
+		hard_attack = 1
+		#build_cost_ic = 0.2
+		ap_attack = 0
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.15
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 12
+	# common for all techs.
+	start_year = 1941
+	first_offset = 1942
+	additional_offset = 2	# one new every 2 years
+	max_level = 6
+	folder = armourII_folder
+}
+turrent_size = {	# Three Man Turret
+	allow = {
+		armor_brigade_design = 1
+		or = {
+			faction = axis
+			faction = allies
+			and = {
+				faction = comintern
+				year = 1943
+				T_34_tech = 1
+			}
+		}
+	}
+	armor_brigade = {
+		toughness = 1.5
+		defensiveness = 1.5
+		soft_attack = 0.75
+		hard_attack = 0.75
+	}
+	ss_armor_brigade = {
+		toughness = 1.5
+		defensiveness = 1.5
+		soft_attack = 0.75
+		hard_attack = 0.75
+	}
+	armor_bat = {
+		toughness = 2
+		defensiveness = 2
+		soft_attack = 1
+		hard_attack = 1
+	}
+	ss_armor_bat = {
+		toughness = 2
+		defensiveness = 2
+		soft_attack = 1
+		hard_attack = 1
+	}
+	guard_armor_bat = {
+		toughness = 2
+		defensiveness = 2
+		soft_attack = 1
+		hard_attack = 1
+	}
+	heavy_armor_brigade = {
+		toughness = 2
+		defensiveness = 2
+		soft_attack = 1
+		hard_attack = 1
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 2
+		defensiveness = 2
+		soft_attack = 1
+		hard_attack = 1
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 2
+		defensiveness = 2
+		soft_attack = 1
+		hard_attack = 1
+	}
+	super_heavy_armor_brigade = {
+		toughness = 2
+		defensiveness = 2
+		soft_attack = 1
+		hard_attack = 1
+	}
+	infantry_tank_brigade = {
+		toughness = 0.8
+		defensiveness = 0.8
+		soft_attack = 0.4
+		hard_attack = 0.4
+	}
+	guard_armor_brigade = {
+		toughness = 1.5
+		defensiveness = 1.5
+		soft_attack = 0.75
+		hard_attack = 0.75
+	}
+	medium_tank_destroyer_brigade = {
+		toughness = 2
+		defensiveness = 2
+		soft_attack = 1
+		hard_attack = 1
+	}
+	ss_tank_destroyer_brigade = {
+		toughness = 2
+		defensiveness = 2
+		soft_attack = 1
+		hard_attack = 1
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.2
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 6
+	# common for all techs.
+	start_year = 1937
+	folder = armourII_folder
+}
+
+wet_ammo_stowage = {	# Wet Ammo Stowage
+	allow = {
+		armor_brigade_design = 2
+	}
+	captured_armor_brigade = {
+		toughness = 0.075
+		defensiveness = 0.075
+		default_morale = 0.1
+	}
+	light_armor_brigade = {
+		toughness = 0.075
+		defensiveness = 0.075
+		default_morale = 0.1
+	}
+	light_armor_bat = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	light_armor_recon = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	amph_armour_brigade = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	armor_brigade = {
+		toughness = 0.075
+		defensiveness = 0.075
+		default_morale = 0.1
+	}
+	armor_bat = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	ss_armor_bat = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	guard_armor_bat = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	ss_light_armor_brigade = {
+		toughness = 0.075
+		defensiveness = 0.075
+		default_morale = 0.1
+	}
+	ss_light_armor_bat = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	ss_light_armor_recon = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	heavy_armor_brigade = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	super_heavy_armor_brigade = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	infantry_tank_brigade = {
+		toughness = 0.04
+		defensiveness = 0.04
+		default_morale = 0.1
+	}
+	guard_armor_brigade = {
+		toughness = 0.075
+		defensiveness = 0.075
+		default_morale = 0.1
+	}
+	ss_armor_brigade = {
+		toughness = 0.075
+		defensiveness = 0.075
+		default_morale = 0.1
+	}
+	assault_gun_brigade = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	ss_assault_gun_brigade = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	heavy_assault_gun_brigade = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	ss_heavy_assault_gun_brigade = {
+		toughness = 0.1
+		defensiveness = 0.1
+		default_morale = 0.1
+	}
+	tank_destroyer_brigade = {
+		toughness = 0.1
+		defensiveness = 0.2
+		default_morale = 0.1
+	}
+	medium_tank_destroyer_brigade = {
+		toughness = 0.1
+		defensiveness = 0.3
+		default_morale = 0.1
+	}
+	ss_tank_destroyer_brigade = {
+		toughness = 0.1
+		defensiveness = 0.3
+		default_morale = 0.1
+	}
+	heavy_tank_destroyer_brigade = {
+		toughness = 0.1
+		defensiveness = 0.4
+		default_morale = 0.1
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		toughness = 0.1
+		defensiveness = 0.4
+		default_morale = 0.1
+	}
+	ss_light_tank_destroyer_brigade = {
+		toughness = 0.1
+		defensiveness = 0.2
+		default_morale = 0.1
+	}
+	ss_sp_artillery_brigade = {
+		toughness = 0.5
+		defensiveness = 0.5
+		default_morale = 0.1
+	}
+	sp_artillery_brigade = {
+		toughness = 0.5
+		defensiveness = 0.5
+		default_morale = 0.1
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.15
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 6
+	# common for all techs.
+	start_year = 1942
+	folder = armourII_folder
+}
+anti_personel = {	# Anti-Personel Defenses
+	allow = {
+		armor_brigade_design = 2
+	}
+	captured_armor_brigade = {
+		defensiveness = 1.5
+	}
+	light_armor_brigade = {
+		defensiveness = 1.5
+	}
+	light_armor_bat = {
+		defensiveness = 2
+	}
+	light_armor_recon = {
+		defensiveness = 2
+	}
+	armored_engineer_brigade = {
+		defensiveness = 2
+	}
+	ss_armored_engineer_brigade = {
+		defensiveness = 2
+	}
+	amph_armour_brigade = {
+		defensiveness = 2
+	}
+	armor_brigade = {
+		defensiveness = 1.5
+	}
+	armor_bat = {
+		defensiveness = 2
+	}
+	lend_lease_armor_brigade = {
+		defensiveness = 1.5
+	}
+	lend_lease_armor_bat = {
+		defensiveness = 2
+	}
+	ss_armor_bat = {
+		defensiveness = 2
+	}
+	guard_armor_bat = {
+		defensiveness = 2
+	}
+	ss_light_armor_brigade = {
+		defensiveness = 1.5
+	}
+	ss_light_armor_bat = {
+		defensiveness = 2
+	}
+	ss_light_armor_recon = {
+		defensiveness = 2
+	}
+	heavy_armor_brigade = {
+		defensiveness = 2
+	}
+	ss_heavy_armor_brigade = {
+		defensiveness = 2
+	}
+	guard_heavy_armor_brigade = {
+		defensiveness = 2
+	}
+	super_heavy_armor_brigade = {
+		defensiveness = 2
+	}
+	infantry_tank_brigade = {
+		defensiveness = 0.8
+	}
+	guard_armor_brigade = {
+		defensiveness = 1.5
+	}
+	ss_armor_brigade = {
+		defensiveness = 1.5
+	}
+	assault_gun_brigade = {
+		defensiveness = 2
+	}
+	ss_assault_gun_brigade = {
+		defensiveness = 2
+	}
+	heavy_assault_gun_brigade = {
+		defensiveness = 2
+	}
+	ss_heavy_assault_gun_brigade = {
+		defensiveness = 2
+	}
+	tank_destroyer_brigade = {
+		defensiveness = 2
+	}
+	medium_tank_destroyer_brigade = {
+		defensiveness = 2
+	}
+	lend_lease_medium_tank_destroyer_brigade = {
+		defensiveness = 2
+	}
+	heavy_tank_destroyer_brigade = {
+		defensiveness = 2
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		defensiveness = 2
+	}
+	ss_light_tank_destroyer_brigade = {
+		defensiveness = 2
+	}
+	ss_tank_destroyer_brigade = {
+		defensiveness = 2
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.15
+		spearhead_theory = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 6
+	# common for all techs.
+	start_year = 1942
+	folder = armourII_folder
+}
+# Armour-plating technologies
+armor_alloy = {	# Armour Metallurgy
+	allow = {
+		tank_chassis_design = 2
+		industral_production = 1
+		raremetal_refinning_techniques = 3
+	}
+	hftrack_transport = {
+		default_organisation = 0.1
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	light_armor_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 1.5
+		toughness = 1.5
+		armor_value = 0
+	}
+	light_armor_bat = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	light_armor_recon = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	armored_engineer_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	ss_armored_engineer_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	amph_armour_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	mechanized_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 0.5
+		toughness = 0.2
+		armor_value = 0
+	}
+	combined_arms_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 1
+		toughness = 0.4
+		armor_value = 0
+	}
+	ss_mechanized_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 0.5
+		toughness = 0.2
+		armor_value = 0
+	}
+	lehr_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 0.583
+		toughness = 0.233
+		armor_value = 0
+	}
+	goering_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 0.583
+		toughness = 0.233
+		armor_value = 0
+	}
+	guard_mechanized_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 0.5
+		toughness = 0.2
+		armor_value = 0
+	}
+	armor_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2.625
+		toughness = 2.625
+		armor_value = 0
+	}
+	armor_bat = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	ss_armor_bat = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	guard_armor_bat = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	ss_light_armor_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 1.5
+		toughness = 1.5
+		armor_value = 0
+	}
+	ss_light_armor_recon = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	ss_light_armor_bat = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 2
+		armor_value = 0
+	}
+	guard_armor_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2.625
+		toughness = 2.625
+		armor_value = 0
+	}
+	ss_armor_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2.625
+		toughness = 2.625
+		armor_value = 0
+	}
+	infantry_tank_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 1.4
+		toughness = 1.4
+		armor_value = 0
+	}
+	assault_gun_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 3.5
+		toughness = 3.5
+		armor_value = 0
+	}
+	ss_assault_gun_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 3.5
+		toughness = 3.5
+		armor_value = 0
+	}
+	heavy_assault_gun_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 3.5
+		toughness = 3.5
+		armor_value = 0
+	}
+	ss_heavy_assault_gun_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 3.5
+		toughness = 3.5
+		armor_value = 0
+	}
+	sp_artillery_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 1
+		toughness = 2
+		armor_value = 0
+	}
+	ss_sp_artillery_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 1
+		toughness = 2
+		armor_value = 0
+	}
+	sp_anti_air_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 1
+		armor_value = 0
+	}
+	sp_heavy_anti_air_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 1
+		armor_value = 0
+	}
+	sp_rct_artillery_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 1
+		armor_value = 0
+	}
+	ss_sp_anti_air_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 1
+		armor_value = 0
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 1
+		armor_value = 0
+	}
+	ss_sp_rct_artillery_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 1
+		armor_value = 0
+	}
+	guard_sp_rct_artillery_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 2
+		toughness = 1
+		armor_value = 0
+	}
+	tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 1
+		toughness = 0.5
+		armor_value = 0
+	}
+	medium_tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 3.5
+		toughness = 3.5
+		armor_value = 0
+	}
+	heavy_tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 4
+		toughness = 4
+		armor_value = 0
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 4
+		toughness = 4
+		armor_value = 0
+	}
+	ss_light_tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 1
+		toughness = 0.5
+		armor_value = 0
+	}
+	ss_tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 3.5
+		toughness = 3.5
+		armor_value = 0
+	}
+	ss_heavy_armor_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 3.5
+		toughness = 3.5
+		armor_value = 0
+	}
+	guard_heavy_armor_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 3.5
+		toughness = 3.5
+		armor_value = 0
+	}
+	heavy_armor_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 3.5
+		toughness = 3.5
+		armor_value = 0
+	}
+	super_heavy_armor_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 6
+		toughness = 6
+		armor_value = 0
+	}
+	armored_car_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 0.1
+		toughness = 1
+		armor_value = 0
+	}
+	ss_armored_car_brigade = {
+		#build_cost_ic = 1.5
+		defensiveness = 0.1
+		toughness = 1
+		armor_value = 0
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1942
+	first_offset = 1944
+	max_level = 2
+	folder = armourII_folder
+}
+armor_thickness = {	# Armour plate thickness
+	allow = {
+		tank_chassis_design = 2
+	}
+	hftrack_transport = {
+		default_organisation = -0.1
+	}
+	GER_hftrack_transport = {
+		default_organisation = -0.1
+	}
+	FRA_hftrack_transport = {
+		default_organisation = -0.1
+	}
+	light_armor_brigade = {
+		maximum_speed = -0.25
+		defensiveness = 0.75
+		toughness = 0.188
+		transport_weight = 1.5
+		armor_value = 1
+	}
+	light_armor_bat = {
+		maximum_speed = -0.25
+		defensiveness = 1
+		toughness = 0.25
+		transport_weight = 2
+		armor_value = 1
+	}
+	light_armor_recon = {
+		maximum_speed = -0.25
+		defensiveness = 1
+		toughness = 0.25
+		transport_weight = 2
+		armor_value = 1
+	}
+	armored_engineer_brigade = {
+		maximum_speed = -0.25
+		defensiveness = 2
+		toughness = 0.25
+		transport_weight = 2
+		armor_value = 1
+	}
+	ss_armored_engineer_brigade = {
+		maximum_speed = -0.25
+		defensiveness = 2
+		toughness = 0.25
+		transport_weight = 2
+		armor_value = 1
+	}
+	amph_armour_brigade = {
+		maximum_speed = -0.25
+		defensiveness = 1
+		toughness = 0.25
+		transport_weight = 4
+		armor_value = 1
+	}
+	captured_armor_brigade = {
+		maximum_speed = -0.25
+		defensiveness = 0.75
+		toughness = 0.262
+		transport_weight = 3
+		armor_value = 1
+	}
+	mechanized_brigade = {
+		maximum_speed = -0.1
+		#softness = -0.02
+		#maximum_speed = -0.15
+		defensiveness = 0.5
+		toughness = 0.05
+		transport_weight = 0.5
+		armor_value = 1
+	}
+	combined_arms_brigade = {
+		#softness = -0.02
+		maximum_speed = -0.1
+		defensiveness = 1
+		toughness = 0.1
+		transport_weight = 1
+		armor_value = 2
+	}
+	ss_mechanized_brigade = {
+		maximum_speed = -0.1
+		#softness = -0.02
+		#maximum_speed = -0.15
+		defensiveness = 0.5
+		toughness = 0.05
+		transport_weight = 0.5
+		armor_value = 1
+	}
+	lehr_brigade = {
+		#softness = -0.02
+		maximum_speed = -0.1
+		defensiveness = 0.583
+		toughness = 0.058
+		transport_weight = 0.583
+		armor_value = 1
+	}
+	goering_brigade = {
+		#softness = -0.02
+		maximum_speed = -0.1
+		defensiveness = 0.583
+		toughness = 0.058
+		transport_weight = 0.583
+		armor_value = 1
+	}
+	guard_mechanized_brigade = {
+		maximum_speed = -0.1
+		#softness = -0.02
+		#maximum_speed = -0.15
+		defensiveness = 0.5
+		toughness = 0.05
+		transport_weight = 0.5
+		armor_value = 1
+	}
+	armor_brigade = {
+		maximum_speed = -0.15
+		defensiveness = 1.875
+		toughness = 0.75
+		transport_weight = 3
+		armor_value = 2
+	}
+	armor_bat = {
+		maximum_speed = -0.15
+		defensiveness = 2
+		toughness = 0.5
+		transport_weight = 4
+		armor_value = 2
+	}
+	ss_armor_bat = {
+		maximum_speed = -0.15
+		defensiveness = 2
+		toughness = 0.5
+		transport_weight = 4
+		armor_value = 2
+	}
+	guard_armor_bat = {
+		maximum_speed = -0.15
+		defensiveness = 2
+		toughness = 0.65
+		transport_weight = 4
+		armor_value = 2
+	}
+	armored_support_brigade = {
+		maximum_speed = -0.25
+		defensiveness = 1.5
+		toughness = 0.5
+		transport_weight = 4
+		armor_value = 2
+	}
+	ss_armored_support_brigade = {
+		maximum_speed = -0.25
+		defensiveness = 1.5
+		toughness = 0.5
+		transport_weight = 4
+		armor_value = 2
+	}
+	ss_light_armor_brigade = {
+		maximum_speed = -0.25
+		defensiveness = 0.75
+		toughness = 0.188
+		transport_weight = 1.5
+		armor_value = 1
+	}
+	ss_light_armor_bat = {
+		maximum_speed = -0.25
+		defensiveness = 1
+		toughness = 0.25
+		transport_weight = 2
+		armor_value = 1
+	}
+	ss_light_armor_recon = {
+		maximum_speed = -0.25
+		defensiveness = 1
+		toughness = 0.25
+		transport_weight = 2
+		armor_value = 1
+	}
+	infantry_tank_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 1
+		toughness = 0.4
+		transport_weight = 1.6
+		armor_value = 2
+	}
+	assault_gun_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 2
+		toughness = 0.5
+		transport_weight = 4
+		armor_value = 2
+	}
+	ss_assault_gun_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 2
+		toughness = 0.5
+		transport_weight = 4
+		armor_value = 2
+	}
+	heavy_assault_gun_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 2.25
+		toughness = 1.25
+		transport_weight = 5
+		armor_value = 2
+	}
+	ss_heavy_assault_gun_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 2.25
+		toughness = 1.25
+		transport_weight = 5
+		armor_value = 2
+	}
+	tank_destroyer_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 0.5
+		toughness = 0.1
+		transport_weight = 2
+		armor_value = 1
+	}
+	medium_tank_destroyer_brigade = {
+		maximum_speed = -0.15
+		defensiveness = 2
+		toughness = 0.5
+		transport_weight = 2
+		armor_value = 2
+	}
+	ss_light_tank_destroyer_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 0.5
+		toughness = 0.1
+		transport_weight = 2
+		armor_value = 1
+	}
+	ss_tank_destroyer_brigade = {
+		maximum_speed = -0.15
+		defensiveness = 2
+		toughness = 0.5
+		transport_weight = 2
+		armor_value = 2
+	}
+	heavy_tank_destroyer_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 2.25
+		toughness = 1.25
+		transport_weight = 5
+		armor_value = 2
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 2.25
+		toughness = 1.25
+		transport_weight = 5
+		armor_value = 2
+	}
+	ss_heavy_armor_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 3.5
+		toughness = 1
+		transport_weight = 5
+		armor_value = 2
+	}
+	guard_heavy_armor_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 3.5
+		toughness = 1
+		transport_weight = 5
+		armor_value = 2
+	}
+	heavy_armor_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 3.5
+		toughness = 1
+		transport_weight = 5
+		armor_value = 2
+	}
+	guard_armor_brigade = {
+		maximum_speed = -0.15
+		defensiveness = 1.875
+		toughness = 0.75
+		transport_weight = 3
+		armor_value = 2
+	}
+	ss_armor_brigade = {
+		maximum_speed = -0.15
+		defensiveness = 1.875
+		toughness = 0.75
+		transport_weight = 3
+		armor_value = 2
+	}
+	super_heavy_armor_brigade = {
+		maximum_speed = -0.07
+		defensiveness = 5.5
+		toughness = 1
+		transport_weight = 7
+		armor_value = 2
+	}
+	armored_car_brigade = {
+		#softness = -0.02
+		maximum_speed = -0.05
+		defensiveness = 0.4
+		toughness = 0.15
+		transport_weight = 0.5
+		armor_value = 1
+	}
+	ss_armored_car_brigade = {
+		#softness = -0.02
+		maximum_speed = -0.05
+		defensiveness = 0.4
+		toughness = 0.15
+		transport_weight = 0.5
+		armor_value = 1
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 4
+	# common for all techs.
+	start_year = 1936
+	first_offset = 1938		# 2nd model is from 1936
+	additional_offset = 2	# one new every 2 years
+	max_level = 8
+	folder = armourII_folder
+	guard_mechanized_infantry_bat = {
+		maximum_speed = -0.1
+	}
+	lend_lease_armor_brigade = {
+		maximum_speed = -0.15
+	}
+	lend_lease_armor_bat = {
+		maximum_speed = -0.15
+	}
+	lend_lease_medium_tank_destroyer_brigade = {
+		maximum_speed = -0.15
+	}
+}
+riveted_armour = {	# Pre-War Armour Construction
+	allow = {steel_production = 1
+		industry_tech = 1
+		steel_electro_welding_technology = 1
+	}
+	hftrack_transport = {
+		default_organisation = 0.1
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	armored_car_brigade = {
+		toughness = 0.05
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	ss_armored_car_brigade = {
+		toughness = 0.05
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	captured_armor_brigade = {
+		toughness = 0.038
+		defensiveness = 0.15
+		armor_value = 0
+	}
+	light_armor_brigade = {
+		toughness = 0.038
+		defensiveness = 0.15
+		armor_value = 0
+	}
+	light_armor_bat = {
+		toughness = 0.05
+		defensiveness = 0.1
+		armor_value = 0
+	}
+	light_armor_recon = {
+		toughness = 0.05
+		defensiveness = 0.1
+		armor_value = 0
+	}
+	armored_engineer_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_armored_engineer_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	amph_armour_brigade = {
+		toughness = 0.05
+		defensiveness = 0.15
+		armor_value = 0
+	}
+	armor_brigade = {
+		toughness = 0.038
+		defensiveness = 0.15
+		armor_value = 0
+	}
+	armor_bat = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_armor_bat = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	guard_armor_bat = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_light_armor_brigade = {
+		toughness = 0.038
+		defensiveness = 0.15
+		armor_value = 0
+	}
+	ss_light_armor_bat = {
+		toughness = 0.05
+		defensiveness = 0.1
+		armor_value = 0
+	}
+	ss_light_armor_recon = {
+		toughness = 0.05
+		defensiveness = 0.1
+		armor_value = 0
+	}
+	heavy_armor_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_armor_brigade = {
+		toughness = 0.038
+		defensiveness = 0.15
+		armor_value = 0
+	}
+	guard_armor_brigade = {
+		toughness = 0.038
+		defensiveness = 0.15
+		armor_value = 0
+	}
+	infantry_tank_brigade = {
+		toughness = 0.02
+		defensiveness = 0.08
+		armor_value = 0
+	}
+	assault_gun_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_assault_gun_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	heavy_assault_gun_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_heavy_assault_gun_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	tank_destroyer_brigade = {
+		toughness = 0.05
+		defensiveness = 0.15
+		armor_value = 0
+	}
+	medium_tank_destroyer_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_tank_destroyer_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	heavy_tank_destroyer_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		toughness = 0.05
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	ss_light_tank_destroyer_brigade = {
+		toughness = 0.05
+		defensiveness = 0.15
+		armor_value = 0
+	}
+	sp_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	sp_anti_air_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	sp_heavy_anti_air_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	sp_rct_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	guard_sp_rct_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	ss_sp_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	ss_sp_anti_air_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	ss_sp_rct_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.15
+	}
+	on_completion = automotive_theory
+	difficulty = 3
+	# common for all techs.
+	start_year = 1918
+	first_offset = 1920		# 2nd model is from 1920
+	additional_offset = 4	# one new every 4 years
+	max_level = 6
+	folder = armourII_folder
+}
+welded_armour = {	# Welded Plate Armour Construction
+	allow = {
+		steel_production = 1
+		industry_tech = 1
+		steel_electro_welding_technology = 3
+		has_country_flag = welded_armour
+		not = { has_country_flag = cast_armour }
+	}
+	hftrack_transport = {
+		default_organisation = 0.1
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	armored_car_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	ss_armored_car_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	captured_armor_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	light_armor_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	light_armor_bat = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	light_armor_recon = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	armored_engineer_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	ss_armored_engineer_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	amph_armour_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	armor_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	armor_bat = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	armored_support_brigade = {
+		armor_value = 1
+	}
+	ss_armored_support_brigade = {
+		armor_value = 1
+	}
+	ss_armor_bat = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	guard_armor_bat = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	ss_light_armor_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	ss_light_armor_bat = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	ss_light_armor_recon = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	heavy_armor_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	ss_heavy_armor_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	guard_heavy_armor_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	super_heavy_armor_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	infantry_tank_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	guard_armor_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	ss_armor_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	assault_gun_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	ss_assault_gun_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	heavy_assault_gun_brigade = {
+		#build_cost_ic = 1
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	ss_heavy_assault_gun_brigade = {
+		#build_cost_ic = 1
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	tank_destroyer_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	medium_tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	heavy_tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	ss_light_tank_destroyer_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	ss_tank_destroyer_brigade = {
+		#build_cost_ic = 1.5
+		default_organisation = 1.5
+		armor_value = 1
+	}
+	sp_artillery_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	sp_anti_air_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	sp_heavy_anti_air_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	sp_rct_artillery_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	guard_sp_rct_artillery_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	ss_sp_artillery_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	ss_sp_anti_air_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	ss_sp_rct_artillery_brigade = {
+		#build_cost_ic = 0.5
+		default_organisation = 1.5
+		armor_value = 0.5
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.18
+	}
+	on_completion = automotive_theory
+	difficulty = 6
+	# common for all techs.
+	stealable = no
+	start_year = 1936
+	first_offset = 1938	# 2nd model is from 1938
+	additional_offset = 2	# one new every 2 years
+	max_level = 8
+	folder = armourII_folder
+}
+cast_armour = {	# Cast Armour Construction
+	allow = {
+		steel_production = 1
+		industry_tech = 1
+		steel_casting_capability = 3
+		has_country_flag = cast_armour
+		not = { has_country_flag = welded_armour }
+	}
+	hftrack_transport = {
+		default_organisation = 0.1
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	armored_car_brigade = {
+		#build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_armored_car_brigade = {
+		#build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	captured_armor_brigade = {
+		default_morale = 0.05
+		#build_time = -5
+		armor_value = 0
+	}
+	light_armor_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	light_armor_bat = {
+		build_time = -1
+		default_morale = 0.05
+		armor_value = 0
+	}
+	ss_light_armor_bat = {
+		build_time = -1
+		default_morale = 0.05
+		armor_value = 0
+	}
+	light_armor_recon = {
+		build_time = -1
+		default_morale = 0.05
+		armor_value = 0
+	}
+	ss_light_armor_recon = {
+		build_time = -1
+		default_morale = 0.05
+		armor_value = 0
+	}
+	armored_engineer_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_armored_engineer_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	amph_armour_brigade = {
+		default_morale = 0.05
+		build_time = -2
+		armor_value = 0
+	}
+	armor_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	armor_bat = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_armor_bat = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	guard_armor_bat = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_light_armor_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	heavy_armor_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_heavy_armor_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	guard_heavy_armor_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	super_heavy_armor_brigade = {
+		build_time = -3
+		armor_value = 0
+		default_morale = 0.05
+	}
+	infantry_tank_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	guard_armor_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_armor_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	assault_gun_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_assault_gun_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	heavy_assault_gun_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_heavy_assault_gun_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	tank_destroyer_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	medium_tank_destroyer_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	heavy_tank_destroyer_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_light_tank_destroyer_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_tank_destroyer_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	sp_artillery_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	sp_anti_air_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	sp_heavy_anti_air_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	sp_rct_artillery_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	guard_sp_rct_artillery_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_sp_artillery_brigade = {
+		build_time = -2
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_sp_anti_air_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	ss_sp_rct_artillery_brigade = {
+		build_time = -1
+		armor_value = 0
+		default_morale = 0.05
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.18
+	}
+	on_completion = automotive_theory
+	difficulty = 4
+	# common for all techs.
+	stealable = no
+	start_year = 1936
+	first_offset = 1938	# 2nd model is from 1938
+	additional_offset = 2	# one new every 2 years
+	max_level = 8
+	folder = armourII_folder
+}
+armor_plate_design = { # Advanced Armor Design
+	allow = {
+		or = {
+			cast_armour = 3
+			welded_armour = 3
+		}
+	}
+	hftrack_transport = {
+		default_organisation = 0.1
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	armored_car_brigade = {
+		toughness = 0.38
+		defensiveness = 0.05
+		armor_value = 0
+	}
+	ss_armored_car_brigade = {
+		toughness = 0.38
+		defensiveness = 0.05
+		armor_value = 0
+	}
+	captured_armor_brigade = {
+		toughness = 0.285
+		defensiveness = 0.413
+		armor_value = 0
+	}
+	light_armor_brigade = {
+		toughness = 0.285
+		defensiveness = 0.413
+		armor_value = 0
+	}
+	light_armor_bat = {
+		toughness = 0.38
+		defensiveness = 0.25
+		armor_value = 0
+	}
+	light_armor_recon = {
+		toughness = 0.38
+		defensiveness = 0.25
+		armor_value = 0
+	}
+	armored_engineer_brigade = {
+		toughness = 0.38
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_armored_engineer_brigade = {
+		toughness = 0.38
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	amph_armour_brigade = {
+		toughness = 0.38
+		defensiveness = 0.35
+		armor_value = 0
+	}
+	armor_brigade = {
+		toughness = 0.285
+		defensiveness = 0.45
+		armor_value = 0
+	}
+	armor_bat = {
+		toughness = 0.38
+		defensiveness = 0.45
+		armor_value = 0
+	}
+	ss_armor_bat = {
+		toughness = 0.38
+		defensiveness = 0.45
+		armor_value = 0
+	}
+	guard_armor_bat = {
+		toughness = 0.38
+		defensiveness = 0.45
+		armor_value = 0
+	}
+	ss_light_armor_brigade = {
+		toughness = 0.285
+		defensiveness = 0.413
+		armor_value = 0
+	}
+	ss_light_armor_bat = {
+		toughness = 0.38
+		defensiveness = 0.25
+		armor_value = 0
+	}
+	ss_light_armor_recon = {
+		toughness = 0.38
+		defensiveness = 0.25
+		armor_value = 0
+	}
+	heavy_armor_brigade = {
+		toughness = 0.38
+		defensiveness = 0.55
+		armor_value = 0
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 0.38
+		defensiveness = 0.55
+		armor_value = 0
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 0.38
+		defensiveness = 0.55
+		armor_value = 0
+	}
+	super_heavy_armor_brigade = {
+		toughness = 0.5
+		defensiveness = 0.65
+		armor_value = 0
+	}
+	infantry_tank_brigade = {
+		toughness = 0.152
+		defensiveness = 0.22
+		armor_value = 0
+	}
+	guard_armor_brigade = {
+		toughness = 0.285
+		defensiveness = 0.45
+		armor_value = 0
+	}
+	ss_armor_brigade = {
+		toughness = 0.285
+		defensiveness = 0.45
+		armor_value = 0
+	}
+	assault_gun_brigade = {
+		toughness = 0.38
+		defensiveness = 0.6
+		armor_value = 0
+	}
+	ss_assault_gun_brigade = {
+		toughness = 0.38
+		defensiveness = 0.6
+		armor_value = 0
+	}
+	heavy_assault_gun_brigade = {
+		toughness = 0.38
+		defensiveness = 0.6
+		armor_value = 0
+	}
+	ss_heavy_assault_gun_brigade = {
+		toughness = 0.38
+		defensiveness = 0.6
+		armor_value = 0
+	}
+	tank_destroyer_brigade = {
+		toughness = 0.38
+		defensiveness = 0.3
+		armor_value = 0
+	}
+	medium_tank_destroyer_brigade = {
+		toughness = 0.38
+		defensiveness = 0.6
+		armor_value = 0
+	}
+	heavy_tank_destroyer_brigade = {
+		toughness = 0.38
+		defensiveness = 0.6
+		armor_value = 0
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		toughness = 0.38
+		defensiveness = 0.6
+		armor_value = 0
+	}
+	ss_light_tank_destroyer_brigade = {
+		toughness = 0.38
+		defensiveness = 0.3
+		armor_value = 0
+	}
+	ss_tank_destroyer_brigade = {
+		toughness = 0.38
+		defensiveness = 0.6
+		armor_value = 0
+	}
+	sp_artillery_brigade = {
+		toughness = 0.03
+		defensiveness = 0.03
+		armor_value = 0
+	}
+	sp_anti_air_brigade = {
+		toughness = 0.05
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	sp_heavy_anti_air_brigade = {
+		toughness = 0.05
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	sp_rct_artillery_brigade = {
+		toughness = 0.03
+		defensiveness = 0.03
+		armor_value = 0
+	}
+	guard_sp_rct_artillery_brigade = {
+		toughness = 0.03
+		defensiveness = 0.03
+		armor_value = 0
+	}
+	ss_sp_artillery_brigade = {
+		toughness = 0.03
+		defensiveness = 0.03
+		armor_value = 0
+	}
+	ss_sp_anti_air_brigade = {
+		toughness = 0.05
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		toughness = 0.05
+		defensiveness = 0.02
+		armor_value = 0
+	}
+	ss_sp_rct_artillery_brigade = {
+		toughness = 0.03
+		defensiveness = 0.03
+		armor_value = 0
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.18
+	}
+	on_completion = automotive_theory
+	difficulty = 3
+	# common for all techs.
+	start_year = 1940
+	first_offset = 1941		# 2nd model is from 1941
+	additional_offset = 1	# one new every year
+	max_level = 11
+	folder = armourII_folder
+}
+interlocked_armour = {	# Interlocked Welded Armour Construction
+	allow = {
+		steel_production = 3
+		industry_tech = 1
+		steel_electro_welding_technology = 5
+		welded_armour = 5
+		armor_plate_design = 5
+	}
+	armored_car_brigade = {
+		toughness = 0.75
+		defensiveness = 0.1
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_armored_car_brigade = {
+		toughness = 0.75
+		defensiveness = 0.1
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	captured_armor_brigade = {
+		toughness = 0.562
+		defensiveness = 0.75
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	light_armor_brigade = {
+		toughness = 0.562
+		defensiveness = 0.75
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	light_armor_bat = {
+		toughness = 0.75
+		defensiveness = 0.5
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	light_armor_recon = {
+		toughness = 0.75
+		defensiveness = 0.5
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	armored_engineer_brigade = {
+		toughness = 0.75
+		defensiveness = 1
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_armored_engineer_brigade = {
+		toughness = 0.75
+		defensiveness = 1
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	amph_armour_brigade = {
+		toughness = 0.75
+		defensiveness = 0.6
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	armor_brigade = {
+		toughness = 0.562
+		defensiveness = 0.862
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	armor_bat = {
+		toughness = 0.75
+		defensiveness = 0.7
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_armor_bat = {
+		toughness = 0.75
+		defensiveness = 0.7
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	guard_armor_bat = {
+		toughness = 0.75
+		defensiveness = 0.7
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_light_armor_brigade = {
+		toughness = 0.562
+		defensiveness = 0.75
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_light_armor_bat = {
+		toughness = 0.75
+		defensiveness = 0.5
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_light_armor_recon = {
+		toughness = 0.75
+		defensiveness = 0.5
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	heavy_armor_brigade = {
+		toughness = 2
+		defensiveness = 1.5
+		#build_time = 3
+		#build_cost_ic = 1.5
+		armor_value = 1
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 2
+		defensiveness = 1.5
+		#build_time = 3
+		#build_cost_ic = 1.5
+		armor_value = 1
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 2
+		defensiveness = 1.5
+		#build_time = 3
+		#build_cost_ic = 1.5
+		armor_value = 1
+	}
+	super_heavy_armor_brigade = {
+		toughness = 1
+		defensiveness = 1.5
+		#build_time = 4
+		#build_cost_ic = 2
+		armor_value = 1
+	}
+	infantry_tank_brigade = {
+		toughness = 0.6
+		defensiveness = 0.5
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	guard_armor_brigade = {
+		toughness = 0.562
+		defensiveness = 0.862
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_armor_brigade = {
+		toughness = 0.562
+		defensiveness = 0.862
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	assault_gun_brigade = {
+		toughness = 0.75
+		defensiveness = 1
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_assault_gun_brigade = {
+		toughness = 0.75
+		defensiveness = 1
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	heavy_assault_gun_brigade = {
+		toughness = 3
+		defensiveness = 2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_heavy_assault_gun_brigade = {
+		toughness = 3
+		defensiveness = 2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	tank_destroyer_brigade = {
+		toughness = 0.75
+		defensiveness = 0.5
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_light_tank_destroyer_brigade = {
+		toughness = 0.75
+		defensiveness = 0.5
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	medium_tank_destroyer_brigade = {
+		toughness = 0.75
+		defensiveness = 1
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_tank_destroyer_brigade = {
+		toughness = 0.75
+		defensiveness = 1
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	heavy_tank_destroyer_brigade = {
+		toughness = 3
+		defensiveness = 2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		toughness = 3
+		defensiveness = 2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	sp_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	sp_anti_air_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	sp_heavy_anti_air_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	sp_rct_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	guard_sp_rct_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_sp_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_sp_anti_air_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	ss_sp_rct_artillery_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		#build_time = 3
+		#build_cost_ic = 1
+		armor_value = 1
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.2
+	}
+	on_completion = automotive_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1944
+	first_offset = 1945		# 2nd model is from 1945
+	additional_offset = 2	# one new every 2 years
+	max_level = 5
+	folder = armourII_folder
+}
+improvised_armour = {	# Battlefield Modified Armour
+	allow = {
+		riveted_armour = 1
+		war = yes
+	}
+	hftrack_transport = {
+		default_organisation = 0.1
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	truck_transport = {
+		default_organisation = 0.1
+	}
+	civilian_truck_transport = {
+		default_organisation = 0.1
+	}
+	ENG_truck_transport = {
+		default_organisation = 0.1
+	}
+	GER_truck_transport = {
+		default_organisation = 0.1
+	}
+	USA_truck_transport = {
+		default_organisation = 0.1
+	}
+	FRA_truck_transport = {
+		default_organisation = 0.1
+	}
+	light_transport = {
+		default_organisation = 0.1
+	}
+	GER_light_transport = {
+		default_organisation = 0.1
+	}
+	USA_light_transport = {
+		default_organisation = 0.1
+	}
+	ITA_light_transport = {
+		default_organisation = 0.1
+	}
+	captured_armor_brigade = {
+		toughness = 0.15
+		defensiveness = 0.15
+		fuel_consumption = 0.075
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	light_armor_brigade = {
+		toughness = 0.15
+		defensiveness = 0.15
+		fuel_consumption = 0.075
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	light_armor_bat = {
+		toughness = 0.2
+		defensiveness = 0.1
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	light_armor_recon = {
+		toughness = 0.2
+		defensiveness = 0.1
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	armored_engineer_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_armored_engineer_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	amph_armour_brigade = {
+		toughness = 0.2
+		defensiveness = 0.15
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	armor_brigade = {
+		toughness = 0.15
+		defensiveness = 0.15
+		fuel_consumption = 0.075
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	armor_bat = {
+		toughness = 0.2
+		defensiveness = 0.17
+		fuel_consumption = 0.1
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	lend_lease_armor_brigade = {
+		toughness = 0.15
+		defensiveness = 0.15
+		fuel_consumption = 0.075
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	lend_lease_armor_bat = {
+		toughness = 0.2
+		defensiveness = 0.17
+		fuel_consumption = 0.1
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	ss_armor_bat = {
+		toughness = 0.2
+		defensiveness = 0.17
+		fuel_consumption = 0.1
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	guard_armor_bat = {
+		toughness = 0.2
+		defensiveness = 0.17
+		fuel_consumption = 0.1
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	ss_light_armor_brigade = {
+		toughness = 0.15
+		defensiveness = 0.15
+		fuel_consumption = 0.075
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_light_armor_bat = {
+		toughness = 0.2
+		defensiveness = 0.1
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_light_armor_recon = {
+		toughness = 0.2
+		defensiveness = 0.1
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	heavy_armor_brigade = {
+		toughness = 0.2
+		defensiveness = 0.1
+		fuel_consumption = 0.3
+		#maximum_speed = -0.12
+		armor_value = 0
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 0.2
+		defensiveness = 0.1
+		fuel_consumption = 0.3
+		#maximum_speed = -0.12
+		armor_value = 0
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 0.2
+		defensiveness = 0.1
+		fuel_consumption = 0.3
+		#maximum_speed = -0.12
+		armor_value = 0
+	}
+	super_heavy_armor_brigade = {
+		toughness = 0.25
+		defensiveness = 0.15
+		fuel_consumption = 0.3
+		#maximum_speed = -0.12
+		armor_value = 0
+	}
+	infantry_tank_brigade = {
+		toughness = 0.08
+		defensiveness = 0.08
+		fuel_consumption = 0.04
+		#maximum_speed = -0.12
+		armor_value = 0
+	}
+	guard_armor_brigade = {
+		toughness = 0.15
+		defensiveness = 0.15
+		fuel_consumption = 0.225
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	ss_armor_brigade = {
+		toughness = 0.15
+		defensiveness = 0.15
+		fuel_consumption = 0.075
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	assault_gun_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	ss_assault_gun_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	heavy_assault_gun_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	ss_heavy_assault_gun_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.15
+		armor_value = 0
+	}
+	tank_destroyer_brigade = {
+		toughness = 0.2
+		defensiveness = 0.15
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	medium_tank_destroyer_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_tank_destroyer_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	lend_lease_medium_tank_destroyer_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	heavy_tank_destroyer_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		toughness = 0.2
+		defensiveness = 0.2
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_light_tank_destroyer_brigade = {
+		toughness = 0.2
+		defensiveness = 0.15
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	sp_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	sp_anti_air_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	sp_heavy_anti_air_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	sp_rct_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	guard_sp_rct_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_sp_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_sp_anti_air_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	ss_sp_rct_artillery_brigade = {
+		toughness = 0.02
+		defensiveness = 0.02
+		fuel_consumption = 0.1
+		#maximum_speed = -0.25
+		armor_value = 0
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 2
+	# common for all techs.
+	start_year = 1918
+	first_offset = 1941		# 2nd model is from 1941
+	additional_offset = 1
+	max_level = 6
+	folder = armourII_folder
+}
+spaced_armour = {	# Side Shielded Armour Protection
+	allow = {
+		armor_plate_design = 4
+		Panzerfaust_Bazooka_AT_Tech = 1
+	}
+	hftrack_transport = {
+		default_organisation = 0.1
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	captured_armor_brigade = {
+		toughness = 0.225
+		defensiveness = 0.375
+		armor_value = 0
+	}
+	light_armor_brigade = {
+		toughness = 0.225
+		defensiveness = 0.375
+		armor_value = 0
+	}
+	light_armor_bat = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	light_armor_recon = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	armored_engineer_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_armored_engineer_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	amph_armour_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	armor_brigade = {
+		toughness = 0.225
+		defensiveness = 0.375
+		armor_value = 0
+	}
+	armor_bat = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_armor_bat = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	guard_armor_bat = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_light_armor_brigade = {
+		toughness = 0.225
+		defensiveness = 0.375
+		armor_value = 0
+	}
+	ss_light_armor_bat = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_light_armor_recon = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	heavy_armor_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_heavy_armor_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	guard_heavy_armor_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	super_heavy_armor_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	infantry_tank_brigade = {
+		toughness = 0.12
+		defensiveness = 0.2
+		armor_value = 0
+	}
+	guard_armor_brigade = {
+		toughness = 0.225
+		defensiveness = 0.375
+		armor_value = 0
+	}
+	ss_armor_brigade = {
+		toughness = 0.225
+		defensiveness = 0.375
+		armor_value = 0
+	}
+	assault_gun_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_assault_gun_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	heavy_assault_gun_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_heavy_assault_gun_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	tank_destroyer_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	medium_tank_destroyer_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	heavy_tank_destroyer_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_light_tank_destroyer_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	ss_tank_destroyer_brigade = {
+		toughness = 0.3
+		defensiveness = 0.5
+		armor_value = 0
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.15
+	}
+	on_completion = automotive_theory
+	difficulty = 3
+	# common for all techs.
+	start_year = 1943
+	first_offset = 1944
+	additional_offset = 1
+	max_level = 3
+	folder = armourII_folder
+}
+armor_sloped_design = {	# Sloped Armour
+	allow = {
+		or = {
+			and = {
+				armor_brigade_design = 1
+				faction = comintern
+			}
+			and = {
+				armor_brigade_design = 5
+				faction = allies
+				year = 1942
+			}
+			and = {
+				armor_brigade_design = 5
+				faction = axis
+				heavy_armor_brigade_design = 3
+				year = 1942
+			}
+			and = {
+				year = 1943
+			}
+		}
+	}
+	hftrack_transport = {
+		default_organisation = 0.1
+	}
+	GER_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	FRA_hftrack_transport = {
+		default_organisation = 0.1
+	}
+	light_armor_brigade = {
+		defensiveness = 0.9
+		toughness = 1.5
+		armor_value = 2.5
+	}
+	ss_light_armor_brigade = {
+		defensiveness = 0.9
+		toughness = 1.5
+		armor_value = 2.5
+	}
+	light_armor_bat = {
+		defensiveness = 1.2
+		toughness = 2
+		armor_value = 2.5
+	}
+	ss_light_armor_bat = {
+		defensiveness = 1.2
+		toughness = 2
+		armor_value = 2.5
+	}
+	light_armor_recon = {
+		defensiveness = 1.2
+		toughness = 2
+		armor_value = 2.5
+	}
+	ss_light_armor_recon = {
+		defensiveness = 1.2
+		toughness = 2
+		armor_value = 2.5
+	}
+	armored_engineer_brigade = {
+		defensiveness = 1.2
+		toughness = 2
+		armor_value = 2.5
+	}
+	ss_armored_engineer_brigade = {
+		defensiveness = 1.2
+		toughness = 2
+		armor_value = 2.5
+	}
+	amph_armour_brigade = {
+		defensiveness = 1.2
+		toughness = 2
+		armor_value = 2.5
+	}
+	captured_armor_brigade = {
+		defensiveness = 0.9
+		toughness = 1.5
+		armor_value = 2.5
+	}
+	armor_brigade = {
+		defensiveness = 1.5
+		toughness = 2.25
+		armor_value = 5
+	}
+	armor_bat = {
+		defensiveness = 2
+		toughness = 3
+		armor_value = 5
+	}
+	ss_armor_bat = {
+		defensiveness = 2
+		toughness = 3
+		armor_value = 5
+	}
+	guard_armor_bat = {
+		defensiveness = 2
+		toughness = 3
+		armor_value = 5
+	}
+	guard_armor_brigade = {
+		defensiveness = 1.5
+		toughness = 2.25
+		armor_value = 5
+	}
+	ss_armor_brigade = {
+		defensiveness = 1.5
+		toughness = 2.25
+		armor_value = 5
+	}
+	infantry_tank_brigade = {
+		defensiveness = 0.8
+		toughness = 1.2
+		armor_value = 5
+	}
+	assault_gun_brigade = {
+		defensiveness = 3
+		toughness = 2
+		armor_value = 5
+	}
+	ss_assault_gun_brigade = {
+		defensiveness = 3
+		toughness = 2
+		armor_value = 5
+	}
+	heavy_assault_gun_brigade = {
+		defensiveness = 4
+		toughness = 2
+		armor_value = 5
+	}
+	ss_heavy_assault_gun_brigade = {
+		defensiveness = 4
+		toughness = 2
+		armor_value = 5
+	}
+	sp_artillery_brigade = {
+		defensiveness = 1
+		toughness = 1
+		armor_value = 2.5
+	}
+	sp_anti_air_brigade = {
+		defensiveness = 2
+		toughness = 0.2
+		armor_value = 2.5
+	}
+	ss_sp_anti_air_brigade = {
+		defensiveness = 2
+		toughness = 0.2
+		armor_value = 2.5
+	}
+	sp_heavy_anti_air_brigade = {
+		defensiveness = 2
+		toughness = 0.2
+		armor_value = 2.5
+	}
+	ss_sp_heavy_anti_air_brigade = {
+		defensiveness = 2
+		toughness = 0.2
+		armor_value = 2.5
+	}
+	sp_rct_artillery_brigade = {
+		defensiveness = 1
+		toughness = 1
+		armor_value = 2.5
+	}
+	guard_sp_rct_artillery_brigade = {
+		defensiveness = 1
+		toughness = 1
+		armor_value = 2.5
+	}
+	tank_destroyer_brigade = {
+		defensiveness = 1
+		toughness = 0.5
+		armor_value = 2.5
+	}
+	armored_car_brigade = {
+		defensiveness = 2
+		toughness = 1
+		armor_value = 2.5
+	}
+	ss_armored_car_brigade = {
+		defensiveness = 2
+		toughness = 1
+		armor_value = 2.5
+	}
+	medium_tank_destroyer_brigade = {
+		defensiveness = 3
+		toughness = 2
+		armor_value = 5
+	}
+	heavy_tank_destroyer_brigade = {
+		defensiveness = 4
+		toughness = 2
+		armor_value = 5
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		defensiveness = 4
+		toughness = 2
+		armor_value = 5
+	}
+	ss_light_tank_destroyer_brigade = {
+		defensiveness = 1
+		toughness = 0.5
+		armor_value = 2.5
+	}
+	ss_tank_destroyer_brigade = {
+		defensiveness = 3
+		toughness = 2
+		armor_value = 5
+	}
+	heavy_armor_brigade = {
+		defensiveness = 4
+		toughness = 4
+		armor_value = 5
+	}
+	ss_heavy_armor_brigade = {
+		defensiveness = 4
+		toughness = 4
+		armor_value = 5
+	}
+	guard_heavy_armor_brigade = {
+		defensiveness = 4
+		toughness = 4
+		armor_value = 5
+	}
+	super_heavy_armor_brigade = {
+		defensiveness = 5
+		toughness = 5
+		armor_value = 5
+	}
+	ss_sp_artillery_brigade = {
+		defensiveness = 1
+		toughness = 1
+		armor_value = 2.5
+	}
+	ss_sp_rct_artillery_brigade = {
+		defensiveness = 1
+		toughness = 1
+		armor_value = 2.5
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.1
+	}
+	on_completion = automotive_theory
+	difficulty = 10
+	# common for all techs.
+	start_year = 1942
+	first_offset = 1943	# 2nd model is from 1944
+	max_level = 2
+	additional_offset = 1
+	stealable = yes
+	folder = armourII_folder
+}
+
+casemate_vehicles = {
+	allow = {
+		has_country_flag = casemate_vehicles_flag
+	}
+	assault_gun_brigade = {
+		build_cost_ic = -0.53
+		build_time = -0.95
+		armor_value = 0
+		toughness = -4.4
+		river = {
+			defence = 0.25
+		}
+		amphibious = {
+			defence = 0.25
+		}
+		fort = {
+			attack = 0.2
+			defence = 0.25
+		}
+		plains = {
+			defence = 0.25
+		}
+		woods = {
+			defence = 0.25
+		}
+		forest = {
+			defence = 0.175
+		}
+		jungle = {
+			defence = 0.1
+		}
+		arctic = {
+			defence = 0.25
+		}
+		desert = {
+			defence = 0.25
+		}
+		arctic_woods = {
+			defence = 0.25
+		}
+		arctic_forest = {
+			defence = 0.25
+		}
+		highlands = {
+			defence = 0.25
+		}
+		highland_woods = {
+			defence = 0.25
+		}
+		highland_desert = {
+			defence = 0.25
+		}
+		highland_arctic = {
+			defence = 0.25
+		}
+		hills = {
+			defence = 0.25
+		}
+		hills_woods = {
+			defence = 0.25
+		}
+		hills_forest = {
+			defence = 0.175
+		}
+		hills_jungle = {
+			defence = 0.1
+		}
+		hills_desert = {
+			defence = 0.25
+		}
+		hills_arctic = {
+			defence = 0.25
+		}
+		mountain = {
+			defence = 0.25
+		}
+		mountain_woods = {
+			defence = 0.25
+		}
+		mountain_forest = {
+			defence = 0.175
+		}
+		mountain_jungle = {
+			defence = 0.1
+		}
+		mountain_arctic = {
+			defence = 0.25
+		}
+		mountain_desert = {
+			defence = 0.25
+		}
+		urban = {
+			defence = 0.25
+		}
+		bocage = {
+			defence = 0.25
+		}
+		marsh = {
+			defence = 0.25
+		}
+		swamp = {
+			defence = 0.25
+		}
+	}
+	ss_assault_gun_brigade = {
+		build_cost_ic = -0.53
+		build_time = -0.95
+		armor_value = 0
+		toughness = -4.4
+		river = {
+			defence = 0.25
+		}
+		amphibious = {
+			defence = 0.25
+		}
+		fort = {
+			attack = 0.2
+			defence = 0.25
+		}
+		plains = {
+			defence = 0.25
+		}
+		woods = {
+			defence = 0.25
+		}
+		forest = {
+			defence = 0.175
+		}
+		jungle = {
+			defence = 0.1
+		}
+		arctic = {
+			defence = 0.25
+		}
+		desert = {
+			defence = 0.25
+		}
+		arctic_woods = {
+			defence = 0.25
+		}
+		arctic_forest = {
+			defence = 0.25
+		}
+		highlands = {
+			defence = 0.25
+		}
+		highland_woods = {
+			defence = 0.25
+		}
+		highland_desert = {
+			defence = 0.25
+		}
+		highland_arctic = {
+			defence = 0.25
+		}
+		hills = {
+			defence = 0.25
+		}
+		hills_woods = {
+			defence = 0.25
+		}
+		hills_forest = {
+			defence = 0.175
+		}
+		hills_jungle = {
+			defence = 0.1
+		}
+		hills_desert = {
+			defence = 0.25
+		}
+		hills_arctic = {
+			defence = 0.25
+		}
+		mountain = {
+			defence = 0.25
+		}
+		mountain_woods = {
+			defence = 0.25
+		}
+		mountain_forest = {
+			defence = 0.175
+		}
+		mountain_jungle = {
+			defence = 0.1
+		}
+		mountain_arctic = {
+			defence = 0.25
+		}
+		mountain_desert = {
+			defence = 0.25
+		}
+		urban = {
+			defence = 0.25
+		}
+		bocage = {
+			defence = 0.25
+		}
+		marsh = {
+			defence = 0.25
+		}
+		swamp = {
+			defence = 0.25
+		}
+	}
+	heavy_assault_gun_brigade = {
+		build_cost_ic = -1.185
+		build_time = -1.15
+		armor_value = 0
+		toughness = -5.9
+		river = {
+			defence = 0.25
+		}
+		amphibious = {
+			defence = 0.25
+		}
+		fort = {
+			attack = 0.2
+			defence = 0.25
+		}
+		plains = {
+			defence = 0.25
+		}
+		woods = {
+			defence = 0.25
+		}
+		forest = {
+			defence = 0.175
+		}
+		jungle = {
+			defence = 0.1
+		}
+		arctic = {
+			defence = 0.25
+		}
+		desert = {
+			defence = 0.25
+		}
+		arctic_woods = {
+			defence = 0.25
+		}
+		arctic_forest = {
+			defence = 0.25
+		}
+		highlands = {
+			defence = 0.25
+		}
+		highland_woods = {
+			defence = 0.25
+		}
+		highland_desert = {
+			defence = 0.25
+		}
+		highland_arctic = {
+			defence = 0.25
+		}
+		hills = {
+			defence = 0.25
+		}
+		hills_woods = {
+			defence = 0.25
+		}
+		hills_forest = {
+			defence = 0.175
+		}
+		hills_jungle = {
+			defence = 0.1
+		}
+		hills_desert = {
+			defence = 0.25
+		}
+		hills_arctic = {
+			defence = 0.25
+		}
+		mountain = {
+			defence = 0.25
+		}
+		mountain_woods = {
+			defence = 0.25
+		}
+		mountain_forest = {
+			defence = 0.175
+		}
+		mountain_jungle = {
+			defence = 0.1
+		}
+		mountain_arctic = {
+			defence = 0.25
+		}
+		mountain_desert = {
+			defence = 0.25
+		}
+		urban = {
+			defence = 0.25
+		}
+		bocage = {
+			defence = 0.25
+		}
+		marsh = {
+			defence = 0.25
+		}
+		swamp = {
+			defence = 0.25
+		}
+	}
+	ss_heavy_assault_gun_brigade = {
+		build_cost_ic = -1.185
+		build_time = -1.15
+		armor_value = 0
+		toughness = -5.9
+		river = {
+			defence = 0.25
+		}
+		amphibious = {
+			defence = 0.25
+		}
+		fort = {
+			attack = 0.2
+			defence = 0.25
+		}
+		plains = {
+			defence = 0.25
+		}
+		woods = {
+			defence = 0.25
+		}
+		forest = {
+			defence = 0.175
+		}
+		jungle = {
+			defence = 0.1
+		}
+		arctic = {
+			defence = 0.25
+		}
+		desert = {
+			defence = 0.25
+		}
+		arctic_woods = {
+			defence = 0.25
+		}
+		arctic_forest = {
+			defence = 0.25
+		}
+		highlands = {
+			defence = 0.25
+		}
+		highland_woods = {
+			defence = 0.25
+		}
+		highland_desert = {
+			defence = 0.25
+		}
+		highland_arctic = {
+			defence = 0.25
+		}
+		hills = {
+			defence = 0.25
+		}
+		hills_woods = {
+			defence = 0.25
+		}
+		hills_forest = {
+			defence = 0.175
+		}
+		hills_jungle = {
+			defence = 0.1
+		}
+		hills_desert = {
+			defence = 0.25
+		}
+		hills_arctic = {
+			defence = 0.25
+		}
+		mountain = {
+			defence = 0.25
+		}
+		mountain_woods = {
+			defence = 0.25
+		}
+		mountain_forest = {
+			defence = 0.175
+		}
+		mountain_jungle = {
+			defence = 0.1
+		}
+		mountain_arctic = {
+			defence = 0.25
+		}
+		mountain_desert = {
+			defence = 0.25
+		}
+		urban = {
+			defence = 0.25
+		}
+		bocage = {
+			defence = 0.25
+		}
+		marsh = {
+			defence = 0.25
+		}
+		swamp = {
+			defence = 0.25
+		}
+	}
+	medium_tank_destroyer_brigade = {
+		build_cost_ic = -0.72
+		build_time = -1.05
+		armor_value = 0
+		toughness = -4.1
+		river = {
+			defence = 0.25
+		}
+		amphibious = {
+			defence = 0.25
+		}
+		fort = {
+			attack = 0.2
+			defence = 0.25
+		}
+		plains = {
+			defence = 0.25
+		}
+		woods = {
+			defence = 0.25
+		}
+		forest = {
+			defence = 0.175
+		}
+		jungle = {
+			defence = 0.1
+		}
+		arctic = {
+			defence = 0.25
+		}
+		desert = {
+			defence = 0.25
+		}
+		arctic_woods = {
+			defence = 0.25
+		}
+		arctic_forest = {
+			defence = 0.25
+		}
+		highlands = {
+			defence = 0.25
+		}
+		highland_woods = {
+			defence = 0.25
+		}
+		highland_desert = {
+			defence = 0.25
+		}
+		highland_arctic = {
+			defence = 0.25
+		}
+		hills = {
+			defence = 0.25
+		}
+		hills_woods = {
+			defence = 0.25
+		}
+		hills_forest = {
+			defence = 0.175
+		}
+		hills_jungle = {
+			defence = 0.1
+		}
+		hills_desert = {
+			defence = 0.25
+		}
+		hills_arctic = {
+			defence = 0.25
+		}
+		mountain = {
+			defence = 0.25
+		}
+		mountain_woods = {
+			defence = 0.25
+		}
+		mountain_forest = {
+			defence = 0.175
+		}
+		mountain_jungle = {
+			defence = 0.1
+		}
+		mountain_arctic = {
+			defence = 0.25
+		}
+		mountain_desert = {
+			defence = 0.25
+		}
+		urban = {
+			defence = 0.25
+		}
+		bocage = {
+			defence = 0.25
+		}
+		marsh = {
+			defence = 0.25
+		}
+		swamp = {
+			defence = 0.25
+		}
+	}
+	heavy_tank_destroyer_brigade = {
+		build_cost_ic = -1.185
+		build_time = -1.15
+		armor_value = 0
+		toughness = -5.3
+		river = {
+			defence = 0.25
+		}
+		amphibious = {
+			defence = 0.25
+		}
+		fort = {
+			attack = 0.2
+			defence = 0.25
+		}
+		plains = {
+			defence = 0.25
+		}
+		woods = {
+			defence = 0.25
+		}
+		forest = {
+			defence = 0.175
+		}
+		jungle = {
+			defence = 0.1
+		}
+		arctic = {
+			defence = 0.25
+		}
+		desert = {
+			defence = 0.25
+		}
+		arctic_woods = {
+			defence = 0.25
+		}
+		arctic_forest = {
+			defence = 0.25
+		}
+		highlands = {
+			defence = 0.25
+		}
+		highland_woods = {
+			defence = 0.25
+		}
+		highland_desert = {
+			defence = 0.25
+		}
+		highland_arctic = {
+			defence = 0.25
+		}
+		hills = {
+			defence = 0.25
+		}
+		hills_woods = {
+			defence = 0.25
+		}
+		hills_forest = {
+			defence = 0.175
+		}
+		hills_jungle = {
+			defence = 0.1
+		}
+		hills_desert = {
+			defence = 0.25
+		}
+		hills_arctic = {
+			defence = 0.25
+		}
+		mountain = {
+			defence = 0.25
+		}
+		mountain_woods = {
+			defence = 0.25
+		}
+		mountain_forest = {
+			defence = 0.175
+		}
+		mountain_jungle = {
+			defence = 0.1
+		}
+		mountain_arctic = {
+			defence = 0.25
+		}
+		mountain_desert = {
+			defence = 0.25
+		}
+		urban = {
+			defence = 0.25
+		}
+		bocage = {
+			defence = 0.25
+		}
+		marsh = {
+			defence = 0.25
+		}
+		swamp = {
+			defence = 0.25
+		}
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		build_cost_ic = -1.185
+		build_time = -1.15
+		armor_value = 0
+		toughness = -5.3
+		river = {
+			defence = 0.25
+		}
+		amphibious = {
+			defence = 0.25
+		}
+		fort = {
+			attack = 0.2
+			defence = 0.25
+		}
+		plains = {
+			defence = 0.25
+		}
+		woods = {
+			defence = 0.25
+		}
+		forest = {
+			defence = 0.175
+		}
+		jungle = {
+			defence = 0.1
+		}
+		arctic = {
+			defence = 0.25
+		}
+		desert = {
+			defence = 0.25
+		}
+		arctic_woods = {
+			defence = 0.25
+		}
+		arctic_forest = {
+			defence = 0.25
+		}
+		highlands = {
+			defence = 0.25
+		}
+		highland_woods = {
+			defence = 0.25
+		}
+		highland_desert = {
+			defence = 0.25
+		}
+		highland_arctic = {
+			defence = 0.25
+		}
+		hills = {
+			defence = 0.25
+		}
+		hills_woods = {
+			defence = 0.25
+		}
+		hills_forest = {
+			defence = 0.175
+		}
+		hills_jungle = {
+			defence = 0.1
+		}
+		hills_desert = {
+			defence = 0.25
+		}
+		hills_arctic = {
+			defence = 0.25
+		}
+		mountain = {
+			defence = 0.25
+		}
+		mountain_woods = {
+			defence = 0.25
+		}
+		mountain_forest = {
+			defence = 0.175
+		}
+		mountain_jungle = {
+			defence = 0.1
+		}
+		mountain_arctic = {
+			defence = 0.25
+		}
+		mountain_desert = {
+			defence = 0.25
+		}
+		urban = {
+			defence = 0.25
+		}
+		bocage = {
+			defence = 0.25
+		}
+		marsh = {
+			defence = 0.25
+		}
+		swamp = {
+			defence = 0.25
+		}
+	}
+	ss_tank_destroyer_brigade = {
+		build_cost_ic = -0.72
+		build_time = -1.05
+		armor_value = 0
+		toughness = -4.1
+		river = {
+			defence = 0.25
+		}
+		amphibious = {
+			defence = 0.25
+		}
+		fort = {
+			attack = 0.2
+			defence = 0.25
+		}
+		plains = {
+			defence = 0.25
+		}
+		woods = {
+			defence = 0.25
+		}
+		forest = {
+			defence = 0.175
+		}
+		jungle = {
+			defence = 0.1
+		}
+		arctic = {
+			defence = 0.25
+		}
+		desert = {
+			defence = 0.25
+		}
+		arctic_woods = {
+			defence = 0.25
+		}
+		arctic_forest = {
+			defence = 0.25
+		}
+		highlands = {
+			defence = 0.25
+		}
+		highland_woods = {
+			defence = 0.25
+		}
+		highland_desert = {
+			defence = 0.25
+		}
+		highland_arctic = {
+			defence = 0.25
+		}
+		hills = {
+			defence = 0.25
+		}
+		hills_woods = {
+			defence = 0.25
+		}
+		hills_forest = {
+			defence = 0.175
+		}
+		hills_jungle = {
+			defence = 0.1
+		}
+		hills_desert = {
+			defence = 0.25
+		}
+		hills_arctic = {
+			defence = 0.25
+		}
+		mountain = {
+			defence = 0.25
+		}
+		mountain_woods = {
+			defence = 0.25
+		}
+		mountain_forest = {
+			defence = 0.175
+		}
+		mountain_jungle = {
+			defence = 0.1
+		}
+		mountain_arctic = {
+			defence = 0.25
+		}
+		mountain_desert = {
+			defence = 0.25
+		}
+		urban = {
+			defence = 0.25
+		}
+		bocage = {
+			defence = 0.25
+		}
+		marsh = {
+			defence = 0.25
+		}
+		swamp = {
+			defence = 0.25
+		}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.3
+		armour_practical = 0.18
+	}
+	on_completion = automotive_theory
+	difficulty = 1
+	# common for all techs.
+	stealable = no
+	can_upgrade = no
+	start_year = 1936
+	folder = armourII_folder
+}
+
+turreted_vehicles = {
+	allow = {
+		has_country_flag = turreted_vehicles_flag
+	}
+	assault_gun_brigade = {
+		defensiveness = 1.95
+		toughness = 2.2
+		armor_value = -3
+		river = {
+			attack = 0.25
+			defence = 0.15
+		}
+		amphibious = {
+			attack = 0.25
+			defence = 0.15
+		}
+		fort = {
+			attack = 0.15
+			defence = 0.15
+		}
+		plains = {
+			attack = 0.25
+			defence = 0.15
+		}
+		woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highlands = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		urban = {
+			attack = 0.25
+			defence = 0.15
+		}
+		bocage = {
+			attack = 0.25
+			defence = 0.15
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.15
+		}
+		swamp = {
+			attack = 0.25
+			defence = 0.15
+		}
+	}
+	ss_assault_gun_brigade = {
+		defensiveness = 1.95
+		toughness = 2.2
+		armor_value = -3
+		river = {
+			attack = 0.25
+			defence = 0.15
+		}
+		amphibious = {
+			attack = 0.25
+			defence = 0.15
+		}
+		fort = {
+			attack = 0.15
+			defence = 0.15
+		}
+		plains = {
+			attack = 0.25
+			defence = 0.15
+		}
+		woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highlands = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		urban = {
+			attack = 0.25
+			defence = 0.15
+		}
+		bocage = {
+			attack = 0.25
+			defence = 0.15
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.15
+		}
+		swamp = {
+			attack = 0.25
+			defence = 0.15
+		}
+	}
+	heavy_assault_gun_brigade = {
+		defensiveness = 2.15
+		toughness = 2.95
+		river = {
+			attack = 0.25
+			defence = 0.15
+		}
+		amphibious = {
+			attack = 0.25
+			defence = 0.15
+		}
+		fort = {
+			attack = 0.15
+			defence = 0.15
+		}
+		plains = {
+			attack = 0.25
+			defence = 0.15
+		}
+		woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highlands = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		urban = {
+			attack = 0.25
+			defence = 0.15
+		}
+		bocage = {
+			attack = 0.25
+			defence = 0.15
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.15
+		}
+		swamp = {
+			attack = 0.25
+			defence = 0.15
+		}
+	}
+	ss_heavy_assault_gun_brigade = {
+		defensiveness = 2.15
+		toughness = 2.95
+		river = {
+			attack = 0.25
+			defence = 0.15
+		}
+		amphibious = {
+			attack = 0.25
+			defence = 0.15
+		}
+		fort = {
+			attack = 0.15
+			defence = 0.15
+		}
+		plains = {
+			attack = 0.25
+			defence = 0.15
+		}
+		woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highlands = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		urban = {
+			attack = 0.25
+			defence = 0.15
+		}
+		bocage = {
+			attack = 0.25
+			defence = 0.15
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.15
+		}
+		swamp = {
+			attack = 0.25
+			defence = 0.15
+		}
+	}
+	medium_tank_destroyer_brigade = {
+		defensiveness = 1.8
+		toughness = 2.05
+		armor_value = -3
+		river = {
+			attack = 0.25
+			defence = 0.15
+		}
+		amphibious = {
+			attack = 0.25
+			defence = 0.15
+		}
+		fort = {
+			attack = 0.15
+			defence = 0.15
+		}
+		plains = {
+			attack = 0.25
+			defence = 0.15
+		}
+		woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highlands = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		urban = {
+			attack = 0.25
+			defence = 0.15
+		}
+		bocage = {
+			attack = 0.25
+			defence = 0.15
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.15
+		}
+		swamp = {
+			attack = 0.25
+			defence = 0.15
+		}
+	}
+	heavy_tank_destroyer_brigade = {
+		defensiveness = 2.2
+		toughness = 2.65
+		river = {
+			attack = 0.25
+			defence = 0.15
+		}
+		amphibious = {
+			attack = 0.25
+			defence = 0.15
+		}
+		fort = {
+			attack = 0.15
+			defence = 0.15
+		}
+		plains = {
+			attack = 0.25
+			defence = 0.15
+		}
+		woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highlands = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		urban = {
+			attack = 0.25
+			defence = 0.15
+		}
+		bocage = {
+			attack = 0.25
+			defence = 0.15
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.15
+		}
+		swamp = {
+			attack = 0.25
+			defence = 0.15
+		}
+	}
+	ss_heavy_tank_destroyer_brigade = {
+		defensiveness = 2.2
+		toughness = 2.65
+		river = {
+			attack = 0.25
+			defence = 0.15
+		}
+		amphibious = {
+			attack = 0.25
+			defence = 0.15
+		}
+		fort = {
+			attack = 0.15
+			defence = 0.15
+		}
+		plains = {
+			attack = 0.25
+			defence = 0.15
+		}
+		woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highlands = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		urban = {
+			attack = 0.25
+			defence = 0.15
+		}
+		bocage = {
+			attack = 0.25
+			defence = 0.15
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.15
+		}
+		swamp = {
+			attack = 0.25
+			defence = 0.15
+		}
+	}
+	ss_tank_destroyer_brigade = {
+		defensiveness = 1.8
+		toughness = 2.05
+		armor_value = -3
+		river = {
+			attack = 0.25
+			defence = 0.15
+		}
+		amphibious = {
+			attack = 0.25
+			defence = 0.15
+		}
+		fort = {
+			attack = 0.15
+			defence = 0.15
+		}
+		plains = {
+			attack = 0.25
+			defence = 0.15
+		}
+		woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		arctic_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highlands = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		highland_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		hills_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_woods = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_forest = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_jungle = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_arctic = {
+			attack = 0.25
+			defence = 0.15
+		}
+		mountain_desert = {
+			attack = 0.25
+			defence = 0.15
+		}
+		urban = {
+			attack = 0.25
+			defence = 0.15
+		}
+		bocage = {
+			attack = 0.25
+			defence = 0.15
+		}
+		marsh = {
+			attack = 0.25
+			defence = 0.15
+		}
+		swamp = {
+			attack = 0.25
+			defence = 0.15
+		}
+	}
+	research_bonus_from = {
+	}
+	on_completion = automotive_theory
+	difficulty = 1
+	# common for all techs.
+	stealable = no
+	can_upgrade = no
+	start_year = 1936
+	folder = armourII_folder
+}
+
+main_battle_tank_technical_concept = {
+	allow = {
+		#armor_integration = 4
+		armor_brigade_design = 8
+		heavy_armor_brigade_design = 4
+		or = {
+			and = {
+				has_country_flag = tiger_tech_active
+				or = {
+					and = {
+						year = 1943
+						not = {
+							tiger_tech = 1
+						}
+					}
+					and = {
+						year = 1944
+						tiger_tech = 1
+						not = {
+							tiger_tech = 2
+						}
+					}
+					and = {
+						year = 1945
+						tiger_tech = 2
+					}
+				}
+			}
+			and = {
+				has_country_flag = T_34_tech_active
+				or = {
+					and = {
+						year = 1944
+						T_34_tech = 1
+					}
+					and = {
+						year = 1945
+						not = {
+							T_34_tech = 1
+						}
+					}
+				}
+			}
+			and = {
+				has_country_flag = sherman_tech
+				or = {
+					and = {
+						year = 1946
+						sherman_tech = 1
+					}
+					and = {
+						year = 1944
+						not = {
+							sherman_tech = 1
+						}
+					}
+				}
+			}
+			and = {
+				tag = ENG
+				year = 1943
+			}
+			and = {
+				not = {
+					tag = ENG
+					tag = SOV
+					tag = GER
+				}
+				year = 1944
+			}
+		}
+	}
+	research_bonus_from = {
+		automotive_theory = 0.2
+		armour_practical = 0.2
+	}
+	on_completion = automotive_theory
+	difficulty = 14
+	# common for all techs.
+	start_year = 1944
+	first_offset = 1945
+	additional_offset = 1	# one new every year
+	max_level = 2
+	folder = armourII_folder
+}
+
+main_battle_tank_doctrinal_concept = {
+	allow = {
+		armor_integration = 5
+		land_battles_fought = 3000
+	}
+	research_bonus_from = {
+		spearhead_theory = 0.1
+		mobile_theory = 0.3
+	}
+	on_completion = automotive_theory
+	difficulty = 14
+	# common for all techs.
+	start_year = 1944
+	max_level = 1
+	folder = armourII_folder
+}
+main_battle_tank_prototype = {
+	allow = {
+		main_battle_tank_technical_concept = 2
+		main_battle_tank_doctrinal_concept = 1
+		year = 1945
+		armor_integration = 5
+		armor_brigade_design = 9
+		heavy_armor_brigade_design = 5
+	}
+	research_bonus_from = {
+		spearhead_theory = 0.15
+		mobile_theory = 0.15
+		automotive_theory = 0.15
+	}
+	on_completion = automotive_theory
+	difficulty = 14
+	# common for all techs.
+	start_year = 1945
+	first_offset = 1946
+	additional_offset = 1	# one new every year
+	max_level = 2
+	folder = armourII_folder
+}
+main_battle_tank = {
+	allow = {
+		main_battle_tank_prototype = 2
+		has_country_flag = BlackICE
+	}
+	armor_brigade = {
+		soft_attack = 5
+		hard_attack = 5
+		ap_attack = 10
+		armor_value = 12.5
+		softness = -0.25
+		maximum_speed = 1
+		#combat_width = -50
+		#build_cost_manpower = -0.75
+		fort = {
+			attack = 0.35
+			defence = 0.35
+		}
+		plains = {
+			attack = 0.2
+			defence = 0.2
+		}
+		arctic = {
+			attack = 0.2
+			defence = 0.2
+		}
+		desert = {
+			attack = 0.2
+			defence = 0.2
+		}
+		highlands = {
+			attack = 0.2
+			defence = 0.2
+		}
+		hills = {
+			attack = 0.2
+			defence = 0.2
+		}
+	}
+	armor_bat = {
+		soft_attack = 10
+		hard_attack = 10
+		ap_attack = 10
+		armor_value = 12.5
+		softness = -0.25
+		defensiveness = 12.5
+		toughness = 12.5
+		#combat_width = -15
+		fort = {
+			attack = 0.35
+			defence = 0.35
+		}
+		plains = {
+			attack = 0.2
+			defence = 0.2
+		}
+		arctic = {
+			attack = 0.2
+			defence = 0.2
+		}
+		desert = {
+			attack = 0.2
+			defence = 0.2
+		}
+		highlands = {
+			attack = 0.2
+			defence = 0.2
+		}
+		hills = {
+			attack = 0.2
+			defence = 0.2
+		}
+	}
+	ss_armor_brigade = {
+		soft_attack = 5
+		hard_attack = 5
+		ap_attack = 10
+		armor_value = 12.5
+		softness = -0.25
+		maximum_speed = 1
+		#combat_width = -50
+		#build_cost_manpower = -0.75
+		fort = {
+			attack = 0.35
+			defence = 0.35
+		}
+		plains = {
+			attack = 0.2
+			defence = 0.2
+		}
+		arctic = {
+			attack = 0.2
+			defence = 0.2
+		}
+		desert = {
+			attack = 0.2
+			defence = 0.2
+		}
+		highlands = {
+			attack = 0.2
+			defence = 0.2
+		}
+		hills = {
+			attack = 0.2
+			defence = 0.2
+		}
+	}
+	ss_armor_bat = {
+		soft_attack = 10
+		hard_attack = 10
+		ap_attack = 10
+		armor_value = 12.5
+		softness = -0.25
+		defensiveness = 12.5
+		toughness = 12.5
+		#combat_width = -15
+		fort = {
+			attack = 0.35
+			defence = 0.35
+		}
+		plains = {
+			attack = 0.2
+			defence = 0.2
+		}
+		arctic = {
+			attack = 0.2
+			defence = 0.2
+		}
+		desert = {
+			attack = 0.2
+			defence = 0.2
+		}
+		highlands = {
+			attack = 0.2
+			defence = 0.2
+		}
+		hills = {
+			attack = 0.2
+			defence = 0.2
+		}
+	}
+	guard_armor_brigade = {
+		soft_attack = 5
+		hard_attack = 5
+		ap_attack = 10
+		armor_value = 12.5
+		softness = -0.25
+		maximum_speed = 1
+		#combat_width = -50
+		#build_cost_manpower = -0.75
+		fort = {
+			attack = 0.35
+			defence = 0.35
+		}
+		plains = {
+			attack = 0.2
+			defence = 0.2
+		}
+		arctic = {
+			attack = 0.2
+			defence = 0.2
+		}
+		desert = {
+			attack = 0.2
+			defence = 0.2
+		}
+		highlands = {
+			attack = 0.2
+			defence = 0.2
+		}
+		hills = {
+			attack = 0.2
+			defence = 0.2
+		}
+	}
+	guard_armor_bat = {
+		soft_attack = 10
+		hard_attack = 10
+		ap_attack = 10
+		armor_value = 12.5
+		softness = -0.25
+		defensiveness = 12.5
+		toughness = 12.5
+		#combat_width = -15
+		fort = {
+			attack = 0.35
+			defence = 0.35
+		}
+		plains = {
+			attack = 0.2
+			defence = 0.2
+		}
+		arctic = {
+			attack = 0.2
+			defence = 0.2
+		}
+		desert = {
+			attack = 0.2
+			defence = 0.2
+		}
+		highlands = {
+			attack = 0.2
+			defence = 0.2
+		}
+		hills = {
+			attack = 0.2
+			defence = 0.2
+		}
+	}
+	research_bonus_from = {
+		armour_practical = 0.3
+	}
+	on_completion = automotive_theory
+	difficulty = 14
+	can_upgrade = no
+	start_year = 1947
+	folder = armourII_folder
+}

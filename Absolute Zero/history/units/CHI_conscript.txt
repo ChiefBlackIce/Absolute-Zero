@@ -1,0 +1,551 @@
+military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}military_construction = {
+	country = CHI
+	name = "Militia Division" is_reserve = no
+	conscript_brigade = { name = "" historical_model = 3 }
+	artillery_brigade = { name = "" historical_model = 3 }
+	Recon_cavalry_brigade = { name = "" historical_model = 3 }
+	horse_transport = { name = "" historical_model = 3 }
+	division_hq_standard = { name = "" historical_model = 3 }
+	cost = 11
+	duration = 60
+	progress = 59
+}

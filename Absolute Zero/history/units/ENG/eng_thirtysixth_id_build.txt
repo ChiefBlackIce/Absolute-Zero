@@ -1,0 +1,17 @@
+military_construction = {
+	country = ENG
+	name = "36th Infantry Division"
+	is_reserve = yes
+	eng_thirtysixth_id = { name = "36th Infantry Division Signals" historical_model = 0 }
+	infantry_brigade = { name = "29th Infantry Bde." historical_model = 4 experience = 50 }
+	infantry_brigade = { name = "72nd Infantry Bde." historical_model = 4 experience = 50 }
+	infantry_brigade = { name = "26th Infantry Bde." historical_model = 4 experience = 50 }
+	Gurkha_brigade = { name = "8th Gurkha Rifles" historical_model = 4 experience = 60 }
+	artillery_brigade = { name = "130th/178th Royal Artillery Rgts." historical_model = 2 experience = 50 }
+	armored_car_brigade = { name = "2nd Battalion, Border Rgt." historical_model = 4 experience = 50 }
+	anti_tank_brigade = { name = "122nd Anti-Tank Rgt." historical_model = 4 experience = 50 }
+	ENG_truck_transport = { name = "324 Field Park Company I.E." historical_model = 8 }
+	cost = 20
+	duration = 140
+	progress = 49
+}

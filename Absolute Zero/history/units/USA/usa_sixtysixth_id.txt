@@ -1,0 +1,13 @@
+division= {
+	name = "66th Infantry Division"
+	location = 7490 # Camp Blanding, Florida
+	regiment = { type = usa_sixtysixth_id name = "66th Infantry Division HQ" historical_model = 0 strength = 50 experience = 35 }
+	regiment = { type = motorized_brigade name = "262 Infantry Rgt." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_brigade name = "263 Infantry Rgt." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_brigade name = "264 Infantry Rgt." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorcycle_recon_brigade name = "66th Recon Troop" historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = anti_tank_brigade name = "66th Anti Tank Bn." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_medium_artillery_brigade name = "721/870/871/872 Field Artillery Bns." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_engineer_brigade name = "266th Engineer Combat Bn." historical_model = 1 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = USA_truck_transport name = "66th Quartermaster Company" historical_model = 7 strength = 10 organisation = 1 experience = 35 }
+}

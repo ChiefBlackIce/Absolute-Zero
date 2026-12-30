@@ -1,0 +1,8 @@
+owner = SOV
+controller = SOV
+add_core = SOV
+terrain = urban
+land_fort = 6
+fortress = 1
+anti_air = 2
+infra = 6

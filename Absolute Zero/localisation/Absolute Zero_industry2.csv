@@ -1,0 +1,43 @@
+industryII_folder;Industry II;;;;;;;;;;;;;x
+scientific_management;Scientific Management;;;;;;;;;;;;;x
+scientific_management_desc;Time studies and planned workflows replace rule of thumb on the shop floor.;;;;;;;;;;;;;x
+high_speed_steel;High Speed Steel;;;;;;;;;;;;;x
+high_speed_steel_desc;Cutting tools that keep their edge at red heat let machine tools run several times faster.;;;;;;;;;;;;;x
+facilities_design;Facilities Design;;;;;;;;;;;;;x
+facilities_design_desc;Plants laid out around the flow of work waste less time moving parts between machines.;;;;;;;;;;;;;x
+manufacturing_support_systems;Manufacturing Support Systems;;;;;;;;;;;;;x
+manufacturing_support_systems_desc;Tool rooms, stores, maintenance and inspection keep the production lines running.;;;;;;;;;;;;;x
+process_engineering;Process Engineering;;;;;;;;;;;;;x
+process_engineering_desc;Every step of manufacture is analysed and improved as part of one process.;;;;;;;;;;;;;x
+product_standardization;Product Standardization;;;;;;;;;;;;;x
+product_standardization_desc;Fewer types and common parts allow longer production runs. Needed for assembly line experimentation.;;;;;;;;;;;;;x
+assembly_line_experimentation;Assembly Line Experimentation;;;;;;;;;;;;;x
+assembly_line_experimentation_desc;Moving the work to the worker cuts assembly time sharply. Needed for mass production.;;;;;;;;;;;;;x
+mass_production;Mass Production;;;;;;;;;;;;;x
+mass_production_desc;Whole industries are organised around continuous high volume output.;;;;;;;;;;;;;x
+production_scheduling;Production Scheduling;;;;;;;;;;;;;x
+production_scheduling_desc;Central schedules match labour, machines and materials to the orders in hand.;;;;;;;;;;;;;x
+distributed_control_system;Distributed Control System;;;;;;;;;;;;;x
+distributed_control_system_desc;Automatic controllers spread through the plant keep each process on target.;;;;;;;;;;;;;x
+mass_customization;Mass Customization;;;;;;;;;;;;;x
+mass_customization_desc;Flexible lines build many variants at close to mass production cost.;;;;;;;;;;;;;x
+advanced_planning_and_scheduling;Advanced Planning And Scheduling;;;;;;;;;;;;;x
+advanced_planning_and_scheduling_desc;Computers plan materials and capacity together across the whole plant.;;;;;;;;;;;;;x
+computer_integrated_manufacturing;Computer Integrated Manufacturing;;;;;;;;;;;;;x
+computer_integrated_manufacturing_desc;Design, machining and assembly are run from one computer system.;;;;;;;;;;;;;x
+plastics;Plastics;;;;;;;;;;;;;x
+plastics_desc;Synthetic materials replace scarce metals and speed up the making of many parts.;;;;;;;;;;;;;x
+advanced_material_science;Advanced Material Science;;;;;;;;;;;;;x
+advanced_material_science_desc;New alloys and composites allow lighter, stronger and simpler parts.;;;;;;;;;;;;;x
+interchangeable_parts;Interchangeable Parts;;;;;;;;;;;;;x
+interchangeable_parts_desc;Parts made to gauge fit any example of a product without hand fitting.;;;;;;;;;;;;;x
+basic_machine_tools;Basic Machine Tools;;;;;;;;;;;;;x
+basic_machine_tools_desc;Lathes, planers and drills give factories repeatable accuracy.;;;;;;;;;;;;;x
+line_shaft_steam;Steam Powered Line Shaft;;;;;;;;;;;;;x
+line_shaft_steam_desc;One steam engine drives a whole workshop through shafts and belts.;;;;;;;;;;;;;x
+specialized_machine_tools;Specialized Machine Tools;;;;;;;;;;;;;x
+specialized_machine_tools_desc;Machines built for a single operation raise output and need less skill.;;;;;;;;;;;;;x
+factory_electrification;Factory Electrification;;;;;;;;;;;;;x
+factory_electrification_desc;Electric power frees factories from the steam engine and the river.;;;;;;;;;;;;;x
+individiual_electric_drives;Individual Electric Drives;;;;;;;;;;;;;x
+individiual_electric_drives_desc;A motor on each machine removes the belts and lets the floor be laid out freely.;;;;;;;;;;;;;x

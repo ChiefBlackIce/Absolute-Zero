@@ -1,0 +1,8 @@
+owner = POL
+controller = POL
+add_core = POL
+terrain = urban
+points = 1
+energy = 2.00
+infra = 8
+manpower = 2.00

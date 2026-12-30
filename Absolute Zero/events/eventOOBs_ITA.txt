@@ -1,0 +1,4100 @@
+# Send the 7a Divisione CC. NN. 'Cirene' to Africa
+country_event = {
+	id = 33401
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 5511
+		or = {
+			and = {
+				date = 1936.4.2
+				has_country_flag = OOB_spawn
+				energy = 3400
+				metal = 2200
+				rare_materials = 1600
+			}
+			and = {
+				date = 1935.12.2
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1936.4.2
+				ai = yes
+			}
+		}
+		manpower = 14
+	}
+	title = "EVTNAME33401"
+	desc = "EVTDESC33401"
+	picture = "ITAevent33401"
+	option = {
+		name = "Yes, let's mobilize this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_7a_Div_CCNN_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +950
+                }
+                energy = -1900
+                metal = -950
+                rare_materials = -475
+                load_oob = ITA/ITA_7a_Div_CCNN.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_7a_Div_CCNN.txt
+            }
+        }
+		manpower = -14
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# Form the 158a Divisione Fanteria "Zara"
+country_event = {
+	id = 33404
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4171
+		or = {
+			and = {
+				date = 1942.9.5
+				has_country_flag = OOB_spawn
+				energy = 2700
+				metal = 1850
+				rare_materials = 1425
+			}
+			and = {
+				date = 1942.5.5
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.9.5
+				ai = yes
+			}
+		}
+		manpower = 5
+		or = {
+			and = {
+				ai = no
+				brigade_exist = "Comando Truppe del Presidio di Zara"
+				brigade_exist = "Battaglioni Mitraglieri da Posizione"
+				brigade_exist = "Battaglione Bersaglieri 'Zara'"
+				brigade_exist = "Gruppo Territoriale Carabinieri Reali 'Zara'"
+				brigade_exist = "Compagnia Meccanizzata 'Zara'"
+				brigade_exist = "Misto Supporto Truppe di Zara"
+				brigade_exist = "Gruppo Trasporti Truppe di Zara"
+			}
+			ai = yes
+		}
+	}
+	title = "EVTNAME33404"
+	desc = "EVTDESC33404"
+	picture = "ITAevent33403"
+	option = {
+		name = "Yes, let's mobilize this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_158a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +700
+                }
+                energy = -1400
+                metal = -700
+                rare_materials = -350
+                load_oob = ITA/ITA_158a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_158a_Div.txt
+            }
+        }
+		manpower = -8
+		remove_brigade = "Comando Truppe del Presidio di Zara"
+		remove_brigade = "Battaglioni Mitraglieri da Posizione"
+		remove_brigade = "Battaglione Bersaglieri 'Zara'"
+		remove_brigade = "Gruppo Territoriale Carabinieri Reali 'Zara'"
+		remove_brigade = "Compagnia Meccanizzata 'Zara'"
+		remove_brigade = "Misto Supporto Truppe di Zara"
+		remove_brigade = "Gruppo Trasporti Truppe di Zara"
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# Form the 65a Divisione Fanteria "Granatieri di Savoia"
+country_event = {
+	id = 33405
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 9749
+		or = {
+			and = {
+				date = 1936.10.12
+				has_country_flag = OOB_spawn
+				energy = 2900
+				metal = 1950
+				rare_materials = 1475
+			}
+			and = {
+				date = 1936.6.12
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1936.10.12
+				ai = yes
+			}
+		}
+		manpower = 10
+	}
+	title = "EVTNAME33405"
+	desc = "EVTDESC33405"
+	picture = "ITAevent33405"
+	option = {
+		name = "Yes, let's mobilize this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_65a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +750
+                }
+                energy = -1500
+                metal = -750
+                rare_materials = -375
+                load_oob = ITA/ITA_65a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_65a_Div.txt
+            }
+        }
+		manpower = -10
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# Form the "Guardia alla Frontiera"
+country_event = {
+	id = 33410
+	is_triggered_only = yes
+	title = "EVTNAME33410"
+	desc = "EVTDESC33410"
+	picture = "ITAevent33410"
+	option = {
+		name = "Yes, let's mobilize this garrison force!"
+		set_country_flag = Guardia_alla_Frontiera_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +250
+                }
+                energy = -500
+                metal = -250
+                rare_materials = -125
+                load_oob = ITA/ITA_GAF_1937_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +8700
+                }
+                energy = -17400
+                metal = -8700
+                rare_materials = -4350
+                load_oob = ITA/ITA_GAF_1937.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_GAF_1937.txt
+            }
+        }
+		money = -500
+		manpower = -50
+		officer_pool = -5000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = Guardia_alla_Frontiera_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Send additional troops of the "Guardia alla Frontiera" in A.S.I.
+country_event = {
+	id = 33411
+	is_triggered_only = yes
+	title = "EVTNAME33411"
+	desc = "EVTDESC33411"
+	picture = "ITAevent33410"
+	option = {
+		name = "Yes, protect our Fourth Shore!"
+		set_country_flag = Guardia_alla_Frontiera_II_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_GAF_1938_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +3100
+                }
+                energy = -6200
+                metal = -3100
+                rare_materials = -1550
+                load_oob = ITA/ITA_GAF_1938.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_GAF_1938.txt
+            }
+        }
+		money = -200
+		manpower = -20
+		officer_pool = -2500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = Guardia_alla_Frontiera_II_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Occupation of Albania
+country_event = {
+	id = 33412
+	is_triggered_only = yes
+	title = "EVTNAME33412"
+	desc = "EVTDESC33412"
+	picture = "ITAevent33412"
+	option = {
+		name = "Albania needs to be protected!"
+		set_country_flag = Albania_Protection_Force_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +450
+                }
+                energy = -900
+                metal = -450
+                rare_materials = -225
+                load_oob = ITA/ITA_Albania_occupation_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1500
+                }
+                energy = -3000
+                metal = -1500
+                rare_materials = -750
+                load_oob = ITA/ITA_Albania_occupation.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_Albania_occupation.txt
+            }
+        }
+		money = -200
+		manpower = -30
+		officer_pool = -3000
+		remove_brigade = "Comando 19a Divisione 'Gavinana'"
+		remove_brigade = "70o Rgt. Fanteria 'Ancona'"
+		remove_brigade = "83o Rgt. Fanteria 'Ancona'"
+		remove_brigade = "84o Rgt. Fanteria 'Ancona'"
+		remove_brigade = "Misto Genio 19a Div."
+		remove_brigade = "19o Rgt. Artiglieria"
+		remove_brigade = "Bat. Complementi Div."
+		remove_brigade = "Gruppo Trasporti 19a Div."
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = Albania_Protection_Force_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Start formation of the 101a Divisione Motorizzata "Trieste".
+country_event = {
+	id = 33413
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 3760
+		controls = 4549
+		or = {
+			and = {
+				date = 1936.11.1
+				has_country_flag = OOB_spawn
+				energy = 2000
+				metal = 1500
+				rare_materials = 1250
+			}
+			and = {
+				date = 1936.07.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1936.11.1
+				ai = yes
+			}
+		}
+		or = {
+			and = {
+				ai = no
+				brigade_exist = "Comando 8a Divisione 'Po'"
+				brigade_exist = "61o Rgt. Fanteria 'Valtellina'"
+				brigade_exist = "62o Rgt. Fanteria 'Valtellina'"
+				brigade_exist = "65o Rgt. Fanteria 'Valtellina'"
+				brigade_exist = "21o Rgt. Artiglieria 'Leonessa'"
+				brigade_exist = "Gruppo Trasporti 8a Div. 'Po'"
+			}
+			ai = yes
+		}
+	}
+	title = "EVTNAME33413"
+	desc = "EVTDESC33413"
+	picture = "ITAevent33413"
+	option = {
+		name = "Yes, let's motorize this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_101a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +500
+                }
+                energy = -1000
+                metal = -500
+                rare_materials = -250
+                load_oob = ITA/ITA_101a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_101a_Div_AI.txt
+            }
+        }
+		remove_brigade = "Comando 8a Divisione 'Po'"
+		remove_brigade = "61o Rgt. Fanteria 'Valtellina'"
+		remove_brigade = "62o Rgt. Fanteria 'Valtellina'"
+		remove_brigade = "65o Rgt. Fanteria 'Valtellina'"
+		remove_brigade = "21o Rgt. Artiglieria 'Leonessa'"
+		remove_brigade = "Gruppo Trasporti 8a Div. 'Po'"
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Achieve formation of the 101a Divisione Motorizzata "Trieste".
+country_event = {
+	id = 33414
+	is_triggered_only = yes
+	title = "EVTNAME33414"
+	desc = "EVTDESC33414"
+	picture = "ITAevent33413"
+	option = {
+		name = "Yes, let's motorize this division!"
+		set_country_flag = 101a_Divisione_Motorizzata_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_101a_Div_2_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1250
+                }
+                energy = -2500
+                metal = -1250
+                rare_materials = -625
+                load_oob = ITA/ITA_101a_Div_2.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_101a_Div_2_AI.txt
+            }
+        }
+		remove_brigade = "Comando Divisione Motorizzata 'Po'"
+		remove_brigade = "65o Rgt Fanteria Motorizzata 'Valtellina'"
+		remove_brigade = "66o Rgt Fanteria Motorizzata 'Valtellina'"
+		remove_brigade = "21o Rgt Artiglieria Motorizzata"
+		remove_brigade = "Gruppo Trasporti Motorizzato Div. 'Po'"
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = 101a_Divisione_Motorizzata_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the 102a Divisione Motorizzata "Trento"
+country_event = {
+	id = 33415
+	is_triggered_only = yes
+	title = "EVTNAME33415"
+	desc = "EVTDESC33415"
+	picture = "ITAevent33413"
+	option = {
+		name = "Yes, let's upgrade this division!"
+		set_country_flag = 102a_Divisione_Motorizzata_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_102a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1250
+                }
+                energy = -2500
+                metal = -1250
+                rare_materials = -625
+                load_oob = ITA/ITA_102a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_102a_Div_AI.txt
+            }
+        }
+		remove_brigade = "Comando 1a Divisione Mot. 'Trento'"
+		remove_brigade = "115o Rgt. Fanteria 'Treviso'"
+		remove_brigade = "116o Rgt. Fanteria 'Treviso'"
+		remove_brigade = "46o Rgt. Artiglieria Motorizzata 'Trento'"
+		remove_brigade = "Gruppo Trasporti Motorizzato 1a Div. Mot. 'Trento'"
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = 102a_Divisione_Motorizzata_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the 131a Divisione Corazzata "Centauro"
+country_event = {
+	id = 33416
+	is_triggered_only = yes
+	title = "EVTNAME33416"
+	desc = "EVTDESC33416"
+	picture = "ITAevent33416"
+	option = {
+		name = "Yes, let's form this division!"
+		set_country_flag = 131a_Divisione_Corazzata_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_131a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +2300
+                }
+                energy = -4600
+                metal = -2300
+                rare_materials = -1150
+                load_oob = ITA/ITA_131a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_131a_Div_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = 131a_Divisione_Corazzata_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the 132a Divisione Corazzata "Ariete"
+country_event = {
+	id = 33417
+	is_triggered_only = yes
+	title = "EVTNAME33417"
+	desc = "EVTDESC33417"
+	picture = "ITAevent33416"
+	option = {
+		name = "Yes, let's form this division!"
+		set_country_flag = 132a_Divisione_Corazzata_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_132a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +2300
+                }
+                energy = -4600
+                metal = -2300
+                rare_materials = -1150
+                load_oob = ITA/ITA_132a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_132a_Div_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = 132a_Divisione_Corazzata_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the 133a Divisione Corazzata "Littorio"
+country_event = {
+	id = 33418
+	is_triggered_only = yes
+	title = "EVTNAME33418"
+	desc = "EVTDESC33418"
+	picture = "ITAevent33416"
+	option = {
+		name = "Yes, let's form this division!"
+		set_country_flag = 133a_Divisione_Corazzata_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_133a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +2300
+                }
+                energy = -4600
+                metal = -2300
+                rare_materials = -1150
+                load_oob = ITA/ITA_133a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_133a_Div_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = 133a_Divisione_Corazzata_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the Comando Superiore dell'Africa Settentrionale Italiana"
+country_event = {
+	id = 33419
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1937.4.1
+		controls = 5445
+		supplies = 500
+		or = {
+			and = {
+				ai = no
+				brigade_exist = "Regio Corpo Truppe Coloniali della Libia"
+				brigade_exist = "Gruppo Difesa Regio Corpo Truppe Coloniali della Libia"
+				brigade_exist = "Ugo Cavallero"
+			}
+			ai = yes
+		}
+	}
+	title = "EVTNAME33419"
+	desc = "EVTDESC33419"
+	picture = "ITAevent33419"
+	option = {
+		name = "Yes, let's form this HQ!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_Comando_FFAA_AS.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_Comando_FFAA_AS.txt
+			}
+		}
+		supplies = -500
+		remove_brigade = "Regio Corpo Truppe Coloniali della Libia"
+		remove_brigade = "Gruppo Difesa Regio Corpo Truppe Coloniali della Libia"
+		remove_brigade = "Ugo Cavallero"
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# Form the XX Corpo d'Armata"
+country_event = {
+	id = 33420
+	is_triggered_only = yes
+	title = "EVTNAME33420"
+	desc = "EVTDESC33420"
+	picture = "ITAevent33420"
+	option = {
+		name = "Yes, let's form this HQ!"
+		set_country_flag = XX_Corpo_Armata_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +600
+                }
+                energy = -1200
+                metal = -600
+                rare_materials = -300
+                load_oob = ITA/ITA_XX_Corpo_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +3850
+                }
+                energy = -7700
+                metal = -3850
+                rare_materials = -1925
+                load_oob = ITA/ITA_XX_Corpo.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_XX_Corpo_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = XX_Corpo_Armata_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XXI Corpo d'Armata"
+country_event = {
+	id = 33421
+	is_triggered_only = yes
+	title = "EVTNAME33421"
+	desc = "EVTDESC33421"
+	picture = "ITAevent33421"
+	option = {
+		name = "Yes, let's form this HQ!"
+		set_country_flag = XXI_Corpo_Armata_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +600
+                }
+                energy = -1200
+                metal = -600
+                rare_materials = -300
+                load_oob = ITA/ITA_XXI_Corpo_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +3850
+                }
+                energy = -7700
+                metal = -3850
+                rare_materials = -1925
+                load_oob = ITA/ITA_XXI_Corpo.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_XXI_Corpo_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = XXI_Corpo_Armata_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the 7a Divisione Fanteria '"Lupi di Toscana""
+country_event = {
+	id = 33422
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 3626
+		or = {
+			and = {
+				date = 1937.12.1
+				has_country_flag = OOB_spawn
+				energy = 3200
+				metal = 2100
+				rare_materials = 1550
+			}
+			and = {
+				date = 1937.8.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1937.12.1
+				ai = yes
+			}
+		}
+		manpower = 10
+	}
+	title = "EVTNAME33422"
+	desc = "EVTDESC33422"
+	picture = "ITAevent33422"
+	option = {
+		name = "Yes, let's form this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_7a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +900
+                }
+                energy = -1800
+                metal = -900
+                rare_materials = -450
+                load_oob = ITA/ITA_7a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_7a_Div.txt
+            }
+        }
+		manpower = -10
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the 9a Armata
+country_event = {
+	id = 33423
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1940.11.9
+		controls = 4717
+		manpower = 4
+		supplies = 1500
+	}
+	title = "EVTNAME33423"
+	desc = "EVTDESC33423"
+	picture = "ITAevent33423"
+	option = {
+		name = "Yes, let's form this army!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_9a_Armata.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_9a_Armata.txt
+			}
+		}
+		manpower = -4
+		supplies = -1500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the 11a Armata
+country_event = {
+	id = 33424
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4663
+		or = {
+			and = {
+				date = 1940.11.10
+				has_country_flag = OOB_spawn
+				energy = 7600
+				metal = 4300
+				rare_materials = 2650
+			}
+			and = {
+				date = 1940.7.10
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1940.11.10
+				ai = yes
+			}
+		}
+		manpower = 4
+		or = {
+			and = {
+				ai = no
+				brigade_exist = "3o Rgt. Granatieri"
+				brigade_exist = "Rgt. 'Lancieri di Aosta'"
+				brigade_exist = "Rgt. 'Lancieri di Milano'"
+			}
+			ai = yes
+		}
+	}
+	title = "EVTNAME33424"
+	desc = "EVTDESC33424"
+	picture = "ITAevent33424"
+	option = {
+		name = "Yes, let's form this army!"
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +2750
+                }
+                energy = -5500
+                metal = -2750
+                rare_materials = -1375
+                load_oob = ITA/ITA_11a_Armata.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_11a_Armata.txt
+            }
+        }
+		manpower = -4
+		remove_brigade = "3o Rgt. Granatieri"
+		remove_brigade = "Rgt. 'Lancieri di Aosta'"
+		remove_brigade = "Rgt. 'Lancieri di Milano'"
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the Corpo d'Armata Corazzato (Armored Corps)
+country_event = {
+	id = 33425
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1938.11.11
+		manpower = 4
+		supplies = 1500
+		# ITA/ITA_Corpo_Corazzato.txt places units here, so all must be held
+		ITA = {
+			controls = 3762 # Mantova
+		}
+	}
+	title = "EVTNAME33425"
+	desc = "EVTDESC33425"
+	picture = "ITAevent33425"
+	option = {
+		name = "Yes, let's form this armored corps!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_Corpo_Corazzato.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_Corpo_Corazzato.txt
+			}
+		}
+		manpower = -4
+		supplies = -1500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XIV Corpo d'Armata.
+country_event = {
+	id = 33426
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1939.1.1
+		manpower = 4
+		supplies = 1500
+		# ITA/ITA_XIV_Corpo.txt places units here, so all must be held
+		ITA = {
+			controls = 3561 # Treviso
+		}
+	}
+	title = "EVTNAME33426"
+	desc = "EVTDESC33426"
+	picture = "ITAevent33426"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_XIV_Corpo.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_XIV_Corpo.txt
+			}
+		}
+		manpower = -4
+		supplies = -1500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XV Corpo d'Armata.
+country_event = {
+	id = 33427
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		or = {
+			and = {
+				date = 1939.3.25
+				has_country_flag = OOB_spawn
+				energy = 3400
+				metal = 2200
+				rare_materials = 1600
+			}
+			and = {
+				date = 1938.11.25
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1939.3.25
+				ai = yes
+			}
+		}
+		manpower = 4
+		# ITA/ITA_XV_Corpo.txt places units here, so all must be held
+		ITA = {
+			controls = 4039 # San Remo
+		}
+	}
+	title = "EVTNAME33427"
+	desc = "EVTDESC33427"
+	picture = "ITAevent33427"
+	option = {
+		name = "Yes, let's form this corps!"
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1100
+                }
+                energy = -2200
+                metal = -1100
+                rare_materials = -550
+                load_oob = ITA/ITA_XV_Corpo.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_XV_Corpo.txt
+            }
+        }
+		manpower = -4
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the Corpo d'Armata Autotrasportabile.
+country_event = {
+	id = 33428
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1939.6.1
+		manpower = 4
+		supplies = 1500
+		# ITA/ITA_Corpo_Autotrasportabile.txt places units here, so all must be held
+		ITA = {
+			controls = 3694 # Cremona
+		}
+	}
+	title = "EVTNAME33428"
+	desc = "EVTDESC33428"
+	picture = "ITAevent33428"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_Corpo_Autotrasportabile.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_Corpo_Autotrasportabile.txt
+			}
+		}
+		manpower = -4
+		supplies = -1500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XVI Corpo d'Armata.
+country_event = {
+	id = 33429
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		or = {
+			and = {
+				date = 1940.3.1
+				has_country_flag = OOB_spawn
+				energy = 2800
+				metal = 1900
+				rare_materials = 1450
+			}
+			and = {
+				date = 1939.11.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1940.3.1
+				ai = yes
+			}
+		}
+		manpower = 6
+		# ITA/ITA_XVI_Corpo.txt places units here, so all must be held
+		ITA = {
+			controls = 4765 # Napoli
+		}
+	}
+	title = "EVTNAME33429"
+	desc = "EVTDESC33429"
+	picture = "ITAevent33429"
+	option = {
+		name = "Yes, let's form this corps!"
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +600
+                }
+                energy = -1200
+                metal = -600
+                rare_materials = -300
+                load_oob = ITA/ITA_XVI_Corpo.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_XVI_Corpo.txt
+            }
+        }
+		manpower = -6
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XVII Corpo d'Armata Corazzato.
+country_event = {
+	id = 33430
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4765
+		or = {
+			and = {
+				date = 1941.3.1
+				has_country_flag = OOB_spawn
+				energy = 5400
+				metal = 3200
+				rare_materials = 2100
+			}
+			and = {
+				date = 1940.11.1
+				has_country_flag = OOB_production
+				energy = 2900
+				metal = 1950
+				rare_materials = 1475
+			}
+			and = {
+				date = 1941.3.1
+				ai = yes
+			}
+		}
+		manpower = 10
+		or = {
+			and = {
+				ai = no
+				brigade_exist = "Comando Corpo d'Armata Corazzato"
+				brigade_exist = "24o Rgpo Artiglieria di Corpo d'Armata Motorizzato"
+				brigade_exist = "XXIV Bat. Misto Genio di Corpo d'Armata Motorizzato"
+				brigade_exist = "Gruppo Trasporti Corpo d'Armata Motorizzato"
+			}
+			ai = yes
+		}
+	}
+	title = "EVTNAME33430"
+	desc = "EVTDESC33430"
+	picture = "ITAevent33430"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +700
+                }
+                energy = -1400
+                metal = -700
+                rare_materials = -350
+                load_oob = ITA/ITA_XVII_Corpo_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1450
+                }
+                energy = -2900
+                metal = -1450
+                rare_materials = -725
+                load_oob = ITA/ITA_XVII_Corpo.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_XVII_Corpo.txt
+            }
+        }
+		manpower = -10
+		remove_brigade = "Comando Corpo d'Armata Corazzato"
+		remove_brigade = "24o Rgpo Artiglieria di Corpo d'Armata Motorizzato"
+		remove_brigade = "XXIV Bat. Misto Genio di Corpo d'Armata Motorizzato"
+		remove_brigade = "Gruppo Trasporti Corpo d'Armata Motorizzato"
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XVIII Corpo d'Armata.
+country_event = {
+	id = 33431
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1941.7.1
+		manpower = 3
+		supplies = 500
+		or = {
+			and = {
+				ai = no
+				brigade_exist = "Comando Corpo d'Armata Alpino"
+				brigade_exist = "CIII Bat. Mitraglieri di Corpo d'Armata"
+				brigade_exist = "Gruppo Trasporti Corpo d'Armata Alpino"
+			}
+			ai = yes
+		}
+		# ITA/ITA_XVIII_Corpo.txt places units here, so all must be held
+		ITA = {
+			controls = 3428 # Bolzano
+		}
+	}
+	title = "EVTNAME33431"
+	desc = "EVTDESC33431"
+	picture = "ITAevent33431"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_XVIII_Corpo.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_XVIII_Corpo.txt
+			}
+		}
+		manpower = -3
+		supplies = -500
+		remove_brigade = "Comando Corpo d'Armata Alpino"
+		remove_brigade = "CIII Bat. Mitraglieri di Corpo d'Armata"
+		remove_brigade = "Gruppo Trasporti Corpo d'Armata Alpino"
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XIX Corpo d'Armata.
+country_event = {
+	id = 33432
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1942.3.3
+		manpower = 4
+		supplies = 1000
+		# ITA/ITA_XIX_Corpo.txt places units here, so all must be held
+		ITA = {
+			controls = 3428 # Bolzano
+		}
+	}
+	title = "EVTNAME33432"
+	desc = "EVTDESC33432"
+	picture = "ITAevent33432"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_XIX_Corpo.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_XIX_Corpo.txt
+			}
+		}
+		manpower = -4
+		supplies = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XXII Corpo d'Armata.
+country_event = {
+	id = 33433
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		or = {
+			and = {
+				date = 1939.9.15
+				has_country_flag = OOB_spawn
+				energy = 2500
+				metal = 1750
+				rare_materials = 1375
+			}
+			and = {
+				date = 1939.5.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1939.9.15
+				ai = yes
+			}
+		}
+		manpower = 4
+		# ITA/ITA_XXII_Corpo.txt places units here, so all must be held
+		ITA = {
+			controls = 5511 # Tobruch
+		}
+	}
+	title = "EVTNAME33433"
+	desc = "EVTDESC33433"
+	picture = "ITAevent33433"
+	option = {
+		name = "Yes, let's form this corps!"
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +550
+                }
+                energy = -1100
+                metal = -550
+                rare_materials = -275
+                load_oob = ITA/ITA_XXII_Corpo.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_XXII_Corpo.txt
+            }
+        }
+		manpower = -4
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XXIII Corpo d'Armata.
+country_event = {
+	id = 33434
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1939.10.15
+		manpower = 4
+		supplies = 1000
+		metal = 100
+		# ITA/ITA_XXIII_Corpo.txt places units here, so all must be held
+		ITA = {
+			controls = 5483 # Misurata
+		}
+	}
+	title = "EVTNAME33434"
+	desc = "EVTDESC33434"
+	picture = "ITAevent33434"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_XXIII_Corpo.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_XXIII_Corpo.txt
+			}
+		}
+		manpower = -4
+		supplies = -1000
+		metal = -100
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XXIV Corpo d'Armata.
+country_event = {
+	id = 33435
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1943.3.1
+		manpower = 2
+		supplies = 500
+		# ITA/ITA_XXIV_Corpo.txt places units here, so all must be held
+		ITA = {
+			controls = 3562 # Udine
+		}
+	}
+	title = "EVTNAME33435"
+	desc = "EVTDESC33435"
+	picture = "ITAevent33435"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_XXIV_Corpo.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_XXIV_Corpo.txt
+			}
+		}
+		manpower = -2
+		supplies = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XXV Corpo d'Armata.
+country_event = {
+	id = 334361
+	is_triggered_only = yes
+	title = "EVTNAME33436"
+	desc = "EVTDESC33436"
+	picture = "ITAevent33436"
+	option = {
+		name = "Yes, let's form this corps!"
+		set_country_flag = XXV_Corpo_Armata_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +3200
+                }
+                energy = -6400
+                metal = -3200
+                rare_materials = -1600
+                load_oob = ITA/ITA_XXV_Corpo_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +4700
+                }
+                energy = -9400
+                metal = -4700
+                rare_materials = -2350
+                load_oob = ITA/ITA_XXV_Corpo.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_XXV_Corpo.txt
+            }
+        }
+		manpower = -15
+		officer_pool = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = XXV_Corpo_Armata_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the Corpo d'Armata Speciale.
+country_event = {
+	id = 33437
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4663
+		or = {
+			and = {
+				date = 1940.11.23
+				has_country_flag = OOB_spawn
+				energy = 3800
+				metal = 2400
+				rare_materials = 1700
+			}
+			and = {
+				date = 1940.7.23
+				has_country_flag = OOB_production
+				energy = 3100
+				metal = 2050
+				rare_materials = 1525
+			}
+			and = {
+				date = 1940.11.23
+				ai = yes
+			}
+		}
+		manpower = 15
+		or = {
+			and = {
+				ai = no
+				brigade_exist = "Comando Corpo d'Armata Celere"
+				brigade_exist = "16o Rgpo Artiglieria di Corpo d'Armata"
+				brigade_exist = "XVI Bat. Misto Genio di Corpo d'Armata"
+				brigade_exist = "Gruppo Trasporti Corpo d'Armata Celere"
+			}
+			ai = yes
+		}
+	}
+	title = "EVTNAME33437"
+	desc = "EVTDESC33437"
+	picture = "ITAevent33437"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +900
+                }
+                energy = -1800
+                metal = -900
+                rare_materials = -450
+                load_oob = ITA/ITA_Corpo_Speciale_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1200
+                }
+                energy = -2400
+                metal = -1200
+                rare_materials = -600
+                load_oob = ITA/ITA_Corpo_Speciale.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_Corpo_Speciale.txt
+            }
+        }
+		manpower = -15
+		officer_pool = -1000
+		remove_brigade = "Comando Corpo d'Armata Celere"
+		remove_brigade = "16o Rgpo Artiglieria di Corpo d'Armata"
+		remove_brigade = "XVI Bat. Misto Genio di Corpo d'Armata"
+		remove_brigade = "Gruppo Trasporti Corpo d'Armata Celere"
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XXX Corpo d'Armata.
+country_event = {
+	id = 33438
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1940.11.15
+		controls = 3629
+		manpower = 2
+		supplies = 500
+	}
+	title = "EVTNAME33438"
+	desc = "EVTDESC33438"
+	picture = "ITAevent33438"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_XXX_Corpo.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_XXX_Corpo.txt
+			}
+		}
+		manpower = -2
+		supplies = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the XXXI Corpo d'Armata.
+country_event = {
+	id = 33439
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1941.11.15
+		controls = 5135
+		manpower = 4
+		supplies = 1000
+	}
+	title = "EVTNAME33439"
+	desc = "EVTDESC33439"
+	picture = "ITAevent33439"
+	option = {
+		name = "Yes, let's form this corps!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_XXXI_Corpo.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_XXXI_Corpo.txt
+			}
+		}
+		manpower = -4
+		supplies = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the Corpo d'Armata Motocorazzato.
+country_event = {
+	id = 33440
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4549
+		or = {
+			and = {
+				date = 1943.7.25
+				has_country_flag = OOB_spawn
+				energy = 6500
+				metal = 3750
+				rare_materials = 2375
+			}
+			and = {
+				date = 1943.3.25
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.7.25
+				ai = yes
+			}
+		}
+		4549 = {
+			controller = {
+				faction = axis
+			}
+		}
+		# Roma
+		manpower = 8
+	}
+	title = "EVTNAME33440"
+	desc = "EVTDESC33440"
+	picture = "ITAevent33440"
+	option = {
+		name = "Yes, let's form this corps!"
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +2300
+                }
+                energy = -4600
+                metal = -2300
+                rare_materials = -1150
+                load_oob = ITA/ITA_Corpo_Motocorazzato.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_Corpo_Motocorazzato.txt
+            }
+        }
+		manpower = -8
+		officer_pool = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Alberto Pariani's Reform - get the new divisions!
+country_event = {
+	id = 33441
+	is_triggered_only = yes
+	title = "EVTNAME33441"
+	desc = "EVTDESC33441"
+	picture = "ITAevent33408"
+	option = {
+		name = "Get the new divisions!"
+		set_country_flag = ITA_army_expansion_of_1939_yes
+		ai_chance = {
+			factor = 100
+		}
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_Pariani_OOB_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +16450
+                }
+                energy = -32900
+                metal = -16450
+                rare_materials = -8225
+				manpower = -170
+                load_oob = ITA/ITA_Pariani_OOB.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_Pariani_OOB_AI.txt
+            }
+        }
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = ITA_army_expansion_of_1939_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the 6a Divisione Alpina 'Alpi Graie'.
+country_event = {
+	id = 33443
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4663
+		or = {
+			and = {
+				date = 1941.11.15
+				has_country_flag = OOB_spawn
+				energy = 4300
+				metal = 2650
+				rare_materials = 1825
+			}
+			and = {
+				date = 1941.7.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1941.11.15
+				ai = yes
+			}
+		}
+		manpower = 5
+	}
+	title = "EVTNAME33443"
+	desc = "EVTDESC33443"
+	picture = "ITAevent33443"
+	option = {
+		name = "Yes, let's form this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_6a_Div_Alpina_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1500
+                }
+                energy = -3000
+                metal = -1500
+                rare_materials = -750
+                load_oob = ITA/ITA_6a_Div_Alpina.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_6a_Div_Alpina.txt
+            }
+        }
+		manpower = -10
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the 52a Divisione Autotrasportabile "Torino".
+country_event = {
+	id = 33444
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4549
+		or = {
+			and = {
+				date = 1940.3.15
+				has_country_flag = OOB_spawn
+				energy = 4500
+				metal = 2750
+				rare_materials = 1875
+			}
+			and = {
+				date = 1939.11.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1940.3.15
+				ai = yes
+			}
+		}
+		manpower = 10
+	}
+	title = "EVTNAME33444"
+	desc = "EVTDESC33444"
+	picture = "ITAevent33444"
+	option = {
+		name = "Form this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_52a_Div_Torino_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1400
+                }
+                energy = -2800
+                metal = -1400
+                rare_materials = -700
+                load_oob = ITA/ITA_52a_Div_Torino.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_52a_Div_Torino_AI.txt
+            }
+        }
+		manpower = -10
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the 64a Divisione Autotrasportabile "Catanzaro".
+country_event = {
+	id = 33445
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 5135
+		or = {
+			and = {
+				date = 1940.4.15
+				has_country_flag = OOB_spawn
+				energy = 4500
+				metal = 2750
+				rare_materials = 1875
+			}
+			and = {
+				date = 1939.12.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1940.4.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAME33445"
+	desc = "EVTDESC33445"
+	picture = "ITAevent33445"
+	option = {
+		name = "Form this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_64a_Div_Catanzaro_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1400
+                }
+                energy = -2800
+                metal = -1400
+                rare_materials = -700
+                load_oob = ITA/ITA_64a_Div_Catanzaro.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_64a_Div_Catanzaro_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Form the 40a Divisione "Cacciatori d'Africa".
+country_event = {
+	id = 33446
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4549
+		controls = 9943
+		or = {
+			and = {
+				date = 1940.6.1
+				has_country_flag = OOB_spawn
+				energy = 2600
+				metal = 1800
+				rare_materials = 1400
+			}
+			and = {
+				date = 1940.2.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1940.6.1
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAME33446"
+	desc = "EVTDESC33446"
+	picture = "ITAevent33446"
+	option = {
+		name = "Form this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_40a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +700
+                }
+                energy = -1400
+                metal = -700
+                rare_materials = -350
+                load_oob = ITA/ITA_40a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_40a_Div_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Motorize the 16a Divisione "Pistoia".
+country_event = {
+	id = 33447
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 5203
+		controls = 4549
+		or = {
+			and = {
+				date = 1941.8.1
+				has_country_flag = OOB_spawn
+				energy = 4700
+				metal = 2850
+				rare_materials = 1925
+			}
+			and = {
+				date = 1941.4.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1941.8.1
+				ai = yes
+			}
+		}
+		or = {
+			and = {
+				ai = no
+				brigade_exist = "Comando 16a Divisione di Fanteria"
+				brigade_exist = "35o Rgt. Fanteria 'Pistoia'"
+				brigade_exist = "36o Rgt. Fanteria 'Pistoia'"
+				brigade_exist = "3o Rgt. d'Artiglieria 'Fossalta'"
+				brigade_exist = "Misto Supporto 16a Div."
+				brigade_exist = "Gruppo Trasporti 16a Div."
+			}
+			ai = yes
+		}
+	}
+	title = "EVTNAME33447"
+	desc = "EVTDESC33447"
+	picture = "ITAevent33447"
+	option = {
+		name = "Yes, let's motorize this unit!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_16a_Div_Pistoia_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1450
+                }
+                energy = -2900
+                metal = -1450
+                rare_materials = -725
+                load_oob = ITA/ITA_16a_Div_Pistoia.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_16a_Div_Pistoia_AI.txt
+            }
+        }
+		remove_brigade = "Comando 16a Divisione di Fanteria"
+		remove_brigade = "35o Rgt. Fanteria 'Pistoia'"
+		remove_brigade = "36o Rgt. Fanteria 'Pistoia'"
+		remove_brigade = "3o Rgt. d'Artiglieria 'Fossalta'"
+		remove_brigade = "Misto Supporto 16a Div."
+		remove_brigade = "Gruppo Trasporti 16a Div."
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of Italian occupation Divisions".
+country_event = {
+	id = 33448
+	is_triggered_only = yes
+	title = "EVTNAME33448"
+	desc = "EVTDESC33448"
+	picture = "ITAevent33448"
+	option = {
+		name = "Yes, let's form these divisions!"
+		set_country_flag = Italian_occupation_Divisions_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_occupation_divisions_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +11300
+                }
+                energy = -22600
+                metal = -11300
+                rare_materials = -5650
+                load_oob = ITA/ITA_occupation_divisions.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_occupation_divisions_AI.txt
+            }
+        }
+		officer_pool = -5000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = Italian_occupation_Divisions_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the "Divizioni Costiere (Coastal Divisions)".
+country_event = {
+	id = 33449
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 3900
+		or = {
+			and = {
+				date = 1941.12.2
+				has_country_flag = OOB_spawn
+				energy = 4400
+				metal = 2700
+				rare_materials = 1850
+			}
+			and = {
+				date = 1941.8.2
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1941.12.2
+				ai = yes
+			}
+		}
+		manpower = 10
+	}
+	title = "EVTNAME33449"
+	desc = "EVTDESC33449"
+	picture = "ITAevent33449"
+	option = {
+		name = "Interesting..."
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_201a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1250
+                }
+                energy = -2500
+                metal = -1250
+                rare_materials = -625
+                load_oob = ITA/ITA_201a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_201a_Div.txt
+            }
+        }
+		manpower = -10
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the Italian paratroopers.
+country_event = {
+	id = 33450
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1938.3.24
+		controls = 5484
+		manpower = 10
+		supplies = 2000
+	}
+	title = "EVTNAME33450"
+	desc = "EVTDESC33450"
+	picture = "ITAevent33450"
+	option = {
+		name = "Paracadutisti!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_para.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_para.txt
+			}
+		}
+		manpower = -10
+		supplies = -2000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the 185a Divisione "Folgore".
+country_event = {
+	id = 33451
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4549
+		or = {
+			and = {
+				date = 1940.2.1
+				has_country_flag = OOB_spawn
+				energy = 2100
+				metal = 1550
+				rare_materials = 1275
+			}
+			and = {
+				date = 1939.10.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1940.2.1
+				ai = yes
+			}
+		}
+		or = {
+			and = {
+				ai = no
+				brigade_exist = "Gruppo Bat. Paracadutisti"
+				brigade_exist = "Gruppo Trasporti Bat. Paracadutisti"
+			}
+			ai = yes
+		}
+	}
+	title = "EVTNAME33451"
+	desc = "EVTDESC33451"
+	picture = "ITAevent33450"
+	option = {
+		name = "Let's form this elite unit!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_185a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +400
+                }
+                energy = -800
+                metal = -400
+                rare_materials = -200
+                load_oob = ITA/ITA_185a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_185a_Div_AI.txt
+            }
+        }
+		remove_brigade = "Gruppo Bat. Paracadutisti"
+		remove_brigade = "Gruppo Trasporti Bat. Paracadutisti"
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No, I will form this unit later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the 80a Divisione "La Spezia".
+country_event = {
+	id = 33452
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4107
+		or = {
+			and = {
+				date = 1941.11.15
+				has_country_flag = OOB_spawn
+				energy = 4500
+				metal = 2750
+				rare_materials = 1875
+			}
+			and = {
+				date = 1941.7.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1941.11.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAME33452"
+	desc = "EVTDESC33452"
+	picture = "ITAevent33450"
+	option = {
+		name = "Let's form this air transportable division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_80a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1350
+                }
+                energy = -2700
+                metal = -1350
+                rare_materials = -675
+                load_oob = ITA/ITA_80a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_80a_Div_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No, I will form this unit later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the 184a Divisione "Nembo".
+country_event = {
+	id = 33453
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4108
+		controls = 4549
+		or = {
+			and = {
+				date = 1942.12.1
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.8.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.12.1
+				ai = yes
+			}
+		}
+		supplies = 2000
+	}
+	title = "EVTNAME33453"
+	desc = "EVTDESC33453"
+	picture = "ITAevent33450"
+	option = {
+		name = "Let's form this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_184a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1450
+                }
+                energy = -2900
+                metal = -1450
+                rare_materials = -725
+                load_oob = ITA/ITA_184a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_184a_Div_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Formation of the 183a Divisione "Ciclone".
+country_event = {
+	id = 33454
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 4549
+		controls = 4487
+		or = {
+			and = {
+				date = 1943.4.1
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.12.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.4.1
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAME33454"
+	desc = "EVTDESC33454"
+	picture = "ITAevent33450"
+	option = {
+		name = "Let's form this division!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_183a_Div_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1450
+                }
+                energy = -2900
+                metal = -1450
+                rare_materials = -725
+                load_oob = ITA/ITA_183a_Div.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_183a_Div_AI.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Regia Aeronautica in A.O.I.
+country_event = {
+	id = 33455
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		controls = 10004
+		controls = 9749
+		or = {
+			and = {
+				date = 1936.1.15
+				has_country_flag = OOB_spawn
+				energy = 8200
+				metal = 4600
+				rare_materials = 2800
+			}
+			and = {
+				date = 1936.1.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1936.1.15
+				ai = yes
+			}
+		}
+		manpower = 9
+	}
+	title = "EVTNAME33455"
+	desc = "EVTDESC33455"
+	picture = "ITAevent33455"
+	option = {
+		name = "Let's form this airforce!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_Regia_Aeronautica_AOI_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +3600
+                }
+                energy = -7200
+                metal = -3600
+                rare_materials = -1800
+                load_oob = ITA/ITA_Regia_Aeronautica_AOI.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_Regia_Aeronautica_AOI.txt
+            }
+        }
+		manpower = -9
+		officer_pool = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Corpo Aereo Italiano (small italian airforce sent to Belgium during Battle of Britain) - ITA choice
+country_event = {
+	id = 33457
+	trigger = {
+		tag = ITA
+		year = 1940
+		month = 9
+		faction = axis
+		GER = {
+			war_with = ENG
+		}
+		2311 = {
+			controller = {
+				faction = axis
+			}
+		}
+		2613 = {
+			controller = {
+				faction = axis
+			}
+		}
+		not = {
+			has_country_flag = foreign_luftwaffe_CAI
+		}
+    }
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME33457"
+	desc = "EVTDESC33457"
+	picture = "ITAevent33457"
+	option = {
+		name = "EVTOPTA33457"
+		manpower = -8
+		supplies = -500
+		officer_pool = -500
+		GER = {
+			country_event = 33458
+		}
+		set_country_flag = foreign_luftwaffe_CAI
+		ai_chance = {
+			factor = 70
+		}
+	}
+	option = {
+		name = "EVTOPTB33457"
+		manpower = -8
+		supplies = -500
+		officer_pool = -500
+		set_country_flag = foreign_luftwaffe_CAI
+		load_oob = CAI_Expeditionary2.txt
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "EVTOPTC33457"
+		manpower = 8
+		supplies = 500
+		officer_pool = 500
+		set_country_flag = foreign_luftwaffe_CAI
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+# Corpo Aereo Italiano (small italian airforce sent to Belgium during Battle of Britain) - GER response
+country_event = {
+	id = 33458
+	is_triggered_only = yes
+	title = "EVTNAME33457"
+	desc = "EVTDESC33457"
+	picture = "ITAevent33457"
+	option = {
+		name = "Danke!"
+		relation = {
+			who = ITA
+			value = 20
+		}
+		load_oob = CAI_Expeditionary1.txt
+	}
+}
+# Albanian Volunteers for Italy
+country_event = {
+	id = 33459
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1940.1.15
+		controls = 4663
+		not = {
+			exists = ALB
+		}
+		manpower = 15
+		supplies = 1000
+	}
+	title = "EVTNAME33459"
+	desc = "EVTDESC33459"
+	picture = "ITAevent33459"
+	option = {
+		name = "Let's recruit them!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_Albanian_Volunteers.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_Albanian_Volunteers.txt
+			}
+		}
+		manpower = -15
+		supplies = -1000
+		officer_pool = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# MilMART - 1939
+country_event = {
+	id = 33461
+	is_triggered_only = yes
+	title = "EVTNAME33461"
+	desc = "EVTDESC33461"
+	picture = "ITAevent33461"
+	option = {
+		name = "Let's form the MilMART!"
+		set_country_flag = MilMART_yes
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +900
+                }
+                energy = -1800
+                metal = -900
+                rare_materials = -450
+                load_oob = ITA/ITA_MilMART_1939_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +7700
+                }
+                energy = -15400
+                metal = -7700
+                rare_materials = -3850
+                load_oob = ITA/ITA_MilMART_1939.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_MilMART_1939.txt
+            }
+        }
+		set_country_flag = MilMART_raised
+		manpower = -30
+		officer_pool = -5000
+		# Coastal batteries manned by MilMART
+		3696 = {
+			coastal_fort = 3
+		}
+		#Venezia
+		3971 = {
+			coastal_fort = 2
+		}
+		#Genova
+		4868 = {
+			coastal_fort = 2
+		}
+		#Brindisi
+		4869 = {
+			coastal_fort = 1
+		}
+		#Taranto
+		3972 = {
+			coastal_fort = 2
+		}
+		#La Spezia
+		4658 = {
+			coastal_fort = 2
+		}
+		#Olbia - In fact batteries located in La Maddalena
+		5331 = {
+			coastal_fort = 2
+		}
+		#Syracusa - In fact batteries located in Augusta
+		5203 = {
+			coastal_fort = 2
+		}
+		#Reggio
+		5236 = {
+			coastal_fort = 2
+		}
+		#Messina
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "Later!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "Never!"
+		set_country_flag = MilMART_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# MilMART - 1942
+country_event = {
+	id = 33462
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		or = {
+			and = {
+				date = 1942.11.1
+				has_country_flag = OOB_spawn
+				energy = 3200
+				metal = 2100
+				rare_materials = 1550
+			}
+			and = {
+				date = 1942.7.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.11.1
+				ai = yes
+			}
+		}
+		has_country_flag = ITA_historical_OOB_yes
+		has_country_flag = MilMART_raised
+		controls = 5233
+		controls = 5331
+		manpower = 28
+		supplies = 2000
+	}
+	title = "EVTNAME33462"
+	desc = "EVTDESC33462"
+	picture = "ITAevent33461"
+	option = {
+		name = "Let's reinforce the MilMART in Sicilia!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = ITA/ITA_MilMART_1942_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                	which = IC_days_spent
+                	value = +1050
+                }
+                energy = -2100
+                metal = -1050
+                rare_materials = -525
+                load_oob = ITA/ITA_MilMART_1942.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = ITA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = ITA/ITA_MilMART_1942.txt
+            }
+        }
+		set_country_flag = MilMART_raised
+		manpower = -28
+		officer_pool = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No, keep our ressources for other priorities!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# BETASOM (Italian submarine force in Bordeaux, occupied FRA) - ITA choice
+country_event = {
+	id = 33463
+	trigger = {
+		tag = ITA
+		date = 1940.9.1
+		faction = axis
+		GER = {
+			war_with = ENG
+		}
+		3479 = {
+			controller = {
+				faction = axis
+			}
+		}
+		2613 = {
+			controller = {
+				faction = axis
+			}
+		}
+		not = {
+			has_country_flag = foreign_Betasom
+			has_country_flag = foreign_Betasom_NO
+		}
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "EVTNAME33463"
+	desc = "EVTDESC33463"
+	picture = "ITAevent33463"
+	option = {
+		name = "EVTOPTA33463"
+		manpower = -15
+		supplies = -1000
+		metal = -500
+		officer_pool = -500
+		GER = {
+			country_event = 33464
+		}
+		set_country_flag = foreign_Betasom
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTOPTB33463"
+		manpower = -15
+		supplies = -1000
+		metal = -500
+		officer_pool = -500
+		set_country_flag = foreign_Betasom
+		load_oob = ITA/Betasom_expeditionary2.txt
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "EVTOPTC33463"
+		manpower = 15
+		supplies = 500
+		metal = 500
+		officer_pool = 500
+		set_country_flag = foreign_Betasom_NO
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Betasom (Italian submarine force in Bordeaux, occupied FRA) - GER response
+country_event = {
+	id = 33464
+	is_triggered_only = yes
+	title = "EVTNAME33463"
+	desc = "EVTDESC33463"
+	picture = "ITAevent33463"
+	option = {
+		name = "Danke!"
+		relation = {
+			who = ITA
+			value = 15
+		}
+		load_oob = ITA/Betasom_expeditionary1.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# Operation C3/Herkules - Invasion of Malta. Launch the invasion!
+# This will give an OOB including GER troops
+country_event = {
+	id = 33470
+	is_triggered_only = yes
+	title = "EVTNAME33470"
+	desc = "EVTDESC33470"
+	picture = "ITAevent33470"
+	mean_time_to_happen = {
+		days = 1
+	}
+	option = {
+		name = "EVTOPTA33470" # Attack!
+		set_country_flag = Operazione_C3
+		load_oob = ITA/ITA_C3_Herkules.txt
+		supplies = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTOPTB33470" # Postpone this assault.
+		add_country_modifier = {
+			name = "C3_Postpone"
+			duration = 30
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Operation C3/Herkules - Invasion of Malta. Launch the invasion!
+# This will give an OOB without GER troops
+country_event = {
+	id = 33471
+	is_triggered_only = yes
+	title = "EVTNAME33471"
+	desc = "EVTDESC33471"
+	picture = "ITAevent33470"
+	option = {
+		name = "EVTOPTA33471" # Attack!
+		set_country_flag = Operazione_C3
+		load_oob = ITA/ITA_C3_Alone.txt
+		supplies = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "EVTOPTB33471" # Postpone this assault.
+		add_country_modifier = {
+			name = "C3_Postpone"
+			duration = 30
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Ordering the Battleships 'Roma' and 'Impero' (Littorio-Class)
+country_event = {
+	id = 33484
+	is_triggered_only = yes
+	title = "EVTNAME33484"
+	desc = "EVTDESC33484"
+	picture = "ITAevent33485"
+	option = {
+		name = "Lay down those two ships!"
+		set_country_flag = RN_Roma
+		set_country_flag = RN_Impero
+		set_country_flag = Impero_Roma_yes
+		ai_chance = {
+			factor = 75
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_Roma_Impero_build.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_Impero.txt
+				load_oob = ITA/ITA_Roma.txt
+				country_event = 33487
+				country_event = 33485
+			}
+		}
+	}
+	option = {
+		name = "We should focus on smaller ships for escort duties..."
+		set_country_flag = Impero_Roma_no
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+# Achille Starace 'Colonna Celere'.
+country_event = {
+	id = 33489
+	fire_only_once = yes
+	trigger = {
+		tag = ITA
+		has_country_flag = ITA_historical_OOB_yes
+		date = 1936.5.1
+		controls = 9825
+		manpower = 3
+		supplies = 800
+	}
+	title = "EVTNAME33489"
+	desc = "EVTDESC33489"
+	picture = "ITAevent33489"
+	option = {
+		name = "L'uomo pantera!"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					has_country_flag = BlackICE
+				}
+				load_oob = ITA/ITA_Starace.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ITA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = ITA/ITA_Starace.txt
+			}
+		}
+		manpower = -3
+		supplies = -800
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need of this stupid donkey!"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}

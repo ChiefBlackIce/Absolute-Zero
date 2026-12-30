@@ -1,0 +1,16 @@
+military_construction = {
+	country = ENG
+	name = "9th Indian Division"
+	is_reserve = yes
+	eng_ninth_indian = { name = "9th Indian Division Signals" historical_model = 0 }
+	infantry_brigade = { name = "8th Indian Infantry Bde." historical_model = 4 }
+	infantry_brigade = { name = "22nd Indian Infantry Bde." historical_model = 4 }
+	engineer_brigade = { name = "19th/22nd Field Companies I.E." historical_model = 4 }
+	artillery_brigade = { name = "5th/88th Field Regiments R.A." historical_model = 4 }
+	mixed_support_brigade = { name = "Divisional Support Bde." historical_model = 4 }
+	anti_tank_brigade = { name = "80th Anti-Tank Regiment R.A." historical_model = 4 }
+	ENG_truck_transport = { name = "22nd Field Park Company I.E." historical_model = 8 }
+	cost = 19.6
+	duration = 120
+	progress = 42
+}

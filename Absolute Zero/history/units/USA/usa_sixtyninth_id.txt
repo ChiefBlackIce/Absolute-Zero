@@ -1,0 +1,13 @@
+division= {
+	name = "69th Infantry Division"
+	location = 7440 # Camp Shelby, Mississipi
+	regiment = { type = usa_sixtyninth_id name = "69th Infantry Division HQ" historical_model = 0 strength = 50 experience = 35 }
+	regiment = { type = motorized_brigade name = "271 Infantry Rgt." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_brigade name = "272 Infantry Rgt." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_brigade name = "273 Infantry Rgt." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorcycle_recon_brigade name = "69th Recon Troop" historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = anti_tank_brigade name = "69th Anti Tank Bn." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_medium_artillery_brigade name = "724/879/880/881 Field Artillery Bns." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_engineer_brigade name = "269th Engineer Combat Bn." historical_model = 1 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = USA_truck_transport name = "69th Quartermaster Company" historical_model = 7 strength = 10 organisation = 1 experience = 35 }
+}

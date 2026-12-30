@@ -1,0 +1,17 @@
+military_construction = {
+	country = USA
+	name = "95th Reserve Division 'Victory'"
+	is_reserve = yes
+	usa_ninetyfifth_id = { name = "95th Infantry Division HQ" historical_model = 0 }
+	motorized_brigade = { name = "377 Infantry Rgt." historical_model = 3 }
+	motorized_brigade = { name = "378 Infantry Rgt." historical_model = 3 }
+	motorized_brigade = { name = "379 Infantry Rgt." historical_model = 3 }
+	motorcycle_recon_brigade = { name = "95th Recon Troop" historical_model = 3 }
+	anti_tank_brigade = { name = "95th Anti Tank Bn." historical_model = 2 }
+	artillery_brigade = { name = "358/359/360/920 Field Artillery Bns." historical_model = 3 }
+	motorized_engineer_brigade = { name = "320th Engineer Combat Bn." historical_model = 1 }
+	USA_truck_transport = { name = "95th Quartermaster Company" historical_model = 7 }
+	cost = 25.8
+	duration = 125
+	progress = 43.75
+}

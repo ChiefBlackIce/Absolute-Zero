@@ -1,0 +1,11 @@
+division = {
+	name = "§Y146-ya Otd. Tankovaya Brigada§W"
+	location = 1201 #Gorkiy
+	leader = 11935 #Sergeev, Ivan I.
+	regiment = { type = division_hq_standard name = "Shtab-K. 146-y Otd. Tank. Brigady" historical_model = 0 }
+	regiment = { type = armor_brigade name = "55-y Otdel'nyy Tankovyy B-n" historical_model = 4 experience = 30}
+	regiment = { type = armor_brigade name = "137-y Otdel'nyy Tankovyy B-n" historical_model = 4 experience = 30}
+	regiment = { type = motorized_infantry_bat name = "146-y Mot.-Pulemetnyy B-n" historical_model = 3 experience = 30}
+	regiment = { type = anti_tank_brigade name = "146-y Istrebitel'no-Protivotankovyy B-n" historical_model = 3 experience = 30}
+	regiment = { type = truck_transport name = "Transportnyy B-n 146-y Tank. Brigady" historical_model = 8 }
+}

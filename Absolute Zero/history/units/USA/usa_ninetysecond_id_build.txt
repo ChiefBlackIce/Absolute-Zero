@@ -1,0 +1,17 @@
+military_construction = {
+	country = USA
+	name = "92nd Infantry Division"
+	is_reserve = yes
+	usa_ninetysecond_id = { name = "92nd Infantry Division HQ" historical_model = 0 }
+	semi_motorized_brigade = { name = "365 Infantry Rgt." historical_model = 2 }
+	semi_motorized_brigade = { name = "370 Infantry Rgt." historical_model = 2 }
+	semi_motorized_brigade = { name = "371 Infantry Rgt." historical_model = 2 }
+	motorcycle_recon_brigade = { name = "92nd Recon Troop" historical_model = 3 }
+	anti_tank_brigade = { name = "92nd Anti Tank Bn." historical_model = 2 }
+	artillery_brigade = { name = "597/598/599/600 Field Artillery Bns." historical_model = 3 }
+	motorized_engineer_brigade = { name = "317th Engineer Combat Bn." historical_model = 1 }
+	USA_truck_transport = { name = "92nd Quartermaster Company" historical_model = 7 }
+	cost = 17.2
+	duration = 126.5
+	progress = 44.275
+}

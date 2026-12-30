@@ -1,0 +1,141 @@
+army = {
+	name = "Chinese Expeditionary Force Burma"
+	location = 9583
+	leader = 60341 # Stilwell
+	expeditionary_owner = CHI
+	regiment = { type = hq_brigade historical_model = 1 }
+	regiment = { type = HQDEF_brigade historical_model = 1 }
+
+	corps = {
+		name = "V Army"
+		location = 9583
+		leader = 50298 # Tu-Ming
+		expeditionary_owner = CHI
+		regiment = { type = hq_brigade historical_model = 0 }
+		regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		regiment = { type = artillery_brigade historical_model = 0 builder = USA}
+		regiment = { type = motorized_engineer_brigade historical_model = 0 }
+		regiment = { type = light_armor_bat historical_model = 0 builder = USA}
+		regiment = { type = motorized_infantry_bat historical_model = 0 }
+		regiment = { type = USA_truck_transport name = "" historical_model = 9 builder = USA}
+
+		division= {
+			name = "22nd Division"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = infantry_brigade name = "64 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "65 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "66 Rgt." historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+			regiment = { type = anti_tank_brigade historical_model = 2 builder = USA }
+		}
+		division= {
+			name = "96th Division"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = infantry_brigade name = "286 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "287 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "288 Rgt." historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+			regiment = { type = anti_tank_brigade historical_model = 2 builder = USA }
+		}
+		division= {
+			name = "200th Division"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = infantry_brigade name = "598 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "599 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "600 Rgt." historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+			regiment = { type = anti_tank_brigade historical_model = 2 builder = USA }
+		}
+		division= {
+			name = "Training Depot"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = conscript_brigade historical_model = 0 }
+		}
+	}
+	corps = {
+		name = "VI Army"
+		location = 9583
+		leader = 50142 # Li-Chu
+		expeditionary_owner = CHI
+		regiment = { type = hq_brigade historical_model = 0 }
+		regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		regiment = { type = artillery_brigade historical_model = 0 builder = USA}
+		regiment = { type = USA_light_transport name = "" historical_model = 9 builder = USA}
+
+		division= {
+			name = "49th Division"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = infantry_brigade name = "145 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "146 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "147 Rgt." historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+			regiment = { type = anti_tank_brigade historical_model = 2 builder = USA }
+		}
+		division= {
+			name = "55th Division"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = infantry_brigade name = "1 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "2 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "3 Rgt." historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+			regiment = { type = anti_tank_brigade historical_model = 2 builder = USA }
+		}
+		division= {
+			name = "93rd Division"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = infantry_brigade name = "277 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "278 Rgt." historical_model = 0 }
+			regiment = { type = infantry_brigade name = "279 Rgt." historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+			regiment = { type = anti_tank_brigade historical_model = 2 builder = USA }
+		}
+	}
+
+	corps = {
+		name = "LXVI Army"
+		location = 9583
+		leader = 50328 # Wei-Chi
+		expeditionary_owner = CHI
+		regiment = { type = hq_brigade historical_model = 0 }
+		regiment = { type = artillery_brigade historical_model = 0 builder = USA}
+		regiment = { type = USA_light_transport name = "" historical_model = 9 builder = USA}
+
+		division= {
+			name = "28th Division"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = infantry_brigade name = "82" historical_model = 0 }
+			regiment = { type = infantry_brigade name = "83" historical_model = 0 }
+			regiment = { type = infantry_brigade name = "84" historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+			regiment = { type = anti_tank_brigade historical_model = 2 builder = USA }
+		}
+		division= {
+			name = "38th Division"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = infantry_brigade name = "112" historical_model = 0 }
+			regiment = { type = infantry_brigade name = "113" historical_model = 0 }
+			regiment = { type = infantry_brigade name = "114" historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+			regiment = { type = anti_tank_brigade historical_model = 2 builder = USA }
+		}
+		division= {
+			name = "29th Division"
+			location = 9583
+			expeditionary_owner = CHI
+			regiment = { type = infantry_brigade name = "85" historical_model = 0 }
+			regiment = { type = infantry_brigade name = "86" historical_model = 0 }
+			regiment = { type = infantry_brigade name = "87" historical_model = 0 }
+			regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+			regiment = { type = anti_tank_brigade historical_model = 2 builder = USA }
+		}
+	}
+}

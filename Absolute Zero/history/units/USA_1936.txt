@@ -1,0 +1,2139 @@
+armygroup = {
+	name = "ROOSEVELT"
+	location = 4530 #Washington D.C
+	leader = 60586 # Roosevelt
+	regiment = { type = hq_brigade name = "Roosevelt HQ" historical_model = 1 experience = 35 }
+	regiment = { type = armored_car_brigade name = "Roosevelt bodyguard" historical_model = 1 experience = 35 }
+	regiment = { type = police_brigade name = "Roosevelt-Security Force" historical_model = 1 experience = 35 }
+	regiment = { type = HQDEF_brigade name = "Security Detail" historical_model = 1 experience = 35 }
+	regiment = { type = leader_brigade name = "§RFD Roosevelt§W" historical_model = 0 experience = 100 }
+}
+armygroup= {
+	name = "US Army GHQ"
+	leader = 60268 # McNair
+	location = 4530 #Washington
+	is_reserve = yes
+	regiment = { type = hq_brigade name = "General Headquarters" historical_model = 1 experience = 35 }
+	regiment = { type = HQDEF_brigade name = "HQ Coy, GHQ" historical_model = 1 experience = 35 }
+	regiment = { type = usa_battle_commander_marshall name = "George Marshall" historical_model = 7 experience = 35 }
+	regiment = { type = usa_battle_commander_patton name = "George S. Patton" historical_model = 3 experience = 35 }
+	regiment = { type = usa_battle_commander_eisenhower name = "Dwight D. Eisenhower" historical_model = 5 experience = 35 }
+	regiment = { type = usa_battle_commander_bradley name = "Omar Bradley" historical_model = 6 experience = 35 }
+
+	army = {
+		name = "First Army"
+		leader = 60135 #LtG Hugh A. Drum
+		location = 4016 # Boston. MA
+		is_reserve = yes
+		regiment = { type = usa_first_army name = "First Army HQ" historical_model = 1 experience = 35 }
+		regiment = { type = heavy_anti_air_brigade name = "31st Coast Artillery Brigade (AA)" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = infantry_bat name = "93rd Infantry Brigade NG (10th Inf Rgt)" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = infantry_bat name = "93rd Infantry Brigade NG (14th Inf Rgt)" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = police_brigade name = "321st Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = civilian_truck_transport name = "1st Army Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+		corps = {
+			name = "I Corps" # PTO
+			leader = 89175 #MG Charles F. Thompson
+			location = 4016 # Boston
+			is_reserve = yes
+			regiment = { type = usa_i_corps name = "I Corps HQ" historical_model = 1 experience = 35 }
+			regiment = { type = medium_artillery_brigade name = "19th FA Bde." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = anti_air_brigade name = "68th Coast Artillery Rgt (AA)" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = police_brigade name = "301st Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "I Corps Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+			division= {
+				name = "26th NG Division 'Yankee Division'"
+				location = 4016 # Boston. MA
+				leader = 606048 # MG Roger W Eckfeldt
+				is_reserve = yes
+				regiment = { type = usa_twentysixth_id name = "26th Infantry Division HQ" historical_model = 0 experience = 35 }
+				regiment = { type = infantry_bat name = "101st Infantry Rgt." historical_model = 0 experience = 35 }
+				regiment = { type = infantry_bat name = "104th Infantry Rgt." historical_model = 0 experience = 35 }
+				regiment = { type = infantry_bat name = "328th Infantry Rgt." historical_model = 0 experience = 35 }
+				regiment = { type = motorcycle_recon_brigade name = "26th Recon Troop" historical_model = 0 experience = 35 }
+				regiment = { type = artillery_brigade name = "51st Field Artillery Bde." historical_model = 0 experience = 35 }
+				regiment = { type = engineer_brigade name = "101st Engineer Bn." historical_model = 0 experience = 35 }
+				regiment = { type = civilian_truck_transport name = "26th Quartermaster Coy" historical_model = 1 experience = 35 }
+			}
+			division= {
+				name = "43rd NG Division 'Winged Victory'"
+				location = 4083 # New London CT
+				leader = 60735 # Payne, M. 1940
+				is_reserve = yes
+				regiment = { type = usa_fortythird_id name = "43rd Infantry Division HQ" historical_model = 0 experience = 35 }
+				regiment = { type = infantry_bat name = "103rd Infantry Rgt." historical_model = 0 experience = 35 }
+				regiment = { type = infantry_bat name = "169th Infantry Rgt." historical_model = 0 experience = 35 }
+				regiment = { type = infantry_bat name = "172nd Infantry Rgt." historical_model = 0 experience = 35 }
+				regiment = { type = motorcycle_recon_brigade name = "43rd Recon Troop" historical_model = 0 experience = 35 }
+				regiment = { type = artillery_brigade name = "68th Field Artillery Bde." historical_model = 0 experience = 35 }
+				regiment = { type = engineer_brigade name = "118th Engineer Bn." historical_model = 0 experience = 35 }
+				regiment = { type = civilian_truck_transport name = "43rd Quartermaster Coy" historical_model = 1 experience = 35 }
+			}
+		}
+		corps = {
+			name = "II Corps"
+			leader = 60159 #MG Lloyd R. Fredendall
+			location = 4279 # New York
+			is_reserve = yes
+			regiment = { type = usa_ii_corps name = "II Corps HQ" historical_model = 1 experience = 35 }
+			regiment = { type = medium_artillery_brigade name = "20th FA Bde." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = anti_air_brigade name = "502nd Coast Artillery Rgt (AA)" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = police_brigade name = "302nd Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "II Corps Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+			division= {
+				name = "1st Infantry Division 'Big Red One'"
+				location = 4279 # Fort Hamilton NY
+				leader = 60125 # de la Mesa Allen
+				is_reserve = yes
+				regiment = { type = usa_first_id name = "1st Infantry Division HQ" historical_model = 0 experience = 35 }
+				regiment = { type = semi_motorized_brigade name = "16th Infantry Rgt." historical_model = 1 experience = 35 }
+				regiment = { type = semi_motorized_brigade name = "18th Infantry Rgt." historical_model = 1 experience = 35 }
+				regiment = { type = semi_motorized_brigade name = "26th Infantry Rgt." historical_model = 1 experience = 35 }
+				regiment = { type = motorcycle_recon_brigade name = "1st Recon Troop" historical_model = 0 experience = 35 }
+				regiment = { type = motorized_medium_artillery_brigade name = "1st Field Artillery Bde." historical_model = 0 experience = 35 }
+				regiment = { type = motorized_engineer_brigade name = "1st Engineer Bn." historical_model = 0 experience = 35 }
+				regiment = { type = USA_truck_transport name = "1st Quartermaster Coy" historical_model = 1 experience = 35 }
+			}
+			division= {
+				name = "27th NG Division 'NY Division'"
+				location = 4279 #NY
+				leader = 60203 # Haskell
+				is_reserve = yes
+				regiment = { type = usa_twentyseventh_id name = "27th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "105th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "106th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "165th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "27th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "52nd Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "102nd Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "27th Quartermaster Coy" historical_model = 1 }
+			}
+			division= {
+				name = "44th NG Division"
+				location = 4532 # Trenton NJ
+				leader = 60736 # Powell, C.
+				is_reserve = yes
+				regiment = { type = usa_fortyfourth_id name = "44th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "71st Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "114th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "324th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "44th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "69th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "63rd Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "44th Quartermaster Coy" historical_model = 1 }
+			}
+		}
+		corps = {
+			name = "III Corps"
+			leader = 60341 #MG Joseph W. Stilwell
+			location = 4467 # Baltimore
+			is_reserve = yes
+			regiment = { type = usa_iii_corps name = "III Corps HQ" historical_model = 1 experience = 35 }
+			regiment = { type = medium_artillery_brigade name = "21st FA Bde." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = anti_air_brigade name = "503rd Coast Artillery Rgt (AA)" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = police_brigade name = "303rd Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "III Corps Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+			division= {
+				name = "28th NG Division 'Keystone'"
+				location = 4467 # Harrisburg PA
+				leader = 60256 # Martin, E.
+				is_reserve = yes
+				regiment = { type = usa_twentyeighth_id name = "28th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "109th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "110th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "112th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "28th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "53rd Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "103rd Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "28th Quartermaster Coy" historical_model = 1 }
+			}
+			division= {
+				name = "29th NG Infantry Division 'Blue and Gray'"
+				location = 4530 # Washington DC
+				leader = 60306 # Reckford, M.
+				is_reserve = yes
+				regiment = { type = usa_twentyninth_id name = "29th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "115th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "116th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "175th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "29th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "54th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "121st Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "29th Quartermaster Coy" historical_model = 1 }
+			}
+		}
+		division= {
+			name = "21st Cavalry Division NG"
+			location = 4279 # Manhattan NY
+			is_reserve = yes
+			regiment = { type = usa_twentyfirst_cav name = "21st Cavalry HQ" historical_model = 0 }
+		}
+	}
+	army = {
+		name = "Second Army"
+		leader = 60240 # LtG Ben Lear
+		location = 7104 # Chicago. IL
+		is_reserve = yes
+		regiment = { type = usa_second_army name = "Second Army HQ" historical_model = 1 experience = 35 }
+		regiment = { type = heavy_anti_air_brigade name = "33rd Coast Artillery Brigade (AA)" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = infantry_bat name = "8th Infantry Rgt NG" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = infantry_bat name = "201st Infantry Rgt NG" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = police_brigade name = "325th Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = civilian_truck_transport name = "2nd Army Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+		corps = {
+			name = "V Corps"
+			location = 4333 # Columbus OH
+			is_reserve = yes
+			regiment = { type = usa_v_corps name = "V Corps HQ" historical_model = 1 experience = 35 }
+			regiment = { type = medium_artillery_brigade name = "14th FA Bde." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = anti_air_brigade name = "505th Coast Artillery Rgt (AA)" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = police_brigade name = "305th Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "V Corps Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+			division= {
+				name = "37th NG Division 'Buckeye'"
+				location = 4333 # Columbus OH
+				leader = 60033 # MG Robert S Beightler
+				is_reserve = yes
+				regiment = { type = usa_thirtyseventh_id name = "37th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "129th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "145th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "148th Infantry Rgt." historical_model = 0 }
+				regiment = { type = artillery_brigade name = "62nd Field Artillery Bde." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "37th Recon Troop" historical_model = 0 }
+				regiment = { type = engineer_brigade name = "117th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "37th Quartermaster Coy" historical_model = 1 }
+			}
+			division= {
+				name = "38th NG Division 'Cyclone Division'"
+				location = 7197 # Indianapolis IN
+				leader = 60741 # Tyndall, R.
+				is_reserve = yes
+				regiment = { type = usa_thirtyeighth_id name = "38th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "149th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "151st Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "152nd Infantry Rgt." historical_model = 0 }
+				regiment = { type = artillery_brigade name = "63rd Field Artillery Bde." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "38th Recon Troop" historical_model = 0 }
+				regiment = { type = engineer_brigade name = "113th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "38th Quartermaster Coy" historical_model = 1 }
+			}
+		}
+		corps = {
+			name = "VI Corps"
+			location = 7104 # Ft. Sheridan. IL
+			is_reserve = yes
+			regiment = { type = usa_vi_corps name = "VI Corps HQ" historical_model = 1 experience = 35 }
+			regiment = { type = medium_artillery_brigade name = "22nd FA Bde." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = anti_air_brigade name = "506th Coast Artillery Rgt (AA)" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = police_brigade name = "306th Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "VI Corps Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+			division= {
+				name = "32nd NG Division 'Red arrow'"
+				location = 3600 # Lansing MI
+				leader = 606046 # MG Irving A Fish
+				is_reserve = yes
+				regiment = { type = usa_thirtysecond_id_light name = "32nd Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "126th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "127th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "128th Infantry Rgt." historical_model = 0 }
+				regiment = { type = artillery_brigade name = "57th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "32nd Recon Troop" historical_model = 0 }
+				regiment = { type = engineer_brigade name = "114th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "32nd Quartermaster Coy" historical_model = 1 }
+			}
+			division= {
+				name = "33rd NG Division 'Prairie'"
+				location = 7104 # Chicago IL
+				leader = 606061 # MG Samuel T Lawton
+				is_reserve = yes
+				regiment = { type = usa_thirtythird_id name = "33rd Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "123rd Infantry Rgt." historical_model = 01 }
+				regiment = { type = infantry_bat name = "130th Infantry Rgt." historical_model = 01 }
+				regiment = { type = infantry_bat name = "136th Infantry Rgt." historical_model = 01 }
+				regiment = { type = motorcycle_recon_brigade name = "33rd Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "58th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "108th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "33rd Quartermaster Coy" historical_model = 1 }
+			}
+		}
+		division= {
+			name = "22nd Cavalry Division NG"
+			location = 4340 # Harrisburg PA
+			is_reserve = yes
+			regiment = { type = usa_twentysecond_cav name = "22nd Cavalry Division HQ" historical_model = 0 }
+		}
+	}
+	army = {
+		name = "Third Army"
+		leader = 60233 #LtG Walter Krueger
+		location = 9329 # Ft. Sam Houston TX
+		is_reserve = yes
+		regiment = { type = usa_third_army name = "Third Army HQ" historical_model = 1 experience = 35 }
+		regiment = { type = heavy_anti_air_brigade name = "34th Coast Artillery Brigade (AA)" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = infantry_brigade name = "24th Infantry Rgt." historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = infantry_brigade name = "25th Infantry Rgt." historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = police_brigade name = "324th Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = civilian_truck_transport name = "3rd Army Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+		corps = {
+			name = "IV Corps"
+			leader = 60182 #MG Oscar W. Griswold
+			location = 7422 # Atlanta
+			is_reserve = yes
+			regiment = { type = usa_iv_corps name = "IV Corps HQ" historical_model = 1 experience = 35 }
+			regiment = { type = medium_artillery_brigade name = "13th FA Bde." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = anti_air_brigade name = "504th Coast Artillery Rgt (AA)" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = police_brigade name = "304th Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "IV Corps Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+			division= {
+				name = "30th NG Division 'Old Hickory'"
+				location = 7443 # Macon GA
+				leader = 60739 # Russell
+				is_reserve = yes
+				regiment = { type = usa_thirtieth_id name = "30th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "117th Infantry Rgt." historical_model = 01 }
+				regiment = { type = infantry_bat name = "119th Infantry Rgt." historical_model = 01 }
+				regiment = { type = infantry_bat name = "120th Infantry Rgt." historical_model = 01 }
+				regiment = { type = motorcycle_recon_brigade name = "30th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "55th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "105th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "30th Quartermaster Coy" historical_model = 1 }
+			}
+			division= {
+				name = "31st NG Division 'Dixie'"
+				location = 9389 # Bartow FL
+				leader = 60740 # Persons
+				is_reserve = yes
+				regiment = { type = usa_thirtyfirst_id name = "31st Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "124th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "155th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "167th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "31st Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "56th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "106th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "31st Quartermaster Coy" historical_model = 1 }
+			}
+		}
+		corps = {
+			name = "VIII Corps"
+			leader = 89144 #MG Georges V. Strong
+			location = 9329 # San Antonio
+			is_reserve = yes
+			regiment = { type = usa_viii_corps name = "VIII Corps HQ" historical_model = 1 experience = 35 }
+			regiment = { type = medium_artillery_brigade name = "18th FA Bde." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = anti_air_brigade name = "974th Coast Artillery Rgt (AA)" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = police_brigade name = "316th Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "VIII Corps Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+			division= {
+				name = "2nd Infantry Division 'Indianhead'"
+				location = 9329 # Ft. Sam Houston TX
+				leader = 88680 # MG John C.H. Lee
+				is_reserve = yes
+				regiment = { type = usa_second_id name = "2nd Infantry Division HQ" historical_model = 0 experience = 35 }
+				regiment = { type = semi_motorized_brigade name = "9th Infantry Rgt." historical_model = 1 experience = 35 }
+				regiment = { type = semi_motorized_brigade name = "23rd Infantry Rgt." historical_model = 1 experience = 35 }
+				regiment = { type = semi_motorized_brigade name = "38th Infantry Rgt." historical_model = 1 experience = 35 }
+				regiment = { type = motorcycle_recon_brigade name = "2nd Recon Troop" historical_model = 0 experience = 35 }
+				regiment = { type = motorized_medium_artillery_brigade name = "2nd Field Artillery Bde." historical_model = 0 experience = 35 }
+				regiment = { type = motorized_engineer_brigade name = "2nd Engineer Bn." historical_model = 0 experience = 35 }
+				regiment = { type = USA_truck_transport name = "2nd Quartermaster Coy" historical_model = 1 experience = 35 }
+			}
+			division= {
+				name = "36th NG Division 'Texas Division'"
+				location = 9329 # San Antonio TX
+				leader = 60360 # MG Fred L Walker
+				is_reserve = yes
+				regiment = { type = usa_thirtysixth_id name = "36th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "141st Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "142nd Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "143rd Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "36th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "61st Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "111th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "36th Quartermaster Coy" historical_model = 1 }
+			}
+			division= {
+				name = "45th NG Division 'Thunderbird'"
+				location = 9016 # Oklahoma City OK
+				leader = 606075 # MG William S Key
+				is_reserve = yes
+				regiment = { type = usa_fortyfifth_id name = "45th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "157th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "179th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "180th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "45th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "70th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "120th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "45th Quartermaster Coy" historical_model = 1 }
+			}
+		}
+		division= {
+			name = "23rd Cavalry Division NG 'Dixie Cavalry'"
+			location = 7482 # New Orleans LA
+			is_reserve = yes
+			regiment = { type = usa_twentythird_cav name = "23rd Cavalry Division HQ" historical_model = 0 }
+		}
+	}
+	army = {
+		name = "Fourth Army"
+		leader = 60130 #LtG John L. DeWitt
+		location = 3658 # San Francisco. CA
+		is_reserve = yes
+		regiment = { type = usa_fourth_army name = "Fourth Army HQ" historical_model = 1 experience = 35 }
+		regiment = { type = heavy_anti_air_brigade name = "35th Coast Artillery Brigade (AA)" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = infantry_bat name = "92nd Infantry Brigade NG (205th Inf Rgt)" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = infantry_bat name = "92nd Infantry Brigade NG (206th Inf Rgt)" historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = police_brigade name = "323rd Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+		regiment = { type = civilian_truck_transport name = "4th Army Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+		corps = {
+			name = "VII Corps"
+			leader = 60310 #MG Robert C. Richardson
+			location = 8834 # Omaha, NE
+			is_reserve = yes
+			regiment = { type = usa_vii_corps name = "VII Corps HQ" historical_model = 1 experience = 35 }
+			regiment = { type = medium_artillery_brigade name = "17th FA Bde." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = anti_air_brigade name = "507th Coast Artillery Rgt (AA)" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = police_brigade name = "307th Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "VII Corps Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+			division= {
+				name = "34th NG Division 'Red Bull'"
+				location = 8834 # Council Bluffs IA
+				leader = 60747 # Hartle 1941
+				is_reserve = yes
+				regiment = { type = usa_thirtyfourth_id name = "34th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "133rd Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "135th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "168th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "34th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "59th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "109th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "34th Quartermaster Coy" historical_model = 1 }
+			}
+			division= {
+				name = "35th NG Division 'Santa Fe'"
+				location = 8943 # Kansas City MO
+				leader = 60748 # Truman, R.E.
+				is_reserve = yes
+				regiment = { type = usa_thirtyfifth_id name = "35th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "134th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "137th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "320th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "35th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "60th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "60th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "35th Quartermaster Coy" historical_model = 1 }
+			}
+		}
+		corps = {
+			name = "IX Corps"
+			leader = 606033 # MG Charles H White
+			location = 6697 # Fort Lewis WA
+			is_reserve = yes
+			regiment = { type = usa_ix_corps name = "IX Corps HQ" historical_model = 1 experience = 35 }
+			regiment = { type = medium_artillery_brigade name = "15th FA Bde." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = anti_air_brigade name = "509th Coast Artillery Rgt (AA)" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = police_brigade name = "308th Military Police Bn." historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "IX Corps Quartermaster Service" historical_model = 1 strength = 0 experience = 35 }
+
+			division = {
+				name = "3rd Infantry Division 'Marne'"
+				location = 6697 # Fort Lewis WA
+				leader = 60749 # Thompson. C.F.
+				is_reserve = yes
+				regiment = { type = usa_third_id name = "3rd Infantry Division HQ" historical_model = 0 experience = 35 }
+				regiment = { type = semi_motorized_brigade name = "7th Infantry Rgt." historical_model = 1 experience = 35 }
+				regiment = { type = semi_motorized_brigade name = "15th Infantry Rgt." historical_model = 1 experience = 35 }
+				regiment = { type = semi_motorized_brigade name = "30th Infantry Rgt." historical_model = 1 experience = 35 }
+				regiment = { type = motorcycle_recon_brigade name = "3rd Recon Troop" historical_model = 0 experience = 35 }
+				regiment = { type = motorized_medium_artillery_brigade name = "3rd Field Artillery Bde." historical_model = 0 experience = 35 }
+				regiment = { type = motorized_engineer_brigade name = "10th Engineer Bn." historical_model = 0 experience = 35 }
+				regiment = { type = USA_truck_transport name = "3rd Quartermaster Coy" historical_model = 1 experience = 35 }
+			}
+			division= {
+				name = "40th NG Division 'Sunburst'"
+				location = 4694 # Los Angeles CA
+				leader = 60750 # Story
+				is_reserve = yes
+				regiment = { type = usa_fortieth_id name = "40th Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "108th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "160th Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "185th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "40th Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "65th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "115th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "40th Quartermaster Coy" historical_model = 1 }
+			}
+			division= {
+				name = "41st NG Division 'Sunset'"
+				location = 6774 # Portland OR
+				leader = 60163 # MG Horace H Fuller
+				is_reserve = yes
+				regiment = { type = usa_fortyfirst_id name = "41st Infantry Division HQ" historical_model = 0 }
+				regiment = { type = infantry_bat name = "162nd Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "163rd Infantry Rgt." historical_model = 0 }
+				regiment = { type = infantry_bat name = "186th Infantry Rgt." historical_model = 0 }
+				regiment = { type = motorcycle_recon_brigade name = "41st Recon Troop" historical_model = 0 }
+				regiment = { type = artillery_brigade name = "66th Field Artillery Bde." historical_model = 0 }
+				regiment = { type = engineer_brigade name = "116th Engineer Bn." historical_model = 0 }
+				regiment = { type = civilian_truck_transport name = "41st Quartermaster Coy" historical_model = 1 }
+			}
+		}
+		division= {
+			name = "24th Cavalry Division NG"
+			location = 8922 # Topeka KS
+			is_reserve = yes
+			regiment = { type = usa_twentyfourth_cav name = "24th Cavalry Division HQ" historical_model = 0 }
+		}
+	}
+	corps = {
+		name = "I Cavalry Corps"
+		leader = 60092 # BG Adna R Chaffee
+		location = 8835 # Des Moines IA
+		is_reserve = yes
+		regiment = { type = mot_hq_brigade name = "I Cavalry Corps HQ" historical_model = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "15th Cavalry Rgt." historical_model = 1 strength = 0 experience = 35 }
+		regiment = { type = cavalry_brigade name = "16th Cavalry Rgt." historical_model = 1 strength = 0 experience = 35 }
+		regiment = { type = cavalry_brigade name = "17th Cavalry Rgt." historical_model = 1 strength = 0 experience = 35 }
+
+		division= {
+			name = "1st Cavalry Division 'First Team'"
+			location = 9329 # Ft. Sam Houston TX
+			leader = 60228 # Joyce 1940
+			is_reserve = yes
+			regiment = { type = usa_first_cav name = "1st Cavalry Division HQ" historical_model = 0 experience = 35 }
+			regiment = { type = cavalry_brigade name = "1st Cavalry Bde." historical_model = 1 experience = 35 }
+			regiment = { type = cavalry_brigade name = "2nd Cavalry Bde." historical_model = 1 experience = 35 }
+			regiment = { type = light_armor_bat name = "603rd Light Tank Coy" historical_model = 0 strength = 0 experience = 35 }
+			regiment = { type = armored_car_brigade name = "1st Recon Squadron" historical_model = 1 experience = 35 }
+			regiment = { type = motorized_medium_artillery_brigade name = "82nd Field Artillery Rgt." historical_model = 1 experience = 35 }
+			regiment = { type = motorized_engineer_brigade name = "8th Engineer Squadron" historical_model = 0 experience = 35 }
+			regiment = { type = USA_truck_transport name = "16th Quartermaster Squadron" historical_model = 1 experience = 35 }
+		}
+		division= {
+			name = "2nd Cavalry Division 'Buffalo Soldiers'"
+			location = 8879 # Camp Riley KS
+			leader = 60273 # MG John Millikin
+			is_reserve = yes
+			regiment = { type = usa_second_cav name = "2nd Cavalry Division HQ" historical_model = 0 }
+		}
+		division= {
+			name = "3rd Cavalry Division"
+			location = 7104
+			is_reserve = yes
+			regiment = { type = usa_third_cav name = "3rd Cavalry Division HQ" historical_model = 0 }
+		}
+		division= {
+			name = "§Y7th Cavalry Brigade (Mechanized)§W"
+			location = 9019 # Ft. Knox KY
+			is_reserve = yes
+			regiment = { type = motorized_brigade name = "1st Cav Rgt." historical_model = 0}
+			regiment = { type = motorized_brigade name = "13th Cav Rgt." historical_model = 0}
+			regiment = { type = motorized_support_brigade name = "7th Recon and Support Squadron" historical_model = 0}
+			regiment = { type = motorized_medium_artillery_brigade name = "68th Field Artillery Rgt." historical_model = 1 }
+		}
+	}
+	army = {
+		name = "US Army Air Corps"
+		leader = 60148 # LTG Delos C Emmo
+		location = 4850 # Langley Field VA
+		regiment = { type = air_hq_brigade name = "General Headquarters Air Force" historical_model = 1}
+
+		corps = {
+			name = "1st Wing"
+			location = 4695 # March Field CA
+			leader = 88663 # BG Frank D Lackland
+			regiment = { type = air_hq_brigade name = "HHS, 1st Wing" historical_model = 0}
+
+			air = {
+				name = "7th Bombardment Group"
+				base = 4695 # March Field
+				location = 4695
+				wing = { type = tactical_bomber name = "9th Bombardment Sq" historical_model = 0 }
+				wing = { type = tactical_bomber name = "11th Bombardment Sq" historical_model = 0 }
+				wing = { type = tactical_bomber name = "31st Bombardment Sq" historical_model = 0 }
+			}
+			air = {
+				name = "17th Attack Group"
+				base = 4695 # March Field
+				location = 4695
+				wing = { type = cas name = "34th Attack Squadron" historical_model = 0 }
+				wing = { type = cas name = "73rd Attack Squadron" historical_model = 0 }
+				wing = { type = cas name = "95th Attack Squadrons" historical_model = 0 }
+			}
+			air = {
+				name = "19th Bombardment Group"
+				base = 4695 # March Field
+				location = 4695
+				wing = { type = tactical_bomber name = "23rd Bombardment Sq" historical_model = 0 }
+				wing = { type = tactical_bomber name = "30th Bombardment Sq" historical_model = 0 }
+				wing = { type = tactical_bomber name = "32nd Bombardment Sq" historical_model = 0 }
+			}
+		}
+		corps = {
+			name = "2nd Wing"
+			location = 4850 # Langley Field VA
+			leader = 60530 # BG Arnold N Krogstad
+			regiment = { type = air_hq_brigade name = "HHS, 2nd Wing" historical_model = 0}
+
+			air = {
+				name = "1st Pursuit Group"
+				base = 3797 # Selfridge field MI
+				location = 3797
+				wing = { type = interceptor name = "17th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "27th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "94th Pursuit Squadron" historical_model = 0 }
+			}
+			air = {
+				name = "8th Pursuit Group"
+				base = 4850 # Langley Field
+				location = 4850
+				wing = { type = interceptor name = "33rd Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "35th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "36th Pursuit Squadron" historical_model = 0 }
+			}
+			air = {
+				name = "2nd Bombardment Group"
+				base = 4850 # Langley Field
+				location = 4850
+				wing = { type = tactical_bomber name = "20th Bombardment Sq" historical_model = 0 }
+				wing = { type = tactical_bomber name = "49th Bombardment Sq" historical_model = 0 }
+				wing = { type = tactical_bomber name = "54th Bombardment Sq" historical_model = 0 }
+				wing = { type = tactical_bomber name = "96th Bombardment Sq" historical_model = 0 }
+			}
+			air = {
+				name = "9th Bombardment Group"
+				base = 4279 # Mitchel Field NY
+				location = 4279
+				wing = { type = tactical_bomber name = "1st Bombardment Sq" historical_model = 0 }
+				wing = { type = tactical_bomber name = "5th Bombardment Sq" historical_model = 0 }
+				wing = { type = tactical_bomber name = "99th Bombardment Sq" historical_model = 0 }
+			}
+		}
+		corps = {
+			name = "3rd Wing"
+			location = 7419 # Barksdale Field LA
+			leader = 60488 # BG Follett Bradley
+			regiment = { type = air_hq_brigade name = "HHS, 3rd Wing" historical_model = 0}
+
+			air = {
+				name = "20th Pursuit Group"
+				base = 7419 # Barksdale Field
+				location = 7419
+				wing = { type = interceptor name = "55th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "77th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "79th Pursuit Squadron" historical_model = 0 }
+			}
+			air = {
+				name = "3rd Attack Group"
+				base = 7419 # Barksdale Field
+				location = 7419
+				wing = { type = cas name = "8th Attack Squadron" historical_model = 0 }
+				wing = { type = cas name = "13th Attack Squadron" historical_model = 0 }
+				wing = { type = cas name = "90th Attack Squadron" historical_model = 0 }
+			}
+		}
+		air = {
+			name = "1st Transport Group"
+			base = 7221 # Columbus OH
+			location = 7221
+			wing = { type = transport_plane name = "1st Transport Squadron" historical_model = 0 }
+			wing = { type = transport_plane name = "2nd Transport Squadron" historical_model = 0 }
+			wing = { type = transport_plane name = "3rd Transport Squadron" historical_model = 0 }
+			wing = { type = transport_plane name = "4th Transport Squadron" historical_model = 0 }
+		}
+	}
+}
+
+theatre = {
+	name = "Pacific High Command"
+	location = 5825
+	leader = 60250 # MacArthur
+	regiment = { type = marine_hq_brigade name = "Pacific High Command HQ" historical_model = 1 }
+	regiment = { type = usa_battle_commander_macarthur name = "Douglas MacArthur" historical_model = 4 experience = 65 }
+
+	army = {
+		name = "Hawaiian Department"
+		location = 5825
+		leader = 60329 # LTG Walter C Short
+		is_reserve = yes
+		regiment = { type = usa_hawaiian_department name = "Hawaiian Department HQ" historical_model = 0 experience = 35 }
+		regiment = { type = HQDEF_brigade name = "Security Detail" historical_model = 1 experience = 35 }
+
+		division= {
+			name = "24th 'Hawaiian' Division"
+			location = 5825
+			leader = 60727 # Wilson. D.
+			is_reserve = yes
+			regiment = { type = usa_twentyfourth_id name = "24th Infantry Division HQ" historical_model = 0 experience = 35 }
+			regiment = { type = infantry_brigade name = "19th Infantry Rgt." historical_model = 0 experience = 35 }
+			regiment = { type = infantry_brigade name = "21st Infantry Rgt." historical_model = 0 experience = 35 }
+			regiment = { type = infantry_brigade name = "34th Infantry Rgt." historical_model = 0 experience = 35 }
+			regiment = { type = motorcycle_recon_brigade name = "24th Recon Troop" historical_model = 1 experience = 35 }
+			regiment = { type = artillery_brigade name = "11th Field Artillery Bde." historical_model = 0 experience = 35 }
+			regiment = { type = engineer_brigade name = "3rd Engineer Bn." historical_model = 0 experience = 35 }
+			regiment = { type = civilian_truck_transport name = "24th Quartermaster Coy" historical_model = 1 experience = 35 }
+		}
+		division = {
+			name = "Hawaiian Separate Coast Artillery Bde."
+			location = 5825
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		corps = {
+			name = "18th Composite Wing"
+			location = 5825
+			regiment = { type = air_hq_brigade name = "HQ, 18th Composite Wing" historical_model = 0}
+
+			air = {
+				name = "18th Pursuit Group"
+				base = 5825 # Fort Shafter Hawaii
+				location = 5825
+				wing = { type = interceptor name = "6th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "19th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "78th Pursuit Squadron" historical_model = 0 }
+			}
+			air = {
+				name = "5th Composite Group"
+				base = 5825 # Fort Shafter Hawaii
+				location = 5825
+				wing = { type = cas name = "26th Attack Squadron" historical_model = 0 }
+				wing = { type = tactical_bomber name = "23rd Bombardment Squadron" historical_model = 0 }
+				wing = { type = tactical_bomber name = "72nd Bombardment Squadron" historical_model = 0 }
+			}
+		}
+	}
+	army = {
+		name = "Philippine Department"
+		location = 6124
+		leader = 60186 # MG George Grunert
+		is_reserve = yes
+		regiment = { type = usa_philippine_department name = "Philippine Department HQ" historical_model = 0 experience = 35 }
+		regiment = { type = HQDEF_brigade name = "Security Detail" historical_model = 1 experience = 35 }
+		regiment = { type = Recon_cavalry_brigade name = "26th Cavalry Rgt." historical_model = 1 experience = 35 }
+
+		division= {
+			name = "Philippine Division"
+			location = 6124
+			leader = 606100 # BG Maxon S Lough
+			is_reserve = yes
+			regiment = { type = usa_twelfth_id name = "Philippine Division HQ" historical_model = 0 experience = 35 }
+			regiment = { type = colonial_light_infantry_brigade name = "45th Infantry Rgt." historical_model = 0 experience = 35 }
+			regiment = { type = colonial_light_infantry_brigade name = "57th Infantry Rgt." historical_model = 0 experience = 35 }
+			regiment = { type = motorcycle_recon_brigade name = "Recon Troop" historical_model = 0 experience = 35 }
+			regiment = { type = police_brigade name = "12th Military Police Bde." historical_model = 0 experience = 35 }
+			regiment = { type = artillery_brigade name = "24th Field Artillery Rgt." historical_model = 0 experience = 35 }
+			regiment = { type = engineer_brigade name = "14th Engineer Rgt." historical_model = 0 experience = 35 }
+			regiment = { type = USA_truck_transport name = "12th Quartermaster Rgt." historical_model = 1 experience = 35 }
+		}
+		division = {
+			name = "Coast Defenses of Manila and Subic Bays"
+			location = 6142
+			leader = 88850 # George S. Moore
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		air = {
+			name = "4th Composite Group"
+			base = 6124 # Clark Field
+			location = 6124
+			wing = { type = interceptor name = "3rd Pursuit Squadron" historical_model = 0 }
+			wing = { type = tactical_bomber name = "28th Bombardment Squadron" historical_model = 0 }
+		}
+	}
+	corps = {
+		name = "Ninth Coast Artillery District"
+		location = 3658 # San Francisco CA
+		leader = 89297 # Walter K. Wilson
+		regiment = { type = hq_brigade name = "Ninth Coast Artillery District HQ" historical_model = 1 }
+
+		division = {
+			name = "Coast Defenses of the Columbia"
+			location = 6741
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Los Angeles"
+			location = 4694
+			leader = 606413 # William W. Hicks
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Puget Sound"
+			location = 6697
+			leader = 88253 # James H. Cunningham
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of San Diego"
+			location = 7350
+			leader = 606421 # Peter H. Ottosen
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of San Francisco"
+			location = 3658
+			leader = 89135 # Edward A. Stockton Jr.
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+	}
+	division= {
+		name = "1st Marine Division 'The Old Breed'"
+		location = 7350 # San Diego
+		leader = 60357 # Vandergrift
+		is_reserve = yes
+		regiment = { type = usa_first_marine name = "1st Marine Division HQ" historical_model = 0 experience = 35 }
+		regiment = { type = marine_brigade name = "1st Marine Rgt." historical_model = 1 strength = 50 experience = 35 }
+		regiment = { type = marine_brigade name = "5th Marine Rgt." historical_model = 1 strength = 50 experience = 35 }
+		regiment = { type = pack_artillery_brigade name = "6th Artillery Rgt." historical_model = 0 strength = 50 experience = 35 }
+		regiment = { type = amph_armour_brigade name = "1st Tank" historical_model = 0 strength = 50 experience = 35 }
+		regiment = { type = engineer_brigade name = "1st Engineer Bn." historical_model = 0 strength = 50 experience = 35 }
+		regiment = { type = mixed_support_brigade name = "Support Bn." historical_model = 0 strength = 50 experience = 35 }
+		regiment = { type = USA_truck_transport name = "" historical_model = 1 experience = 35 }
+	}
+	division= {
+		name = "1st USMC Defense Division"
+		location = 10664 #Wake Island
+		is_reserve = yes
+		regiment = { type = marine_brigade name = "1st USMC Defense Bde." historical_model = 1 experience = 35 }
+		regiment = { type = anti_air_brigade historical_model = 1 experience = 35 }
+	}
+	division= {
+		name = "2nd USMC Defense Division"
+		location = 10669 #Midway Island
+		is_reserve = yes
+		regiment = { type = marine_brigade name = "2nd USMC Defense Bde." historical_model = 1 experience = 35 }
+		regiment = { type = anti_air_brigade historical_model = 1 experience = 35 }
+	}
+	division= {
+		name = "3rd USMC Defense Division"
+		location = 10668 #Johnston island
+		is_reserve = yes
+		regiment = { type = marine_brigade name = "3rd USMC Defense Bde." historical_model = 1 experience = 35 }
+		regiment = { type = anti_air_brigade historical_model = 1 experience = 35 }
+	}
+	division= {
+		name = "4th USMC Defense Division"
+		location = 10665 #Palmyra island
+		is_reserve = yes
+		regiment = { type = marine_brigade name = "4th USMC Defense Bde." historical_model = 1 experience = 35 }
+		regiment = { type = anti_air_brigade historical_model = 1 experience = 35 }
+	}
+	division= {
+		name = "Guam Garrison"
+		location = 6119
+		is_reserve = yes
+		regiment = { type = garrison_detachment name = "Guam Infantry Rgt." historical_model = 1 }
+		regiment = { type = anti_air_brigade historical_model = 1 }
+	}
+	division= {
+		name = "Hilo Garrison"
+		location = 5934
+		is_reserve = yes
+		regiment = { type = garrison_detachment historical_model = 1 }
+	}
+	division= {
+		name = "Christmas Island Garrison"
+		location = 10667
+		is_reserve = yes
+		regiment = { type = garrison_detachment name = "Christmas Island Infantry Rgt." historical_model = 1 }
+	}
+	division= {
+		name = "Jarvis Island Garrison"
+		location = 10666
+		is_reserve = yes
+		regiment = { type = garrison_detachment name = "Jarvis Island Infantry Rgt." historical_model = 1 }
+	}
+	division= {
+		name = "Phoenix Island Garrison"
+		location = 10670
+		is_reserve = yes
+		regiment = { type = garrison_detachment name = "Phoenix Island Infantry Rgt." historical_model = 1 }
+	}
+	division= {
+		name = "Attu Island Garrison"
+		location = 10684
+		is_reserve = yes
+		regiment = { type = garrison_detachment name = "Attu Island Infantry Rgt." historical_model = 1 }
+	}
+}
+
+theatre = {
+	name = "Eastern Defense Command"
+	leader = 60254 # Marshall
+	location = 4530 #Washington
+	regiment = { type = usa_eastern_defense_command name = "Eastern Defense Command HQ" historical_model = 0 experience = 35 }
+	regiment = { type = HQDEF_brigade name = "Security Detail" historical_model = 1}
+
+	army = {
+		name = "Panama Canal Department"
+		location = 7717
+		leader = 88022 # LTG Frank M Andrews
+		regiment = { type = usa_panama_canal_department name = "Panama Canal Department HQ" historical_model = 0 experience = 35 }
+		regiment = { type = HQDEF_brigade name = "Security Detail" historical_model = 1}
+
+		division= {
+			name = "Panama Canal Division"
+			location = 7717
+			is_reserve = yes
+			regiment = { type = division_hq_standard name = "Panama Canal Division HQ" historical_model = 0 experience = 35 }
+			regiment = { type = colonial_light_infantry_brigade name = "14th Infantry Rgt." historical_model = 1 experience = 35 }
+			regiment = { type = colonial_light_infantry_brigade name = "33rd Infantry Rgt." historical_model = 1 experience = 35 }
+			regiment = { type = motorcycle_recon_brigade name = "Recon Attachment" historical_model = 0 experience = 35 }
+			regiment = { type = artillery_brigade name = "10th Field Artillery Bde." historical_model = 0 experience = 35 }
+			regiment = { type = engineer_brigade name = "11th Engineer Rgt." historical_model = 0 experience = 35 }
+			regiment = { type = horse_transport name = "" historical_model = 0 experience = 35 }
+		}
+		division = {
+			name = "Panama Coast Artillery District"
+			location = 7717
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade name = "Coast Defenses of Balboa" historical_model = 0}
+			regiment = { type = heavy_artillery_brigade name = "Coast Defenses of Cristobal" historical_model = 0}
+		}
+		corps = {
+			name = "19th Composite Wing"
+			location = 7717
+			regiment = { type = air_hq_brigade name = "HQ, 19th Composite Wing" historical_model = 0}
+
+			air = {
+				name = "16th Pursuit Group"
+				base = 7717 # Albrook Field
+				location = 7717
+				wing = { type = interceptor name = "24th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "29th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "74th Pursuit Squadron" historical_model = 0 }
+				wing = { type = interceptor name = "78th Pursuit Squadron" historical_model = 0 }
+			}
+			air = {
+				name = "6th Composite Group"
+				base = 7717 # Albrook Field
+				location = 7717
+				wing = { type = tactical_bomber name = "25th Bombardment Sq" historical_model = 0 }
+			}
+		}
+	}
+	corps = {
+		name = "First Coast Artillery District"
+		location = 4016 # Boston
+		leader = 89169 # MG Thomas A Terry
+		regiment = { type = hq_brigade name = "First Coast Artillery District HQ" historical_model = 1 }
+
+		division = {
+			name = "Coast Defenses of Boston"
+			location = 4016 # Boston
+			leader = 88096 # Kenneth T. Blood
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Long Island Sound"
+			location = 4279 # Boston
+			leader = 88613 # Thomas H. Jones
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Narragansett Bay"
+			location = 4083
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of New Bedford"
+			location = 4085
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Portland"
+			location = 3741
+			leader = 88707 # Harold F. Loomis
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Portsmouth"
+			location = 3876
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+	}
+	corps = {
+		name = "Second Coast Artillery District"
+		location = 4279 # Manhattan NY
+		leader = 88153 # BG Athur G Campbell
+		regiment = { type = hq_brigade name = "Second Coast Artillery District HQ" historical_model = 1 }
+
+		division = {
+			name = "Coast Defenses of the Delaware"
+			location = 4532
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Eastern New York"
+			location = 4279
+			leader = 88408 # Philip S. Gage
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Sandy Hook"
+			location = 4146
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Southern New York"
+			location = 4342
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+	}
+	corps = {
+		name = "Third Coast Artillery District"
+		location = 4900 # Fort Monroe VA
+		regiment = { type = hq_brigade name = "Third Coast Artillery District HQ" historical_model = 1 }
+		leader = 89184 # Rollin L. Tilton
+
+		division = {
+			name = "Coast Defenses of Chesapeake Bay"
+			location = 4900
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+	}
+	corps = {
+		name = "Fourth Coast Artillery District"
+		location = 7422 # Fort McPhserson GA
+		regiment = { type = hq_brigade name = "Fourth Coast Artillery District HQ" historical_model = 1 }
+		leader = 88235 # Richard F. Cox
+		division = {
+			name = "Coast Defenses of Charleston"
+			location = 5317
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Key West"
+			location = 8080
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+		division = {
+			name = "Coast Defenses of Pensacola"
+			location = 7463
+			is_reserve = yes
+			regiment = { type = garrison_brigade historical_model = 0 }
+			regiment = { type = heavy_artillery_brigade historical_model = 0 }
+		}
+	}
+	division= {
+		name = "61st Cavalry Division 'The Foragers'"
+		location = 4279
+		is_reserve = yes
+		regiment = { type = usa_sixtyfirst_cav name = "61st Cavalry Division HQ" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "301 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "302 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "303 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "304 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = light_armor_bat name = "461st Tank Company" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = motorized_medium_artillery_brigade name = "861st Field Artillery Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = armored_car_brigade name = "461st Recon Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = engineer_brigade name = "401st Engineer Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = USA_truck_transport name = "461st Quartermaster Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+	}
+	division= {
+		name = "62nd Cavalry Division"
+		location = 4467 # Towson MD
+		is_reserve = yes
+		regiment = { type = usa_sixtysecond_cav name = "62nd Cavalry Division HQ" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "305 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "306 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "307 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "308 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = light_armor_bat name = "462nd Tank Company" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = motorized_medium_artillery_brigade name = "862nd Field Artillery Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = armored_car_brigade name = "462nd Recon Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = engineer_brigade name = "402nd Engineer Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = USA_truck_transport name = "462nd Quartermaster Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+	}
+	division= {
+		name = "63rd Cavalry Division"
+		location = 9153 # Chattanooga TN
+		is_reserve = yes
+		regiment = { type = usa_sixtythird_cav name = "63rd Cavalry Division HQ" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "309 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "310 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "311 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "312 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = light_armor_bat name = "463rd Tank Company" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = motorized_medium_artillery_brigade name = "863rd Field Artillery Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = armored_car_brigade name = "463rd Recon Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = engineer_brigade name = "403rd Engineer Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = USA_truck_transport name = "463rd Quartermaster Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+	}
+	division= {
+		name = "64th Cavalry Division 'Arrowhead'"
+		location = 9019 # Camp Knox KY
+		is_reserve = yes
+		regiment = { type = usa_sixtyfourth_cav name = "64th Cavalry Division HQ" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "313 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "314 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "315 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "316 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = light_armor_bat name = "464th Tank Company" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = motorized_medium_artillery_brigade name = "864th Field Artillery Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = armored_car_brigade name = "464th Recon Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = engineer_brigade name = "404th Engineer Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = USA_truck_transport name = "464th Quartermaster Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+	}
+	division= {
+		name = "65th Cavalry Division 'Chevaliers'"
+		location = 8939 # Santa Fe NM
+		is_reserve = yes
+		regiment = { type = usa_sixtyfifth_cav name = "65th Cavalry Division HQ" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "317 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "318 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "319 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "320 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = light_armor_bat name = "465th Tank Company" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = motorized_medium_artillery_brigade name = "865th Field Artillery Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = armored_car_brigade name = "465th Recon Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = engineer_brigade name = "405th Engineer Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = USA_truck_transport name = "465th Quartermaster Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+	}
+	division= {
+		name = "66th Cavalry Division 'Yellow Star'"
+		location = 8726 # Salt Lake City UT
+		is_reserve = yes
+		regiment = { type = usa_sixtysixth_cav name = "66th Cavalry Division HQ" historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "321 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "322 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "323 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = cavalry_brigade name = "324 Cavalry Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = light_armor_bat name = "466th Tank Company" historical_model = 0 strength = 0 organisation = 1 experience = 35 }
+		regiment = { type = motorized_medium_artillery_brigade name = "866th Field Artillery Rgt." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = armored_car_brigade name = "466th Recon Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = motorized_engineer_brigade name = "406th Engineer Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+		regiment = { type = USA_truck_transport name = "466th Quartermaster Sqdrn." historical_model = 0 strength = 1 organisation = 1 experience = 35 }
+	}
+	division= {
+		name = "Puerto Rican Reserve Division"
+		location = 7670
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Puerto Rican Reserve Division HQ" historical_model = 0 }
+		regiment = { type = colonial_garrison_brigade name = "211th Infantry Bde." historical_model = 0 }
+		regiment = { type = colonial_militia_brigade name = "375 Infantry Rgt." historical_model = 0 }
+		regiment = { type = artillery_brigade name = "564th Field Artillery Rgt." historical_model = 0 }
+		regiment = { type = horse_transport name = "" historical_model = 0 }
+	}
+}
+
+# Asiatic Fleet
+armygroup = {
+	name = "Asiatic Fleet HQ"
+	location = 6142 # Manila
+	leader = 60477 # Upham. F.B.
+	regiment = { type = naval_hq_brigade name = "Asiatic Fleet Command" historical_model = 1 }
+
+	navy = {
+		name = "Asiatic Fleet"
+		base = 6142
+		location = 6142
+		leader = 60417 # Hart
+		ship = { type = heavy_cruiser name = "USS Augusta (CA-31)" historical_model = 1 strength = 205 }
+		ship = { type = light_cruiser name = "USS Marblehead (CL-12)" historical_model = 1 strength = 164 }
+		ship = { type = destroyer_actual name = "DD-212 Smith Thompson" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-213 Barker" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-216 John D. Edwards" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-217 Whipple" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-218 Parrott" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-219 Edsall" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-220 MacLeish" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-222 Bulmer" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-223 McCormick" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-224 Stewart" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-225 Pope" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-226 Peary" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-227 Pillsbury" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-228 John D. Ford" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-230 Paul Jones" historical_model = 1 strength = 130.65}
+	}
+	navy = {
+		name = "SubDiv 17"
+		base = 6142
+		location = 6142
+		ship = { type = submarine name = "SS-132 S-27" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-141 S-36" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-142 S-37" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-143 S-38" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-144 S-39" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-145 S-40" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-146 S-41" historical_model = 1 strength = 132}
+	}
+	navy = {
+		name = "Asiatic Transport Fleet"
+		base = 6142
+		location = 6142
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+	}
+}
+
+# Battle Force
+armygroup = {
+	name = "USN Battle Force HQ"
+	location = 5825 # Pearl Harbor
+	leader = 60429 # Leahy
+	regiment = { type = naval_hq_brigade name = "USN Battle Force Command" historical_model = 1 }
+
+	navy = {
+		name = "Battleship Division 1"
+		location = 5825 # Pearl Harbor
+		base = 5825
+		ship = { type = BB_Arizona name = "USS Arizona (BB-39)" historical_model = 0 strength = 287 }
+		ship = { type = BB_Nevada name = "USS Nevada (BB-36)" historical_model = 0 strength = 287 }
+		ship = { type = BB_Pennsylvania name = "USS Pennsylvania (BB-38)" historical_model = 0 pride = yes strength = 287 }
+	}
+	navy = {
+		name = "Battleship Division 2"
+		location = 5825 # Pearl Harbor
+		base = 5825
+		ship = { type = BB_Oklahoma name = "USS Oklahoma (BB-37)" historical_model = 0 strength = 287 }
+		ship = { type = BB_Tennessee name = "USS Tennessee (BB-43)" historical_model = 0 strength = 287 }
+		ship = { type = BB_California name = "USS California (BB-44)" historical_model = 0 strength = 287 }
+	}
+	navy = {
+		name = "Battleship Division 3"
+		location = 5825 # Pearl Harbor
+		base = 5825
+		ship = { type = BB_Idaho name = "USS Idaho (BB-42)" historical_model = 0 strength = 287 }
+		ship = { type = BB_Mississippi name = "USS Mississippi (BB-41)" historical_model = 0 strength = 287 }
+		ship = { type = BB_New_Mexico name = "USS New Mexico (BB-40)" historical_model = 0 strength = 287 }
+	}
+	navy = {
+		name = "Battleship Division 4"
+		location = 5825 # Pearl Harbor
+		base = 5825
+		ship = { type = BB_West_Virginia name = "USS West Virginia (BB-48)" historical_model = 0 strength = 287 }
+		ship = { type = BB_Colorado name = "USS Colorado (BB-45)" historical_model = 0 strength = 287 }
+		ship = { type = BB_Maryland name = "USS Maryland (BB-46)" historical_model = 0 strength = 287 }
+	}
+	navy = {
+		name = "Carrier Division 1"
+		location = 5825 # Pearl Harbor
+		base = 5825
+		ship = {
+			type = CV_Lexington name = "USS Lexington (CV-2)" historical_model = 0 strength = 227.5
+			air = {
+				location = 5825
+				wing = { type = cag historical_model = 1 }
+				wing = { type = cag historical_model = 1 }
+			}
+		}
+		ship = {
+			type = CV_Saratoga name = "USS Saratoga (CV-3)" historical_model = 0 strength = 227.5
+			air = {
+				location = 5825
+				wing = { type = cag historical_model = 1 }
+				wing = { type = cag historical_model = 1 }
+			}
+		}
+	}
+	navy = {
+		name = "Cruiser Division 3"
+		location = 5825 # Pearl Harbor
+		base = 5825
+		ship = { type = light_cruiser name = "USS Concord (CL-10)" historical_model = 1 strength = 164 }
+		ship = { type = light_cruiser name = "USS Cincinnati (CL-6)" historical_model = 1 strength = 164 }
+		ship = { type = light_cruiser name = "USS Milwaukee (CL-5)" historical_model = 1 strength = 164 }
+		ship = { type = light_cruiser name = "USS Omaha (CL-4)" historical_model = 1 strength = 164 }
+		ship = { type = light_cruiser name = "USS Trenton (CL-11)" historical_model = 1 strength = 164 }
+		ship = { type = light_cruiser name = "USS Raleigh (CL-7)" historical_model = 1 strength = 164 }
+		ship = { type = light_cruiser name = "USS Detroit (CL-8)" historical_model = 1 strength = 164 }
+	}
+	navy = {
+		name = "DesRon 10"
+		base = 7350 #San Diego
+		location = 7350
+		ship = { type = destroyer_actual name = "DD-114 Talbot" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-116 Dent" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-117 Dorsey" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-133 Hale" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-210 Broome" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-211 Alden" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-229 Truxtun" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-249 Hopkins" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-339 Trever" historical_model = 1 strength = 130.65}
+	}
+	navy = {
+		name = "DesRon 2"
+		base = 7350 #San Diego
+		location = 7350
+		ship = { type = destroyer_actual name = "DD-127 Twiggs" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-131 Buchanan" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-147 Roper" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-207 Southard" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-214 Tracy" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-215 Borie" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-247 Goff" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-250 Lawrence" historical_model = 1 strength = 130.65}
+	}
+	navy = {
+		name = "DesRon 3"
+		base = 7350 #San Diego
+		location = 7350
+		ship = { type = destroyer_actual name = "DD-244 Williamson" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-245 Reuben James" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-257 Welles" historical_model = 1 strength = 130.65}
+	}
+	navy = {
+		name = "DesDiv 19"
+		base = 5811 #Sunset Beach
+		location = 5811
+		ship = { type = destroyer_actual name = "DD-115 Waters" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-336 Litchfield" historical_model = 1 strength = 130.65}
+	}
+	navy = {
+		name = "USN Battle Force Transport Fleet"
+		base = 5825
+		location = 5825
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Transport Flotilla" historical_model = 1 }
+	}
+	navy = {
+		name = "Submarine Reserve Squadron"
+		base = 5825
+		location = 5825
+		ship = { type = submarine name = "SS-123 S-18" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-124 S-19" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-126 S-21" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-157 S-46" historical_model = 1 strength = 132}
+	}
+	navy = {
+		name = "SubRon 6"
+		base = 5825
+		location = 5825
+		ship = { type = submarine name = "SS-127 S-22" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-128 S-23" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-129 S-24" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-130 S-25" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-131 S-26" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-132 S-27" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-133 S-28" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-134 S-29" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-136 S-31" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-137 S-32" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-138 S-33" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-139 S-34" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-140 S-35" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-154 S-43" historical_model = 1 strength = 132}
+		ship = { type = submarine name = "SS-155 S-44" historical_model = 1 strength = 132}
+	}
+	navy = {
+		name = "SubDiv 7"
+		base = 5825
+		location = 5825
+		ship = { type = long_range_submarine name = "SS-166 Argonaut" historical_model = 0 strength = 120.45}
+	}
+	navy = {
+		name = "SubDiv 15"
+		base = 7350 #San Diego
+		location = 7350
+		ship = { type = long_range_submarine name = "SS-164 Bass" historical_model = 0 strength = 120.45}
+		ship = { type = long_range_submarine name = "SS-170 Cachalot" historical_model = 0 strength = 120.45}
+	}
+	navy = {
+		name = "SubDiv 12"
+		base = 7350 #San Diego
+		location = 7350
+		ship = { type = long_range_submarine name = "SS-165 Bonita" historical_model = 0 strength = 120.45}
+		ship = { type = long_range_submarine name = "SS-163 Barracuda" historical_model = 0 strength = 120.45}
+		ship = { type = long_range_submarine name = "SS-167 Narwhal" historical_model = 0 strength = 120.45}
+		ship = { type = long_range_submarine name = "SS-168 Nautilus" historical_model = 0 strength = 120.45}
+		ship = { type = long_range_submarine name = "SS-169 Dolphin" historical_model = 0 strength = 120.45}
+	}
+}
+
+navy = {
+	name = "Pacific Transport Fleet"
+	base = 7350 # San Diego
+	location = 7350
+	ship = { type = transport_ship name = "Charles Goodyear Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "Anthony Wayne Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "John Hancock Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "Samuel Dexter Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "Stephen C. Crane Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "William McKinley Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "George A. Custer Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "August Belmont Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "Emily Dickinson Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "Molly Pitcher Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "Antonin Dvorak Flotilla" historical_model = 1 }
+	ship = { type = transport_ship name = "J. E. B. Stuart Flotilla" historical_model = 1 }
+}
+
+# Scouting Force
+armygroup = {
+	name = "USN Scouting Force HQ"
+	location = 4900 # Norfolk VA
+	regiment = { type = naval_hq_brigade name = "USN Scouting Force Command" historical_model = 2 }
+
+	navy = {
+		name = "Cruiser Division 4"
+		location = 4900
+		base = 4900
+		ship = { type = heavy_cruiser name = "USS Northampton (CA-26)" historical_model = 1 strength = 205 }
+		ship = { type = heavy_cruiser name = "USS Houston (CA-30)" historical_model = 1 strength = 205 }
+		ship = { type = heavy_cruiser name = "USS Pensacola (CA-24)" historical_model = 0 strength = 193.75 }
+		ship = { type = heavy_cruiser name = "USS Salt Lake City (CA-25)" historical_model = 0 strength = 193.75 }
+	}
+	navy = {
+		name = "Cruiser Division 5"
+		location = 4900
+		base = 4900
+		ship = { type = heavy_cruiser name = "USS Chicago (CA-29)" historical_model = 1 strength = 205 }
+		ship = { type = heavy_cruiser name = "USS Chester (CA-27)" historical_model = 1 strength = 205 }
+		ship = { type = heavy_cruiser name = "USS Louisville (CA-28)" historical_model = 1 strength = 205 }
+		ship = { type = heavy_cruiser name = "USS Portland (CA-33)" historical_model = 2 strength = 216.25 }
+	}
+	navy = {
+		name = "Cruiser Division 6"
+		location = 4900
+		base = 4900
+		ship = { type = heavy_cruiser name = "USS Minneapolis (CA-36)" historical_model = 3 strength = 227.5 }
+		ship = { type = heavy_cruiser name = "USS Astoria (CA-34)" historical_model = 3 strength = 227.5 }
+		ship = { type = heavy_cruiser name = "USS New Orleans (CA-32)" historical_model = 3 strength = 227.5 }
+		ship = { type = heavy_cruiser name = "USS Indianapolis (CA-35)" historical_model = 2 strength = 216.25 }
+	}
+	navy = {
+		name = "Scouting Force"
+		location = 4900
+		base = 4900
+		ship = { type = destroyer_actual name = "DD-148 Breckinridge" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-127.5 Blakeley" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-153 Bernadou" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-155 Cole" historical_model = 0 strength = 127.5}
+		ship = { type = destroyer_actual name = "DD-232 Brooks" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-234 Fox" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-242 King" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-246 Bainbridge" historical_model = 1 strength = 130.65}
+		ship = { type = destroyer_actual name = "DD-248 Barry" historical_model = 1 strength = 130.65}
+	}
+	navy = {
+		name = "Patrol Wing 2"
+		location = 4900
+		base = 4900
+		ship = {
+			type = light_carrier name = "USS Langley (CV-1)" historical_model = 0
+		}
+		ship = { type = seaplane_tender name = "" historical_model = 0 }
+		ship = { type = seaplane_tender name = "" historical_model = 0 }
+		ship = { type = seaplane_tender name = "" historical_model = 0 }
+		ship = { type = seaplane_tender name = "" historical_model = 0 }
+	}
+	navy = {
+		name = "Atlantic Transport Fleet"
+		base = 4900
+		location = 4900
+		ship = { type = transport_ship name = "Abner Doubleday Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Brigham Young Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "William B. Travis Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Peter Stuyvesant Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Henry L. Benning Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Casimir Pulaski Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Sam Houston Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Francis Scott Key Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Walter Reed Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Dolly Madison Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Frederick Douglass Flotilla" historical_model = 1 }
+		ship = { type = transport_ship name = "Clara Barton Flotilla" historical_model = 1 }
+	}
+}
+
+# Atlantic Squadron
+armygroup = {
+	name = "USN Atlantic Squadron HQ"
+	location = 4900 # Norfolk VA
+	regiment = { type = naval_hq_brigade name = "USN Atlantic Squadron Command" historical_model = 2 }
+
+	navy = {
+		name = "USN Atlantic Squadron"
+		location = 4900
+		base = 4900
+		ship = { type = CV_Ranger name = "USS Ranger (CV-4)" historical_model = 0 strength = 228.75
+			air = { location = 4900
+				wing = { type = cag historical_model = 1 }
+				wing = { type = cag historical_model = 1 }
+			}
+		}
+		ship = { type = BB_New_York name = "USS New York (BB-34)" historical_model = 0 strength = 287 }
+		ship = { type = BB_Arkansas name = "USS Arkansas (BB-33)" historical_model = 0 strength = 287 }
+		ship = { type = BB_Texas name = "USS Texas (BB-35)" historical_model = 0 strength = 287 }
+		ship = { type = heavy_cruiser name = "USS San Francisco (CA-38)" historical_model = 3 strength = 227.5 }
+		ship = { type = heavy_cruiser name = "USS Tuscaloosa (CA-37)" historical_model = 3 strength = 227.5 }
+		ship = { type = light_cruiser name = "USS Richmond (CL-9)" historical_model = 1 strength = 164 }
+		ship = { type = light_cruiser name = "USS Memphis (CL-13)" historical_model = 1 strength = 164 }
+	}
+}
+
+# Submarine Base
+navy = {
+	name = "SubDiv 11"
+	base = 7717 # Coco Solo
+	location = 7717
+	ship = { type = submarine name = "SS-116 S-11" historical_model = 1 strength = 132}
+	ship = { type = submarine name = "SS-117 S-12" historical_model = 1 strength = 132}
+	ship = { type = submarine name = "SS-118 S-13" historical_model = 1 strength = 132}
+	ship = { type = submarine name = "SS-153 S-42" historical_model = 1 strength = 132}
+	ship = { type = submarine name = "SS-156 S-45" historical_model = 1 strength = 132}
+	ship = { type = submarine name = "SS-158 S-47" historical_model = 1 strength = 132}
+}
+navy = {
+	name = "Special Service Squadron"
+	base = 7717 # Coco Solo (Panama Canal)
+	location = 7717
+	ship = { type = destroyer_actual name = "DD-093 Fairfax" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-094 Taylor" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-240 Sturtevant" historical_model = 1 strength = 130.65}
+}
+
+# DD AND SUBS #
+navy = {
+	name = "Reserve Squadron 20"
+	base = 7350 #San Diego
+	location = 7350
+	ship = { type = destroyer_actual name = "DD-075 Wickes" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-076 Philip" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-078 Evans" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-118 Lea" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-132 Aaron Ward" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-134 Crowninshield" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-138 Kennison" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-142 Tarbell" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-162 Thatcher" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-209 Long" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-231 Hatfield" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-241 Childs" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-258 Aulick" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-260 Gillis" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-267 Ballard" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-268 Shubrick" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-269 Bailey" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-270 Thornton" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-273 Swasey" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-274 Meade" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-345 Preble" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-346 Sicard" historical_model = 1 strength = 130.65}
+}
+navy = {
+	name = "Reserve Squadron 10"
+	base = 7350 #San Diego
+	location = 7350
+	ship = { type = destroyer_actual name = "DD-106 Chew" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-108 Williams" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-109 Crane" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-113 Rathburne" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-119 Lamberton" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-137 Kilty" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-139 Ward" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-161 Palmer" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-163 Walker" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-164 Crosby" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-175 Mackenzie" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-178 Hogan" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-179 Howard" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-180 Stansbury" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-263 Laub" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-264 McLanahan" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-265 Edwards" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-266 Greene" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-338 Wasmuth" historical_model = 0 strength = 127.5}
+}
+navy = {
+	name = "Reserve Squadron 21"
+	base = 4532 #Philadelphia
+	location = 4532
+	ship = { type = destroyer_actual name = "DD-079 Little" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-081 Sigourney" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-082 Gregory" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-083 Stringham" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-084 Dyer" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-085 Colhoun" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-086 Stevens" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-087 McKee" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-088 Robinson" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-089 Ringgold" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-090 McKean" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-092 Gridley" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-143 Yarnall" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-144 Upshur" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-151 Biddle" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-166 Bush" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-167 Cowell" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-168 Maddox" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-169 Foote" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-170 Kalk" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-181 Hopewell" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-182 Thomas" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-183 Haraden" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-184 Abbot" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-185 Doran" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-186 Clemson" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-188 Goldsborough" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-190 Satterlee" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-191 Mason" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-196 George E. Badger" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-197 Branch" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-198 Herndon" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-237 McFarland" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-239 Overton" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-251 Belknap" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-252 McCook" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-254 Rodgers" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-255 Osmond Ingram" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-256 Bancroft" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-342 Hulbert" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-343 Noa" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-344 William B. Preston" historical_model = 1 strength = 130.65}
+}
+navy = {
+	name = "Reserve Squadron 22"
+	base = 3658 #Portsmouth
+	location = 3658
+	ship = { type = destroyer_actual name = "DD-103 Schley" historical_model = 0 strength = 127.5}
+}
+navy = {
+	name = "Reserve Squadron 23"
+	base = 4900 # Norfolk
+	location = 4900
+	ship = { type = destroyer_actual name = "DD-253 McCalla" historical_model = 1 strength = 130.65}
+}
+navy = {
+	name = "Training Squadron"
+	base = 4532 #Philadelphia
+	location = 4532
+	ship = { type = destroyer_actual name = "DD-125 Tattnall" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-126 Badger" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-128 Babbitt" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-130 Jacob Jones" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-135 Tillman" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-140 Claxton" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-141 Hamilton" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-145 Greer" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-146 Elliot" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-149 Barney" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-152 Du Pont" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-154 Ellis" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-156 J. Fred Talbott" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-157 Dickerson" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-158 Leary" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-159 Schenck" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-160 Herbert" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "DD-187 Dahlgren" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-189 Semmes" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-199 Dallas" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-206 Chandler" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-208 Hovey" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-221 Simpson" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-233 Gilmer" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-235 Kane" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-236 Humphreys" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-238 James K. Paulding" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-243 Sands" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-337 Zane" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-340 Perry" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "DD-341 Decatur" historical_model = 1 strength = 130.65}
+}
+navy = {
+	name = "Submarine Reserve Squadron 1"
+	base = 4532 #Philadelphia
+	location = 4532
+	ship = { type = submarine name = "SS-63 O-2" historical_model = 0 strength = 123}
+	ship = { type = submarine name = "SS-64 O-3 " historical_model = 0 strength = 123}
+	ship = { type = submarine name = "SS-65 O-4 " historical_model = 0 strength = 123}
+	ship = { type = submarine name = "SS-67 O-6 " historical_model = 0 strength = 123}
+	ship = { type = submarine name = "SS-68 O-7 " historical_model = 0 strength = 123}
+	ship = { type = submarine name = "SS-69 O-8 " historical_model = 0 strength = 123}
+	ship = { type = submarine name = "SS-70 O-9 " historical_model = 0 strength = 123}
+	ship = { type = submarine name = "SS-71 O-10" historical_model = 0 strength = 123}
+	ship = { type = submarine name = "SS-158 S-48" historical_model = 2 strength = 141}
+}
+navy = {
+	name = "Submarine Reserve Squadron 2"
+	base = 4532 #Philadelphia
+	location = 4532
+	ship = { type = submarine name = "SS-105 S-1" historical_model = 1 strength = 132}
+	ship = { type = submarine name = "SS-119 S-14" historical_model = 1 strength = 132}
+	ship = { type = submarine name = "SS-120 S-15" historical_model = 1 strength = 132}
+	ship = { type = submarine name = "SS-121 S-16" historical_model = 1 strength = 132}
+	ship = { type = submarine name = "SS-122 S-17" historical_model = 1 strength = 132}
+}
+navy = {
+	name = "Submarine Training Squadron"
+	base = 4532 #Philadelphia
+	location = 4532
+	ship = { type = submarine name = "SS-125 S-20" historical_model = 1 strength = 132}
+	ship = { type = long_range_submarine name = "SS-171 Cuttlefish" historical_model = 0 strength = 120.45}
+}
+navy = {
+	name = "Shakedown"
+	base = 7350 #San Diego
+	location = 7350
+	ship = { type = long_range_submarine name = "SS-172 Porpoise" historical_model = 1 strength = 135.3}
+	ship = { type = long_range_submarine name = "SS-173 Pike" historical_model = 1 strength = 135.3}
+	ship = { type = long_range_submarine name = "SS-174 Shark" historical_model = 1 strength = 135.3}
+	ship = { type = long_range_submarine name = "SS-175 Tarpon" historical_model = 1 strength = 135.3}
+}
+
+military_construction = {
+	country = USA
+	CV_Yorktown = {
+		name = "USS Yorktown (CV-5)"
+		model=
+		{
+			0 0 4 4 4 0 0 0 0 0 0 1 3 1 1 4 4 4 4 4 4 4 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 364
+}
+military_construction = {
+	country = USA
+	CV_Enterprise = {
+		name = "USS Enterprise (CV-6)"
+		model=
+		{
+			0 0 0 4 4 4 0 0 0 0 0 0 1 3 1 1 4 4 4 4 4 4 4 4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 434
+}
+military_construction = {
+	country = USA
+	cag = {
+		name = "1. Yorktown"
+		model=
+		{
+			1 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	cag = {
+		name = "2. Yorktown"
+		model=
+		{
+			1 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 200
+}
+military_construction = {
+	country = USA
+	cag = {
+		name = "1. Enterprise"
+		model=
+		{
+			1 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	cag = {
+		name = "2. Enterprise"
+		model=
+		{
+			1 0 1 1 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 200
+}
+military_construction = {
+	country = USA
+	heavy_cruiser = {
+		name = "USS Quincy"
+		model=
+		{
+			0 0 4 0 3 0 4 1 1 0 4 4 4 4 3 3 3 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 93
+}
+military_construction = {
+	country = USA
+	heavy_cruiser = {
+		name = "USS Vincennes"
+		model=
+		{
+			0 0 4 0 3 0 4 1 1 0 4 4 4 4 3 3 3 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 203
+}
+military_construction = {
+	country = USA
+	heavy_cruiser = {
+		name = "USS Wichita"
+		model=
+		{
+			0 0 4 0 3 1 4 1 1 0 4 4 4 4 4 4 4 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 522
+}
+military_construction = {
+	country = USA
+	light_cruiser = {
+		name = "USS Brooklyn"
+		model=
+		{
+			0 0 0 4 0 0 2 0 2 1 1 2 2 2 2 2 2 2 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 306
+}
+military_construction = {
+	country = USA
+	light_cruiser = {
+		name = "USS Philadelphia"
+		model=
+		{
+			0 0 0 4 0 0 2 0 2 1 1 2 2 2 2 2 2 2 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 337
+}
+military_construction = {
+	country = USA
+	light_cruiser = {
+		name = "USS Savannah"
+		model=
+		{
+			0 0 0 4 0 0 2 0 2 1 1 2 2 2 2 2 2 2 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 261
+}
+military_construction = {
+	country = USA
+	light_cruiser = {
+		name = "USS Nashville"
+		model=
+		{
+			0 0 0 4 0 0 2 0 2 1 1 2 2 2 2 2 2 2 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 324
+}
+military_construction = {
+	country = USA
+	light_cruiser = {
+		name = "USS Phoenix"
+		model=
+		{
+			0 0 0 4 0 0 2 0 2 1 1 2 2 2 2 2 2 2 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 360
+}
+military_construction = {
+	country = USA
+	light_cruiser = {
+		name = "USS Boise"
+		model=
+		{
+			0 0 0 4 0 0 2 0 2 1 1 2 2 2 2 2 2 2 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 351
+}
+military_construction = {
+	country = USA
+	light_cruiser = {
+		name = "USS Honolulu"
+		model=
+		{
+			0 0 0 4 0 0 2 0 2 1 1 2 2 2 2 2 2 2 0 0 0 0 0 1 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 441
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-386 Bagley"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 156
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-387 Blue"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 172
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-388 Helm"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 174
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-389 Mugford"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 180
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-390 Ralph Talbot"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 182
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-391 Henley"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 180
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-392 Patterson"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 160
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-393 Jarvis"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 168
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-356 Porter"
+		model=
+		{
+			0 0 0 0 4 0 4 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 50
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-357 Selfridge"
+		model=
+		{
+			0 0 0 0 4 0 3 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 62
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-358 McDougal"
+		model=
+		{
+			0 0 0 0 4 0 3 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 66
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-359 Winslow"
+		model=
+		{
+			0 0 0 0 4 0 3 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 72
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-360 Phelps"
+		model=
+		{
+			0 0 0 0 4 0 3 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 16
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-361 Clark"
+		model=
+		{
+			0 0 0 0 4 0 3 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 34
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-362 Moffett"
+		model=
+		{
+			0 0 0 0 4 0 3 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 50
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-363 Balch"
+		model=
+		{
+			0 0 0 0 4 0 3 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 66
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-381 Somers"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 158
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-383 Warrington"
+		model=
+		{
+			0 0 0 0 4 0 4 0 4 4 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 182
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-380 Gridley"
+		model=
+		{
+			0 0 0 0 4 0 3 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 144
+}
+military_construction = {
+	country = USA
+	destroyer_actual = {
+		name = "DD-382 Craven"
+		model=
+		{
+			0 0 0 0 4 0 3 0 3 3 1 2 0 0 0 0 0 0 0 1 0 1 2 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 150
+}
+military_construction = {
+	country = USA
+	long_range_submarine = {
+		name = "SS-176 Perch"
+		model=
+		{
+			0 0 0 3 0 1 2 2 2 2 2 2 1 0 0 1 1 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 127
+}
+military_construction = {
+	country = USA
+	long_range_submarine = {
+		name = "SS-177 Pickerel"
+		model=
+		{
+			0 0 0 3 0 1 2 2 2 2 2 2 1 0 0 1 1 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 145
+}
+military_construction = {
+	country = USA
+	long_range_submarine = {
+		name = "SS-178 Permit"
+		model=
+		{
+			0 0 0 3 0 1 2 2 2 2 2 2 1 0 0 1 1 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 170
+}
+military_construction = {
+	country = USA
+	long_range_submarine = {
+		name = "SS-179 Plunger"
+		model=
+		{
+			0 0 0 3 0 1 2 2 2 2 2 2 1 0 0 1 1 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 165
+}
+military_construction = {
+	country = USA
+	long_range_submarine = {
+		name = "SS-180 Pollack"
+		model=
+		{
+			0 0 0 3 0 1 2 2 2 2 2 2 1 0 0 1 1 1 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 }
+	}
+	duration = 202
+}

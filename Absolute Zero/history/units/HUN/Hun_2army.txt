@@ -1,0 +1,157 @@
+army = {
+	name = "2. második magyar hadsereg"
+	location = 3164
+	leader = 31142 # Jany
+	expeditionary_owner = HUN
+	regiment = { type = hq_brigade name = "2. hadtest" historical_model = 0 }
+	can_upgrade = no
+	division= {
+		name = "1. tábori páncéloshadostzály"
+		location = 3164
+		leader = 31183 #Veress
+		expeditionary_owner = HUN
+		can_upgrade = no
+		regiment = { type = division_hq_standard historical_model = 0 }
+		regiment = { type = armor_brigade name = "30. páncélos ezred" historical_model = 2 }
+		regiment = { type = armored_car_brigade name = "1. lovás osztály" historical_model = 2 }
+		regiment = { type = motorized_infantry_bat name = "1. motorizált ezred" historical_model = 3 }
+		regiment = { type = motorized_medium_artillery_brigade name = "1. tüzér hadosztaly" historical_model = 0 }
+		regiment = { type = heavy_anti_air_brigade name = "51. AA osztaly" historical_model = 2 }
+		regiment = { type = truck_transport name = "" historical_model = 6 }
+	}
+
+	corps = {
+		name = "III állando hadsereg"
+		location = 3164
+		leader = 31163
+		expeditionary_owner = HUN
+		regiment = { type = hq_brigade name = "II állando hadsereg" historical_model = 0 }
+		can_upgrade = no
+		division= {
+			name = "6. könnyuhadosztály"
+			location = 3164
+			expeditionary_owner = HUN
+			can_upgrade = no
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = light_infantry_brigade name = "22 könnyu ezred" historical_model = 3 }
+			regiment = { type = light_infantry_brigade name = "52 könnyu ezred" historical_model = 3 }
+			regiment = { type = artillery_brigade name = "6. tüzér osztály" historical_model = 1 }
+			regiment = { type = Recon_cavalry_brigade name = "6. lovás hadosztaly" historical_model = 3 }
+			regiment = { type = horse_transport name = "" historical_model = 7 }
+		}
+		division= {
+			name = "7. könnyuhadosztály"
+			location = 3164
+			expeditionary_owner = HUN
+			can_upgrade = no
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = light_infantry_brigade name = "4 könnyu ezred" historical_model = 3 }
+			regiment = { type = light_infantry_brigade name = "35 könnyu ezred" historical_model = 3 }
+			regiment = { type = artillery_brigade name = "7. tüzér osztály" historical_model = 1 }
+			regiment = { type = Recon_cavalry_brigade name = "7. lovás hadosztaly" historical_model = 3 }
+			regiment = { type = horse_transport name = "" historical_model = 7 }
+		}
+		division= {
+			name = "9. könnyuhadosztály"
+			location = 3164
+			expeditionary_owner = HUN
+			can_upgrade = no
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = light_infantry_brigade name = "17 könnyu ezred" historical_model = 3 }
+			regiment = { type = light_infantry_brigade name = "47 könnyu ezred" historical_model = 3 }
+			regiment = { type = artillery_brigade name = "9. tüzér osztály" historical_model = 1 }
+			regiment = { type = Recon_cavalry_brigade name = "9. lovás hadosztaly" historical_model = 3 }
+			regiment = { type = horse_transport name = "" historical_model = 7 }
+		}
+	}
+	corps = {
+		name = "IV állando hadsereg"
+		location = 3164
+		leader = 31140 #Horvath
+		expeditionary_owner = HUN
+		can_upgrade = no
+		regiment = { type = hq_brigade name = "II állando hadsereg" historical_model = 0 }
+
+		division= {
+			name = "10. könnyuhadosztály"
+			location = 3164
+			expeditionary_owner = HUN
+			can_upgrade = no
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = light_infantry_brigade name = "6 könnyu ezred" historical_model = 3 }
+			regiment = { type = light_infantry_brigade name = "36 könnyu ezred" historical_model = 3 }
+			regiment = { type = artillery_brigade name = "10. tüzér osztály" historical_model = 1 }
+			regiment = { type = Recon_cavalry_brigade name = "10. lovás hadosztaly" historical_model = 3 }
+			regiment = { type = horse_transport name = "" historical_model = 7 }
+		}
+		division= {
+			name = "12. könnyuhadosztály"
+			location = 3164
+			expeditionary_owner = HUN
+			can_upgrade = no
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = light_infantry_brigade name = "18 könnyu ezred" historical_model = 3 }
+			regiment = { type = light_infantry_brigade name = "48 könnyu ezred" historical_model = 3 }
+			regiment = { type = artillery_brigade name = "12. tüzér osztály" historical_model = 1 }
+			regiment = { type = Recon_cavalry_brigade name = "12. lovás hadosztaly" historical_model = 3 }
+			regiment = { type = horse_transport name = "" historical_model = 7 }
+		}
+		division= {
+			name = "13. könnyuhadosztály"
+			location = 3164
+			expeditionary_owner = HUN
+			can_upgrade = no
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = light_infantry_brigade name = "7 könnyu ezred" historical_model = 3 }
+			regiment = { type = light_infantry_brigade name = "31 könnyu ezred" historical_model = 3 }
+			regiment = { type = artillery_brigade name = "13. tüzér osztály" historical_model = 1 }
+			regiment = { type = Recon_cavalry_brigade name = "13. lovás hadosztaly" historical_model = 3 }
+			regiment = { type = horse_transport name = "" historical_model = 7 }
+		}
+	}
+	corps = {
+		name = "VII állando hadsereg"
+		location = 3164
+		leader = 31365
+		expeditionary_owner = HUN
+		can_upgrade = no
+		regiment = { type = hq_brigade name = "II állando hadsereg" historical_model = 0 }
+
+		division= {
+			name = "19. könnyuhadosztály"
+			location = 3164
+			expeditionary_owner = HUN
+			can_upgrade = no
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = light_infantry_brigade name = "13 könnyu ezred" historical_model = 3 }
+			regiment = { type = light_infantry_brigade name = "43 könnyu ezred" historical_model = 3 }
+			regiment = { type = artillery_brigade name = "19. tüzér osztály" historical_model = 1 }
+			regiment = { type = Recon_cavalry_brigade name = "19. lovás hadosztaly" historical_model = 3 }
+			regiment = { type = horse_transport name = "" historical_model = 7 }
+		}
+		division= {
+			name = "20. könnyuhadosztály"
+			location = 3164
+			expeditionary_owner = HUN
+			can_upgrade = no
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = light_infantry_brigade name = "14 könnyu ezred" historical_model = 3 }
+			regiment = { type = light_infantry_brigade name = "23 könnyu ezred" historical_model = 3 }
+			regiment = { type = artillery_brigade name = "20. tüzér osztály" historical_model = 1 }
+			regiment = { type = Recon_cavalry_brigade name = "20. lovás hadosztaly" historical_model = 3 }
+			regiment = { type = horse_transport name = "" historical_model = 0 }
+		}
+		division= {
+			name = "23. könnyuhadosztály"
+			location = 3164
+			expeditionary_owner = HUN
+			can_upgrade = no
+			regiment = { type = division_hq_standard historical_model = 0 }
+			regiment = { type = light_infantry_brigade name = "21 könnyu ezred" historical_model = 3 }
+			regiment = { type = light_infantry_brigade name = "51 könnyu ezred" historical_model = 3 }
+			regiment = { type = artillery_brigade name = "23. tüzér osztály" historical_model = 1 }
+			regiment = { type = Recon_cavalry_brigade name = "23. lovás hadosztaly" historical_model = 3 }
+			regiment = { type = horse_transport name = "" historical_model = 7 }
+		}
+	}
+}

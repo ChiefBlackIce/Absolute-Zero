@@ -1,0 +1,56 @@
+capital = 5359
+construction_engineering = 1
+industry_tech = 1
+government = social_conservatism
+ideology = social_conservative
+head_of_state = 904815
+head_of_government = 904801
+foreign_minister = 904818
+armament_minister = 904818
+minister_of_security = 904814
+minister_of_intelligence = 904814
+chief_of_staff = 904809
+chief_of_army = 904803
+chief_of_navy = 904808
+chief_of_air = 904811
+alignment = { x = 20 y = -76.8 }
+neutrality = 75
+national_unity = 90
+# Absolute Zero: Industry II starting levels
+scientific_management = 1 high_speed_steel = 1 facilities_design = 1 manufacturing_support_systems = 1 interchangeable_parts = 1 basic_machine_tools = 1 line_shaft_steam = 1 specialized_machine_tools = 1 factory_electrification = 1 individiual_electric_drives = 1
+industry_practical = 2
+heavy_armour_practical = 0
+hidden_coal_to_oil_base_counter = 1
+officers_ratio = 0.6
+popularity = {
+	national_socialist = 0
+	fascistic = 20
+	paternal_autocrat = 22
+	social_conservative = 38
+	market_liberal = 4
+	social_liberal = 5
+	social_democrat = 4
+	left_wing_radical = 1
+	leninist = 6
+	stalinist = 0
+}
+organization = {
+	national_socialist = 0
+	fascistic = 10
+	paternal_autocrat = 40
+	social_conservative = 20
+	market_liberal = 20
+	social_liberal = 65
+	social_democrat = 20
+	left_wing_radical = 40
+	leninist = 25
+	stalinist = 0
+}
+money = 80
+press_laws = free_press
+industrial_policy_laws = mixed_industry
+education_investment_law = medium_large_education_investment
+economic_law = full_civilian_economy
+conscription_law = volunteer_army
+conscription_law_two = standard_conscription
+civil_law = open_society

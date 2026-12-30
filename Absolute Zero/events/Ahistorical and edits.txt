@@ -1,0 +1,281 @@
+###############################################
+# Ahistorical and edits
+# Absolute Zero: ahistorical events and event edits
+###############################################
+
+country_event = {
+
+id = 160006
+	trigger = {
+		tag = FRA
+		has_global_flag = BICE_36
+		#not = { has_country_modifier = AI_supplies }
+		OR = {
+		head_of_state = 2030
+		head_of_government = 2030
+		ideology = stalinist
+		ideology = leninist
+		ideology = left_wing_radical
+		}
+		not = {has_country_flag = recentcoup}
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+
+	title = "Communist Coup"
+	desc = "Using the Popular Front as a guise to form a unity government in the crisis, the PCF has seized power!"
+	picture = "coup"
+
+	option = {
+			name = "Dictatorship of the Proletariat"
+			ai_chance = { factor = 100 }
+			set_country_flag = FRA_dictatorship
+			dissent = 40
+			head_of_state = 2030
+			head_of_government = 2044
+			foreign_minister = 2044
+			armament_minister = 2091
+			minister_of_security = 2117
+			minister_of_intelligence = 2119
+			chief_of_staff = 2045
+			chief_of_army = 2167
+			chief_of_navy = 2166
+			chief_of_air = 2180
+			leave_faction = allies
+			government = socialist_republic
+			stalinist = {
+			organisation = 40
+			popularity = 40
+			}
+		relation = { who = AST value = -200 }
+		relation = { who = ARG value = -200 }
+		relation = { who = AUS value = -200 }
+		relation = { who = BEL value = -200 }
+		relation = { who = BRA value = -200 }
+		relation = { who = BUL value = -200 }
+		relation = { who = CAN value = -200 }
+		relation = { who = CHI value = -200 }
+		relation = { who = CZE value = -200 }
+		relation = { who = DEN value = -200 }
+		relation = { who = EST value = -200 }
+		relation = { who = GRE value = -200 }
+		relation = { who = IRE value = -200 }
+		relation = { who = LAT value = -200 }
+		relation = { who = LIT value = -200 }
+		relation = { who = LUX value = -200 }
+		relation = { who = NOR value = -200 }
+		relation = { who = POL value = -200 }
+		relation = { who = POR value = -200 }
+		relation = { who = ROM value = -200 }
+		relation = { who = SCH value = -200 }
+		relation = { who = TUR value = -200 }
+		relation = { who = USA value = -200 }
+		relation = { who = SAF value = -200 }
+		relation = { who = ENG value = -200 }
+		relation = { who = ITA value = -200 }
+		relation = { who = JAP value = -200 }
+		relation = { who = FIN value = -200 }
+		relation = { who = SWE value = -200 }
+		relation = { who = HOL value = -200 }
+		relation = { who = HUN value = -200 }
+		relation = { who = YUG value = -200 }
+		relation = { who = SOV value = 50 }
+		relation = { who = SPR value = 50 }
+			threat ={ who = all value = 40 }
+			country_event = 160007
+			add_country_modifier = {
+				name = "FRA_dictatorship_drift"
+				duration = 7
+			}
+			set_country_flag = recentcoup
+	}
+}
+
+
+country_event = {
+
+	id = 160007
+	
+	is_triggered_only = yes
+	
+	title = "5 Year Plan"
+	desc = "The Fascists across the Maginot pose a mortal threat to our Revolution and our country, we must rapidly mobilize our industry for our inevitable struggle with Hitler and Germany..."
+	picture = "industry"
+	option = {
+		name = "Begin"
+		ai_chance = { factor = 100 }
+		head_of_state = 2030
+			head_of_government = 2044
+			foreign_minister = 2044
+			armament_minister = 2091
+			minister_of_security = 2117
+			minister_of_intelligence = 2119
+			chief_of_staff = 2045
+			chief_of_army = 2167
+			chief_of_navy = 2166
+			chief_of_air = 2180
+			leave_faction = allies
+		do_election = THIS
+		set_country_flag = FRA_5yearplan
+		}
+	}
+country_event = {
+
+	id = 160011
+
+	trigger = {
+		tag = CHI
+		CHI = { ai = yes }
+		war_with = JAP
+		not = { has_country_modifier = chi_conscripts }
+		9415 = { controlled_by = CHI}
+		5315 = { controlled_by = JAP}
+		AND = {
+			date = 1937.1.1
+			not = { year = 1945 }
+		}
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "EVTOPTA466605"
+		load_oob = CHI_conscript.txt
+		officer_pool = -2500
+		supplies = 99000
+		add_country_modifier = {
+			name = "chi_conscripts"
+			duration = 365
+		}
+		ai_chance = { factor = 100 }
+	}
+}	
+
+country_event = {
+	id = 160002
+	
+	is_triggered_only = yes
+	
+	title = "Reichsland Elsaß-Lothringen"
+	desc = "Reichsland Elsaß-Lothringen belonged to the Kaiserreich until it was stolen from us at Versailles. Now it is a part of the Reich again."
+	picture = "german_greater_reich_france"
+	option = {
+		name = "Ok"
+		2552 = {
+			change_province_name = "Kattenhofen"
+		}
+		2684 = {
+			change_province_name = "Saargemünd"
+		}
+		2750 = {
+			change_province_name = "Weißenburg"
+		}
+		2815 = {
+			change_province_name = "Straßburg"
+		}
+		2947 = {
+			change_province_name = "Schlettstadt"
+		}
+		3083 = {
+			change_province_name = "Kolmar"
+		}
+		3150 = {
+			change_province_name = "Mülhausen"
+		}
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = "AI"
+		2552 = {
+			change_province_name = "Kattenhofen"
+		}
+		2684 = {
+			change_province_name = "Saargemünd"
+		}
+		2750 = {
+			change_province_name = "Weißenburg"
+		}
+		2815 = {
+			change_province_name = "Straßburg"
+		}
+		2947 = {
+			change_province_name = "Schlettstadt"
+		}
+		3083 = {
+			change_province_name = "Kolmar"
+		}
+		3150 = {
+			change_province_name = "Mülhausen"
+		}
+		2490 = { 
+				infra = 7
+	
+			}
+			2553 = {
+				infra = 7
+				
+			}
+			2619 = {
+				infra = 7
+			}
+			2685 = {
+				infra = 7
+			}
+		
+			2751 = {
+				infra = 7
+			}	
+			2882 = {
+				infra = 7
+			}	
+			2948 = {
+				infra = 7
+			}	
+			3016 = {
+				infra = 7
+			}	
+			3084 = {
+				infra = 7
+			}
+		ai_chance = { factor = 100 }		
+	}
+}
+country_event = {
+	
+	id = 160052
+	trigger = {
+			tag = THIS
+			or = {
+			SOV = {
+			and = {
+				war_with = GER
+				not = { date = 1941.6.22}
+				}
+			}
+			SOV = {
+				war_with = JAP
+			}
+			}
+			not = { year = 1942 }
+			GER = { not = { has_country_modifier = barbarossa_preparations }}
+			not = { has_global_flag = early_war }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+	title = "Early War"
+	desc = "Early World War 2 Flag"
+	picture = "MilitaryParade"
+	option = {
+		set_global_flag = early_war
+	}
+}

@@ -1,0 +1,59 @@
+corps = {
+	name = "即6-y Mekhanizirovannyy Korpus劬"
+	location = 1810 #Belostok
+	leader = 10834 #Khatskilevich, Mikhail G.
+	regiment = { type = armor_hq_brigade name = "Shtab-K. 6-go Mekh. Korpusa" historical_model = 0 }
+	regiment = { type = division_hq_standard name = "185-y Mot.-Signalnyy B-n" historical_model = 0 strength = 40 experience = 10}
+	regiment = { type = motorized_infantry_bat name = "4-y Mototsikletnyy Polk" historical_model = 1 strength = 40 experience = 10}
+	regiment = { type = motorized_engineer_brigade name = "41-y Mot.-Sap'ornyy B-n" historical_model = 1 strength = 40 experience = 10}
+	regiment = { type = heavy_armor_brigade name = "7-y Tankovyy Polk/I. Tankovyy Batalion" historical_model = 3 strength = 5}
+	regiment = { type = heavy_armor_brigade name = "8-y Tankovyy Polk/I. Tankovyy Batalion" historical_model = 3 strength = 5}
+	regiment = { type = heavy_armor_brigade name = "13-y Tankovyy Polk/I. Tankovyy Batalion" historical_model = 3 strength = 5}
+	regiment = { type = heavy_armor_brigade name = "14-y Tankovyy Polk/I. Tankovyy Batalion" historical_model = 3 strength = 5}
+	regiment = { type = assault_gun_brigade name = "7-y Tankovyy Polk/IV. Tankovyy Batalion" historical_model = 2 strength = 5}
+	regiment = { type = assault_gun_brigade name = "8-y Tankovyy Polk/IV. Tankovyy Batalion" historical_model = 2 strength = 5}
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 6-y 6-go Mekh. Korpus" historical_model = 1 strength = 40 experience = 10}
+
+	division = {
+		name = "即4-ya Tankovaya Diviziya劬"
+		location = 1810 #Belostok
+		leader = 11707 #Potaturchev, Andrei G.
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Shtab-K. 4-y Tankovoy Divizii" historical_model = 0}
+		regiment = { type = armor_brigade name = "7-y Tankovyy Polk" historical_model = 4 strength = 40 experience = 10}
+		regiment = { type = armor_brigade name = "8-y Tankovyy Polk" historical_model = 4 strength = 40 experience = 10}
+		regiment = { type = motorized_infantry_bat name = "4-y Motostrelkovyy Polk" historical_model = 3 strength = 40 experience = 10}
+		regiment = { type = motorized_medium_artillery_brigade name = "4-y Mot.-Artilleriyskiy Polk" historical_model = 3 strength = 40 experience = 10}
+		regiment = { type = motorized_engineer_brigade name = "4-y Mot.-Sap'ornyy B-n" historical_model = 2 strength = 40 experience = 10}
+		regiment = { type = motorized_support_brigade name = "4-y PT/Zen.Art./Raz. Bataliony" historical_model = 1 strength = 40 experience = 10}
+		regiment = { type = truck_transport name = "4-y Avtotransportnyy B-n" historical_model = 1 strength = 40 experience = 10}
+	}
+	division = {
+		name = "即7-ya Tankovaya Diviziya劬"
+		location = 1810 #Belostok
+		leader = 10110 #Borzilov, Semion V.
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Shtab-K. 7-y Tankovoy Divizii" historical_model = 0}
+		regiment = { type = armor_brigade name = "13-y Tankovyy Polk" historical_model = 4 strength = 40 experience = 10}
+		regiment = { type = armor_brigade name = "14-y Tankovyy Polk" historical_model = 4 strength = 40 experience = 10}
+		regiment = { type = motorized_infantry_bat name = "7-y Motostrelkovyy Polk" historical_model = 3 strength = 40 experience = 10}
+		regiment = { type = motorized_medium_artillery_brigade name = "7-y Mot.-Artilleriyskiy Polk" historical_model = 3 strength = 40 experience = 10}
+		regiment = { type = motorized_engineer_brigade name = "7-y Mot.-Sap'ornyy B-n" historical_model = 2 strength = 40 experience = 10}
+		regiment = { type = motorized_support_brigade name = "7-y PT/Zen.Art./Raz. Bataliony" historical_model = 1 strength = 40 experience = 10}
+		regiment = { type = truck_transport name = "7-y Avtotransportnyy B-n" historical_model = 1 strength = 40 experience = 10}
+	}
+	division = {
+		name = "即29-ya Motorizovannaya Diviziya劬"
+		location = 1810 #Belostok
+		leader = 10042 #Bikzhanov, Ibragim P.
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Shtab-K 29-y Mot. Divizii" historical_model = 0}
+		regiment = { type = motorized_brigade name = "106-y Motostrelkovyy Polk" historical_model = 2 strength = 40 experience = 10}
+		regiment = { type = motorized_brigade name = "128-y Motostrelkovyy Polk" historical_model = 2 strength = 40 experience = 10}
+		regiment = { type = armor_bat name = "47-y Legkiy Tankovyy Polk" historical_model = 1 strength = 40 experience = 10}
+		regiment = { type = motorized_medium_artillery_brigade name = "77-y Mot.-Artilleriyskiy Polk" historical_model = 2 strength = 40 experience = 10}
+		regiment = { type = motorized_engineer_brigade name = "78-y Mot.-Sap'ornyy B-n" historical_model = 2 strength = 40 experience = 10}
+		regiment = { type = motorized_support_brigade name = "104-y Raz./304-y Zen.Art./125-y PT Bataliony" historical_model = 1 strength = 40 experience = 10}
+		regiment = { type = truck_transport name = "144-y Avtotransportnyy B-n" historical_model = 1 strength = 40 experience = 10}
+	}
+}

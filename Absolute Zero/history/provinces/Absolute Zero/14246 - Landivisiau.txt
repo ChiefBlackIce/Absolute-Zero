@@ -1,0 +1,5 @@
+owner = FRA
+controller = FRA
+add_core = FRA
+terrain = urban
+infra = 9

@@ -1,0 +1,7 @@
+owner = POL
+controller = POL
+add_core = POL
+terrain = urban
+points = 1
+anti_air = 1
+infra = 6

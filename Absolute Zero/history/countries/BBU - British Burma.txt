@@ -1,0 +1,63 @@
+capital = 6070
+government = social_democracy
+ideology = social_democrat
+head_of_state = 99201
+head_of_government = 99202
+foreign_minister = 99203
+armament_minister = 99204
+minister_of_security = 99205
+minister_of_intelligence = 99206
+chief_of_staff = 99207
+chief_of_army = 99208
+chief_of_navy = 99009
+chief_of_air = 99010
+alignment = { x = -60 y = -7.6 }
+neutrality = 80
+national_unity = 80
+construction_practical = 5
+industry_practical = 2
+heavy_armour_practical = 0
+# Absolute Zero: Industry II starting levels
+scientific_management = 1 high_speed_steel = 1 facilities_design = 1 manufacturing_support_systems = 1 interchangeable_parts = 1 basic_machine_tools = 1 line_shaft_steam = 1 specialized_machine_tools = 1 factory_electrification = 1 individiual_electric_drives = 1
+hidden_coal_to_oil_base_counter = 1
+
+# Infantry
+infantry_radios = 1
+construction_engineering = 1
+
+join_faction = allies
+oob = "BBU_1936.txt"
+officers_ratio = 0.5
+money = 250
+popularity = {
+	national_socialist = 0
+	fascistic = 0
+	paternal_autocrat = 0
+	social_conservative = 10
+	market_liberal = 0
+	social_liberal = 0
+	social_democrat = 65
+	left_wing_radical = 15
+	leninist = 10
+	stalinist = 0
+}
+organization = {
+	national_socialist = 0
+	fascistic = 0
+	paternal_autocrat = 0
+	social_conservative = 30
+	market_liberal = 0
+	social_liberal = 0
+	social_democrat = 85
+	left_wing_radical = 35
+	leninist = 30
+	stalinist = 0
+}
+
+press_laws = free_press
+industrial_policy_laws = consumer_product_orientation
+education_investment_law = minimal_education_investment
+economic_law = full_civilian_economy
+conscription_law = volunteer_army
+conscription_law_two = standard_conscription
+civil_law = open_society

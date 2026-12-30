@@ -1,0 +1,12 @@
+owner = SOV
+controller = SOV
+add_core = SOV
+terrain = urban
+land_fort = 2
+fortress = 1
+anti_air = 1
+infra = 8
+points = 1
+smallarms_factory = 1
+steel_factory = 1
+metal = 1.00

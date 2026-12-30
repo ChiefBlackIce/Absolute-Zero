@@ -1,0 +1,47 @@
+capital = 5116
+construction_engineering = 1
+industry_tech = 1
+government = social_conservatism
+ideology = social_conservative
+alignment = { x = 60 y = 61.6 }
+neutrality = 70
+national_unity = 40
+# Absolute Zero: Industry II starting levels
+scientific_management = 1 high_speed_steel = 1 facilities_design = 1 manufacturing_support_systems = 1 interchangeable_parts = 1 basic_machine_tools = 1 line_shaft_steam = 1 specialized_machine_tools = 1 factory_electrification = 1 individiual_electric_drives = 1
+industry_practical = 2
+heavy_armour_practical = 0
+special_forces_upgrade = 0
+hidden_coal_to_oil_base_counter = 1
+officers_ratio = 0.4
+popularity = {
+ 	national_socialist = 5
+	fascistic = 5
+	paternal_autocrat = 10
+	social_conservative = 25
+	market_liberal = 10
+	social_liberal = 15
+	social_democrat = 5
+	left_wing_radical = 5
+	leninist = 18
+	stalinist = 2
+}
+organization = {
+	national_socialist = 5
+	fascistic = 5
+	paternal_autocrat = 10
+	social_conservative = 25
+	market_liberal = 10
+	social_liberal = 15
+	social_democrat = 5
+	left_wing_radical = 5
+	leninist = 18
+	stalinist = 2
+}
+
+press_laws = free_press
+industrial_policy_laws = mixed_industry
+education_investment_law = medium_large_education_investment
+economic_law = full_civilian_economy
+conscription_law = volunteer_army
+conscription_law_two = standard_conscription
+civil_law = open_society

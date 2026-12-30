@@ -1,0 +1,41 @@
+police_brigade = {			#marked land
+	type = land
+	sprite = Infantry
+	unit_group = auxiliary_unit_type
+
+	#Size Definitions
+	max_strength = 10
+	default_organisation = 60
+	default_morale = 0.98
+	officers = 25
+
+	#Building Costs
+	build_cost_ic = 0.9
+	build_cost_manpower = 0.375
+	build_time = 93.5
+	repair_cost_multiplier = 0.05
+
+	#Misc Abilities
+	maximum_speed = 5
+	transport_weight = 10
+	supply_consumption = 0.05
+	fuel_consumption = 0.025
+	radio_strength = 1
+
+	#Defensive Abilities
+	defensiveness = 5.5
+	toughness = 5
+	softness = 1.6
+	air_defence = 9.5
+
+	#Offensive Abilities
+	suppression = 4.5
+	soft_attack = 4.5
+	hard_attack = 0.5
+	air_attack = 1
+	ap_attack = 0
+	combat_width = 50
+	completion_size = 0.05
+	on_completion = militia_practical
+	priority = 70
+}

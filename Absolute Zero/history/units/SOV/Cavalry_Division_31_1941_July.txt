@@ -1,0 +1,13 @@
+division = {
+	name = "§Y31-ya Kavaleriyskaya Diviziya§W"
+	location = 2233 #Voronezh
+	leader = 10100 #Borisov, Mikhail D.
+	regiment = { type = division_hq_standard name = "Shtab-K. 31-y Kavaleriyskoy D." historical_model = 0 }
+	regiment = { type = cavalry_brigade name = "111-y Kavaleriyskiy Polk" historical_model = 4 }
+	regiment = { type = cavalry_brigade name = "114-y Kavaleriyskiy Polk" historical_model = 4 }
+	regiment = { type = cavalry_brigade name = "116-y Kavaleriyskiy Polk" historical_model = 4 }
+	regiment = { type = armored_car_brigade name = "47-y Mekhanizirovannyy B-n" historical_model = 3 }
+	regiment = { type = artillery_brigade name = "30-y Konno-Artilleriyskiy D-n" historical_model = 4 }
+	regiment = { type = motorized_engineer_brigade name = "Konno-Sap'ornyy B-n 31-y Kav. D." historical_model = 2 }
+	regiment = { type = SOV_horse_transport name = "Transportnyy B-n 31-y Kav. D." historical_model = 8 }
+}

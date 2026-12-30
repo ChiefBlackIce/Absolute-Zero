@@ -1,0 +1,13 @@
+division = {
+	name = "§Y235-ya Ognemet. Tankovaya Brigada§W"
+	location = 1409 #Moscow
+	leader = 10143 #Burdov, Denis M.
+	regiment = { type = division_hq_standard name = "Shtab-K.235-y Ognemet. Tank. Brigady" historical_model = 0 }
+	regiment = { type = heavy_armor_brigade name = "506-y Ognemet. Tankovyy B-n" historical_model = 5 experience = 35 }
+	regiment = { type = heavy_armor_brigade name = "508-y Ognemet. Tankovyy B-n" historical_model = 5 experience = 35 }
+	regiment = { type = heavy_armor_brigade name = "509-y Ognemet. Tankovyy B-n" historical_model = 5 experience = 35 }
+	regiment = { type = motorized_infantry_bat name = "Mot.-Pulemetnyy B-n 235-y Tank. Brigady" historical_model = 5 experience = 35 }
+	regiment = { type = anti_tank_brigade name = "Istr.-Protivotankovyy D-n 235-y Tank. Brigady" historical_model = 4 experience = 35 }
+	regiment = { type = motorized_engineer_brigade name = "Mot.-Sap'ornyy B-n 235-y OTB" historical_model = 4 experience = 35 }
+	regiment = { type = truck_transport name = "Transportnyy B-n 235-y Ognemet. Tank. Brigady" historical_model = 8 }
+}

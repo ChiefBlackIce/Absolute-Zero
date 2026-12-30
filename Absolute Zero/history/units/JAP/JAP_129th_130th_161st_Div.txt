@@ -1,0 +1,35 @@
+division = {
+	name = "Dai-129 Shidan 'Shinbu'"
+	leader = 101985 #Uzawa, Katsunobu
+	location = 5834 #Guangzhou
+	regiment = { type = jap_onehundredtwentyninth_id name = "Dai-129 Shidan 'Shinbu' Shireibu" historical_model = 1 experience = 20 }
+	regiment = { type = infantry_brigade name = "91 Hohei Ryodan" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "92 Hohei Ryodan" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = mixed_support_brigade name = "Dai-129 Konsei Ryodan" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = artillery_brigade name = "Dai-129 Yahohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = engineer_brigade name = "Dai-129 Kohei Rentai" historical_model = 3 strength = 30 experience = 30 }
+	regiment = { type = horse_transport name = "Dai-129 Shichoheitai" historical_model = 5 experience = 20 }
+}
+division = {
+	name = "Dai-130 Shidan 'Shoki'"
+	leader = 101417 #Kondo, Shinpachi
+	location = 5834 #Guangzhou
+	regiment = { type = jap_onehundredthirtieth_id name = "Dai-130 Shidan 'Shoki' Shireibu" historical_model = 1 experience = 20 }
+	regiment = { type = infantry_brigade name = "93 Hohei Ryodan" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = infantry_brigade name = "94 Hohei Ryodan" historical_model = 5 strength = 50 experience = 30 }
+	regiment = { type = mixed_support_brigade name = "Dai-130 Konsei Ryodan" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = artillery_brigade name = "Dai-130 Yahohei Rentai" historical_model = 3 strength = 50 experience = 30 }
+	regiment = { type = engineer_brigade name = "Dai-130 Kohei Rentai" historical_model = 3 strength = 30 experience = 30 }
+	regiment = { type = horse_transport name = "Dai-130 Shichoheitai" historical_model = 5 experience = 20 }
+}
+division = {
+	name = "Dai-161 Shidan 'Skyquake'"
+	location = 5542 #Shanghai
+	regiment = { type = jap_onehundredsixtyfirst_id name = "Dai-161 Shidan 'Skyquake' Shireibu" historical_model = 1 experience = 25 }
+	regiment = { type = infantry_brigade name = "101 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = infantry_brigade name = "102 Hohei Ryodan" historical_model = 5 strength = 50 experience = 25 }
+	regiment = { type = mixed_support_brigade name = "Dai-161 Konsei Ryodan" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = artillery_brigade name = "Dai-161 Yahohei Rentai" historical_model = 3 strength = 50 experience = 25 }
+	regiment = { type = engineer_brigade name = "Dai-161 Kohei Rentai" historical_model = 3 strength = 30 experience = 25 }
+	regiment = { type = horse_transport name = "Dai-161 Shichoheitai" historical_model = 5 experience = 25 }
+}

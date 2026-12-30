@@ -1,0 +1,82 @@
+armored_engineer_brigade;Armoured Engineer Bn.;;;;;;;;;;;;;x
+armored_engineer_brigade_short;Armoured Engineer Bn.;;;;;;;;;;;;;x
+grossdeutschland_bat;Grossdeutschland Bn.;;;;;;;;;;;;;x
+grossdeutschland_bat_short;Grossdeutschland Bn.;;;;;;;;;;;;;x
+lend_lease_armor_bat;Lend Lease Armor Bn.;;;;;;;;;;;;;x
+lend_lease_armor_bat_short;Lend Lease Armor Bn.;;;;;;;;;;;;;x
+lend_lease_armor_brigade;Lend Lease Armor Rgt.;;;;;;;;;;;;;x
+lend_lease_armor_brigade_short;Lend Lease Armor Rgt.;;;;;;;;;;;;;x
+lend_lease_medium_tank_destroyer_brigade;Lend Lease Medium Tank Destroyer Bn.;;;;;;;;;;;;;x
+lend_lease_medium_tank_destroyer_brigade_short;Lend Lease Medium Tank Destroyer Bn.;;;;;;;;;;;;;x
+light_armor_recon;Light Armor Recon Bn.;;;;;;;;;;;;;x
+light_armor_recon_short;Light Armor Recon Bn.;;;;;;;;;;;;;x
+naval_corps_hq_brigade;Naval Corps HQ;;;;;;;;;;;;;x
+naval_corps_hq_brigade_short;Naval Corps HQ;;;;;;;;;;;;;x
+rebel_militia_brigade;Rebel Militia;;;;;;;;;;;;;x
+rebel_militia_brigade_short;Rebel Militia;;;;;;;;;;;;;x
+sp_heavy_anti_air_brigade;Self-Propelled Heavy AA Bn.;;;;;;;;;;;;;x
+sp_heavy_anti_air_brigade_short;Self-Propelled Heavy AA Bn.;;;;;;;;;;;;;x
+ss_armored_engineer_brigade;SS-Panzer-Pionier-Abt.;;;;;;;;;;;;;x
+ss_armored_engineer_brigade_short;SS-Panzer-Pionier-Abteilung;;;;;;;;;;;;;x
+ss_light_armor_recon;SS-Panzer-Aufklaerungs-Abt.;;;;;;;;;;;;;x
+ss_light_armor_recon_short;SS-Panzer-Aufklaerungs-Abteilung;;;;;;;;;;;;;x
+ss_sp_heavy_anti_air_brigade;SS-Schwere Panzer-Flak-Abt.;;;;;;;;;;;;;x
+ss_sp_heavy_anti_air_brigade_short;SS-Schwere Panzer-Flak-Abteilung;;;;;;;;;;;;;x
+glider;Assault Glider Grp.;;;;;;;;;;;;;x
+glider_short;Assault Glider;;;;;;;;;;;;;x
+twin_engine_fighter;Twin Engine Fighter Grp.;;;;;;;;;;;;;x
+twin_engine_fighter_short;Heavy Fighter;;;;;;;;;;;;;x
+jap_air_defence_army;Air Defence Army HQ;;;;;;;;;;;;;x
+jap_air_defence_army_short;Air Defence Army HQ;;;;;;;;;;;;;x
+jap_chi_exp_army;China Expeditionary Army HQ;;;;;;;;;;;;;x
+jap_chi_exp_army_short;China Expeditionary Army HQ;;;;;;;;;;;;;x
+jap_first_armygroup;1 Army Group HQ;;;;;;;;;;;;;x
+jap_first_armygroup_short;1 Army Group HQ;;;;;;;;;;;;;x
+jap_kwantung_defence_army;Kwantung Defence Army HQ;;;;;;;;;;;;;x
+jap_kwantung_defence_army_short;Kwantung Defence Army HQ;;;;;;;;;;;;;x
+jap_second_armygroup;2 Army Group HQ;;;;;;;;;;;;;x
+jap_second_armygroup_short;2 Army Group HQ;;;;;;;;;;;;;x
+jap_seventythird_id;73 Shidan HQ;;;;;;;;;;;;;x
+jap_sixtysixth_id;66 Shidan HQ;;;;;;;;;;;;;x
+jap_tokyo_bay_army;Tokyo Bay Army HQ;;;;;;;;;;;;;x
+jap_tokyo_bay_army_short;Tokyo Bay Army HQ;;;;;;;;;;;;;x
+eng_thirtysixth_id;36th Infantry Division HQ;;;;;;;;;;;;;x
+eng_twentythird_armoured_brigade_group;23rd Armoured Bde.;;;;;;;;;;;;;x
+eng_twentythird_armoured_brigade_group_short;23rd Armoured Bde.;;;;;;;;;;;;;x
+eng_twohundredfiftyfourth_indian_tank_brigade;254th Indian Tank Bde.;;;;;;;;;;;;;x
+eng_twohundredfiftyfourth_indian_tank_brigade_short;254th Indian Tank Bde.;;;;;;;;;;;;;x
+fra_eighth_light_mech;8e Division Légère Mécanique HQ;;;;;;;;;;;;;x
+fra_eighth_light_mech_short;8e Division Légère Mécanique HQ;;;;;;;;;;;;;x
+fra_fifth_light_mech;5e Division Légère Mécanique HQ;;;;;;;;;;;;;x
+fra_fifth_light_mech_short;5e Division Légère Mécanique HQ;;;;;;;;;;;;;x
+fra_fiftyfirst_id;51e Division d'Infanterie HQ;;;;;;;;;;;;;x
+fra_fiftyfirst_id_short;51e Division d'Infanterie HQ;;;;;;;;;;;;;x
+fra_fiftyseventh_id;57e Division d'Infanterie HQ;;;;;;;;;;;;;x
+fra_fiftyseventh_id_short;57e Division d'Infanterie HQ;;;;;;;;;;;;;x
+fra_fortieth_id;40e Division d'Infanterie HQ;;;;;;;;;;;;;x
+fra_fortieth_id_short;40e Division d'Infanterie HQ;;;;;;;;;;;;;x
+fra_fortyfourth_id;44e Division d'Infanterie HQ;;;;;;;;;;;;;x
+fra_fortyfourth_id_short;44e Division d'Infanterie HQ;;;;;;;;;;;;;x
+fra_free_first_armored;1re Div. Blindée HQ;;;;;;;;;;;;;x
+fra_free_first_id;1re Division Française Libre HQ;;;;;;;;;;;;;x
+fra_sixth_light_mech;6e Division Légère Mécanique HQ;;;;;;;;;;;;;x
+fra_sixth_light_mech_short;6e Division Légère Mécanique HQ;;;;;;;;;;;;;x
+fra_sixtyeighth_id;68e Division d'Infanterie HQ;;;;;;;;;;;;;x
+fra_sixtyeighth_id_short;68e Division d'Infanterie HQ;;;;;;;;;;;;;x
+nzl_second_id;2nd NZ Infantry Division HQ;;;;;;;;;;;;;x
+pol_fifth_id;5th Polish Infantry Division HQ;;;;;;;;;;;;;x
+pol_fifth_id_short;5th Polish Infantry Division HQ;;;;;;;;;;;;;x
+pol_first_armoured;1st Polish Armoured Division HQ;;;;;;;;;;;;;x
+pol_first_armoured_short;1st Polish Armoured Division HQ;;;;;;;;;;;;;x
+pol_first_corps;1st Polish Corps HQ;;;;;;;;;;;;;x
+pol_first_corps_short;1st Polish Corps HQ;;;;;;;;;;;;;x
+pol_second_armoured;2nd Polish Armoured Division HQ;;;;;;;;;;;;;x
+pol_second_armoured_short;2nd Polish Armoured Division HQ;;;;;;;;;;;;;x
+pol_second_corps;2nd Polish Corps HQ;;;;;;;;;;;;;x
+pol_second_corps_short;2nd Polish Corps HQ;;;;;;;;;;;;;x
+pol_second_grenadier;2nd Polish Grenadier Division HQ;;;;;;;;;;;;;x
+pol_second_grenadier_short;2nd Polish Grenadier Division HQ;;;;;;;;;;;;;x
+pol_third_id;3rd Polish Infantry Division HQ;;;;;;;;;;;;;x
+pol_third_id_short;3rd Polish Infantry Division HQ;;;;;;;;;;;;;x
+eng_thirtysixth_id_short;UK 36th ID HQ;;;;;;;;;;;;;x
+GEB_II_short;Stb 2. Geb.-Div;;;;;;;;;;;;;x

@@ -1,0 +1,56 @@
+division = {
+	name = "34-ya Gvardeyskaya Strelk. Div."
+	location = 6708 #Kuybyshev
+	leader = 10610 #Gubarevich, Iosif I.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 34-y Gv. Strelk. Div." historical_model = 0 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "103-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "105-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "107-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = artillery_brigade name = "84-y Gv. Artilleriyskiy Polk" historical_model = 4 experience = 60 }
+	regiment = { type = anti_tank_brigade name = "38-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 60 }
+	regiment = { type = engineer_brigade name = "37-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 60 }
+	regiment = { type = Recon_cavalry_brigade name = "35-ya Gv. Otd. Razvedovatelnaya Rota" historical_model = 3 experience = 60 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 34-y Gv. Strelk. Div." historical_model = 9 }
+}
+division = {
+	name = "36-ya Gvardeyskaya Strelk. Div."
+	location = 6708 #Kuybyshev
+	leader = 10256 #Denisenko, Mikhail I.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 36-y Gv. Strelk. Div." historical_model = 0 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "104-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "106-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "108-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = artillery_brigade name = "85-y Gv. Artilleriyskiy Polk" historical_model = 4 experience = 60 }
+	regiment = { type = anti_tank_brigade name = "39-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 60 }
+	regiment = { type = engineer_brigade name = "41-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 60 }
+	regiment = { type = Recon_cavalry_brigade name = "38-ya Gv. Otd. Razvedovatelnaya Rota" historical_model = 3 experience = 60 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 36-y Gv. Strelk. Div." historical_model = 9 }
+}
+division = {
+	name = "37-ya Gv. Rechitsa Strelk. Div."
+	location = 6708 #Kuybyshev
+	leader = 12538 #Zholudev, Viktor G.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 37-y Gv. Strelk. Div." historical_model = 0 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "109-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "114-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "118-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = artillery_brigade name = "86-y Gv. Artilleriyskiy Polk" historical_model = 4 experience = 60 }
+	regiment = { type = anti_tank_brigade name = "42-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 60 }
+	regiment = { type = engineer_brigade name = "39-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 60 }
+	regiment = { type = Recon_cavalry_brigade name = "40-ya Gv. Otd. Razvedovatelnaya Rota" historical_model = 3 experience = 60 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 37-y Gv. Strelk. Div." historical_model = 9 }
+}
+division = {
+	name = "38-ya Gvardeyskaya Strelk. Div."
+	location = 6708 #Kuybyshev
+	leader = 11518 #Onufriev, Aleksandr A.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 38-y Gv. Strelk. Div." historical_model = 0 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "110-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "113-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "115-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = artillery_brigade name = "88-y Gv. Artilleriyskiy Polk" historical_model = 4 experience = 60 }
+	regiment = { type = anti_tank_brigade name = "40-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 60 }
+	regiment = { type = engineer_brigade name = "43-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 60 }
+	regiment = { type = Recon_cavalry_brigade name = "39-ya Gv. Otd. Razvedovatelnaya Rota" historical_model = 3 experience = 60 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 38-y Gv. Strelk. Div." historical_model = 9 }
+}

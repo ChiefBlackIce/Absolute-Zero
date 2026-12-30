@@ -1,0 +1,974 @@
+civil_law = {
+	open_society = {
+    	cost = 0.1
+		
+        allow = {
+			ideology_group = democracy
+        }
+		
+		counter_espionage = -0.05
+		global_ic = 0.05
+		industrial_efficiency = 0.02
+		national_unity_effect = -0.1
+		ruling_party_support = -0.2
+    }
+	limited_restrictions = {
+    	cost = 0.1
+		
+        allow = {
+			OR = {
+				AND = {
+                	war = yes
+					ideology_group = democracy
+				}
+				AND = {
+					not = { ideology_group = democracy}
+					organisation = 55
+				}
+				AND = {
+					not = { ideology_group = democracy}
+					organisation = 40
+					popularity = 40
+				}
+			}
+        }
+		
+		war_consumer_goods_demand = -0.01
+		partisan_efficiency = 1
+		global_ic = 0.02
+		industrial_efficiency = 0.01
+		national_unity_effect = -0.04
+		ruling_party_support = -0.1
+    }
+	legalistic_restrictions = {
+    	cost = 0.1
+		
+        allow = {
+		
+			not = { ideology_group = democracy }
+			
+			OR = {
+					organisation = 60
+				
+				AND = {
+					organisation = 45
+					popularity = 45
+				}
+			}
+        }
+        war_consumer_goods_demand = -0.02
+        partisan_efficiency = 4
+		counter_espionage = 0.05
+		ruling_party_support = 0.1
+    }
+	repression = {
+    	cost = 0.1
+		
+        allow = {
+			NOT = { ideology_group = democracy}
+			
+            OR = {
+			organisation = 65
+            AND = {
+				organisation = 50
+                popularity = 50}
+					}
+			}
+		war_consumer_goods_demand = -0.03
+		counter_espionage = 0.1
+		partisan_efficiency = 6
+		ruling_party_support = 0.2
+		industrial_efficiency = -0.02
+    }
+	totalitarian_system = {
+    	cost = 0.1
+		
+      	allow = {
+		
+            OR = {
+				ideology = stalinist
+				ideology = national_socialist
+				ideology = fascistic
+            }
+        }
+        war_consumer_goods_demand = -0.04
+        counter_espionage = 0.15
+        partisan_efficiency = 10
+        ruling_party_support = 0.3
+		industrial_efficiency = -0.04
+    }
+}
+
+conscription_law = {
+	volunteer_army = {
+    	cost = 0.1
+        allow = {
+            NOT = {
+                war = yes
+            }
+        }
+        reserves_penalty_size = -0.2
+        peacetime_manpower_rotation = 0.35
+		unit_start_experience = -1
+		#global_leadership_modifier = -0.1
+		#officer_recruitment = -0.10
+    }
+	one_year_draft = {
+    	cost = 0.1
+        allow = {
+            OR = {
+                war = yes
+				AND  = {
+	                NOT = { neutrality = 65 }
+	                national_unity = 60
+	            }
+				AND = {
+					NOT = { ideology_group = democracy }
+	                NOT = { neutrality = 70 }
+					national_unity = 60
+	            }
+				AND = {
+					ideology_group = communism
+					national_unity = 60
+				}
+            }
+        }
+        reserves_penalty_size = -0.1
+		#war_consumer_goods_demand = 0.01
+        peacetime_manpower_rotation = 0.25
+		global_ic = -0.01
+        officer_recruitment = 0.025
+		#global_leadership_modifier = -0.05
+		global_manpower_modifier = 0.15
+    }
+	two_year_draft = {
+    	cost = 0.1
+        allow = {
+            OR = {
+                war = yes
+                AND  = {
+                    NOT = { neutrality = 60 }
+                    national_unity = 70
+                }
+				AND = {
+					NOT = { ideology_group = democracy }
+                    NOT = { neutrality = 65 }
+					national_unity = 70
+                }
+				AND = {
+					ideology_group = communism
+					national_unity = 70
+				}
+            }
+        }
+        #reserves_penalty_size = 0.0
+		war_consumer_goods_demand = 0.01
+        peacetime_manpower_rotation = 0.15
+        officer_recruitment = 0.05
+		unit_start_experience = 1
+		global_ic = -0.02
+		#global_leadership_modifier = -0.05
+		global_manpower_modifier = 0.25
+    }
+	three_year_draft = {
+    	cost = 0.1
+        allow = {
+            OR = {
+                war = yes
+                AND  = {
+                    NOT = { neutrality = 55 }
+                    national_unity = 70
+                }
+                AND = {
+					NOT = { ideology_group = democracy }
+                    NOT = { neutrality = 60 }
+					national_unity = 70
+                }
+				AND = {
+					ideology_group = communism
+					national_unity = 75
+				}
+            }
+		}
+        #reserves_penalty_size = -0.2
+		war_consumer_goods_demand = 0.02
+        global_manpower_modifier = 0.35
+        peacetime_manpower_rotation = 0.05
+		global_leadership_modifier = 0.05
+		global_ic = -0.04
+        officer_recruitment = 0.1
+		unit_start_experience = 2
+    }
+	service_by_requirement = {
+    	cost = 0.1
+        allow = {
+            war = yes
+        }
+        #reserves_penalty_size = -0.1
+		war_consumer_goods_demand = 0.03
+        global_manpower_modifier = 0.5
+		global_leadership_modifier = 0.1
+        peacetime_manpower_rotation = 0.02
+		global_ic = -0.06
+        officer_recruitment = 0.15
+		unit_start_experience = 3
+    }
+}
+
+economic_law = {
+	full_civilian_economy = {
+    	cost = 0.1
+        allow = {
+        }
+        peace_consumer_goods_demand = -0.1
+		war_consumer_goods_demand = -0.15
+        global_ic = -0.25
+        global_money = 0.6
+		industrial_efficiency = -0.05        
+        global_resources = -0.5
+		global_supplies = -0.25
+		global_leadership_modifier = -0.25
+    }
+	basic_mobilisation = {
+    	cost = 0.1
+        allow = {
+            OR = {
+			ideology_group = communism
+                war = yes
+                AND  = {
+                    NOT = { neutrality = 70 }
+                    national_unity = 40
+                }
+                AND = {
+					NOT = { ideology_group = democracy }
+                    NOT = { neutrality = 80 }
+					national_unity = 40
+                }
+            }
+        }
+		peace_consumer_goods_demand = -0.05
+		war_consumer_goods_demand = -0.1
+        global_ic = -0.2
+        global_resources = -0.25
+        global_money = 0.3
+		global_supplies = -0.15
+		global_leadership_modifier = -0.15
+    }
+	full_mobilisation = {
+    	cost = 0.1
+       	allow = {
+            OR = {
+			ideology_group = communism
+                war = yes
+                AND  = {
+                    NOT = { neutrality = 65 }
+                    national_unity = 50
+                }
+                AND = {
+					NOT = { ideology_group = democracy }
+                    NOT = { neutrality = 75 }
+					national_unity = 50
+				}
+            }
+        }
+        global_money = 0.1
+		#peace_consumer_goods_demand = 0.05
+		war_consumer_goods_demand = -0.05
+		#global_leadership_modifier = 0.02
+		global_ic = -0.1
+		officer_recruitment = 0.05
+		industrial_efficiency = 0.025        
+        global_resources = 0.05
+		global_supplies = -0.05
+    }
+	war_economy = {
+    	cost = 0.1
+        allow = {
+            OR = {
+			ideology_group = communism
+                war = yes
+                AND  = {
+                    NOT = { neutrality = 45 }
+                    national_unity = 60
+                }
+                AND = {
+					NOT = { ideology_group = democracy }
+                    NOT = { neutrality = 60 }
+					national_unity = 60
+                }
+            }
+        }
+        war_consumer_goods_demand = 0.05
+		peace_consumer_goods_demand = 0.1
+        global_ic = 0.05
+		dissent = 0.005
+        global_money = -0.1
+		officer_recruitment = 0.1
+		global_leadership_modifier = -0.05
+		industrial_efficiency = 0.05        
+        global_resources = 0.10
+		global_supplies = 0.25
+    }
+	total_economic_mobilisation = {
+    	cost = 0.1
+        allow = {
+            war = yes 
+			year = 1941
+        }
+        war_consumer_goods_demand = 0.1
+		peace_consumer_goods_demand = 0.15
+        global_ic = 0.2
+		dissent = 0.01
+        global_money = -0.15
+		officer_recruitment = 0.2
+		global_leadership_modifier = -0.1
+		industrial_efficiency = 0.05       
+        global_resources = 0.15
+		global_supplies = 0.35
+    }
+}
+
+education_investment_law = {
+	minimal_education_investment = {
+    	cost = 0.1
+        allow = {
+        }
+		global_ic = 0.1
+        global_money = 0.25
+        global_leadership_modifier = -0.25
+    }
+	average_education_investment = {
+    	cost = 0.1
+        allow = {
+        }
+		global_money = -0.15
+        global_leadership_modifier = 0.10
+		officer_recruitment = 0.05
+    }
+	medium_large_education_investment = {
+    	cost = 0.1
+        allow = {
+        }
+        global_money = -0.25
+        global_leadership_modifier = 0.15
+		officer_recruitment = 0.10
+    }
+	big_education_investment= {
+    	cost = 0.1
+        allow = {
+        }
+        global_money = -0.35
+        global_leadership_modifier = 0.2
+		officer_recruitment = 0.15
+    }
+}
+
+industrial_policy_laws = {
+	consumer_product_orientation = {
+    	cost = 0.1
+        allow = {
+            NOT = { war = yes }
+			#NOT = { NOT = { neutrality = 75 } }
+			OR = {
+                ideology_group = fascism
+                ideology_group = democracy
+            }
+        }
+        war_consumer_goods_demand = -0.1
+		peace_consumer_goods_demand = -0.1
+		#dissent = -0.05
+        global_ic = -0.1
+       	global_money = 0.5
+		research_efficiency = 0.03
+    }
+	mixed_industry = {
+    	cost = 0.1
+        allow = {
+            OR = {
+                AND = {
+                    ideology_group = fascism
+                    #national_unity = 70
+                }
+                AND = {
+                    war = yes
+                    #national_unity = 70
+                } 
+            }
+        }
+        war_consumer_goods_demand =   -0.05
+        peace_consumer_goods_demand = 0.05
+		#dissent = -0.02
+        global_money = -0.15
+		industrial_efficiency = 0.05
+		research_efficiency = -0.05
+    }
+	heavy_industry_emphasis = {
+    	cost = 0.1
+        allow = {
+            OR = {
+                AND = {
+					ideology_group = communism
+					#national_unity = 80
+                }
+                AND = {
+                    war = yes
+                    #national_unity = 80
+                } 
+            }
+        }
+        industrial_efficiency = 0.075
+        peace_consumer_goods_demand = 0.075
+		global_ic = 0.1
+		#dissent = 0.02
+		global_money = -0.15
+		research_efficiency = -0.1
+    }
+}
+
+press_laws = {
+	free_press = {
+    	cost = 0.1
+        allow = {
+			NOT = { ideology = stalinist }
+			NOT = { ideology = national_socialist}
+		}
+        national_unity_effect = 0.1 # national unity effects are exagerated  
+        drift_speed = 0.1
+		global_revolt_risk = 4
+		#global_money = 0.6
+		research_efficiency = 0.02
+		war_consumer_goods_demand = 0.02
+	}
+	censored_press = {
+    	cost = 0.1
+        allow = {
+			OR = {
+			war = yes
+			civil_law = limited_restrictions
+			civil_law = legalistic_restrictions
+			civil_law = repression
+			civil_law = totalitarian_system}
+        }
+        drift_speed = 0.05
+		#global_money = 0.15
+		global_revolt_risk = 2
+		org_regain= 0.025
+		war_consumer_goods_demand = 0.01
+		ruling_party_support = 0.05
+    }
+	state_press = {
+    	cost = 0.1
+        allow = {
+            NOT = { ideology_group = democracy }
+			OR = {
+			civil_law = legalistic_restrictions
+			civil_law = repression
+			civil_law = totalitarian_system}
+        }
+        national_unity_effect = -0.05 # national unity effects are limited
+        drift_speed = -0.05
+		org_regain= 0.05
+		#dissent = 0.02
+		global_revolt_risk = -2
+		global_ic = 0.01
+		research_efficiency = -0.025
+		global_manpower_modifier = 0.05
+		#war_consumer_goods_demand = 0.01
+		ruling_party_support = 0.1
+    }
+	propaganda_press = {
+    	cost = 0.1
+        allow = {
+			civil_law = totalitarian_system
+			OR = {
+				ideology = stalinist
+				ideology = national_socialist
+				ideology = fascistic
+			}
+         }
+        national_unity_effect = -0.1 # national unity effects are limited
+        drift_speed = -0.1
+		global_revolt_risk = -4
+		#dissent = 0.02
+		org_regain= 0.1
+		global_ic = 0.025
+		research_efficiency = -0.05
+		global_manpower_modifier = 0.1
+		ruling_party_support = 0.2
+    }
+}
+
+training_laws = {
+	minimal_training = {
+    	cost = 0.1
+        allow = {
+			not = { has_country_modifier = LL_Fleet } 
+			not = { has_country_modifier = Stakhanovite } 
+			not = { has_country_modifier = Desperate_Reinforcements_I } 
+			not = { has_country_modifier = Desperate_Reinforcements_II } 
+			not = { has_country_modifier = Desperate_Reinforcements_III } 
+			not = { has_country_modifier = Desperate_Reinforcements_IV } 
+			not = { has_country_modifier = Desp_Rein }
+        }
+        unit_recruitment_time = -0.10
+		global_revolt_risk = 0.05
+		#officer_recruitment = -0.2
+		 #global_leadership_modifier = -0.05
+		#supply_consumption = -0.05
+		global_money = -0.05
+		global_manpower_modifier = 0.10
+		unit_start_experience = 0
+    }
+	basic_training = {
+    	cost = 0.1
+        allow = {
+        }
+		unit_recruitment_time = -0.05
+        	officer_recruitment = 0.05
+		 #global_leadership_modifier = -0.03
+		org_regain= 0.05
+		global_money = -0.1
+		global_manpower_modifier = -0.05
+		unit_start_experience = 5
+    }
+	advanced_training = {
+    	cost = 0.1
+        allow = {
+			not = { has_country_modifier = LL_Fleet } 
+			not = { has_country_modifier = Stakhanovite } 
+			not = { has_country_modifier = Desperate_Reinforcements_I } 
+			not = { has_country_modifier = Desperate_Reinforcements_II } 
+			not = { has_country_modifier = Desperate_Reinforcements_III } 
+			not = { has_country_modifier = Desperate_Reinforcements_IV } 
+			not = { has_country_modifier = Desp_Rein }
+        }
+        	unit_recruitment_time = 0.05
+		org_regain= 0.10
+		officer_recruitment = 0.1
+		supply_consumption = 0.025
+		 #global_leadership_modifier = -0.03
+		global_money = -0.15
+		global_manpower_modifier = -0.15
+		unit_start_experience = 10
+    }
+	specialist_training = {
+    	cost = 0.1
+        allow = {
+			not = { has_country_modifier = LL_Fleet } 
+			not = { has_country_modifier = Stakhanovite } 
+			not = { has_country_modifier = Desperate_Reinforcements_I } 
+			not = { has_country_modifier = Desperate_Reinforcements_II } 
+			not = { has_country_modifier = Desperate_Reinforcements_III } 
+			not = { has_country_modifier = Desperate_Reinforcements_IV } 
+			not = { has_country_modifier = Desp_Rein }
+        }
+        unit_recruitment_time = 0.1
+		org_regain = 0.15
+		officer_recruitment = 0.2
+		supply_consumption = 0.05
+		global_money = -0.2
+		 #global_leadership_modifier = -0.05
+		global_manpower_modifier = -0.20
+		unit_start_experience = 15
+    }
+}
+conscription_law_two = {
+	volunteer_recruitment = {
+
+		allow = {
+		conscription_law = volunteer_army
+		}
+
+    	cost = 0.1
+
+		#reserves_penalty_size = -0.2
+		#peacetime_manpower_rotation = 0.125
+		#global_manpower_modifier = -0.2
+		#global_ic = 0.05
+		#dissent = -0.015
+		#unit_repair = -0.05
+	}
+	standard_conscription = {
+    	cost = 0.1
+        allow = {
+		
+		#or = {
+		#conscription_law = one_year_draft
+		#conscription_law = two_year_draft
+		#conscription_law = three_year_draft
+		#conscription_law = service_by_requirement
+		#}
+        #    OR = {
+        #       war = yes
+		#		AND  = {
+	    #            NOT = { neutrality = 65 }
+	    #            national_unity = 60
+	    #        }
+		#		AND = {
+		#			NOT = { ideology_group = democracy }
+	    #            NOT = { neutrality = 70 }
+		#			national_unity = 60
+	    #        }
+		#		AND = {
+		#			ideology_group = communism
+		#			national_unity = 60
+		#		}
+        #    }
+        }
+
+		reserves_penalty_size = -0.1
+		peacetime_manpower_rotation = 0.05
+		global_manpower_modifier = 0.15
+		global_ic = 0.0
+		dissent = 0.0
+		#unit_repair = -0.025
+	}
+	extended_conscription = {				### strat eff. peace = small dissent/party pop penalties
+    	cost = 0.1
+        allow = {
+		conscription_law = service_by_requirement
+		
+        war = yes
+		ai=no
+            OR = {
+				AND = {
+					ideology_group = democracy
+                   # NOT = { neutrality = 65 }
+					national_unity = 75
+					enemy_ic_ratio = 1
+                }
+				AND = {
+					ideology_group = fascism
+                    #NOT = { neutrality = 65 }
+					national_unity = 60
+					enemy_ic_ratio = 1
+                }
+				#AND = {
+					ideology_group = communism
+					#national_unity = 70
+					enemy_ic_ratio = 1
+				#}
+            }
+        }
+
+		reserves_penalty_size = -0.05
+		peacetime_manpower_rotation = 0.00
+		global_manpower_modifier = 1
+		global_ic = -0.04
+		dissent = 0.01
+		global_revolt_risk = 2
+		unit_repair = 0.015
+		global_leadership_modifier = -0.05
+		national_unity = -2
+		#unit_start_experience = -5
+	}
+	massive_conscription = {				### strat eff. peace = big dissent/party pop penalties
+    	cost = 0.1
+        allow = {
+		conscription_law = service_by_requirement
+        war = yes
+		ai=no
+		or = {
+		has_country_flag = PlayerLaw
+		surrender_progress = 5}
+		}
+
+		global_manpower_modifier = 1.5
+		global_ic = -0.06
+		dissent = 0.02
+		global_revolt_risk = 4
+		#war_exhaustion = 25
+		unit_repair = 0.025
+		industrial_efficiency = -0.05
+		unit_recruitment_time = -0.05
+		global_leadership_modifier = -0.1
+		national_unity = -4
+		#unit_start_experience = -10
+	}
+	emergency_conscription = {
+		cost = 0.1
+
+		allow = {
+		ai=no
+		conscription_law = service_by_requirement
+        war = yes
+		or = {
+		has_country_flag = PlayerLaw
+		surrender_progress = 10}
+		}
+
+		global_manpower_modifier = 2
+		global_ic = -0.1
+		dissent = 0.05
+		global_revolt_risk = 8
+		unit_repair = 0.05
+		industrial_efficiency = -0.1
+		unit_recruitment_time = -0.10
+		global_leadership_modifier = -0.15
+		national_unity = -6
+		#unit_start_experience = -15
+	}
+}
+military_budget_law = {
+	research_and_development = {
+    	cost = 0.2
+        allow = {
+        }
+        research_efficiency = 0.05
+		global_leadership_modifier = 0.025
+	}
+	
+    ground_forces_focus = {
+    	cost = 0.2
+        allow = {
+        }
+        land_build_speed = -0.05
+		land_organisation = 0.05
+    }
+
+	armor_forces_focus = {
+    	cost = 0.2
+        allow = {
+        }
+        tank_build_speed = -0.05
+		land_organisation = 0.05
+    }
+    air_forces_focus = {
+    	cost = 0.2
+        allow = {
+        }
+       air_build_speed = -0.05
+	   air_organisation = 0.05
+    }
+
+    naval_forces_focus = {
+    	cost = 0.2
+        allow = {
+        }
+        naval_build_speed = -0.05
+		naval_organisation = 0.05
+    }
+
+    balanced_military_focus = {
+    	cost = 0.2
+        allow = {
+        }
+		land_build_speed = -0.015
+		air_build_speed = -0.015
+		naval_build_speed = -0.015
+		tank_build_speed = -0.015
+    }	
+}
+
+military_budget_policy = {
+    no_military_budget = {
+    	cost = 0.1
+        allow = {
+			war = no
+        }
+   
+		global_money = 0.25
+        threat_impact = -0.1
+        neutrality_change = 0.03
+        #research_efficiency = 0.01
+		peace_consumer_goods_demand = -0.03
+		land_build_speed = 0.05
+		air_build_speed = 0.05
+		naval_build_speed = 0.05
+		tank_build_speed = 0.05
+    }
+    low_military_budget = {
+    	cost = 0.1	
+		allow = {
+			OR = {
+			ideology_group = communism
+			AND  = {
+                NOT = { neutrality = 70 }
+            }
+            AND = {
+				NOT = { ideology_group = democracy }
+                NOT = { neutrality = 80 }
+            }
+			}
+		}
+		global_money = 0.05
+        threat_impact = 0.05
+        #neutrality_change = -0.016
+        #research_efficiency = 0.02
+		war_consumer_goods_demand =   -0.01
+        peace_consumer_goods_demand = -0.01
+		global_ic = 0.01
+		land_build_speed = 0.03
+		air_build_speed = 0.03
+		naval_build_speed = 0.03
+		tank_build_speed = 0.03
+    }
+
+    medium_military_budget = {
+    	cost = 0.1
+        allow = {
+            OR = {
+				ideology_group = communism
+                war = yes
+                AND  = {
+                    NOT = { neutrality = 65 }
+                }
+                AND = {
+					NOT = { ideology_group = democracy }
+                    NOT = { neutrality = 75 }
+                }
+            }
+        }
+		global_money = -0.05
+        threat_impact = 0.10
+        #neutrality_change = -0.026
+        #research_efficiency = 0.03
+		global_ic = -0.01
+		#peace_consumer_goods_demand = 0.01
+		land_build_speed = -0.01
+		air_build_speed = -0.01
+		naval_build_speed = -0.01
+		tank_build_speed = -0.01		
+    }
+
+    high_military_budget = {
+    	cost = 0.1
+        allow = {
+            OR = {
+                war = yes
+                AND  = {
+                    NOT = { neutrality = 45 }
+                }
+                AND = {
+					NOT = { ideology_group = democracy }
+                    NOT = { neutrality = 60 }
+                }
+            }
+        }
+		global_money = -0.15
+	    threat_impact = 0.15
+        #neutrality_change = -0.03
+		peace_consumer_goods_demand = 0.01
+        #research_efficiency = 0.03
+		global_ic = -0.02
+		land_build_speed = -0.03
+		air_build_speed = -0.03
+		naval_build_speed = -0.03
+		tank_build_speed = -0.03		
+    }
+
+    veryhigh_military_budget = {
+    	cost = 0.1
+		allow = {
+			OR = {
+			war = yes
+			AND  = {
+                NOT = { neutrality = 30 }
+				#year = 1941
+            }
+            AND = {
+				NOT = { ideology_group = democracy }
+                NOT = { neutrality = 50 }
+				#year = 1941
+            }
+			}
+		}
+		
+		global_money = -0.25
+	    threat_impact = 0.2
+        #neutrality_change = -0.05
+		peace_consumer_goods_demand = 0.03
+        #research_efficiency = 0.05
+		global_ic = -0.03
+		land_build_speed = -0.05
+		air_build_speed = -0.05
+		naval_build_speed = -0.05
+		tank_build_speed = -0.05		
+    }
+}
+
+political_parties_laws = {
+    political_parties_allowed = {
+    	cost = 0.1
+        allow = {
+				NOT = { ideology_group = fascism }
+				NOT = { ideology_group = communism }
+			OR = {	
+				ideology = social_conservative
+				ideology = market_liberal
+				ideology = social_liberal
+				ideology = social_democrat
+				government = right_wing_republic
+			}
+        }
+		
+        ruling_party_support = -0.10
+		counter_espionage = -0.10
+		global_revolt_risk = -2
+		dissent = -0.01
+    }
+	reppresed_opposition = {
+		cost = 0.1
+		allow = {
+			OR = {
+				ideology = left_wing_radical
+				ideology = leninist
+				ideology = paternal_autocrat
+				government = right_wing_republic
+			}
+        }
+		
+        
+        ruling_party_support = 0.05
+		counter_espionage = 0.05
+		global_revolt_risk = 3
+		dissent = 0.03
+    }
+
+    radical_parties_suppressed = {
+    	cost = 0.1
+        allow = {
+			year = 1939
+			NOT = { ideology_group = fascism }
+			NOT = { ideology_group = communism }
+			not = { neutrality = 80 }
+			OR = {	
+			ideology = social_conservative
+			ideology = market_liberal
+			ideology = social_liberal
+			ideology = social_democrat
+			}
+			OR = {	
+				AND = {
+					war = yes
+					organisation = 50
+				}	
+				AND = {
+					organisation = 60
+				}
+			}
+		}
+		
+        ruling_party_support = 0.05
+		counter_espionage = 0.05
+		global_revolt_risk = 2
+		dissent = 0.01
+    }
+	
+	single_party_state = {
+    	cost = 0.2
+        allow = {
+			OR = {
+				ideology = stalinist
+				ideology = national_socialist
+				ideology = fascistic
+            } 
+		}
+		
+        
+        ruling_party_support = 0.1
+		counter_espionage = 0.1
+		global_revolt_risk = 4
+		dissent = 0.03
+    }	
+}

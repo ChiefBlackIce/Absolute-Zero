@@ -1,0 +1,14 @@
+division= {
+	name = "§Y146-ya Strelk. Div.§W"
+	location = 2223 #Kiev
+	leader = 10481 #Gerasimov, Ivan M.
+	regiment = { type = division_hq_standard name = "Shtab-K. 146-y Strelk. Div." historical_model = 0 }
+	regiment = { type = infantry_brigade name = "512-y Strelkovyy Polk" historical_model = 4 }
+	regiment = { type = infantry_brigade name = "608-y Strelkovyy Polk" historical_model = 4 }
+	regiment = { type = infantry_brigade name = "698-y Strelkovyy Polk" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "717-y Artilleriyskiy Polk" historical_model = 3}
+	regiment = { type = anti_tank_brigade name = "211-y Protivotankoviy B-n" historical_model = 2 }
+	regiment = { type = Recon_cavalry_brigade name = "126-y Razvedovatelniy B-n" historical_model = 3 }
+	regiment = { type = engineer_brigade name = "119-y Sap'ornyy B-n" historical_model = 2 }
+	regiment = { type = horse_transport name = "Transportnyy B-n 146-y SD" historical_model = 5 }
+}

@@ -1,0 +1,7 @@
+owner = ITA
+controller = ITA
+add_core = ITA
+land_fort = 3
+fortress = 2
+anti_air = 1
+infra = 4

@@ -1,0 +1,17 @@
+military_construction = {
+	country = USA
+	name = "102nd Infantry Division 'Ozark'"
+	is_reserve = yes
+	usa_onehundredsecond_id = { name = "102nd Infantry Division HQ" historical_model = 0 }
+	motorized_brigade = { name = "405 Infantry Rgt." historical_model = 3 }
+	motorized_brigade = { name = "406 Infantry Rgt." historical_model = 3 }
+	motorized_brigade = { name = "407 Infantry Rgt." historical_model = 3 }
+	motorcycle_recon_brigade = { name = "102nd Recon Troop" historical_model = 3 }
+	anti_tank_brigade = { name = "102nd Anti Tank Bn." historical_model = 2 }
+	artillery_brigade = { name = "379/380/381/927 Field Artillery Bns." historical_model = 3 }
+	motorized_engineer_brigade = { name = "327th Engineer Combat Bn." historical_model = 1 }
+	USA_truck_transport = { name = "102nd Quartermaster Company" historical_model = 7 }
+	cost = 25.8
+	duration = 125
+	progress = 43.75
+}

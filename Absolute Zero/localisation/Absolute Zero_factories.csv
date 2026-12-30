@@ -1,0 +1,212 @@
+EVTDESC61004;In BlackICE, provinces hold many new types of buildings with economic, political and combat impact: \n- Coastal Fort/Beach Defenses - Defense against naval invasions \n- Pill Box/Fortress - Defense against land combat \n- Heavy Industrial Complex - Adds 3 IC per level (a province with 8 Industrial Complex and 4 Heavy Industrial Complex gives 20 IC in total) \n- Metal Mine - Increases province metal production \n- Coalfield - Increases province energy production \n- Rares Extraction - Increases province rare materials production \n- Oil Rig - Increases province oil extraction \n- Petroleum Refinery - Increases Oil to Fuel conversion ratio (amount of Oil converted to Fuel every day is half of Total IC) \n- Manufacturing Plant - Increases global supply production \n- Training Base - Increases officer recruitment \n- Research Center - Increases Research Efficiency \n- Hospital - Increases Casualty Trickleback \n- Police Center - Decreases revolt risk in the province and surrounding area \n- Rail Terminus - Increases global supply throughput \n- Shipyards and Factories - Reduce building cost of various units (check Industry tab in Technology screen for current effect). Factories/Shipyards in non-core provinces don't give any bonus. \n- Desperate Defense - Provinces which will strongly resist in combat \n- Weather Impact - Different weather makes provinces more defendable. Weather changes with season, during war time, events indicate the change of weather in different parts of the world.;;;;;;;;;;;;;x
+supply_production;Ammunition Production;;;;;;;;;;;;;x
+industry;Industrial Complex;;;;;;;;;;;;;x
+heavy_industry;Heavy Industrial Complex;;;;;;;;;;;;;x
+supplies_factory;Munition Factory;;;;;;;;;;;;;x
+supplies_factory_short;Munition;;;;;;;;;;;;;x
+EVTDESC91211;The Five-Year Plans for the National Economy of the USSR were a series of nation-wide centralized exercises in rapid economic development in the Soviet Union. Fulfilling the plan became the watchword of the Soviet bureaucracy. The same method of planning was also adopted by most other communist states, including the People's Republic of China.\n\nIn addition, several capitalist states have emulated the concept of central planning, though in the context of a market economy, by setting integrated economic goals for a finite period of time. Thus are found 'Seven-year Plans' and 'Twelve-Year Plans.'\n\nEach choice will trigger events spawning buildings: Heavy Industrial Complexes, Manufacturing Plants or Hospitals.;;;;;;;;;;;;;x
+EVTOPTA91211;Invest in Heavy Industrial Complexes;;;;;;;;;;;;;x
+EVTDESC14945;These include Oil Refineries, Munition Factories, and Heavy Industrial Complexes. \n\nOil Refineries increase Oil to fuel conversion by 1% per level. \n\nMunition Factories increase supply production by 1% per level. \n\nHeavy Industrial Complexes add 3 IC per level. For example a level 10 IC province with 1 HIC will have 12.5IC;;;;;;;;;;;;;x
+EVTDESC90112;The economic side of our Industry should be examined and production increased. Supply production and possibly Heavy Industrial Complexes is possible to be built. The amount depends on the total IC and capacity of the existing province IC. You need at least 7 IC in a province to gain a HIC (which will increase the production by 25 percent). Otherwise you can choose to make existing industry more efficient.;;;;;;;;;;;;;x
+black_soil_bonus;Black Soil / 0.5% bonus to each Munition Factory;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_0;0 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_1;1 Munition Factory;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_2;2 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_3;3 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_4;4 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_5;5 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_6;6 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_7;7 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_8;8 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_9;9 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_10;10 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_11;11 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_12;12 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_13;13 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_14;14 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_15;15 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_16;16 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_17;17 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_18;18 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_19;19 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_20;20 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_21;21 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_22;22 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_23;23 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_24;24 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_25;25 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_26;26 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_27;27 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_28;28 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_29;29 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_30;30 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_31;31 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_32;32 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_33;33 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_34;34 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_35;35 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_36;36 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_37;37 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_38;38 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_39;39 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_40;40 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_41;41 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_42;42 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_43;43 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_44;44 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_45;45 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_46;46 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_47;47 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_48;48 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_49;49 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_50;50 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_51;51 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_52;52 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_53;53 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_54;54 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_55;55 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_56;56 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_57;57 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_58;58 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_59;59 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_60;60 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_61;61 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_62;62 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_63;63 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_64;64 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_65;65 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_66;66 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_67;67 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_68;68 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_69;69 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_70;70 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_71;71 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_72;72 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_73;73 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_74;74 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_75;75 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_76;76 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_77;77 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_78;78 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_79;79 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_80;80 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_81;81 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_82;82 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_83;83 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_84;84 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_85;85 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_86;86 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_87;87 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_88;88 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_89;89 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_90;90 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_91;91 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_92;92 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_93;93 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_94;94 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_95;95 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_96;96 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_97;97 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_98;98 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_99;99 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_core_100;100 Munition Factories;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_1;1 Munition Factory, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_2;2 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_3;3 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_4;4 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_5;5 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_6;6 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_7;7 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_8;8 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_9;9 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_10;10 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_11;11 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_12;12 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_13;13 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_14;14 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_15;15 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_16;16 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_17;17 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_18;18 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_19;19 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_20;20 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_21;21 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_22;22 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_23;23 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_24;24 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_25;25 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_26;26 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_27;27 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_28;28 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_29;29 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_30;30 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_31;31 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_32;32 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_33;33 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_34;34 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_35;35 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_36;36 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_37;37 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_38;38 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_39;39 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_40;40 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_41;41 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_42;42 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_43;43 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_44;44 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_45;45 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_46;46 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_47;47 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_48;48 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_49;49 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_50;50 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_51;51 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_52;52 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_53;53 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_54;54 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_55;55 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_56;56 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_57;57 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_58;58 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_59;59 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_60;60 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_61;61 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_62;62 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_63;63 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_64;64 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_65;65 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_66;66 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_67;67 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_68;68 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_69;69 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_70;70 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_71;71 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_72;72 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_73;73 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_74;74 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_75;75 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_76;76 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_77;77 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_78;78 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_79;79 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_80;80 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_81;81 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_82;82 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_83;83 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_84;84 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_85;85 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_86;86 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_87;87 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_88;88 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_89;89 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_90;90 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_91;91 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_92;92 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_93;93 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_94;94 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_95;95 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_96;96 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_97;97 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_98;98 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_99;99 Munition Factories, Fertile Soil;;;;;;;;;;;;;x
+triggered_mod_supplies_factory_fertile_core_100;100 Munition Factories, Fertile Soil;;;;;;;;;;;;;x

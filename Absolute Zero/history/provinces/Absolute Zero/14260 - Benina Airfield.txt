@@ -1,0 +1,7 @@
+owner = ITA
+controller = ITA
+add_core = ITA
+anti_air = 1
+air_base = 2
+fake_air_base = 2
+infra = 10

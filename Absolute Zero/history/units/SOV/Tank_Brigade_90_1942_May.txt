@@ -1,0 +1,11 @@
+division = {
+	name = "§Y90-ya Tankovaya Brigada§W"
+	location = 2857 #Stalingrad
+	leader = 14927 #Malyshev, Mikhail I.
+	regiment = { type = division_hq_standard name = "Shtab-K. 90-y Tank. Brigady" historical_model = 0 }
+	regiment = { type = armor_brigade name = "204-y Otdel'nyy Tankovyy B-n" historical_model = 5 experience = 30}
+	regiment = { type = armor_brigade name = "206-y Otdel'nyy Tankovyy B-n" historical_model = 5 experience = 30}
+	regiment = { type = motorized_infantry_bat name = "Mot.-Pulemetnyy B-n 90-y Tank. Brigady" historical_model = 4 experience = 30}
+	regiment = { type = anti_tank_brigade name = "Istrebitel'no-Protivotankovyy D-n 90-y Tank. Brigady" historical_model = 4 experience = 30}
+	regiment = { type = truck_transport name = "Transportnyy B-n 90-y Tank. Brigady" historical_model = 8 }
+}

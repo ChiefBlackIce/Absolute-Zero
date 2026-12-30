@@ -1,0 +1,10 @@
+owner = POL
+controller = POL
+add_core = POL
+add_core = GER
+terrain = urban
+points = 2
+medium_ship_shipyard = 2
+anti_air = 1
+infra = 10
+naval_base = 8

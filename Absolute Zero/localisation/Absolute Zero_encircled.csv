@@ -1,0 +1,26 @@
+OUR_UNITS_ENCIRCLED_SETUP;When units of ours are encircled.;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_HEADER;$MESSENGER$;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_1;Our units are encircled!;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_2;$MONARCHTITLE$, the enemy has encircled $AMOUNT$ in $LOCATION$.;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_3;*;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_4;*;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_5;*;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_6;*;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_LOG;The enemy has encircled $AMOUNT$ in $LOCATION$.;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_MAP;Units encircled!;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_BTN1;OK;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_BTN2;OK;;;;;;;;;;;;;x
+OUR_UNITS_ENCIRCLED_BTN3;Go to;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_SETUP;When we encircle enemy units.;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_HEADER;$MESSENGER$;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_1;Enemy units encircled!;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_2;$MONARCHTITLE$, we have encircled $AMOUNT$ in $LOCATION$.;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_3;*;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_4;*;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_5;*;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_6;*;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_LOG;We have encircled $AMOUNT$ in $LOCATION$.;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_MAP;Enemy encircled!;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_BTN1;OK;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_BTN2;OK;;;;;;;;;;;;;x
+ENEMY_UNITS_ENCIRCLED_BTN3;Go to;;;;;;;;;;;;;x

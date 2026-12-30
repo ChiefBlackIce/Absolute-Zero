@@ -1,0 +1,741 @@
+country_event = {
+
+	id = 150000
+	
+	trigger = {
+		has_global_flag = blackICE
+		energy = 90000
+		not = { has_country_modifier = energy_delay }
+		not = { has_country_flag = energy_reserveI }
+		not = { has_country_flag = energy_reserveII }
+		not = { has_country_flag = energy_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "1"
+		set_country_flag = energy_reserveI
+		add_country_modifier = {
+			name = "energy_delay"
+			duration = 2
+		}
+		energy = -30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150001
+	
+	trigger = {
+		has_global_flag = blackICE
+		energy = 90000
+		has_country_flag = energy_reserveI
+		not = { has_country_modifier = energy_delay }
+		not = { has_country_flag = energy_reserveII }
+		not = { has_country_flag = energy_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "2"
+		set_country_flag = energy_reserveII
+		add_country_modifier = {
+			name = "energy_delay"
+			duration = 2
+		}
+		energy = -30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150002
+	
+	trigger = {
+		has_global_flag = blackICE
+		energy = 90000
+		has_country_flag = energy_reserveI
+		has_country_flag = energy_reserveII
+		not = { has_country_flag = energy_reservetop }
+		not = { has_country_modifier = energy_delay }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "3"
+		set_country_flag = energy_reserveIII
+		set_country_flag = energy_reservetop
+		add_country_modifier = {
+			name = "energy_delay"
+			duration = 2
+		}
+		energy = -30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150003
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { energy = 60000 }
+		has_country_flag = energy_reserveI
+		not = { has_country_flag = energy_reserveII }
+		not = { has_country_flag = energy_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "1"
+		clr_country_flag = energy_reserveI
+		energy = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150004
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { energy = 60000 }
+		has_country_flag = energy_reserveII
+		not = { has_country_flag = energy_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "2"
+		clr_country_flag = energy_reserveII
+		energy = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150005
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { energy = 60000 }
+		has_country_flag = energy_reserveIII
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "3"
+		clr_country_flag = energy_reserveIII
+		clr_country_flag = energy_reservetop
+		energy = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150006
+	
+	trigger = {
+		has_global_flag = blackICE
+		metal = 90000
+		not = { has_country_modifier = metal_delay }
+		not = { has_country_flag = metal_reserveI }
+		not = { has_country_flag = metal_reserveII }
+		not = { has_country_flag = metal_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "1"
+		set_country_flag = metal_reserveI
+		add_country_modifier = {
+			name = "metal_delay"
+			duration = 2
+		}
+		metal = -30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150007
+	
+	trigger = {
+		has_global_flag = blackICE
+		metal = 90000
+		has_country_flag = metal_reserveI
+		not = { has_country_modifier = metal_delay }
+		not = { has_country_flag = metal_reserveII }
+		not = { has_country_flag = metal_reserveIII }
+	}
+
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "2"
+		set_country_flag = metal_reserveII
+		metal = -30000
+		add_country_modifier = {
+			name = "metal_delay"
+			duration = 2
+		}
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150008
+	
+	trigger = {
+		has_global_flag = blackICE
+		metal = 90000
+		has_country_flag = metal_reserveII
+		has_country_flag = metal_reserveI
+		not = { has_country_flag = metal_reservetop }
+		not = { has_country_modifier = metal_delay }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "3"
+		set_country_flag = metal_reserveIII
+		set_country_flag = metal_reservetop
+		metal = -30000
+		add_country_modifier = {
+			name = "metal_delay"
+			duration = 2
+		}
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150009
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { metal = 60000 }
+		has_country_flag = metal_reserveI
+		not = { has_country_flag = metal_reserveII }
+		not = { has_country_flag = metal_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "1"
+		clr_country_flag = metal_reserveI
+		metal = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150010
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { metal = 60000 }
+		has_country_flag = metal_reserveII
+		not = { has_country_flag = metal_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "2"
+		clr_country_flag = metal_reserveII
+		metal = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150011
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { metal = 60000 }
+		has_country_flag = metal_reserveIII
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "3"
+		clr_country_flag = metal_reserveIII
+		clr_country_flag = metal_reservetop
+		metal = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150012
+	
+	trigger = {
+		has_global_flag = blackICE
+		rare_materials = 90000
+		not = { has_country_modifier = rares_delay }
+		not = { has_country_flag = rare_materials_reserveI }
+		not = { has_country_flag = rare_materials_reserveII }
+		not = { has_country_flag = rare_materials_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "1"
+		set_country_flag = rare_materials_reserveI
+		add_country_modifier = {
+			name = "rares_delay"
+			duration = 2
+		}
+		rare_materials = -30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150013
+	
+	trigger = {
+		has_global_flag = blackICE
+		rare_materials = 90000
+		has_country_flag = rare_materials_reserveI
+		not = { has_country_modifier = rares_delay }
+		not = { has_country_flag = rare_materials_reserveII }
+		not = { has_country_flag = rare_materials_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "2"
+		set_country_flag = rare_materials_reserveII
+		rare_materials = -30000
+		add_country_modifier = {
+			name = "rares_delay"
+			duration = 2
+		}
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150014
+	
+	trigger = {
+		has_global_flag = blackICE
+		rare_materials = 90000
+		has_country_flag = rare_materials_reserveI
+		has_country_flag = rare_materials_reserveII
+		not = { has_country_modifier = rares_delay }
+		not = { has_country_flag = rare_materials_reservetop }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "3"
+		set_country_flag = rare_materials_reserveIII
+		set_country_flag = rare_materials_reservetop
+		rare_materials = -30000
+		add_country_modifier = {
+			name = "rares_delay"
+			duration = 2
+		}
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150015
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { rare_materials = 60000 }
+		has_country_flag = rare_materials_reserveI
+		not = { has_country_flag = rare_materials_reserveII }
+		not = { has_country_flag = rare_materials_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "1"
+		clr_country_flag = rare_materials_reserveI
+		rare_materials = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150016
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { rare_materials = 60000 }
+		has_country_flag = rare_materials_reserveII
+		not = { has_country_flag = rare_materials_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "2"
+		clr_country_flag = rare_materials_reserveII
+		rare_materials = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150017
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { rare_materials = 60000 }
+		has_country_flag = rare_materials_reserveIII
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "3"
+		clr_country_flag = rare_materials_reserveIII
+		clr_country_flag = rare_materials_reservetop
+		rare_materials = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150018
+	
+	trigger = {
+		has_global_flag = blackICE
+		crude_oil = 90000
+		not = { has_country_modifier = crude_delay }
+		not = { has_country_flag = crude_oil_reserveI }
+		not = { has_country_flag = crude_oil_reserveII }
+		not = { has_country_flag = crude_oil_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "1"
+		set_country_flag = crude_oil_reserveI
+		add_country_modifier = {
+			name = "crude_delay"
+			duration = 2
+		}
+		crude_oil = -30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150019
+	
+	trigger = {
+		has_global_flag = blackICE
+		crude_oil = 90000
+		has_country_flag = crude_oil_reserveI
+		not = { has_country_modifier = crude_delay }
+		not = { has_country_flag = crude_oil_reserveII }
+		not = { has_country_flag = crude_oil_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "2"
+		set_country_flag = crude_oil_reserveII
+		crude_oil = -30000
+		add_country_modifier = {
+			name = "crude_delay"
+			duration = 2
+		}
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150020
+	
+	trigger = {
+		has_global_flag = blackICE
+		crude_oil = 90000
+		has_country_flag = crude_oil_reserveI
+		has_country_flag = crude_oil_reserveII
+		not = { has_country_modifier = crude_delay }
+		not = { has_country_flag = crude_oil_reservetop }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "3"
+		set_country_flag = crude_oil_reserveIII
+		set_country_flag = crude_oil_reservetop
+		crude_oil = -30000
+		add_country_modifier = {
+			name = "crude_delay"
+			duration = 2
+		}
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150021
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { crude_oil = 60000 }
+		has_country_flag = crude_oil_reserveI
+		not = { has_country_flag = crude_oil_reserveII }
+		not = { has_country_flag = crude_oil_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "1"
+		clr_country_flag = crude_oil_reserveI
+		crude_oil = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150022
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { crude_oil = 60000 }
+		has_country_flag = crude_oil_reserveII
+		not = { has_country_flag = crude_oil_reserveIII }
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "2"
+		clr_country_flag = crude_oil_reserveII
+		crude_oil = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+country_event = {
+
+	id = 150023
+	
+	trigger = {
+		has_global_flag = blackICE
+		not = { crude_oil = 60000 }
+		has_country_flag = crude_oil_reserveIII
+	}
+
+	mean_time_to_happen =  {
+		days = 1
+	}
+		
+	title = "The Ground Hardens"
+	desc = "EVTDESC50152"
+	picture = "ger-mud-dries-up"
+	
+	option = {
+		name = "3"
+		clr_country_flag = crude_oil_reserveIII
+		clr_country_flag = crude_oil_reservetop
+		crude_oil = 30000
+		ai_chance = { factor = 100 }
+	}
+}
+###Test Event does not trigger in game########
+country_event = {
+	id = 160075
+
+	is_triggered_only = yes
+	
+	title = "Nicaragua"
+	desc = ""
+	picture = "ger-mud-dries-up"
+	
+	option = {
+	name = "Nicaragua"	
+	9715 = { industry = 10 }
+	9715 = { heavy_industry = 4 }
+	9715 = { supplies_factory = 4 }
+	9715 = { research_lab = 6 }
+	9715 = {smallarms_factory = 4 }
+	9715 = {tank_factory = 4}
+	9715 = {medium_aircraft_factory = 4}
+	9739 = { heavy_industry = 4 }
+	9739 = { supplies_factory = 4 }
+	9739 = { research_lab = 6 }
+	9739 = { industry = 10 }
+	9739 = {smallarms_factory = 4 }
+	9739 = {tank_factory = 4}
+	9739 = {medium_aircraft_factory = 4}
+	9715 = { metal = 30}
+    9715 = { energy = 40}
+	9715 = { rare_materials = 12}
+	9739 = { metal = 30}
+    9739 = { energy = 20}
+	9739 = { rare_materials = 4}
+	9739 = { crude_oil = 4}
+		ai_chance = { factor = 100 }
+	}
+}

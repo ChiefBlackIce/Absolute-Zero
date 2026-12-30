@@ -1,0 +1,139 @@
+army = {
+	name = "2o Exército do Brasil"
+	location = 10036
+	regiment = { type = hq_brigade name = "2o Exército do Brasil HQ" historical_model = 0 }
+	division= {
+		name = "I Divisão de Infantaria"
+		location = 10193
+		is_reserve = yes
+		regiment = { type = artillery_brigade historical_model = 0 }
+		regiment = { type = infantry_brigade historical_model = 0 }
+		regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		regiment = { type = horse_transport name = "" historical_model = 0 }
+	}
+	division= {
+		name = "XC Divisão de Cavalaria"
+		location = 10193
+		is_reserve = yes
+		regiment = { type = cavalry_brigade historical_model = 0 }
+		regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+	}
+	division= {
+		name = "II Divisão de Infantaria"
+		location = 10036
+		is_reserve = yes
+		regiment = { type = infantry_brigade historical_model = 0 }
+		regiment = { type = artillery_brigade historical_model = 0 }
+		regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		regiment = { type = horse_transport name = "" historical_model = 0 }
+	}
+	division= {
+		name = "Guarda Civíl de Natal"
+		location = 10036
+		is_reserve = yes
+		regiment = { type = militia_brigade historical_model = 0 }
+		regiment = { type = militia_brigade historical_model = 0 }
+	}
+	division= {
+		name = "Guarda Civíl de São Paulo"
+		location = 10226
+		is_reserve = yes
+		regiment = { type = militia_brigade historical_model = 0 }
+		regiment = { type = artillery_brigade historical_model = 0 }
+		regiment = { type = horse_transport name = "" historical_model = 0 }
+	}
+	division= {
+		name = "XCI Divisão de Cavalaria"
+		location = 10226
+		is_reserve = yes
+		regiment = { type = cavalry_brigade historical_model = 0 }
+		regiment = { type = armored_car_brigade historical_model = 0 }
+	}
+}
+army = {
+	name = "1o Exército do Brasil"
+	location = 7856
+	regiment = { type = hq_brigade name = "1o Exército do Brasil HQ" historical_model = 0 }
+	division= {
+		name = "III Divisão de Infantaria"
+		location = 7856
+		is_reserve = yes
+		regiment = { type = infantry_brigade historical_model = 0 }
+		regiment = { type = artillery_brigade historical_model = 0 }
+		regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		regiment = { type = horse_transport name = "" historical_model = 0 }
+	}
+	division= {
+		name = "IV Divisão de Infantaria"
+		location = 7856
+		is_reserve = yes
+		regiment = { type = infantry_brigade historical_model = 0 }
+		regiment = { type = artillery_brigade historical_model = 0 }
+		regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+		regiment = { type = horse_transport name = "" historical_model = 0 }
+	}
+	division= {
+		name = "XCII Divisão de Cavalaria"
+		location = 7856
+		is_reserve = yes
+		regiment = { type = cavalry_brigade historical_model = 0 }
+		regiment = { type = Recon_cavalry_brigade historical_model = 0 }
+	}
+	division= {
+		name = "Guarda Civíl de Porto Alegre"
+		location = 10226
+		is_reserve = yes
+		regiment = { type = militia_brigade historical_model = 0 }
+		regiment = { type = militia_brigade historical_model = 0 }
+	}
+	division= {
+		name = "Guarda Civíl de São Raimundo Nonato"
+		location = 10036
+		is_reserve = yes
+		regiment = { type = militia_brigade historical_model = 0 }
+		regiment = { type = militia_brigade historical_model = 0 }
+	}
+}
+navy = {
+	name = "Navios de Transporte"
+	base = 10193
+	location = 10193
+	ship = { type = transport_ship name = "1. Flotilla de Navios de Transporte" historical_model = 0 }
+	ship = { type = transport_ship name = "2. Flotilla de Navios de Transporte" historical_model = 0 }
+	ship = { type = transport_ship name = "3. Flotilla de Navios de Transporte" historical_model = 0 }
+	ship = { type = transport_ship name = "4. Flotilla de Navios de Transporte" historical_model = 0 }
+	ship = { type = transport_ship name = "5. Flotilla de Navios de Transporte" historical_model = 0 }
+	ship = { type = transport_ship name = "6. Flotilla de Navios de Transporte" historical_model = 0 }
+}
+navy = {
+	name = "Marinha do Brasil"
+	base = 10193
+	location = 10193
+	ship = { type = battleship name = "NRB Minas Gerais" historical_model = 0 strength = 271.25 pride = yes }
+	ship = { type = battleship name = "NRB Sao Paulo" historical_model = 0 strength = 271.25}
+	ship = { type = light_cruiser name = "NRB Bahia" historical_model = 0 strength = 155}
+	ship = { type = light_cruiser name = "NRB Rio Grande do Sul" historical_model = 0 strength = 155}
+	ship = { type = destroyer_actual name = "NRB Alexandrino Dealenca" historical_model = 1 strength = 130.65}
+	ship = { type = destroyer_actual name = "NRB Piauí" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "NRB Rio Grande do Norte" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "NRB Paraíba" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "NRB Alagoas" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "NRB Sergipe" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "NRB Paraná" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "NRB Santa Catharina" historical_model = 0 strength = 127.5}
+	ship = { type = destroyer_actual name = "NRB Mato Grosso" historical_model = 0 strength = 127.5}
+	ship = { type = long_range_submarine name = "NRB Humaitá" historical_model = 1 strength = 135.3}
+}
+air = {
+	name = "Aviação Militar"
+	base = 7856
+	location = 7856
+	wing = { type = interceptor name = "1. Grupo de Caças" historical_model = 0 }
+	wing = { type = interceptor name = "2. Grupo de Caças" historical_model = 0 }
+}
+air = {
+	name = "3. Grupo de Caças"
+	base = 10193
+	location = 10193
+	wing = { type = multi_role name = "3. Grupo de Caças" historical_model = 0 }
+}

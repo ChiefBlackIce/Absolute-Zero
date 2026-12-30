@@ -1,0 +1,11 @@
+division = {
+	name = "§Y33-ya Tankovaya Brigada§W"
+	location = 2401 #Kharkov
+	leader = 14948 #Chukhin, Nikolai D.
+	regiment = { type = division_hq_standard name = "Shtab-K. 33-y Tank. Brigady" historical_model = 0 }
+	regiment = { type = armor_brigade name = "33-y Otdel'nyy Tankovyy B-n" historical_model = 4 experience = 30}
+	regiment = { type = armor_brigade name = "243-y Otdel'nyy Tankovyy B-n" historical_model = 4 experience = 30}
+	regiment = { type = motorized_infantry_bat name = "33-y Mot.-Pulemetnyy B-n" historical_model = 3 experience = 30}
+	regiment = { type = anti_tank_brigade name = "79-y Istrebitel'no-Protivotankovyy Polk/I-II B-ny" historical_model = 3 experience = 30}
+	regiment = { type = truck_transport name = "Transportnyy B-n 33-y Tank. Brigady" historical_model = 8 }
+}

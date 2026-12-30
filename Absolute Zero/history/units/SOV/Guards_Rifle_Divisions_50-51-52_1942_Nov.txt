@@ -1,0 +1,52 @@
+corps = {
+	name = "13-y Gvardeyskiy Strelkovyy Korpus"
+	location = 2857 #Stalingrad
+	leader = 10162 #Chanchibadze, Porfirii G."
+	regiment = { type = guard_hq_brigade name = "Shtab-K. 13-go  Gv. Strelk. Korpusa" historical_model = 0 experience = 60}
+	regiment = { type = heavy_artillery_brigade name = "Artilleriyskiy Polk 13-go Gv. Korpusa" historical_model = 4 experience = 60 }
+	regiment = { type = engineer_brigade name = "51-y Otd. Sap'ornyy B-n" historical_model = 3 experience = 60 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 13-go Gv. Srelk. Korpusa" historical_model = 9 }
+}
+
+division = {
+	name = "50-ya Gvardeyskaya Strelk. Div."
+	location = 2857 #Stalingrad
+	leader = 10008 #Belov, Aleksandr I.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 50-y Gv. Strelk. Div." historical_model = 0 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "148-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "150-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "152-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = artillery_brigade name = "119-y Gv. Artilleriyskiy Polk" historical_model = 4 experience = 60 }
+	regiment = { type = anti_tank_brigade name = "58-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 60 }
+	regiment = { type = engineer_brigade name = "56-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 60 }
+	regiment = { type = Recon_cavalry_brigade name = "54-ya Gv. Otd. Razvedovatelnaya Rota" historical_model = 3 experience = 60 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 50-y Gv. Strelk. Div." historical_model = 9 }
+}
+division = {
+	name = "51-ya Gvardeyskaya Strelk. Div."
+	location = 2857 #Stalingrad
+	leader = 12229 #Tavartkiladze, Nikolai T.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 51-y Gv. Strelk. Div." historical_model = 0 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "154-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "156-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "158-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = artillery_brigade name = "122-y Gv. Artilleriyskiy Polk" historical_model = 4 experience = 60 }
+	regiment = { type = anti_tank_brigade name = "60-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 60 }
+	regiment = { type = engineer_brigade name = "59-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 60 }
+	regiment = { type = Recon_cavalry_brigade name = "52-ya Gv. Otd. Razvedovatelnaya Rota" historical_model = 3 experience = 60 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 51-y Gv. Strelk. Div." historical_model = 9 }
+}
+division = {
+	name = "52-ya Gvardeyskaya Strelk. Div."
+	location = 2857 #Stalingrad
+	leader = 13107 #Kozin, Nestor D.
+	regiment = { type = division_hq_guard_elite name = "Shtab-K. 52-y Gv. Strelk. Div." historical_model = 0 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "114-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "153-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = guard_infantry_brigade name = "155-y Gv. Strelk. Polk" historical_model = 5 experience = 60 }
+	regiment = { type = artillery_brigade name = "124-y Gv. Artilleriyskiy Polk" historical_model = 4 experience = 60 }
+	regiment = { type = anti_tank_brigade name = "57-y Gv. Otd. I. Protivotankovyy D-n" historical_model = 4 experience = 60 }
+	regiment = { type = engineer_brigade name = "61-y Gv. Otd. Sap'ornyy B-n" historical_model = 3 experience = 60 }
+	regiment = { type = Recon_cavalry_brigade name = "56-ya Gv. Otd. Razvedovatelnaya Rota" historical_model = 3 experience = 60 }
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 52-y Gv. Strelk. Div." historical_model = 9 }
+}

@@ -1,0 +1,14 @@
+owner = SOV
+controller = SOV
+add_core = SOV
+terrain = urban
+land_fort = 6
+fortress = 4
+air_base = 7
+fake_air_base = 7
+anti_air = 2
+infra = 10
+points = 4
+manpower = 4.00
+energy = 1.00
+rail_terminus = 2

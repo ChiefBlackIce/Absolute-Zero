@@ -1,0 +1,55 @@
+corps = {
+	name = "即22-y Mekhanizirovannyy Korpus劬"
+	location = 2334 #Lutsk
+	leader = 10934 #Kondrusev, Semion M.
+	regiment = { type = armor_hq_brigade name = "Shtab-K. 22-go Mekh. Korpusa" historical_model = 0 }
+	regiment = { type = division_hq_standard name = "549-y Mot.-Signalnyy B-n" historical_model = 0 strength = 25}
+	regiment = { type = motorized_infantry_bat name = "23-y Mototsikletnyy Polk" historical_model = 1 strength = 25}
+	regiment = { type = motorized_engineer_brigade name = "89-y Mot.-Sap'ornyy B-n." historical_model = 1 strength = 25}
+	regiment = { type = assault_gun_brigade name = "81-y Tankovyy Polk/IV. Tankovyy Batalion" historical_model = 2 strength = 20}
+	regiment = { type = assault_gun_brigade name = "82-y Tankovyy Polk/IV. Tankovyy Batalion" historical_model = 2 strength = 20}
+	regiment = { type = truck_transport name = "Avtotransportnyy B-n 22-go Mekh. Korpusa" historical_model = 1 strength = 25}
+
+	division = {
+		name = "即35-ya Tankovaya Diviziya劬"
+		location = 2394 #Novograd-Volynski
+		leader = 11490 #Novikov, Nikolai A.
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Shtab-K. 35-y Tankovoy Divizii" historical_model = 0}
+		regiment = { type = armor_brigade name = "69-y Tankovyy Polk" historical_model = 0 }
+		regiment = { type = armor_brigade name = "70-y Tankovyy Polk" historical_model = 0 }
+		regiment = { type = motorized_infantry_bat name = "35-y Motostrelkovoy Polk" historical_model = 1 }
+		regiment = { type = motorized_medium_artillery_brigade name = "35-y Mot.-Artilleriyskiy Polk" historical_model = 1 }
+		regiment = { type = motorized_engineer_brigade name = "35-y Mot.-Sapernyy Bat." historical_model = 1 }
+		regiment = { type = motorized_support_brigade name = "35-y PT/PV/Raz. Bataliony" historical_model = 1 }
+		regiment = { type = truck_transport name = "35-y Avtomobilnyy Bat." historical_model = 1 }
+	}
+	division = {
+		name = "即41-ya Tankovaya Diviziya劬"
+		location = 2334 #Lutsk
+		leader = 11579 #Pavlov, Piotr P.
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Shtab-K. 41-y Tankovoy Divizii" historical_model = 0}
+		regiment = { type = armor_brigade name = "81-y Tankovyy Polk" historical_model = 1 strength = 50}
+		regiment = { type = armor_brigade name = "82-y Tankovyy Polk" historical_model = 1 strength = 50}
+		regiment = { type = motorized_infantry_bat name = "41-y Motostrelkovyy Polk" historical_model = 1 strength = 50}
+		regiment = { type = motorized_medium_artillery_brigade name = "41-y Mot.-Artilleriyskiy Polk" historical_model = 1 strength = 50}
+		regiment = { type = motorized_engineer_brigade name = "41-y Mot.-Sap'ornyy B-n" historical_model = 1 strength = 50}
+		regiment = { type = motorized_support_brigade name = "41-y PT/Zen.Art./Raz. Bataliony" historical_model = 1 strength = 50}
+		regiment = { type = truck_transport name = "41-y Avtotransportnyy B-n" historical_model = 1 strength = 50}
+	}
+	division = {
+		name = "即215-ya Motorizovannaya Diviziya劬"
+		location = 2334 #Lutsk
+		leader = 14693 #Barabanov, Pavlin A.
+		is_reserve = yes
+		regiment = { type = division_hq_standard name = "Shtab-K. 215-y Mot. Divizii" historical_model = 0}
+		regiment = { type = motorized_brigade name = "707-y Motostrelkovyy Polk" historical_model = 1 strength = 25}
+		regiment = { type = motorized_brigade name = "711-y Motostrelkovyy Polk" historical_model = 1 strength = 25}
+		regiment = { type = armor_bat name = "133-y Legkiy Tankovyy Polk" historical_model = 3 strength = 25}
+		regiment = { type = motorized_medium_artillery_brigade name = "667-y Mot.-Artilleriyskiy Polk" historical_model = 1 strength = 25}
+		regiment = { type = motorized_engineer_brigade name = "386-y Mot.-Sap'ornyy B-n" historical_model = 1 strength = 25}
+		regiment = { type = motorized_support_brigade name = "284-y Raz./211-iy Zen.Art./41-iy PT Bataliony" historical_model = 1 strength = 25}
+		regiment = { type = truck_transport name = "677-y Avtotransportnyy B-n" historical_model = 1 strength = 25}
+	}
+}

@@ -1,0 +1,216 @@
+# Reoccupation of the Rhineland #
+# Informs the UK
+country_event = {
+	id = 1001
+	is_triggered_only = yes
+	title = "EVTNAME1001"
+	desc = "EVTDESC1001"
+	picture = "ReoccupationOfTheRhineland"
+	option = {
+		name = "EVTOPTA1001"
+		neutrality = -10
+	}
+}
+# Informs France
+country_event = {
+	id = 1002
+	is_triggered_only = yes
+	title = "EVTNAME1002"
+	desc = "EVTDESC1002"
+	picture = "ReoccupationOfTheRhineland"
+	option = {
+		name = "EVTOPTA1002"
+		neutrality = -2
+	}
+}
+# Blocklift Rhineland
+country_event = {
+	id = 50402
+	is_triggered_only = yes
+	title = "Blocklift of the Rhineland"
+	desc = "EVTDESC50402"
+	picture = "ReoccupationOfTheRhineland"
+	# Player
+	option = {
+		name = "Reoccupation of the Rhineland III"
+		set_country_flag = rhineland_3
+		2256 = {
+			# Aachen coalfield: Anna (Alsdorf), Adolf (Merkstein), Maria, Gouley - about 5 Mt (1936)
+			industry = 3
+			energy = 6
+			add_province_modifier = { name = res_trim_energy_p03 duration = -1 }
+			coal_mining = 1
+		}
+		14160 = {
+			# Mechernich lead (~8 kt)
+			infra = 8
+			industry = 1
+			metal = 1
+			add_province_modifier = { name = res_trim_metal_m60 duration = -1 }
+			steel_factory = 1
+		}
+		2371 = {
+			infra = 8
+		}
+		2490 = {
+			# Saar: Ensdorf, Griesborn (~0.8 Mt)
+			infra = 7
+			energy = 1
+			add_province_modifier = { name = res_trim_energy_m01 duration = -1 }
+			coal_mining = 2
+			industry = 2
+			heavy_industry = 1
+		}
+		2553 = {
+			# Saar: Sulzbach, Dudweiler, Voelklingen, Luisenthal, Camphausen - about 8 Mt (1936)
+			infra = 8
+			energy = 10
+			add_province_modifier = { name = res_trim_energy_m01 duration = -1 }
+			# steel scrap at the Saar works
+			metal = 9
+			add_province_modifier = { name = res_trim_metal_m02 duration = -1 }
+			coal_mining = 4
+			industry = 4
+			heavy_industry = 1
+		}
+		2619 = {
+			infra = 7
+		}
+		2685 = {
+			infra = 7
+		}
+		random_list = {
+			0 = {
+				FRA = {
+					country_event = 50410
+				}
+			}
+			100 = {
+			}
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+	# AI
+	option = {
+		name = "Reoccupation of the Rhineland III AI"
+		set_country_flag = rhineland_3
+		2256 = {
+			# Aachen coalfield: Anna (Alsdorf), Adolf (Merkstein), Maria, Gouley - about 5 Mt (1936)
+			industry = 3
+			energy = 6
+			add_province_modifier = { name = res_trim_energy_p03 duration = -1 }
+			coal_mining = 1
+		}
+		14160 = {
+			# Mechernich lead (~8 kt)
+			infra = 8
+			industry = 1
+			metal = 1
+			add_province_modifier = { name = res_trim_metal_m60 duration = -1 }
+			steel_factory = 1
+		}
+		2371 = {
+			infra = 8
+		}
+		2490 = {
+			# Saar: Ensdorf, Griesborn (~0.8 Mt)
+			energy = 1
+			add_province_modifier = { name = res_trim_energy_m01 duration = -1 }
+			coal_mining = 2
+			industry = 2
+			heavy_industry = 1
+		}
+		2553 = {
+			# Saar: Sulzbach, Dudweiler, Voelklingen, Luisenthal, Camphausen - about 8 Mt (1936)
+			energy = 10
+			add_province_modifier = { name = res_trim_energy_m01 duration = -1 }
+			# steel scrap at the Saar works
+			metal = 9
+			add_province_modifier = { name = res_trim_metal_m02 duration = -1 }
+			coal_mining = 4
+			industry = 4
+			heavy_industry = 1
+		}
+		# Baden: roads and rail cut to infrastructure 1
+		2751 = {
+			# Karlsruhe
+			infra = -7
+		}
+		2882 = {
+			# Baden-Baden
+			infra = -6
+		}
+		2948 = {
+			# Offenburg
+			infra = -7
+		}
+		3016 = {
+			# Freiburg
+			infra = -7
+		}
+		3084 = {
+			# Lorrach
+			infra = -6
+		}
+		random_list = {
+			0 = {
+				FRA = {
+					country_event = 50410
+				}
+			}
+			100 = {
+			}
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No war"
+		set_country_flag = rhineland_3_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# Very small chance of war with France
+country_event = {
+	id = 50410
+	is_triggered_only = yes
+	mean_time_to_happen = {
+		months = 1
+	}
+	title = "WAR!"
+	desc = "EVTDESC"
+	picture = ""
+	option = {
+		name = "Declare war!"
+		war = {
+			target = GER
+			attacker_goal = {
+				casus_belli = aquire_territory
+				region = germany_saar
+			}
+			attacker_goal = {
+				casus_belli = aquire_territory
+				region = germany_lorraine
+			}
+			attacker_goal = {
+				casus_belli = aquire_territory
+				region = germany_baden
+			}
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+	option = {
+		name = "No war"
+		set_country_flag = reoccupation_rhineland_no
+		ai_chance = {
+			factor = 100
+		}
+	}
+}

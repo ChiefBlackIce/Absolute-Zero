@@ -1,0 +1,7 @@
+owner = FRA
+controller = FRA
+add_core = FRA
+terrain = urban
+infra = 10
+points = 3
+manpower = 1.00

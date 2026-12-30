@@ -1,0 +1,13 @@
+division= {
+	name = "8th Infantry Division 'Pathfinder'"
+	location = 4530
+	regiment = { type = usa_eighth_id name = "8th Infantry Division HQ" historical_model = 0 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = semi_motorized_brigade name = "13 Infantry Rgt." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = semi_motorized_brigade name = "28 Infantry Rgt." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = semi_motorized_brigade name = "121 Infantry Rgt." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorcycle_recon_brigade name = "8th Recon Troop" historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_medium_artillery_brigade name = "28/43/45/56 Field Artillery Bns." historical_model = 3 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = motorized_engineer_brigade name = "12th Engineer Combat Bn." historical_model = 1 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = anti_tank_brigade name = "8th Anti Tank Bn." historical_model = 2 strength = 10 organisation = 1 experience = 35 }
+	regiment = { type = USA_truck_transport name = "8th Quartermaster Company" historical_model = 7 strength = 10 organisation = 1 experience = 35 }
+}

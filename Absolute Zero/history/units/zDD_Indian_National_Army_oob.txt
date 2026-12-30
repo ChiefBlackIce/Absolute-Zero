@@ -1,0 +1,31 @@
+army = {
+	name = "Indian National Army"
+	expeditionary_owner = IND
+	location = 6394 # Singapore
+	regiment = { type = hq_brigade name = "Indian National Army HQ" historical_model = 2 }
+
+	division= {
+		name = "INA 1st Division"
+		expeditionary_owner = IND
+		location = 6394 # Singapore
+		regiment = { type = division_hq_standard historical_model = 0 }
+		regiment = { type = colonial_infantry_brigade name = "Subhas Bde." historical_model = 2 }
+		regiment = { type = fascist_militia_brigade name = "Gandhi Bde." historical_model = 2 }
+		regiment = { type = fascist_militia_brigade name = "Azad Bde." historical_model = 2 }
+		regiment = { type = Communist_militia_brigade name = "Nehru Bde." historical_model = 2 }
+	}
+	division= {
+		name = "INA 2nd Division"
+		expeditionary_owner = IND
+		location = 6394 # Singapore
+		regiment = { type = fascist_militia_brigade name = "5th Guerilla Rgt." historical_model = 2 }
+		regiment = { type = colonial_infantry_brigade name = "1st Infantry Rgt." historical_model = 2 }
+	}
+	division= {
+		name = "INA 3rd Division"
+		expeditionary_owner = IND
+		location = 6394 # Singapore
+		regiment = { type = Communist_militia_brigade name = "Rani of Jhansi Rgt." historical_model = 1 }
+		regiment = { type = Communist_militia_brigade name = "6th Guerilla Rgt." historical_model = 1 }
+	}
+}

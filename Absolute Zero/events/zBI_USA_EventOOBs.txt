@@ -1,0 +1,6054 @@
+# PRESENTATION - United States of America
+country_event = {
+	id = 422
+	trigger = {
+		ai = yes
+		tag = USA
+		date = 1936.1.1
+	}
+	fire_only_once = yes
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "US Army activation"
+	desc = "US Army enter the fray! Activation of US Army. "
+	picture = "USA"
+	option = {
+		name = "Clear double divs"
+		remove_brigade = "9th Infantry Division HQ"
+		remove_brigade = "39th / 47th / 60th Infantry Rgt."
+		remove_brigade = "9th Recon Troop"
+		remove_brigade = "9th Field Artillery Bde."
+		remove_brigade = "15th Engineer Bn."
+		remove_brigade = "9th Quartermaster Coy"
+		remove_brigade = "1st Infantry Division HQ"
+		remove_brigade = "16th Infantry Rgt."
+		remove_brigade = "18th Infantry Rgt."
+		remove_brigade = "26th Infantry Rgt."
+		remove_brigade = "1st Recon Troop"
+		remove_brigade = "1st Field Artillery Bde."
+		remove_brigade = "1st Engineer Bn."
+		remove_brigade = "1st Quartermaster Coy"
+		remove_brigade = "44th Infantry Division HQ"
+		remove_brigade = "71st Infantry Rgt."
+		remove_brigade = "114th Infantry Rgt."
+		remove_brigade = "324th Infantry Rgt."
+		remove_brigade = "44th Recon Troop"
+		remove_brigade = "69th Field Artillery Bde."
+		remove_brigade = "63rd Engineer Bn."
+		remove_brigade = "44th Quartermaster Coy"
+		remove_brigade = "28th Infantry Division HQ"
+		remove_brigade = "109th Infantry Rgt."
+		remove_brigade = "110th Infantry Rgt."
+		remove_brigade = "112th Infantry Rgt."
+		remove_brigade = "28th Recon Troop"
+		remove_brigade = "53rd Field Artillery Bde."
+		remove_brigade = "103rd Engineer Bn."
+		remove_brigade = "28th Quartermaster Coy"
+		remove_brigade = "29th Infantry Division HQ"
+		remove_brigade = "115th Infantry Rgt."
+		remove_brigade = "116th Infantry Rgt."
+		remove_brigade = "175th Infantry Rgt."
+		remove_brigade = "29th Recon Troop"
+		remove_brigade = "54th Field Artillery Bde."
+		remove_brigade = "121st Engineer Bn."
+		remove_brigade = "29th Quartermaster Coy"
+		remove_brigade = "30th Infantry Division HQ"
+		remove_brigade = "117th Infantry Rgt."
+		remove_brigade = "119th Infantry Rgt."
+		remove_brigade = "120th Infantry Rgt."
+		remove_brigade = "30th Recon Troop"
+		remove_brigade = "55th Field Artillery Bde."
+		remove_brigade = "105th Engineer Bn."
+		remove_brigade = "30th Quartermaster Coy"
+		remove_brigade = "2nd Infantry Division HQ"
+		remove_brigade = "9th Infantry Rgt."
+		remove_brigade = "23rd Infantry Rgt."
+		remove_brigade = "38th Infantry Rgt."
+		remove_brigade = "2nd Recon Troop"
+		remove_brigade = "2nd Field Artillery Bde."
+		remove_brigade = "2nd Engineer Bn."
+		remove_brigade = "2nd Quartermaster Coy"
+		remove_brigade = "35th Infantry Division HQ"
+		remove_brigade = "134th Infantry Rgt."
+		remove_brigade = "137th Infantry Rgt."
+		remove_brigade = "320th Infantry Rgt."
+		remove_brigade = "35th Recon Troop"
+		remove_brigade = "60th Field Artillery Bde."
+		remove_brigade = "60th Engineer Bn."
+		remove_brigade = "35th Quartermaster Coy"
+		remove_brigade = "3rd Infantry Division HQ"
+		remove_brigade = "7th Infantry Rgt."
+		remove_brigade = "15th Infantry Rgt."
+		remove_brigade = "30th Infantry Rgt."
+		remove_brigade = "3rd Recon Troop"
+		remove_brigade = "3rd Field Artillery Bde."
+		remove_brigade = "10th Engineer Bn."
+		remove_brigade = "3rd Quartermaster Coy"
+		remove_brigade = "36th Infantry Division HQ"
+		remove_brigade = "141st Infantry Rgt."
+		remove_brigade = "142nd Infantry Rgt."
+		remove_brigade = "143rd Infantry Rgt."
+		remove_brigade = "36th Recon Troop"
+		remove_brigade = "61st Field Artillery Bde."
+		remove_brigade = "111th Engineer Bn."
+		remove_brigade = "36th Quartermaster Coy"
+		remove_brigade = "45th Infantry Division HQ"
+		remove_brigade = "157th Infantry Rgt."
+		remove_brigade = "179th Infantry Rgt."
+		remove_brigade = "180th Infantry Rgt."
+		remove_brigade = "45th Recon Troop"
+		remove_brigade = "70th Field Artillery Bde."
+		remove_brigade = "120th Engineer Bn."
+		remove_brigade = "45th Quartermaster Coy"
+		remove_brigade = "34th Infantry Division HQ"
+		remove_brigade = "133rd Infantry Rgt."
+		remove_brigade = "135th Infantry Rgt."
+		remove_brigade = "168th Infantry Rgt."
+		remove_brigade = "34th Recon Troop"
+		remove_brigade = "59th Field Artillery Bde."
+		remove_brigade = "109th Engineer Bn."
+		remove_brigade = "34th Quartermaster Coy"
+		remove_brigade = "43rd Infantry Division HQ"
+		remove_brigade = "103rd Infantry Rgt."
+		remove_brigade = "169th Infantry Rgt."
+		remove_brigade = "172nd Infantry Rgt."
+		remove_brigade = "43rd Recon Troop"
+		remove_brigade = "68th Field Artillery Bde."
+		remove_brigade = "118th Engineer Bn."
+		remove_brigade = "43rd Quartermaster Coy"
+		# Single HQs Removal
+		remove_brigade = "2nd Cavalry Division HQ"
+		remove_brigade = "3rd Cavalry Division HQ"
+		remove_brigade = "21st Cavalry HQ"
+		remove_brigade = "22nd Cavalry Division HQ"
+		remove_brigade = "23rd Cavalry Division HQ"
+		remove_brigade = "24th Cavalry Division HQ"
+		ai_chance = { factor = 100 }
+	}
+}
+
+country_event = {
+	id = 4220
+	trigger = {
+		tag = USA
+	}
+	fire_only_once = yes
+	title = "US Army and USMC Upgrade Events"
+	desc = "EVTDESC4220"
+	picture = "Detroit"
+	option = {
+		name = "I want units spawned directly on the map"
+		set_country_flag = OOB_spawn
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "I want units placed in the production queue"
+		set_country_flag = OOB_production
+	}
+}
+
+country_event = {
+	id = 48846
+	trigger = {
+		tag = USA
+		year = 1942
+		month = 2
+		war = yes
+		controls = 4279
+		not = {
+			has_country_flag = JCS
+		}
+	}
+	mean_time_to_happen = {
+		days = 9
+	}
+	title = "Joint Chiefs Of Staff"
+	desc = "EVTDESC48846"
+	picture = "rainbow_plan"
+	option = {
+		name = "Take Command"
+		load_oob = JCS.txt
+		manpower = -5
+		set_country_flag = JCS
+	}
+}
+# 1st Armored Division - 1940
+country_event = {
+	id = 999500
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 9019
+		or = {
+			and = {
+				date = 1940.7.15
+				has_country_flag = OOB_spawn
+				energy = 4300
+				metal = 2650
+				rare_materials = 1825
+			}
+			and = {
+				date = 1940.3.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1940.7.15
+				ai = yes
+			}
+		}	
+		brigade_exist = "1st Cav Rgt."
+		brigade_exist = "13th Cav Rgt."
+		brigade_exist = "7th Recon and Support Squadron"
+		brigade_exist = "68th Field Artillery Rgt."
+	}
+
+	title = "EVTNAMEMARNE9500"
+	desc = "EVTDESCMARNE9500"
+	picture = "usa_first_armor"
+	option = {
+		name = "EVTOPTAMARNE9500"
+		remove_brigade = "1st Cav Rgt."
+		remove_brigade = "13th Cav Rgt."
+		remove_brigade = "7th Recon and Support Squadron"
+		remove_brigade = "68th Field Artillery Rgt."
+		set_country_flag = US_div_40
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_first_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +1350
+				}
+				energy = -2700
+				metal = -1350
+				rare_materials = -675
+				load_oob = USA/usa_first_armor.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_first_armor.txt
+            }
+        }		
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+
+country_event = {
+	id = 34900
+	is_triggered_only = yes
+	title = "Reactivation of 9th Infantry Division 'Old Reliables'"
+	desc = "EVTDESC34900"
+	picture = "EVTPIC34900"
+	option = {
+		name = "Reactivation of 9th Infantry Division 'Old Reliables'"
+		set_country_flag = USA_9ID
+		ai_chance = {
+			factor = 100
+		}
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/USA_ninth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +850
+                }
+                energy = -1700
+                metal = -850
+                rare_materials = -425
+                load_oob = USA/USA_ninth_id.txt
+            }
+        }	
+	}
+	option = {
+		name="No need"
+		set_country_flag = USA_9ID_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = 34901
+	is_triggered_only = yes
+	title = "Reactivation of 8th Infantry Division 'Pathfinder'"
+	desc = "EVTDESC34901"
+	picture = "EVTPIC34901"
+	option = {
+		name = "Reactivation of 8th Infantry Division 'Pathfinder'"
+		set_country_flag = USA_8ID
+		ai_chance = {
+			factor = 100
+		}
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_eighth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +850
+                }
+                energy = -1700
+                metal = -850
+                rare_materials = -425
+                load_oob = USA/usa_eighth_id.txt
+            }
+        }	
+	}
+	option = {
+		name="No need"
+		set_country_flag = USA_8ID_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = 34902
+	is_triggered_only = yes
+	title = "Reactivation of 5th Infantry Division 'Red Devils'"
+	desc = "EVTDESC34902"
+	picture = "EVTPIC34902"
+	option = {
+		name = "Reactivation of 5th Infantry Division 'Red Devils'"
+		set_country_flag = USA_5ID
+		ai_chance = {
+			factor = 100
+		}
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_fifth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +850
+                }
+                energy = -1700
+                metal = -850
+                rare_materials = -425
+                load_oob = USA/usa_fifth_id.txt
+            }
+        }
+	}
+	option = {
+		name="No need"
+		set_country_flag = USA_5ID_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = 34903
+	is_triggered_only = yes
+	title = "Reactivation of 6th Infantry Division 'Sightseeing Sixth'"
+	desc = "EVTDESC34903"
+	picture = "EVTPIC34903"
+	option = {
+		name = "Reactivation of 6th Infantry Division 'Sightseeing Sixth'"
+		set_country_flag = USA_6ID
+		ai_chance = {
+			factor = 100
+		}
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_sixth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +850
+                }
+                energy = -1700
+                metal = -850
+                rare_materials = -425
+                load_oob = USA/usa_sixth_id.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_sixth_id_AI.txt
+            }
+        }	
+	}
+	option = {
+		name="No need"
+		set_country_flag = USA_6ID_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = 34904
+	is_triggered_only = yes
+	title = "Reactivation of 4th Infantry Division 'Ivy'"
+	desc = "EVTDESC34904"
+	picture = "EVTPIC34904"
+	option = {
+		name = "Reactivation of 4th Infantry Division 'Ivy'"
+		set_country_flag = USA_4ID
+		ai_chance = {
+			factor = 100
+		}
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_fourth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +850
+                }
+                energy = -1700
+                metal = -850
+                rare_materials = -425
+                load_oob = USA/usa_fourth_id.txt
+            }
+        }
+	}
+	option = {
+		name="No need"
+		set_country_flag = USA_4ID_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+country_event = {
+	id = 34905
+	is_triggered_only = yes
+	title = "Reactivation of 7th Infantry Division 'Hourglass'"
+	desc = "EVTDESC34905"
+	picture = "EVTPIC34905"
+	option = {
+		name = "Reactivation of 7th Infantry Division 'Hourglass'"
+		set_country_flag = USA_7ID
+		ai_chance = {
+			factor = 100
+		}
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_seventh_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +850
+                }
+                energy = -1700
+                metal = -850
+                rare_materials = -425
+                load_oob = USA/usa_seventh_id.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_seventh_id_AI.txt
+            }
+        }
+	}
+	option = {
+		name="No need"
+		set_country_flag = USA_7ID_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+# 2nd Armored Division - 1940
+country_event = {
+	id = 999501
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 4990
+		has_country_flag = US_div_40
+		or = {
+			and = {
+				date = 1940.7.16
+				has_country_flag = OOB_spawn
+				energy = 7600
+				metal = 4300
+				rare_materials = 2650
+			}
+			and = {
+				date = 1940.3.16
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1940.7.16
+				ai = yes
+			}
+		}	
+	}
+	title = "EVTNAMEMARNE9501"
+	desc = "EVTDESCMARNE9501"
+	picture = "usa_second_armor"
+	option = {
+		name = "EVTOPTAMARNE9501"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_second_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +2700
+                }
+                energy = -5400
+                metal = -2700
+                rare_materials = -1350
+                load_oob = USA/usa_second_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 3rd Armored Division - 1941
+country_event = {
+	id = 999502
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 7459
+		has_country_flag = US_div_41
+		or = {
+			and = {
+				date = 1941.4.15
+				has_country_flag = OOB_spawn
+				energy = 7600
+				metal = 4300
+				rare_materials = 2650
+			}
+			and = {
+				date = 1940.12.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1941.4.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9502"
+	desc = "EVTDESCMARNE9502"
+	picture = "usa_third_armor"
+	option = {
+		name = "EVTOPTAMARNE9502"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_third_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +2700
+                }
+                energy = -5400
+                metal = -2700
+                rare_materials = -1350
+                load_oob = USA/usa_third_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 4th Armored Division - 1941
+country_event = {
+	id = 999514
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 3542
+		has_country_flag = US_div_41
+		or = {
+			and = {
+				date = 1941.4.15
+				has_country_flag = OOB_spawn
+				energy = 7600
+				metal = 4300
+				rare_materials = 2650
+			}
+			and = {
+				date = 1940.12.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1941.4.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9514"
+	desc = "EVTDESCMARNE9514"
+	picture = "usa_fourth_armor"
+	option = {
+		name = "EVTOPTAMARNE9514"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_fourth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +2700
+				}
+				energy = -5400
+				metal = -2700
+				rare_materials = -1350
+                load_oob = USA/usa_fourth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 5th Armored Division - 1941
+country_event = {
+	id = 999515
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 3542
+		has_country_flag = US_div_41
+		or = {
+			and = {
+				date = 1941.10.10
+				has_country_flag = OOB_spawn
+				energy = 7600
+				metal = 4300
+				rare_materials = 2650
+			}
+			and = {
+				date = 1941.6.10
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1941.10.10
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9515"
+	desc = "EVTDESCMARNE9515"
+	picture = "usa_fifth_armor"
+	option = {
+		name = "EVTOPTAMARNE9515"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_fifth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +2700
+				}
+				energy = -5400
+				metal = -2700
+				rare_materials = -1350
+                load_oob = USA/usa_fifth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 6th Armored Division - 1942
+country_event = {
+	id = 999516
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 9019
+		or = {
+			and = {
+				date = 1942.2.15
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1941.10.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.2.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9516"
+	desc = "EVTDESCMARNE9516"
+	picture = "usa_sixth_armor"
+	option = {
+		name = "Yes, let's form them!"
+		add_country_modifier = {
+			name = "Div_HQ_training_Hv"
+			duration = 60
+		}
+		set_country_flag = US_div_42
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_sixth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_sixth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 7th Armored Division - 1942
+country_event = {
+	id = 999517
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 9019
+		has_country_flag = US_div_42
+		or = {
+			and = {
+				date = 1942.3.1
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1941.11.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.3.1
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9517"
+	desc = "EVTDESCMARNE9517"
+	picture = "usa_seventh_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_seventh_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_seventh_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 8th Armored Division - 1942
+country_event = {
+	id = 999518
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 9019
+		has_country_flag = US_div_42
+		or = {
+			and = {
+				date = 1942.4.1
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1941.12.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.4.1
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9518"
+	desc = "EVTDESCMARNE9518"
+	picture = "usa_eighth_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_eighth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_eighth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 9th Armored Division - 1942
+country_event = {
+	id = 999519
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 8900
+		has_country_flag = US_div_42
+		or = {
+			and = {
+				date = 1942.7.15
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1942.3.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.7.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9519"
+	desc = "EVTDESCMARNE9519"
+	picture = "usa_ninth_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_ninth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_ninth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 10th Armored Division - 1942
+country_event = {
+	id = 999840
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 4990
+		or = {
+			and = {
+				date = 1942.7.15
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1942.3.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.7.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9840"
+	desc = "EVTDESCMARNE9840"
+	picture = "usa_tenth_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_tenth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_tenth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 11th Armored Division - 1942
+country_event = {
+	id = 999841
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 7459
+		or = {
+			and = {
+				date = 1942.8.15
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1942.4.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.8.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9841"
+	desc = "EVTDESCMARNE9841"
+	picture = "usa_eleventh_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_eleventh_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_eleventh_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 12th Armored Division - 1942
+country_event = {
+	id = 999842
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 6946
+		or = {
+			and = {
+				date = 1942.9.15
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1942.5.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.9.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9842"
+	desc = "EVTDESCMARNE9842"
+	picture = "usa_twelfth_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_twelfth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_twelfth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 13th Armored Division - 1942
+country_event = {
+	id = 999843
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 3660
+		or = {
+			and = {
+				date = 1942.10.15
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1942.6.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.10.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9843"
+	desc = "EVTDESCMARNE9843"
+	picture = "usa_thirteenth_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_thirteenth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_thirteenth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 14th Armored Division - 1942
+country_event = {
+	id = 999844
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 9044
+		or = {
+			and = {
+				date = 1942.11.15
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1942.07.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.11.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9844"
+	desc = "EVTDESCMARNE9844"
+	picture = "usa_fourteenth_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_fourteenth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_fourteenth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 16th Armored Division - 1942
+country_event = {
+	id = 999845
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 9044
+		or = {
+			and = {
+				date = 1942.7.15
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1942.3.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.7.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9845"
+	desc = "EVTDESCMARNE9845"
+	picture = "usa_sixteenth_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_sixteenth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_sixteenth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 20th Armored Division - 1943
+country_event = {
+	id = 999846
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 6946
+		or = {
+			and = {
+				date = 1943.3.15
+				has_country_flag = OOB_spawn
+				energy = 12800
+				metal = 6900
+				rare_materials = 3950
+			}
+			and = {
+				date = 1942.11.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.3.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9846"
+	desc = "EVTDESCMARNE9846"
+	picture = "usa_twentieth_armor"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_twentieth_armor_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+				change_variable = {
+				    which = IC_days_spent
+				    value = +4850
+				}
+				energy = -9700
+				metal = -4850
+				rare_materials = -2425
+                load_oob = USA/usa_twentieth_armor.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 92nd Infantry Division
+country_event = {
+	id = 999847
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 9092
+		or = {
+			and = {
+				date = 1942.10.15
+				has_country_flag = OOB_spawn
+				energy = 4900
+				metal = 2950
+				rare_materials = 1975
+			}
+			and = {
+				date = 1942.6.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.10.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9847"
+	desc = "EVTDESCMARNE9847"
+	picture = "usa_ninetysecond_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_ninetysecond_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1500
+                }
+                energy = -3000
+                metal = -1500
+                rare_materials = -750
+                load_oob = USA/usa_ninetysecond_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 106th Infantry Division
+country_event = {
+	id = 999848
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 7402
+		or = {
+			and = {
+				date = 1943.3.15
+				has_country_flag = OOB_spawn
+				energy = 4900
+				metal = 2950
+				rare_materials = 1975
+			}
+			and = {
+				date = 1942.11.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.3.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9848"
+	desc = "EVTDESCMARNE9848"
+	picture = "usa_onehundredsixth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_onehundredsixth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1500
+                }
+                energy = -3000
+                metal = -1500
+                rare_materials = -750
+                load_oob = USA/usa_onehundredsixth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 63rd Infantry Division
+country_event = {
+	id = 999849
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 7490
+		or = {
+			and = {
+				date = 1943.6.15
+				has_country_flag = OOB_spawn
+				energy = 4900
+				metal = 2950
+				rare_materials = 1975
+			}
+			and = {
+				date = 1943.2.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.6.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9849"
+	desc = "EVTDESCMARNE9849"
+	picture = "usa_sixtythird_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_sixtythird_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1500
+                }
+                energy = -3000
+                metal = -1500
+                rare_materials = -750
+                load_oob = USA/usa_sixtythird_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 65th Infantry Division
+country_event = {
+	id = 999850
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 7440
+		or = {
+			and = {
+				date = 1943.8.15
+				has_country_flag = OOB_spawn
+				energy = 4900
+				metal = 2950
+				rare_materials = 1975
+			}
+			and = {
+				date = 1943.4.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.8.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9850"
+	desc = "EVTDESCMARNE9850"
+	picture = "usa_sixtyfifth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_sixtyfifth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1500
+                }
+                energy = -3000
+                metal = -1500
+                rare_materials = -750
+                load_oob = USA/usa_sixtyfifth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 66th Infantry Division
+country_event = {
+	id = 999851
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 7490
+		or = {
+			and = {
+				date = 1943.4.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.12.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.4.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9851"
+	desc = "EVTDESCMARNE9851"
+	picture = "usa_sixtysixth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_sixtysixth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_sixtysixth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 69th Infantry Division
+country_event = {
+	id = 999852
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 7440
+		or = {
+			and = {
+				date = 1943.5.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1943.1.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.5.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9852"
+	desc = "EVTDESCMARNE9852"
+	picture = "usa_sixtyninth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_sixtyninth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_sixtyninth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 70th Infantry Division
+country_event = {
+	id = 999853
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 6809
+		or = {
+			and = {
+				date = 1943.6.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1943.2.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.6.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9853"
+	desc = "EVTDESCMARNE9853"
+	picture = "usa_seventieth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_seventieth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_seventieth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 71st Infantry Division
+country_event = {
+	id = 999854
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 4990
+		or = {
+			and = {
+				date = 1943.7.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1943.3.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.7.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9854"
+	desc = "EVTDESCMARNE9854"
+	picture = "usa_seventyfirst_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_seventyfirst_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_seventyfirst_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 75th Infantry Division
+country_event = {
+	id = 999855
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 7315
+		or = {
+			and = {
+				date = 1943.4.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.12.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.4.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9855"
+	desc = "EVTDESCMARNE9855"
+	picture = "usa_seventyfifth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_seventyfifth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_seventyfifth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 93rd Infantry Division
+country_event = {
+	id = 999856
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 9092
+		or = {
+			and = {
+				date = 1942.5.15
+				has_country_flag = OOB_spawn
+				energy = 3400
+				metal = 2200
+				rare_materials = 1600
+			}
+			and = {
+				date = 1942.1.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.5.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9856"
+	desc = "EVTDESCMARNE9856"
+	picture = "usa_ninetythird_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_ninetythird_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                }
+                energy = -2400
+                metal = -1200
+                rare_materials = -600
+                load_oob = USA/usa_ninetythird_id.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_ninetythird_id_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 94th Infantry Division
+country_event = {
+	id = 999857
+	fire_only_once = yes
+	trigger = { 
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 3728
+		or = {
+			and = {
+				date = 1942.9.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.5.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.9.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9857"
+	desc = "EVTDESCMARNE9857"
+	picture = "usa_ninetyfourth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_ninetyfourth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_ninetyfourth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 95th Infantry Division
+country_event = {
+	id = 999858
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 4394
+		or = {
+			and = {
+				date = 1942.7.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.3.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.7.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9858"
+	desc = "EVTDESCMARNE9858"
+	picture = "usa_ninetyfifth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_ninetyfifth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_ninetyfifth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 96th Infantry Division
+country_event = {
+	id = 999859
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 2736
+		or = {
+			and = {
+				date = 1942.8.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.4.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.8.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9859"
+	desc = "EVTDESCMARNE9859"
+	picture = "usa_ninetysixth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_ninetysixth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_ninetysixth_id.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_ninetysixth_id_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 97th Infantry Division
+country_event = {
+	id = 999860
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 9271
+		or = {
+			and = {
+				date = 1943.2.25
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.10.25
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.2.25
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9860"
+	desc = "EVTDESCMARNE9860"
+	picture = "usa_ninetyseventh_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_ninetyseventh_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_ninetyseventh_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 98th Infantry Division
+country_event = {
+	id = 999861
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 6946
+		or = {
+			and = {
+				date = 1942.9.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.5.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.9.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9861"
+	desc = "EVTDESCMARNE9861"
+	picture = "usa_ninetyeighth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_ninetyeighth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_ninetyeighth_id.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_ninetyeighth_id_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 99th Infantry Division
+country_event = {
+	id = 999862
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 4990
+		or = {
+			and = {
+				date = 1942.11.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.07.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.11.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9862"
+	desc = "EVTDESCMARNE9862"
+	picture = "usa_ninetyninth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_ninetyninth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_ninetyninth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 102nd Infantry Division
+country_event = {
+	id = 999863
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 9121
+		or = {
+			and = {
+				date = 1942.9.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.5.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.9.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9863"
+	desc = "EVTDESCMARNE9863"
+	picture = "usa_onehundredsecond_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_onehundredsecond_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_onehundredsecond_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 103rd Infantry Division
+country_event = {
+	id = 999864
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 4990
+		or = {
+			and = {
+				date = 1942.11.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.07.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.11.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9864"
+	desc = "EVTDESCMARNE9864"
+	picture = "usa_onehundredthird_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_onehundredthird_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_onehundredthird_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 104th Infantry Division
+country_event = {
+	id = 999865
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 6809
+		or = {
+			and = {
+				date = 1942.9.15
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1942.5.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.9.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9865"
+	desc = "EVTDESCMARNE9865"
+	picture = "usa_onehundredfourth_id"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_onehundredfourth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_onehundredfourth_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 82nd Airborne - 1942
+country_event = {
+	id = 999503
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 7450
+		has_country_flag = US_div_42
+		or = {
+			and = {
+				date = 1942.2.13
+				has_country_flag = OOB_spawn
+				energy = 6600
+				metal = 3800
+				rare_materials = 2400
+			}
+			and = {
+				date = 1941.10.13
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.2.13
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9503"
+	desc = "EVTDESCMARNE9503"
+	picture = "usa_eightysecond_airborne"
+	option = {
+		name = "EVTOPTAMARNE9503"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_eightysecond_airborne_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +2050
+                }
+                energy = -4100
+                metal = -2050
+                rare_materials = -1025
+                load_oob = USA/usa_eightysecond_airborne.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 101st Airborne - 1942
+country_event = {
+	id = 999504
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 7450
+		has_country_flag = US_div_42
+		or = {
+			and = {
+				date = 1942.8.16
+				has_country_flag = OOB_spawn
+				energy = 6600
+				metal = 3800
+				rare_materials = 2400
+			}
+			and = {
+				date = 1942.4.16
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.8.16
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9504"
+	desc = "EVTDESCMARNE9504"
+	picture = "usa_onehundredfirst_airborne"
+	option = {
+		name = "EVTOPTAMARNE9504"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_onehundredfirst_airborne_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +2050
+                }
+                energy = -4100
+                metal = -2050
+                rare_materials = -1025
+                load_oob = USA/usa_onehundredfirst_airborne.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 10th Mountain Division - 1943
+country_event = {
+	id = 999505
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 8941
+		has_country_flag = US_div_43
+		or = {
+			and = {
+				date = 1943.7.15
+				has_country_flag = OOB_spawn
+				energy = 4500
+				metal = 2750
+				rare_materials = 1875
+			}
+			and = {
+				date = 1943.3.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.7.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9505"
+	desc = "EVTDESCMARNE9505"
+	picture = "usa_tenth_mountain"
+	option = {
+		name = "EVTOPTAMARNE9505"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_tenth_mountain_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1250
+                }
+                energy = -2500
+                metal = -1250
+                rare_materials = -625
+                load_oob = USA/usa_tenth_mountain.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 23rd Infantry Division - 1942
+country_event = {
+	id = 999506
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		war_with = JAP
+		or = {
+			and = {
+				date = 1942.5.27
+				has_country_flag = OOB_spawn
+				energy = 4900
+				metal = 2950
+				rare_materials = 1975
+			}
+			and = {
+				date = 1942.1.27
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.5.27
+				ai = yes
+			}
+		}
+		has_country_flag = US_div_42
+		6616 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# New Caldedonia
+	}
+	title = "EVTNAMEMARNE9506"
+	desc = "EVTDESCMARNE9506"
+	picture = "usa_americal_division"
+	option = {
+		name = "EVTOPTAMARNE9506"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_twentythird_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1500
+                }
+                energy = -3000
+                metal = -1500
+                rare_materials = -750
+                load_oob = USA/usa_twentythird_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 25th Infantry Division - 1941
+country_event = {
+	id = 999507
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		war_with = JAP
+		controls = 5825
+		has_country_flag = US_div_41
+		or = {
+			and = {
+				date = 1941.8.26
+				has_country_flag = OOB_spawn
+				energy = 3400
+				metal = 2200
+				rare_materials = 1600
+			}
+			and = {
+				date = 1941.4.26
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1941.8.26
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9507"
+	desc = "EVTDESCMARNE9507"
+	picture = "usa_twentyfifth_id"
+	option = {
+		name = "EVTOPTAMARNE9507"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_twentyfifth_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +950
+                }
+                energy = -1900
+                metal = -950
+                rare_materials = -475
+                load_oob = USA/usa_twentyfifth_id.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_twentyfifth_id_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 2nd Marine Division - 1941
+country_event = {
+	id = 999508
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 7350
+		or = {
+			and = {
+				date = 1941.2.1
+				has_country_flag = OOB_spawn
+				energy = 5400
+				metal = 3200
+				rare_materials = 2100
+			}
+			and = {
+				date = 1940.10.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1941.2.1
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9508"
+	desc = "EVTDESCMARNE9508"
+	picture = "usa_second_marine"
+	option = {
+		name = "EVTOPTAMARNE9508"
+		set_country_flag = US_div_41
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_second_marine_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_second_marine.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_second_marine_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 3rd Marine Division - 1942
+country_event = {
+	id = 999509
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_42
+		controls = 7350
+		or = {
+			and = {
+				date = 1942.9.16
+				has_country_flag = OOB_spawn
+				energy = 5400
+				metal = 3200
+				rare_materials = 2100
+			}
+			and = {
+				date = 1942.5.16
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.9.16
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9509"
+	desc = "EVTDESCMARNE9509"
+	picture = "usa_third_marine"
+	option = {
+		name = "EVTOPTAMARNE9509"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_third_marine_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_third_marine.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_third_marine_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 4th Marine Division - 1943
+country_event = {
+	id = 999510
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 7350
+		or = {
+			and = {
+				date = 1943.2.1
+				has_country_flag = OOB_spawn
+				energy = 5400
+				metal = 3200
+				rare_materials = 2100
+			}
+			and = {
+				date = 1942.10.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.2.1
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9510"
+	desc = "EVTDESCMARNE9510"
+	picture = "usa_fourth_marine"
+	option = {
+		name = "EVTOPTAMARNE9510"
+		set_country_flag = US_div_43
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_fourth_marine_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_fourth_marine.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_fourth_marine_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 5th Marine Division - 1943
+country_event = {
+	id = 999511
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		has_country_flag = US_div_43
+		controls = 7350
+		or = {
+			and = {
+				date = 1943.11.11
+				has_country_flag = OOB_spawn
+				energy = 5400
+				metal = 3200
+				rare_materials = 2100
+			}
+			and = {
+				date = 1943.7.11
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.11.11
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9511"
+	desc = "EVTDESCMARNE9511"
+	picture = "usa_fifth_marine"
+	option = {
+		name = "EVTOPTAMARNE9511"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_fifth_marine_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_fifth_marine.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_fifth_marine_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 6th Marine Division - 1944
+country_event = {
+	id = 999512
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		or = {
+			and = {
+				date = 1944.9.7
+				has_country_flag = OOB_spawn
+				energy = 5400
+				metal = 3200
+				rare_materials = 2100
+			}
+			and = {
+				date = 1944.5.7
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1944.9.7
+				ai = yes
+			}
+		}
+		6545 = {
+			controller = {
+				faction = allies
+			}
+		}
+		14189 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Guadalcanal
+	}
+	title = "EVTNAMEMARNE9512"
+	desc = "EVTDESCMARNE9512"
+	picture = "usa_sixth_marine"
+	option = {
+		name = "EVTOPTAMARNE9512"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_sixth_marine_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_sixth_marine.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_sixth_marine_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 42nd Infantry Division - 1943
+country_event = {
+	id = 999513
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 7370
+		or = {
+			and = {
+				date = 1943.7.14
+				has_country_flag = OOB_spawn
+				energy = 5300
+				metal = 3150
+				rare_materials = 2075
+			}
+			and = {
+				date = 1943.3.14
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.7.14
+				ai = yes
+			}
+		}
+		has_country_flag = US_div_43
+	}
+	title = "EVTNAMEMARNE9513"
+	desc = "EVTDESCMARNE9513"
+	picture = "usa_fortysecond_id"
+	option = {
+		name = "EVTOPTAMARNE9513"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_fortysecond_id_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1700
+                }
+                energy = -3400
+                metal = -1700
+                rare_materials = -850
+                load_oob = USA/usa_fortysecond_id.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# Historical event choice: Convert the 7th Infantry Division from MOT to Light
+country_event = {
+	id = 999520
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.1.1
+		ai = no
+		not = {
+			brigade_in_combat = "17th/32nd Infantry Rgts."
+		}
+		USA = {
+			brigade_exist = "17th Infantry Rgt."
+			brigade_exist = "32nd Infantry Rgt."
+			brigade_exist = "184th Infantry Rgt."
+		}
+		USA = {
+			brigade_exist = "7th TD Attachment"
+		}
+		USA = {
+			brigade_exist = "31/48/49/57th Fld Art. Bns."
+		}
+		USA = {
+			brigade_exist = "7th Recon Troop"
+		}
+		USA = {
+			brigade_exist = "7th Support Bde."
+		}
+		USA = {
+			brigade_exist = "7th ID Transport Pool"
+		}
+		USA = {
+			brigade_exist = "7th Infantry Division HQ"
+		}
+		brigade_exist = "17th Infantry Rgt."
+		brigade_exist = "32nd Infantry Rgt."
+		brigade_exist = "184th Infantry Rgt."
+		brigade_exist = "7th TD Attachment"
+		brigade_exist = "31/48/49/57th Fld Art. Bns."
+		brigade_exist = "7th Recon Troop"
+		brigade_exist = "7th Support Bde."
+		brigade_exist = "7th ID Transport Pool"
+		brigade_exist = "7th Infantry Division HQ"
+	}
+	title = "EVTNAMEMARNE9520"
+	desc = "EVTDESCMARNE9520"
+	picture = "usa_seventh_id_to_light"
+	option = {
+		name = "EVTOPTAMARNE9520"
+		# Remove old brigades
+		remove_brigade = "17th Infantry Rgt."
+		remove_brigade = "32nd Infantry Rgt."
+		remove_brigade = "184th Infantry Rgt."
+		remove_brigade = "7th TD Attachment"
+		remove_brigade = "31/48/49/57th Fld Art. Bns."
+		remove_brigade = "7th Recon Troop"
+		remove_brigade = "7th Support Bde."
+		remove_brigade = "7th ID Transport Pool"
+		remove_brigade = "7th Infantry Division HQ"
+		load_oob = USA/usa_seventh_id_to_light.txt
+		supplies = -1000
+	}
+	option = {
+		name = "EVTOPTBMARNE9520"
+	}
+}
+# Historical event to lay down the USS Iowa
+country_event = {
+	id = 999690
+	is_triggered_only = yes
+	title = "Ordering of the Battleship USS Iowa"
+	desc = "EVTDESCMARNE9690"
+	picture = "USS_Iowa"
+	option = {
+		name = "Laid down at New York Naval Yard"
+		metal = -1500 # steel needed to construct the keel
+		set_country_flag = USS_Iowa
+		ai_chance = {
+			factor = 100
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = USA
+					has_country_flag = BlackICE
+				}
+				load_oob = USA/USA_USS_Iowa_build.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = USA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				country_event = 40035
+				load_oob = USA/USA_USS_Iowa.txt
+			}
+		}
+	}
+	option = {
+		name="No need"
+		set_country_flag = USS_Iowa_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# USS_Iowa is launched event
+country_event = {
+	id = 40035
+	is_triggered_only = yes
+	major = yes
+	trigger = {
+		tag = USA
+		has_country_flag = USS_Iowa
+		not = {
+			has_country_flag = USS_Iowa_launch
+			has_country_flag = USS_Iowa_no
+		}
+	}
+	mean_time_to_happen= {
+		days = 1
+	}
+	title = "USS Iowa is Launched!"
+	desc = ""
+	picture = "USS_Iowa"
+	option = {
+		name = "What a Fine Ship!"
+		set_country_flag = USS_Iowa_launch
+	}
+}
+# Historical event to lay down the USS Missouri
+country_event = {
+	id = 999691
+	is_triggered_only = yes
+	title = "Ordering of the Battleship USS Missouri"
+	desc = "EVTDESCMARNE9691"
+	picture = "USS_Missouri"
+	option = {
+		name = "Laid down at Brooklyn Naval Yard"
+		metal = -1500 # steel needed to construct the keel
+		set_country_flag = USS_Missouri
+		ai_chance = {
+			factor = 100
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = USA
+					has_country_flag = BlackICE
+				}
+				load_oob = USA/USA_USS_Missouri_build.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = USA
+					not = {
+						has_country_flag = BlackICE
+					}
+				}
+				load_oob = USA/USA_USS_Missouri.txt
+				country_event = 40036
+			}
+		}
+	}
+	option = {
+		name="No need"
+		set_country_flag = USS_Missouri_no
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# USS_Missouri is launched event
+country_event = {
+	id = 40036
+	is_triggered_only = yes
+	major = yes
+	trigger = {
+		tag = USA
+		has_country_flag = USS_Missouri
+		not = {
+			has_country_flag = USS_Missouri_launch
+			has_country_flag = USS_Missouri_no
+		}
+	}
+	mean_time_to_happen= {
+		days = 1
+	}
+	title = "USS Missouri is Launched!"
+	desc = ""
+	picture = "USS_Missouri"
+	option = {
+		name = "What a Fine Ship!"
+		set_country_flag = USS_Missouri_launch
+	}
+}
+# Once war breaks out with JAP or GER, the USA calls up the Reserves and National Guard
+country_event = {
+	id = 999692
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 7104
+		controls = 9121
+		controls = 7430
+		controls = 3658
+		controls = 4016
+		controls = 7281
+		controls = 3797
+		controls = 4279
+		controls = 7197
+		or = {
+			and = {
+				date = 1942.3.1
+				has_country_flag = OOB_spawn
+				energy = 28200
+				metal = 14600
+				rare_materials = 7800
+			}
+			and = {
+				date = 1941.11.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.3.1
+				ai = yes
+			}
+		}
+		OR = {
+			war_with = JAP
+			war_with = GER
+		}
+	}
+	title = "Activation of the Reserves and National Guard"
+	desc = "EVTDESCMARNE9692"
+	picture = "sleeping-giant"
+	option = {
+		name = "Call up the boys!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/1942_reserve_1_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +9650
+                }
+                energy = -19300
+                metal = -9650
+                rare_materials = -4825
+                load_oob = USA/1942_reserve_1.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/1942_reserve_AI.txt
+            }
+        }
+		manpower = -20
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name="No need"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+country_event = {
+	id = 999693
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 3658
+		controls = 7430
+		controls = 4016
+		controls = 4467
+		controls = 3797
+		controls = 4279
+		or = {
+			and = {
+				date = 1942.5.1
+				has_country_flag = OOB_spawn
+				energy = 28200
+				metal = 14600
+				rare_materials = 7800
+			}
+			and = {
+				date = 1942.1.1
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1942.5.1
+				ai = yes
+			}
+		}
+		OR = {
+			war_with = JAP
+			war_with = GER
+		}
+	}
+	title = "Activation of the Reserves and National Guard"
+	desc = "EVTDESCMARNE9692"
+	picture = "sleeping-giant"
+	option = {
+		name = "Call up the boys!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/1942_reserve_2_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +9650
+                }
+                energy = -19300
+                metal = -9650
+                rare_materials = -4825
+                load_oob = USA/1942_reserve_2.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/1942_reserve_2.txt
+            }
+        }		manpower = -20
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name="No need"
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+# 11th Airborne Division - 1943
+country_event = {
+	id = 999866
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 5062
+		or = {
+			and = {
+				date = 1943.2.25
+				has_country_flag = OOB_spawn
+				energy = 6200
+				metal = 3600
+				rare_materials = 2300
+			}
+			and = {
+				date = 1942.10.25
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.2.25
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9866"
+	desc = "EVTDESCMARNE9866"
+	picture = "usa_eleventh_airborne"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_eleventh_airborne_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1950
+                }
+                energy = -3900
+                metal = -1950
+                rare_materials = -975
+                load_oob = USA/usa_eleventh_airborne.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    not = {
+                        has_country_flag = BlackICE
+                    }
+                }
+                load_oob = USA/usa_eleventh_airborne_ai.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 13th Airborne Division - 1943
+country_event = {
+	id = 999867
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 5062
+		or = {
+			and = {
+				date = 1943.8.13
+				has_country_flag = OOB_spawn
+				energy = 6200
+				metal = 3600
+				rare_materials = 2300
+			}
+			and = {
+				date = 1943.4.13
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.8.13
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9867"
+	desc = "EVTDESCMARNE9867"
+	picture = "usa_thirteenth_airborne"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_thirteenth_airborne_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1950
+                }
+                energy = -3900
+                metal = -1950
+                rare_materials = -975
+                load_oob = USA/usa_thirteenth_airborne.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 17th Airborne Division - 1943
+country_event = {
+	id = 999868
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		controls = 5062
+		or = {
+			and = {
+				date = 1943.4.15
+				has_country_flag = OOB_spawn
+				energy = 6200
+				metal = 3600
+				rare_materials = 2300
+			}
+			and = {
+				date = 1942.12.15
+				has_country_flag = OOB_production
+			}
+			and = {
+				date = 1943.4.15
+				ai = yes
+			}
+		}
+	}
+	title = "EVTNAMEMARNE9868"
+	desc = "EVTDESCMARNE9868"
+	picture = "usa_seventeenth_airborne"
+	option = {
+		name = "Yes, let's form them!"
+		OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_production
+                }
+                load_oob = USA/usa_seventeenth_airborne_build.txt
+            }
+        }
+        OMG = {
+            any_country = {
+                limit = {
+                    tag = USA
+                    has_country_flag = BlackICE
+                    has_country_flag = OOB_spawn
+                }
+                change_variable = {
+                    which = IC_days_spent
+                    value = +1950
+                }
+                energy = -3900
+                metal = -1950
+                rare_materials = -975
+                load_oob = USA/usa_seventeenth_airborne.txt
+            }
+        }
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# I Armored Corps - 1940
+country_event = {
+	id = 999636
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1940.7.15
+		supplies = 500
+		money = 500
+		controls = 9019
+	}
+	title = "EVTNAMEMARNE999636"
+	desc = "EVTDESCMARNE999636"
+	picture = "usa_i_armored_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		load_oob = USA/usa_i_armored_corps.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# V Amphibious Corps - 1940
+country_event = {
+	id = 999637
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.8.25
+		supplies = 500
+		money = 500
+		controls = 7350
+	}
+	title = "EVTNAMEMARNE999637"
+	desc = "EVTDESCMARNE999637"
+	picture = "usa_v_amphib_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		load_oob = USA/usa_v_amphib_corps.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# I Amphibious Corps - 1942
+country_event = {
+	id = 999638
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.10.1
+		supplies = 500
+		money = 500
+		controls = 7350
+	}
+	title = "EVTNAMEMARNE999638"
+	desc = "EVTDESCMARNE999638"
+	picture = "usa_i_amphib_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		load_oob = USA/usa_i_amphib_corps.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# China-Burma-India Command
+country_event = {
+	id = 999639
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1944.1.1
+		9406 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Delhi
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE999639"
+	desc = "EVTDESCMARNE999639"
+	picture = "usa_cbi_hq"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_cbi_hq.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 5th Air Force
+country_event = {
+	id = 961000
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.2.5
+		7923 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Brisbane, Australia
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE961000"
+	desc = "EVTDESCMARNE961000"
+	picture = "usa_fifth_air_force"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_fifth_air_force.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 6th Air Force
+country_event = {
+	id = 961001
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.2.5
+		controls = 7717
+		# Panama Canal
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE961001"
+	desc = "EVTDESCMARNE961001"
+	picture = "usa_sixth_air_force"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_sixth_air_force.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 7th Air Force
+country_event = {
+	id = 961002
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.2.5
+		controls = 5825
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE961002"
+	desc = "EVTDESCMARNE961002"
+	picture = "usa_seventh_air_force"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_seventh_air_force.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 8th Air Force handled by a separate event/file.
+# U.S. 9th Air Force
+country_event = {
+	id = 961003
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.11.12
+		5586 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Cairo
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE961003"
+	desc = "EVTDESCMARNE961003"
+	picture = "usa_ninth_air_force"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_ninth_air_force.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 10th Air Force
+country_event = {
+	id = 961004
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.2.12
+		9406 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Delhi
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE961004"
+	desc = "EVTDESCMARNE961004"
+	picture = "usa_tenth_air_force"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_tenth_air_force.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 11th Air Force
+country_event = {
+	id = 961005
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.2.5
+		controls = 8078
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE961005"
+	desc = "EVTDESCMARNE961005"
+	picture = "usa_eleventh_air_force"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_eleventh_air_force.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 12th Air Force
+country_event = {
+	id = 961006
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.9.23
+		controls = 4643
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE961006"
+	desc = "EVTDESCMARNE961006"
+	picture = "usa_twelfth_air_force"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_twelfth_air_force.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 13th Air Force
+country_event = {
+	id = 961007
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.12.12
+		6612 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# New Caledonia (Koumac)
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE961007"
+	desc = "EVTDESCMARNE961007"
+	picture = "usa_thirteenth_air_force"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_thirteenth_air_force.txt
+		6612 = {
+			air_base = 1
+			naval_base = 2
+			infra = 2
+		}
+		6612 = {
+			secede_province = USA
+		}
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 14th Air Force
+country_event = {
+	id = 961008
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.3.5
+		7561 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Kunming, China
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE961008"
+	desc = "EVTDESCMARNE961008"
+	picture = "usa_fourteenth_air_force"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_fourteenth_air_force.txt
+		7561 = {
+			air_base = 1
+		}
+		7561 = {
+			change_controller = USA
+		}
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# Historical Naval Reorganization
+# Disabled since PHI is a keyword and cannot be used to open an effect scope (i.e. 'PHI = {}')
+# country_event = {
+# 	id = 961009
+# 	fire_only_once = yes
+# 	trigger = {
+# 		tag = USA
+# 		date = 1941.2.1
+# 		controls = 5825
+# 		controls = 4900
+# 		not = {
+# 			6142 = {
+# 				controller = {
+# 					faction = axis
+# 				}
+# 				PHI = {
+# 					war_with = JAP
+# 					government_in_exile = yes
+# 				}
+# 			}
+# 		}
+# 		# Manila, Philippines
+# 		supplies = 1500
+# 		money = 1500
+# 	}
+# 	title = "EVTNAMEMARNE961009"
+# 	desc = "EVTDESCMARNE961009"
+# 	picture = "usa_naval_reorganization"
+# 	option = {
+# 		name = "Yes, let's form the commands!"
+# 		# Remove the old naval HQs
+# 		remove_brigade = "Asiatic Fleet Command"
+# 		#remove_brigade = "USN.-AA.-Rgt. 1"
+# 		#remove_brigade = "USN.-Art.-Rgt.(H) 1"
+# 		remove_brigade = "USN Battle Force Command"
+# 		#remove_brigade = "USN.-AA.-Rgt. 2"
+# 		#remove_brigade = "USN.-Art.-Rgt.(H) 2"
+# 		remove_brigade = "USN Scouting Force Command"
+# 		#remove_brigade = "USN.-AA.-Rgt. 3"
+# 		#remove_brigade = "USN.-Art.-Rgt.(H) 3"
+# 		remove_brigade = "USN Atlantic Squadron Command"
+# 		#remove_brigade = "USN.-AA.-Rgt. 4"
+# 		#remove_brigade = "USN.-Art.-Rgt.(H) 4"
+# 		# Add the new ones
+# 		load_oob = USA/usa_atlantic_fleet_hq.txt
+# 		load_oob = USA/usa_pacific_fleet_hq.txt
+# 		load_oob = USA/usa_asiatic_fleet_hq.txt
+# 		supplies = -500
+# 		money = -500
+# 		ai_chance = {
+# 			factor = 100
+# 		}
+# 	}
+# 	option = {
+# 		name = "No need, I have other plans!"
+# 	}
+# }
+# Air Transport Command
+country_event = {
+	id = 961010
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.3.5
+		controls = 4640
+		supplies = 1000
+		money = 1000
+	}
+	title = "EVTNAMEMARNE961010"
+	desc = "EVTDESCMARNE961010"
+	picture = "usa_air_transport_command"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_air_transport_command.txt
+		supplies = -1000
+		money = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# USN 3rd Fleet
+country_event = {
+	id = 961011
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.3.15
+		controls = 7350
+		supplies = 1000
+		money = 1000
+	}
+	title = "EVTNAMEMARNE961011"
+	desc = "EVTDESCMARNE961011"
+	picture = "usa_third_fleet_hq"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_third_fleet_hq.txt
+		supplies = -1000
+		money = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 4th Fleet
+country_event = {
+	id = 961012
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.3.15
+		10063 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Recife, Brazil
+		supplies = 1000
+		money = 1000
+	}
+	title = "EVTNAMEMARNE961012"
+	desc = "EVTDESCMARNE961012"
+	picture = "usa_fourth_fleet_hq"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_fourth_fleet_hq.txt
+		supplies = -1000
+		money = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 5th Fleet
+country_event = {
+	id = 961013
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1944.4.26
+		10657 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Mili
+		supplies = 1000
+		money = 1000
+	}
+	title = "EVTNAMEMARNE961013"
+	desc = "EVTDESCMARNE961013"
+	picture = "usa_fifth_fleet_hq"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_fifth_fleet_hq.txt
+		supplies = -1000
+		money = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 7th Fleet
+country_event = {
+	id = 961014
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.3.15
+		7923 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Brisbane, Australia
+		supplies = 1000
+		money = 1000
+	}
+	title = "EVTNAMEMARNE961014"
+	desc = "EVTDESCMARNE961014"
+	picture = "usa_seventh_fleet_hq"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_seventh_fleet_hq.txt
+		supplies = -1000
+		money = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 8th Fleet
+country_event = {
+	id = 961015
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.3.15
+		5160 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Alger/Algiers
+		supplies = 1000
+		money = 1000
+	}
+	title = "EVTNAMEMARNE961015"
+	desc = "EVTDESCMARNE961015"
+	picture = "usa_eighth_fleet_hq"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_eighth_fleet_hq.txt
+		supplies = -1000
+		money = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# U.S. 12th Fleet
+country_event = {
+	id = 961016
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.10.1
+		1964 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# London
+		supplies = 1000
+		money = 1000
+	}
+	title = "EVTNAMEMARNE961016"
+	desc = "EVTDESCMARNE961016"
+	picture = "usa_twelfth_fleet_hq"
+	option = {
+		name = "Yes, let's form the command!"
+		load_oob = USA/usa_twelfth_fleet_hq.txt
+		supplies = -1000
+		money = -1000
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# X Corps
+country_event = {
+	id = 999869
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.5.1
+		controls = 9121
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9869"
+	desc = "EVTDESCMARNE9869"
+	picture = "usa_x_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		load_oob = USA/usa_x_corps.txt
+		supplies = -500
+		money = -500
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XI Corps
+country_event = {
+	id = 999870
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.6.15
+		controls = 7104
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9870"
+	desc = "EVTDESCMARNE9870"
+	picture = "usa_xi_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xi_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XII Corps
+country_event = {
+	id = 999871
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.8.29
+		controls = 7402
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9871"
+	desc = "EVTDESCMARNE9871"
+	picture = "usa_xii_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xii_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XIII Corps
+country_event = {
+	id = 999872
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.12.7
+		controls = 4084
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9872"
+	desc = "EVTDESCMARNE9872"
+	picture = "usa_xiii_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xiii_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XIV Corps
+country_event = {
+	id = 999873
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.12.19
+		6545 = {
+			controller = {
+				faction = allies
+			}
+		}
+		14189 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Guadalcanal
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9873"
+	desc = "EVTDESCMARNE9873"
+	picture = "usa_xiv_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xiv_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XV Corps
+country_event = {
+	id = 999874
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.12.19
+		controls = 7450
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9874"
+	desc = "EVTDESCMARNE9874"
+	picture = "usa_xv_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xv_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XVI Corps
+country_event = {
+	id = 999875
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.12.7
+		controls = 8879
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9875"
+	desc = "EVTDESCMARNE9875"
+	picture = "usa_xvi_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xvi_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XVIII Airborne Corps
+country_event = {
+	id = 999876
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.1.17
+		controls = 7459
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9876"
+	desc = "EVTDESCMARNE9876"
+	picture = "usa_xviii_airborne_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xviii_airborne_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XIX Corps
+country_event = {
+	id = 999877
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.12.7
+		controls = 7459
+		# Ft. Polk, Louisiana
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9877"
+	desc = "EVTDESCMARNE9877"
+	picture = "usa_xix_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xix_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XX Corps
+country_event = {
+	id = 999878
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.10.10
+		controls = 9037
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9878"
+	desc = "EVTDESCMARNE9878"
+	picture = "usa_xx_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xx_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XXI Corps
+country_event = {
+	id = 999879
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.10.10
+		controls = 7459
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9879"
+	desc = "EVTDESCMARNE9879"
+	picture = "usa_xxi_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xxi_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XXII Corps
+country_event = {
+	id = 999880
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.10.10
+		controls = 6946
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9880"
+	desc = "EVTDESCMARNE9880"
+	picture = "usa_xxii_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xxii_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XXIII Corps
+country_event = {
+	id = 999881
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.10.10
+		controls = 9177
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9881"
+	desc = "EVTDESCMARNE9881"
+	picture = "usa_xxiii_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xxiii_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# XXIV Corps
+country_event = {
+	id = 999882
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.10.10
+		controls = 5825
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9882"
+	desc = "EVTDESCMARNE9882"
+	picture = "usa_xxiv_corps"
+	option = {
+		name = "Yes, let's form the corps headquarters!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_xxiv_corps.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 12th Army Group
+country_event = {
+	id = 999883
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1944.7.14
+		1964 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# London
+		supplies = 2500
+		money = 2500
+	}
+	title = "EVTNAMEMARNE9883"
+	desc = "EVTDESCMARNE9883"
+	picture = "usa_twelfth_army_group"
+	option = {
+		name = "Yes, let's form the 12th Army Group!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_twelfth_army_group.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 5th Army
+country_event = {
+	id = 999884
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.1.5
+		5356 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Oujda
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9884"
+	desc = "EVTDESCMARNE9884"
+	picture = "usa_fifth_army"
+	option = {
+		name = "Yes, let's form the Fifth Army!"
+		supplies = -1500
+		money = -1500
+		load_oob = USA/usa_fifth_army.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 6th Army
+country_event = {
+	id = 999885
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.1.22
+		7923 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Brisbane, Australia
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9885"
+	desc = "EVTDESCMARNE9885"
+	picture = "usa_sixth_army"
+	option = {
+		name = "Yes, let's form the Sixth Army!"
+		supplies = -1500
+		money = -1500
+		load_oob = USA/usa_sixth_army.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 7th Army
+country_event = {
+	id = 999886
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.7.10
+		controls = 4900
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9886"
+	desc = "EVTDESCMARNE9886"
+	picture = "usa_seventh_army"
+	option = {
+		name = "Yes, let's form the Seventh Army!"
+		supplies = -1500
+		money = -1500
+		load_oob = USA/usa_seventh_army.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 8th Army
+country_event = {
+	id = 999887
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1944.6.10
+		controls = 7387
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE9887"
+	desc = "EVTDESCMARNE9887"
+	picture = "usa_eighth_army"
+	option = {
+		name = "Yes, let's form the Eighth Army!"
+		supplies = -1500
+		money = -1500
+		load_oob = USA/usa_eighth_army.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 9th Army
+country_event = {
+	id = 930000
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1944.4.1
+		controls = 9329
+		# Ft. Sam Houston, TX
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE930000"
+	desc = "EVTDESCMARNE930000"
+	picture = "usa_ninth_army"
+	option = {
+		name = "Yes, let's form the Ninth Army!"
+		supplies = -1500
+		money = -1500
+		load_oob = USA/usa_ninth_army.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 10th Army
+country_event = {
+	id = 930001
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1944.4.1
+		controls = 9329
+		# Ft. Sam Houston, TX
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE930001"
+	desc = "EVTDESCMARNE930001"
+	picture = "usa_tenth_army"
+	option = {
+		name = "Yes, let's form the Tenth Army!"
+		supplies = -1500
+		money = -1500
+		load_oob = USA/usa_tenth_army.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 15th Army
+country_event = {
+	id = 930002
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1944.8.21
+		controls = 9329
+		# Ft. Sam Houston, TX
+		supplies = 500
+		money = 500
+	}
+	title = "EVTNAMEMARNE930002"
+	desc = "EVTDESCMARNE930002"
+	picture = "usa_fifteenth_army"
+	option = {
+		name = "Yes, let's form the Fifteenth Army!"
+		supplies = -1500
+		money = -1500
+		load_oob = USA/usa_fifteenth_army.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# 6th Army Group
+country_event = {
+	id = 930003
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1944.7.29
+		4486 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Corsica
+		supplies = 2500
+		money = 2500
+	}
+	title = "EVTNAMEMARNE930003"
+	desc = "EVTDESCMARNE930003"
+	picture = "usa_sixth_army_group"
+	option = {
+		name = "Yes, let's form the 6th Army Group!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_sixth_army_group.txt
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# AFHQ (Mediterranean) (Handles both USA and ENG variants of this unit)
+country_event = {
+	id = 930004
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = USA
+			tag = ENG
+		}
+		ai = no
+		date = 1942.8.1
+		5160 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Algiers
+	}
+	title = "EVTNAMEMARNE930004"
+	desc = "EVTDESCMARNE930004"
+	picture = "allied_forces_hq"
+	option = {
+		name = "Yes, let's form the AFHQ!"
+		supplies = -500
+		money = -500
+		OMG = {
+			any_country = {
+				limit = {
+					tag = USA
+					has_country_flag = BlackICE
+				}
+				load_oob = USA/usa_allied_forces_hq.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ENG
+					has_country_flag = BlackICE
+				}
+				load_oob = ENG/eng_allied_forces_hq.txt
+			}
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# Supreme HQ Allied Expeditionary Force (SHAEF) (handles both ENG and USA variants)
+country_event = {
+	id = 48848
+	trigger = {
+		ai = no
+		OR = {
+			tag = USA
+			tag = ENG
+		}
+		1964 = {
+			controller = {
+				faction = allies
+			}
+		}
+		date = 1943.11.01
+		war_with = GER
+		not = {
+			has_country_flag = SHAEF
+		}
+		has_global_flag = overlord_allies_no # Player has opted out of the Operation Overlord event chain and is doing this manually
+	}
+	mean_time_to_happen = {
+		days = 1
+	}
+	title = "Supreme Headquarters Allied Expeditionary Force"
+	desc = "EVTDESC48848"
+	picture = "SHAEF"
+	option = {
+		name = "Take Command"
+		OMG = {
+			any_country = {
+				limit = {
+					tag = USA
+					has_country_flag = BlackICE
+				}
+				load_oob = USA/usa_SHAEF.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ENG
+					has_country_flag = BlackICE
+				}
+				load_oob = ENG/eng_SHAEF.txt
+			}
+		}
+		manpower = -5
+		set_country_flag = SHAEF
+	}
+}
+# First Allied Airborne Army (handles both USA and ENG variants)
+country_event = {
+	id = 930005
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = USA
+			tag = ENG
+		}
+		ai = no
+		date = 1944.8.2
+		1964 = {
+			controller = {
+				faction = allies
+			}
+		}
+		5160 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Algiers
+	}
+	title = "EVTNAMEMARNE930005"
+	desc = "EVTDESCMARNE930005"
+	picture = "first_allied_airborne_army"
+	option = {
+		name = "Yes, let's form the FAAA!"
+		supplies = -500
+		money = -500
+		OMG = {
+			any_country = {
+				limit = {
+					tag = USA
+					has_country_flag = BlackICE
+				}
+				load_oob = USA/usa_first_allied_airborne_army.txt
+			}
+		}
+		OMG = {
+			any_country = {
+				limit = {
+					tag = ENG
+					has_country_flag = BlackICE
+				}
+				load_oob = ENG/eng_first_allied_airborne_army.txt
+			}
+		}
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# Southwest Pacific Area (SWPA) and Pacific Ocean Areas (POA) Theatre Commands, as well as Fleet Marine Force, Pacific (FMPAC) HQ
+country_event = {
+	id = 930006
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		ai = no
+		date = 1942.3.30
+		controls = 5825
+		7923 = {
+			controller = {
+				faction = allies
+			}
+		}
+		# Brisbane, Australia
+	}
+	title = "EVTNAMEMARNE930006"
+	desc = "EVTDESCMARNE930006"
+	picture = "usa_pacific_commands"
+	option = {
+		name = "Yes, let's form these theatre commands!"
+		supplies = -500
+		money = -500
+		load_oob = USA/usa_swpa_hq.txt
+		load_oob = USA/usa_poa_hq.txt
+		load_oob = USA/usa_fmfpac_hq.txt
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# Major Army Command Reorganization in 1942 - splits Army GHQ into three separate commands
+#	- Army Ground Forces (AGF)
+#	- Army Air Forces (AAF)
+#	- Army Service Forces (ASF)
+country_event = {
+	id = 930007
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1942.2.28
+		controls = 4530
+	}
+	title = "EVTNAMEMARNE930007"
+	desc = "EVTDESCMARNE930007"
+	picture = "usa_command_reorg"
+	option = {
+		name = "Yes, let's form these new commands!"
+		supplies = -1500
+		money = -1500
+		load_oob = USA/usa_command_reorg.txt
+		# *TRY* to remove now defunct GHQ units (by brigade names unfortunately)
+		remove_brigade = "USAAF GHQ"
+		remove_brigade = "USAAF GHQ Leader"
+		remove_brigade = "USAAF GHQ AA"
+		# Add modifiers which will stay in effect until such time that the units are destroyed
+		add_country_modifier = {
+			name = AGF_effect
+			duration = -1
+		}
+		add_country_modifier = {
+			name = AAF_effect
+			duration = -1
+		}
+		add_country_modifier = {
+			name = ASF_effect
+			duration = -1
+		}
+		set_country_flag = army_command_reorg
+	}
+	option = {
+		name = "No need, I have other plans!"
+	}
+}
+# Events which remove above modifiers if the HQ units are destroyed
+country_event = {
+	id = 930008
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		not = {
+			brigade_exist = "Army Ground Forces HQ"
+		}
+		has_country_flag = army_command_reorg
+	}
+	title = "EVTNAMEMARNE930008"
+	desc = "EVTDESCMARNE930008"
+	picture = "AGF_destroyed"
+	option = {
+		name = "We must do more to protect our HQs and Commands!"
+		remove_country_modifier = AGF_effect
+	}
+}
+country_event = {
+	id = 930009
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		not = {
+			brigade_exist = "Army Air Forces HQ"
+		}
+		has_country_flag = army_command_reorg
+	}
+	title = "EVTNAMEMARNE930009"
+	desc = "EVTDESCMARNE930009"
+	picture = "AAF_destroyed"
+	option = {
+		name = "We must do more to protect our HQs and Commands!"
+		remove_country_modifier = AAF_effect
+	}
+}
+country_event = {
+	id = 9300010
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		not = {
+			brigade_exist = "Army Service Forces HQ"
+		}
+		has_country_flag = army_command_reorg
+	}
+	title = "EVTNAMEMARNE930010"
+	desc = "EVTDESCMARNE930010"
+	picture = "ASF_destroyed"
+	option = {
+		name = "We must do more to protect our HQs and Commands!"
+		remove_country_modifier = ASF_effect
+	}
+}
+country_event = {
+	id = 9300011
+	fire_only_once = yes
+	trigger = {
+		tag = USA
+		date = 1943.10.1
+		controls = 8078
+	}
+	title = "EVTNAMEMARNE930011"
+	desc = "EVTDESCMARNE930011"
+	picture = "usa_alaska_department"
+	option = {
+		name = "A separate command makes sense!"
+		load_oob = USA/usa_alaska_department.txt
+	}
+	option = {
+		name = "No, I have other plans."
+	}
+}
+country_event = {
+	id = 9300012
+	trigger = {
+		tag = USA
+		date = 1941.1.1
+		ai = yes
+		not = {
+			has_country_flag = USA_AI_convoys
+		}
+	}
+	title = ""
+	desc = ""
+	picture = ""
+	option = {
+		name = "OK"
+		load_oob = USA/USA_AI_convoys_buildup.txt
+		set_country_flag = USA_AI_convoys
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+# AI USA CAG EVENTS #
+country_event = {
+	id = 9300300
+	trigger = {
+		tag = USA
+		date = 1939.1.1
+		ai = yes
+		not = {
+			has_country_flag = USA_AI_CAG_39
+		}
+	}
+	title = ""
+	desc = ""
+	picture = ""
+	option = {
+		name = "OK"
+		load_oob = AI_CAG_buildup/AI_CAG_buildup_39.txt
+		set_country_flag = USA_AI_CAG_39
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 9300301
+	trigger = {
+		tag = USA
+		date = 1940.1.1
+		ai = yes
+		not = {
+			has_country_flag = USA_AI_CAG_40
+		}
+	}
+	title = ""
+	desc = ""
+	picture = ""
+	option = {
+		name = "OK"
+		load_oob = AI_CAG_buildup/AI_CAG_buildup_40.txt
+		set_country_flag = USA_AI_CAG_40
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 9300302
+	trigger = {
+		tag = USA
+		date = 1941.1.1
+		ai = yes
+		not = {
+			has_country_flag = USA_AI_CAG_41
+		}
+	}
+	title = ""
+	desc = ""
+	picture = ""
+	option = {
+		name = "OK"
+		load_oob = AI_CAG_buildup/AI_CAG_buildup_41.txt
+		set_country_flag = USA_AI_CAG_41
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 9300303
+	trigger = {
+		tag = USA
+		date = 1942.1.1
+		ai = yes
+		not = {
+			has_country_flag = USA_AI_CAG_42
+		}
+	}
+	title = ""
+	desc = ""
+	picture = ""
+	option = {
+		name = "OK"
+		load_oob = AI_CAG_buildup/AI_CAG_buildup_42.txt
+		set_country_flag = USA_AI_CAG_42
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 9300304
+	trigger = {
+		tag = USA
+		date = 1943.1.1
+		ai = yes
+		not = {
+			has_country_flag = USA_AI_CAG_43
+		}
+	}
+	title = ""
+	desc = ""
+	picture = ""
+	option = {
+		name = "OK"
+		load_oob = AI_CAG_buildup/AI_CAG_buildup_43.txt
+		set_country_flag = USA_AI_CAG_43
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 9300306
+	trigger = {
+		tag = USA
+		date = 1944.1.1
+		ai = yes
+		not = {
+			has_country_flag = USA_AI_CAG_44
+		}
+	}
+	title = ""
+	desc = ""
+	picture = ""
+	option = {
+		name = "OK"
+		load_oob = AI_CAG_buildup/AI_CAG_buildup_44.txt
+		set_country_flag = USA_AI_CAG_44
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+country_event = {
+	id = 9300307
+	trigger = {
+		tag = USA
+		date = 1945.1.1
+		ai = yes
+		not = {
+			has_country_flag = USA_AI_CAG_45
+		}
+	}
+	title = ""
+	desc = ""
+	picture = ""
+	option = {
+		name = "OK"
+		load_oob = AI_CAG_buildup/AI_CAG_buildup_45.txt
+		set_country_flag = USA_AI_CAG_45
+		ai_chance = {
+			factor = 100
+		}
+	}
+}

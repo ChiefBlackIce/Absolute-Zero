@@ -1,0 +1,26 @@
+OUR_GENERAL_LOST_SETUP;When one of our generals is lost with his division.;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_HEADER;$MESSENGER$;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_1;General $NAME$ is lost!;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_2;$MONARCHTITLE$, during the battle of $LOCATION$ the enemy has surrounded and destroyed $UNIT$. Its commander, General $NAME$, was lost with it.;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_3;*;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_4;*;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_5;*;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_6;*;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_LOG;General $NAME$ was lost with $UNIT$ in $LOCATION$.;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_MAP;General $NAME$ lost!;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_BTN1;OK;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_BTN2;OK;;;;;;;;;;;;;x
+OUR_GENERAL_LOST_BTN3;Go to;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_SETUP;When an enemy general is lost with a division we destroy.;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_HEADER;$MESSENGER$;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_1;Enemy general $NAME$ eliminated!;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_2;$MONARCHTITLE$, during the battle of $LOCATION$ we have surrounded and destroyed $UNIT$ of $RECIPIENT$. Its commander, General $NAME$, was lost with it.;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_3;*;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_4;*;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_5;*;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_6;*;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_LOG;Enemy general $NAME$ of $RECIPIENT$ was lost with $UNIT$ in $LOCATION$.;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_MAP;Enemy general $NAME$ eliminated!;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_BTN1;OK;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_BTN2;OK;;;;;;;;;;;;;x
+ENEMY_GENERAL_LOST_BTN3;Go to;;;;;;;;;;;;;x

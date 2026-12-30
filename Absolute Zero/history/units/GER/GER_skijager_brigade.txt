@@ -1,0 +1,9 @@
+division= {
+	name = "§Y1. Skijäger-Brigade§W"
+	location = 1861
+	leader = 500498
+	regiment = { type = ski_brigade name = "Skijager.-Rgt. 1" historical_model = 4 }
+	regiment = { type = ski_brigade name = "Skijager.-Rgt. 2" historical_model = 4 }
+	regiment = { type = anti_tank_brigade name = "schweres Ski-Bataillon 1" historical_model = 4 }
+	regiment = { type = GER_light_transport name = "Gefechtstross-Bat.Skijager-Bde." historical_model = 8 }
+}

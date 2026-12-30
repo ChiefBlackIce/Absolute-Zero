@@ -1,0 +1,13 @@
+division = {
+	name = "§Y173-ya Strelk. Div.§W"
+	location = 2068
+	regiment = { type = division_hq_standard name = "Shtab-K. 173-y Strelk. Div." historical_model = 0 }
+	regiment = { type = infantry_brigade name = "378-y Strelkovyy Polk" historical_model = 4 }
+	regiment = { type = infantry_brigade name = "490-y Strelkovyy Polk" historical_model = 4 }
+	regiment = { type = infantry_brigade name = "567-y Strelkovyy Polk" historical_model = 4 }
+	regiment = { type = artillery_brigade name = "Artileriyskiy Polk 173-y SD" historical_model = 3}
+	regiment = { type = anti_tank_brigade name = "Protivotankoviy B-n 173-y SD" historical_model = 2 }
+	regiment = { type = engineer_brigade name = "Sap'ornyy B-n 173-y SD" historical_model = 2 }
+	regiment = { type = Recon_cavalry_brigade name = "352-y Razvedovatelniy B-n" historical_model = 3 }
+	regiment = { type = horse_transport name = "Transportnyy B-n 173-y SD" historical_model = 5 }
+}
